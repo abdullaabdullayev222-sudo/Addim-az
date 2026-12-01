@@ -102,6 +102,35 @@ textarea:focus,input[type=text]:focus{outline:3px solid var(--blue);outline-offs
 .league{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px;overflow:hidden}
 .lhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
 .lhead h2{margin:0}.lhead span{font-size:13px;color:var(--mut);font-weight:800}
+.gamesc{margin-top:12px;text-decoration:none;color:inherit;background:linear-gradient(150deg,#ffe4f1,#ede4ff)!important;border-color:#f5b6d6!important;box-shadow:0 4px 0 #e9a3cb!important}.gico2{font-size:38px;line-height:1}
+.gtop{display:flex;align-items:center;gap:10px}.gtop .prog{flex:1}.gsc{min-width:56px;text-align:right;font-size:22px;font-weight:900;color:#7b56d6}.gsc.pop{animation:gpop .35s}@keyframes gpop{50%{transform:scale(1.35)}}
+.gcom{position:relative;display:flex;align-items:center;gap:8px;min-height:84px;margin:6px 0 2px}.gbolt{width:78px;height:78px;flex:0 0 auto}.gbolt.jump{animation:gjump .5s}@keyframes gjump{40%{transform:translateY(-10px) rotate(-6deg)}}
+.gsay{background:#fff;border:2px solid #ffd84d;border-radius:16px;padding:8px 12px;font-weight:800;font-size:14.5px;color:#3b2a00;box-shadow:0 4px 12px #0001;opacity:0;transform:scale(.8);transform-origin:left center;transition:opacity .2s,transform .3s cubic-bezier(.3,1.6,.5,1)}.gsay.on{opacity:1;transform:none}
+.gcombo{position:absolute;right:0;top:-2px;background:#ff6b2c;color:#fff;font-weight:900;font-size:12.5px;padding:4px 9px;border-radius:20px;animation:gpop .4s}
+.gtime{height:8px;background:#ece9f8;border-radius:8px;overflow:hidden;margin:4px 0 14px}.gtime i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#16956a,#7dd3fc)}.gtime i.low{background:linear-gradient(90deg,#ef5d5d,#ff9f1c)}
+.gnum{font-size:13px;font-weight:800;color:var(--mut);margin-bottom:4px}.gnum .boss{background:#1e1b3a;color:#ffd84d;padding:2px 8px;border-radius:8px;animation:gpop .6s infinite}
+.gq{font-size:26px;font-weight:900;margin:6px 0 2px;text-align:center}.gq.gsm{font-size:19px}.gsub{text-align:center;color:var(--mut);font-weight:700;margin:0 0 14px}
+.gtf{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;font-size:24px;margin:10px 0 18px}.gtf span{color:var(--mut)}.gtfb{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gtfb .opt{text-align:center;font-size:18px}
+.gslots{display:flex;justify-content:center;gap:6px;margin:12px 0 16px}.gslots i{width:36px;height:44px;border-bottom:4px solid #c9c2ef;font-style:normal;font-size:26px;font-weight:900;display:grid;place-items:center;text-transform:lowercase}
+.gslots.ok i{border-color:#16956a;color:#16956a}.gslots.bad i{border-color:#ef5d5d;color:#ef5d5d}
+.gtiles{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.gtile{min-width:44px;height:48px;padding:0 12px;border-radius:14px;border:2px solid #d9d3f5;background:#fff;font-size:22px;font-weight:900;box-shadow:0 3px 0 #d9d3f5;cursor:pointer}
+.gtile.w2{font-size:17px;height:44px}.gtile:disabled{opacity:.25;box-shadow:none}.gtile.in{opacity:1}.gback{display:block;margin:12px auto 0}
+.gline{min-height:56px;border-bottom:2px dashed #d9d3f5;display:flex;flex-wrap:wrap;gap:6px;padding:6px 0;margin:8px 0 14px}.gline.ok{border-color:#16956a}.gline.bad{border-color:#ef5d5d}.gfix{text-align:center;color:#16956a;font-weight:800}
+.gfl{color:#7b56d6!important}
+.gres{text-align:center}.gres .btn{margin-top:10px}.gbig{font-size:56px;font-weight:900;color:#7b56d6;line-height:1.1}.grec{display:inline-block;margin:8px 0;background:#fff3c4;border:2px solid #ffd84d;border-radius:14px;padding:6px 12px;font-weight:900}
+.gxp{font-weight:900;color:#16956a;font-size:20px}.duelb{background:linear-gradient(135deg,#7b56d6,#db2777)!important;box-shadow:0 4px 0 #6d28d9!important;color:#fff!important;border:0}
+.pchip{display:inline-block;font-size:11.5px;font-weight:900;background:#fff3c4;color:#8a5a00;border-radius:10px;padding:2px 7px;vertical-align:middle}
+.dlink{display:flex;gap:8px;margin:12px 0 4px}.dlink input{flex:1;min-width:0;font-size:14px}.btn.wa{background:#25d366!important;box-shadow:0 4px 0 #128c4a!important;color:#fff!important;border:0}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px;margin:6px 0 12px}.vsx{font-weight:900;font-size:22px;color:#db2777}
+.vsp{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 6px;border-radius:18px;background:#f6f4ff}.vsp.win{background:#fff6d6;box-shadow:0 0 0 2px #ffd84d inset}
+.vsp .av{width:56px;height:56px}.vss{font-size:26px;font-weight:900}.vsp small{color:var(--mut);font-weight:700}.vscr{position:absolute;top:-14px;font-size:24px}
+.ginv>.av{width:84px;height:84px;margin:6px auto}.ginfo{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:6px 0 10px}.ginfo span{background:#f6f4ff;border-radius:12px;padding:6px 10px;font-weight:700;font-size:14px}
+.gcard{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;background:#fff;border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:var(--sh1);border:2px solid #eee9ff}
+.gcard .btn{grid-column:1/-1;margin:2px 0 0}.gcard b{font-size:18px}.gcard span{display:block;color:#4b4766;margin:3px 0}.gcard small{color:var(--mut);font-weight:700}.gico{font-size:36px;line-height:1}
+.gcard.g1{background:linear-gradient(150deg,#fff8d6,#fff)}.gcard.g2{background:linear-gradient(150deg,#f3ecff,#fff)}.gcard.lock{opacity:.6;filter:grayscale(.4)}
+body:has(#v-game.on) #walker{display:none!important}.gcard span.pchip{display:inline-block;margin:0 0 0 4px}
+.grow>span:not(.go){flex:1;min-width:0}.grow .go{flex:0 0 auto;font-size:22px;color:var(--mut)}
+.grow{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#fff;border-radius:16px;margin-bottom:8px;text-decoration:none;color:inherit;box-shadow:var(--sh1)}.grow .av{width:40px;height:40px}.grow span{flex:1}.grow small{display:block;color:var(--mut);font-weight:700}
 .pav{position:relative;width:max-content;margin:0 auto}.pav .av{margin:0 auto 6px}
 .pod .shades{position:absolute;left:50%;top:30%;width:72%;transform:translate(-50%,-30px) rotate(-8deg);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .3s;pointer-events:none;z-index:2}
 .pod.cool .shades{opacity:1;transform:translate(-50%,0) rotate(0)}
@@ -143,7 +172,7 @@ textarea:focus,input[type=text]:focus{outline:3px solid var(--blue);outline-offs
 .install .x{background:none;border:0;font-size:22px;min-width:36px;min-height:44px;cursor:pointer;color:var(--mut)}
 @media(display-mode:standalone){.install{display:none!important}}
 nav.tabs{position:fixed;left:0;right:0;bottom:0;background:#fffffff2;backdrop-filter:blur(8px);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:10}
-nav.tabs div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;max-width:560px}
+nav.tabs div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;max-width:560px}
 nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0;min-height:60px;color:var(--mut);text-decoration:none;font-size:12px;font-weight:800}
 nav.tabs a svg{width:24px;height:24px}nav.tabs a.on{color:var(--blue)}
 .res{text-align:center;padding:24px 8px}
@@ -498,6 +527,7 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
     <a class="next" href="#course" id="nextCard"></a>
     <button class="daily" id="startQuiz"><svg width="46" height="46" viewBox="0 0 24 24"><use href="#starI"/></svg>
       <span><strong>Günün quizi</strong><span id="quizState">8 sual · hər düzgün cavab +2 XP</span></span><span class="go">›</span></button>
+    <a class="daily gamesc" href="#games" id="gamesCard"><span class="gico2">🎮</span><span><strong>Oyunlar</strong><span>Şimşək Qarışığı · dostunu duelə çağır ⚔️</span></span><span class="go">›</span></a>
     <a class="nudge tab-league" href="#league" id="nudgeM"></a>
     <a class="promo" href="#premium" id="promo" hidden></a>
     <div id="vidHome"></div>
@@ -538,6 +568,10 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
   <div class="lbar"><button class="xbtn" id="lQuit" aria-label="Dərsdən çıx">×</button><div class="prog"><i id="lBar" style="width:0"></i></div></div>
   <div id="lBox"></div>
 </section></main>
+
+<!-- GAMES -->
+<main class="view" id="v-games"><section class="band"><div id="gsBox"></div></section></main>
+<main class="view" id="v-game"><section class="band"><div id="gBox"></div></section></main>
 
 <!-- LEAGUE (phones) -->
 <main class="view" id="v-league"><section class="band"><div class="league" id="boardM"></div></section></main>
@@ -620,8 +654,11 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
 <script src="practice.js"></script><script src="practice-more.js"></script><script src="practice-c1.js"></script>
 <script src="avatars.js"></script>
 <script src="config.js"></script>
+<script src="games.js"></script>
 <script>
 {
+/* games.js üçün körpü: bu blokdakı const-lar qlobal deyil */
+window.__A={get shuffle(){return shuffle},get mulberry(){return mulberry},get $(){return $},get esc(){return esc},get track(){return track},get play(){return play},get speak(){return speak},get closeSheet(){return closeSheet},get isPrem(){return isPrem},get avatar(){return avatar},get IC(){return IC},get COLORS(){return COLORS}};
 const IC={
 course:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 19V8l8-4 8 4v11"/><path d="M9 20v-6h6v6"/><path d="M4 9h16"/></svg>',
 practice:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6v12M18 6v12M3 9v6M21 9v6M6 12h12"/></svg>',
@@ -1513,11 +1550,13 @@ $('sheet').onclick=e=>{if(e.target.id==='sheet')closeSheet()};
 addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 
 /* ---------- routing ---------- */
-const VIEWS=['welcome','profile','premium','home','course','league','practice','quiz','lesson','reading','listening','speaking','writing'];
-const TABI={'home': '<svg viewBox="0 0 32 32" class="ti"><path d="M4 15L16 5l12 10" fill="none" stroke="#5b4ee6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 14v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V14L16 7z" fill="#e9e6ff" stroke="#5b4ee6" stroke-width="2.4" stroke-linejoin="round"/><path d="M17.5 13l-5 7h4l-1.5 6 5-7.5h-4z" fill="#ffb703" stroke="#d97706" stroke-width="1.2" stroke-linejoin="round"/></svg>', 'course': '<svg viewBox="0 0 32 32" class="ti"><path d="M16 9c-3-2.4-7-3-11-2.4v18c4-.6 8 0 11 2.4 3-2.4 7-3 11-2.4v-18C23 6 19 6.6 16 9z" fill="#dcf7ea" stroke="#16a36a" stroke-width="2.4" stroke-linejoin="round"/><path d="M16 9v18" stroke="#16a36a" stroke-width="2.2"/><path d="M8.5 12.5c2-.2 3.6.2 5 1M8.5 17c2-.2 3.6.2 5 1M18.5 13.5c1.4-.8 3-1.2 5-1" stroke="#34d399" stroke-width="2" stroke-linecap="round"/><circle cx="23.5" cy="19" r="3.2" fill="#ffb703" stroke="#d97706" stroke-width="1.2"/></svg>', 'league': '<svg viewBox="0 0 32 32" class="ti"><path d="M10 5h12v6a6 6 0 0 1-12 0z" fill="#ffd54a" stroke="#d97706" stroke-width="2.2" stroke-linejoin="round"/><path d="M10 7H6a4 4 0 0 0 4.4 5M22 7h4a4 4 0 0 1-4.4 5" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/><path d="M16 17v4" stroke="#d97706" stroke-width="2.4"/><rect x="10" y="21" width="12" height="6" rx="2" fill="#a78bfa" stroke="#6d4bdc" stroke-width="2"/><path d="M16 6.8l1.1 2.2 2.4.3-1.8 1.6.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.6 2.4-.3z" fill="#fff"/></svg>', 'practice': '<svg viewBox="0 0 32 32" class="ti"><circle cx="16" cy="16" r="12" fill="#ffe4e6" stroke="#f43f5e" stroke-width="2.4"/><circle cx="16" cy="16" r="7.5" fill="#fff" stroke="#fb7185" stroke-width="2.2"/><circle cx="16" cy="16" r="3" fill="#f43f5e"/><path d="M16 16l9-9" stroke="#5b4ee6" stroke-width="2.4" stroke-linecap="round"/><path d="M22.5 6.5l3.5-1-1 3.5" fill="#5b4ee6" stroke="#5b4ee6" stroke-width="2" stroke-linejoin="round"/></svg>'};
-$('tabs').innerHTML=[['home','Bu gün'],['course','Kurs'],['league','Liqa'],['practice','Məşq']].map(([k,n])=>`<a href="#${k}" data-k="${k}"><i class="tib">${TABI[k]}</i><span>${n}</span></a>`).join('');
+const VIEWS=['welcome','profile','premium','home','course','league','practice','quiz','lesson','reading','listening','speaking','writing','games','game'];
+const TABI={'games':'<svg viewBox="0 0 32 32" class="ti"><path d="M9 10h14a6 6 0 0 1 6 6v3.5a4.5 4.5 0 0 1-8.2 2.6L19.5 20h-7l-1.3 2.1A4.5 4.5 0 0 1 3 19.5V16a6 6 0 0 1 6-6z" fill="#ffe4f1" stroke="#db2777" stroke-width="2.4" stroke-linejoin="round"/><path d="M10 14v5M7.5 16.5h5" stroke="#db2777" stroke-width="2.4" stroke-linecap="round"/><circle cx="21" cy="15" r="1.7" fill="#ffb703"/><circle cx="24" cy="18.5" r="1.7" fill="#7b56d6"/></svg>','home': '<svg viewBox="0 0 32 32" class="ti"><path d="M4 15L16 5l12 10" fill="none" stroke="#5b4ee6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 14v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V14L16 7z" fill="#e9e6ff" stroke="#5b4ee6" stroke-width="2.4" stroke-linejoin="round"/><path d="M17.5 13l-5 7h4l-1.5 6 5-7.5h-4z" fill="#ffb703" stroke="#d97706" stroke-width="1.2" stroke-linejoin="round"/></svg>', 'course': '<svg viewBox="0 0 32 32" class="ti"><path d="M16 9c-3-2.4-7-3-11-2.4v18c4-.6 8 0 11 2.4 3-2.4 7-3 11-2.4v-18C23 6 19 6.6 16 9z" fill="#dcf7ea" stroke="#16a36a" stroke-width="2.4" stroke-linejoin="round"/><path d="M16 9v18" stroke="#16a36a" stroke-width="2.2"/><path d="M8.5 12.5c2-.2 3.6.2 5 1M8.5 17c2-.2 3.6.2 5 1M18.5 13.5c1.4-.8 3-1.2 5-1" stroke="#34d399" stroke-width="2" stroke-linecap="round"/><circle cx="23.5" cy="19" r="3.2" fill="#ffb703" stroke="#d97706" stroke-width="1.2"/></svg>', 'league': '<svg viewBox="0 0 32 32" class="ti"><path d="M10 5h12v6a6 6 0 0 1-12 0z" fill="#ffd54a" stroke="#d97706" stroke-width="2.2" stroke-linejoin="round"/><path d="M10 7H6a4 4 0 0 0 4.4 5M22 7h4a4 4 0 0 1-4.4 5" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/><path d="M16 17v4" stroke="#d97706" stroke-width="2.4"/><rect x="10" y="21" width="12" height="6" rx="2" fill="#a78bfa" stroke="#6d4bdc" stroke-width="2"/><path d="M16 6.8l1.1 2.2 2.4.3-1.8 1.6.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.6 2.4-.3z" fill="#fff"/></svg>', 'practice': '<svg viewBox="0 0 32 32" class="ti"><circle cx="16" cy="16" r="12" fill="#ffe4e6" stroke="#f43f5e" stroke-width="2.4"/><circle cx="16" cy="16" r="7.5" fill="#fff" stroke="#fb7185" stroke-width="2.2"/><circle cx="16" cy="16" r="3" fill="#f43f5e"/><path d="M16 16l9-9" stroke="#5b4ee6" stroke-width="2.4" stroke-linecap="round"/><path d="M22.5 6.5l3.5-1-1 3.5" fill="#5b4ee6" stroke="#5b4ee6" stroke-width="2" stroke-linejoin="round"/></svg>'};
+$('tabs').innerHTML=[['home','Bu gün'],['course','Kurs'],['games','Oyun'],['league','Liqa'],['practice','Məşq']].map(([k,n])=>`<a href="#${k}" data-k="${k}"><i class="tib">${TABI[k]}</i><span>${n}</span></a>`).join('');
 let LAST_V='';
-function route(){let v=location.hash.slice(1);if(v==='lesson'&&LAST_V==='lesson'&&LS)return;LAST_V=v;stopSpeech();if(STRIKE&&v!=='lesson'&&v!=='quiz')setTimeout(showStrike,400);if(!VIEWS.includes(v))v='home';if(v==='quiz'&&!QZ.length){startQuiz();return}
+function route(){let v=location.hash.slice(1);if(v==='lesson'&&LAST_V==='lesson'&&LS)return;if(v==='game'&&LAST_V==='game')return;LAST_V=v;stopSpeech();if(v.startsWith('duel/')){openDuel(v.slice(5));history.replaceState(null,'','#game');v=LAST_V='game'}
+  if(v!=='game'&&__games.G&&!__games.G.done){const g=__games.G;if(g.mode==='duel'){g.i=g.qs.length;gEnd()}else{clearTimeout(g.tm);G=null}}if(v!=='game')GACT=false;if(v==='game'&&!GACT)v='games';
+  if(STRIKE&&v!=='lesson'&&v!=='quiz'&&v!=='game')setTimeout(showStrike,400);if(!VIEWS.includes(v))v='home';if(v==='quiz'&&!QZ.length){startQuiz();return}
   if(v==='lesson'&&!LS){location.hash='course';return}
   if(v==='course'){renderCourse();setTimeout(lvScroll,30)}
   if(v==='welcome'){PT=null;welcome()}
@@ -1525,13 +1564,14 @@ function route(){let v=location.hash.slice(1);if(v==='lesson'&&LAST_V==='lesson'
   if(v==='premium')renderPremium();
   if(v==='reading'||v==='listening')renderPack(v);
   if(v==='practice')renderMist();
+  if(v==='games')renderGames();
   if(v==='league'&&matchMedia('(min-width:1000px)').matches)v='home';
   VIEWS.forEach(k=>$('v-'+k).classList.toggle('on',k===v));
-  document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.k===v||(v==='quiz'&&a.dataset.k==='home')||(v==='lesson'&&a.dataset.k==='course')||(['reading','listening','speaking','writing'].includes(v)&&a.dataset.k==='practice')));
+  document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.k===v||(v==='quiz'&&a.dataset.k==='home')||(v==='lesson'&&a.dataset.k==='course')||(v==='game'&&a.dataset.k==='games')||(['reading','listening','speaking','writing'].includes(v)&&a.dataset.k==='practice')));
   if(v==='league')sync();window.scrollTo(0,0)}
 addEventListener('hashchange',route);
 const h=new Date().getHours();$('greet').textContent=(h<12?'Sabahın xeyir!':h<18?'Salam!':'Axşamın xeyir!')+' Bu gün də bir addım at.';
-load();if(!S.uid){S.uid=S.me?S.me.id:newId();save()}if(AUTH)setTimeout(acctPull,300);if(S.me&&S.me.id!==S.uid)S.me.id=S.uid;drawSnd();drawHeader();fetchPrem();if(S.trk!==today()){S.trk=today();save();track('open')}applyFreeze();lostCheck();renderHome();if(S.pushDay!==today())setTimeout(pushSubscribe,2500);renderVideo($('vidHome'));if(!S.onboarded&&!location.hash)location.hash='welcome';route();sync();
+load();if(!S.uid){S.uid=S.me?S.me.id:newId();save()}if(AUTH)setTimeout(acctPull,300);if(S.me&&S.me.id!==S.uid)S.me.id=S.uid;drawSnd();drawHeader();fetchPrem();if(S.trk!==today()){S.trk=today();save();track('open')}applyFreeze();lostCheck();renderHome();if(S.pushDay!==today())setTimeout(pushSubscribe,2500);renderVideo($('vidHome'));if(!S.onboarded&&!location.hash)location.hash='welcome';route();setTimeout(()=>duelCheck(),3500);sync();
 
 /* ---------- PWA ---------- */
 if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));

@@ -1,0 +1,130 @@
+// Addım — dil duelləri (asinxron: hər kəs öz növbəsini istədiyi vaxt oynayır)
+// POST /api/duel {action:'create', uid, lv, name, look}        -> {id, seed, lv}   (yalnız Premium çağıra bilər)
+// POST /api/duel {action:'start',  uid, id}                     -> {seed, lv}       (rəqib yeri tutulur)
+// POST /api/duel {action:'play',   uid, id, name, look, score, correct, ms} -> duel
+// GET  /api/duel?id=...&uid=...                                  -> duel (rəqib oynamayana qədər çağıranın xalı gizlidir)
+// GET  /api/duel?uid=...&mine=1                                  -> son duellərin siyahısı
+import { json, validId, premiumUntil, ensureSchema, cleanCosmetics } from '../_shared.js';
+import { vapidKeys, sendPush, PUSH_SCHEMA } from '../_push.js';
+
+const SCHEMA = `CREATE TABLE IF NOT EXISTS duels (
+  id TEXT PRIMARY KEY, seed INTEGER NOT NULL, lv TEXT NOT NULL, created INTEGER NOT NULL, expires INTEGER NOT NULL,
+  a_uid TEXT NOT NULL, a_name TEXT, a_look TEXT, a_score INTEGER, a_correct INTEGER, a_ms INTEGER, a_at INTEGER,
+  b_uid TEXT, b_name TEXT, b_look TEXT, b_score INTEGER, b_correct INTEGER, b_ms INTEGER, b_at INTEGER, b_start INTEGER)`;
+const LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1'];
+const TTL = 48 * 3600e3, N_Q = 10, MAX_SCORE = 6000, MAX_PER_DAY = 30;
+const ALPH = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+const newDuelId = () => [...crypto.getRandomValues(new Uint8Array(6))].map(b => ALPH[b % ALPH.length]).join('');
+const validDuel = s => typeof s === 'string' && /^[A-Z0-9]{6}$/.test(s);
+const cleanName = s => String(s || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 20);
+const lookJson = (l, prem) => JSON.stringify(cleanCosmetics(l, prem));
+const parseLook = s => { try { return JSON.parse(s || '{}'); } catch (e) { return {}; } };
+
+function view(d, uid, now) {
+  const isA = d.a_uid === uid, isB = !!d.b_uid && d.b_uid === uid;
+  const bDone = d.b_score != null, aDone = d.a_score != null;
+  const expired = !bDone && now > d.expires;
+  const status = bDone && aDone ? 'done' : expired ? 'expired' : !aDone ? 'setup' : d.b_uid ? 'playing' : 'open';
+  const side = (p, show) => ({ name: d[p + '_name'] || '', look: parseLook(d[p + '_look']), done: d[p + '_score'] != null,
+    score: show ? d[p + '_score'] : null, correct: show ? d[p + '_correct'] : null, ms: show ? d[p + '_ms'] : null });
+  let winner = null;
+  if (status === 'done') winner = d.a_score > d.b_score ? 'a' : d.b_score > d.a_score ? 'b' : (d.a_ms < d.b_ms ? 'a' : d.b_ms < d.a_ms ? 'b' : 'tie');
+  // Çağıranın xalı rəqib oynayana qədər gizli qalır (maraq üçün)
+  const showA = isA || bDone, showB = bDone;
+  return { id: d.id, lv: d.lv, created: d.created, expires: d.expires, status, winner,
+    you: isA ? 'a' : isB ? 'b' : null, canPlay: (!isA && !bDone && !expired && aDone && (!d.b_uid || isB)),
+    a: side('a', showA), b: d.b_uid || d.b_name ? side('b', showB) : null };
+}
+
+async function notifyA(env, d, now) {
+  try {
+    await env.DB.prepare(PUSH_SCHEMA).run();
+    const s = await env.DB.prepare('SELECT * FROM push_subs WHERE uid = ?1').bind(d.a_uid).first();
+    if (!s) return;
+    const v = view(d, d.a_uid, now), won = v.winner === 'a', tie = v.winner === 'tie';
+    const msg = { title: won ? '⚔️ Dueli qazandın! 🏆' : tie ? '⚔️ Duel heç-heçə bitdi' : '⚔️ Duel nəticəsi hazırdır',
+      body: `${d.b_name || 'Rəqibin'} növbəsini oynadı: ${d.a_score} – ${d.b_score}. ${won ? 'Təbriklər!' : tie ? 'Revanş?' : 'Revanş vaxtıdır!'}`,
+      url: '/#duel/' + d.id, tag: 'duel-' + d.id };
+    const st = await sendPush(s, msg, await vapidKeys(env.DB));
+    if (st === 404 || st === 410) await env.DB.prepare('DELETE FROM push_subs WHERE uid = ?1').bind(d.a_uid).run();
+  } catch (e) { /* bildiriş vacib deyil */ }
+}
+
+export async function onRequest(ctx) {
+  const { request, env } = ctx;
+  if (!env.DB) return json({ error: 'db_not_bound' }, 503);
+  await env.DB.prepare(SCHEMA).run();
+  await ensureSchema(env.DB);
+  const now = Date.now();
+
+  if (request.method === 'GET') {
+    const q = new URL(request.url).searchParams, uid = q.get('uid') || '';
+    if (q.get('mine')) {
+      if (!validId(uid)) return json({ error: 'bad_uid' }, 400);
+      const { results } = await env.DB.prepare('SELECT * FROM duels WHERE (a_uid = ?1 OR b_uid = ?1) AND created > ?2 ORDER BY created DESC LIMIT 20').bind(uid, now - 14 * 864e5).all();
+      return json({ items: results.filter(d => d.a_score != null).map(d => view(d, uid, now)) });
+    }
+    const id = (q.get('id') || '').toUpperCase();
+    if (!validDuel(id)) return json({ error: 'bad_id' }, 400);
+    const d = await env.DB.prepare('SELECT * FROM duels WHERE id = ?1').bind(id).first();
+    if (!d) return json({ error: 'not_found' }, 404);
+    return json(view(d, uid, now));
+  }
+  if (request.method !== 'POST') return json({ error: 'method' }, 405);
+  let b; try { b = await request.json(); } catch (e) { return json({ error: 'bad_json' }, 400); }
+  if (!validId(b.uid)) return json({ error: 'bad_uid' }, 400);
+  const prem = (await premiumUntil(env.DB, b.uid)) > now;
+
+  if (b.action === 'create') {
+    if (!prem) return json({ error: 'premium' }, 403);
+    const lv = LEVELS.includes(b.lv) ? b.lv : 'a1';
+    const n = (await env.DB.prepare('SELECT COUNT(*) AS n FROM duels WHERE a_uid = ?1 AND created > ?2').bind(b.uid, now - 864e5).first()).n;
+    if (n >= MAX_PER_DAY) return json({ error: 'limit' }, 429);
+    let id = newDuelId();
+    for (let i = 0; i < 5 && await env.DB.prepare('SELECT 1 FROM duels WHERE id = ?1').bind(id).first(); i++) id = newDuelId();
+    const seed = crypto.getRandomValues(new Uint32Array(1))[0] >>> 1;
+    await env.DB.prepare('INSERT INTO duels (id, seed, lv, created, expires, a_uid, a_name, a_look) VALUES (?1,?2,?3,?4,?5,?6,?7,?8)')
+      .bind(id, seed, lv, now, now + TTL, b.uid, cleanName(b.name) || 'Oyunçu', lookJson(b.look, prem)).run();
+    return json({ id, seed, lv, n: N_Q });
+  }
+
+  const id = String(b.id || '').toUpperCase();
+  if (!validDuel(id)) return json({ error: 'bad_id' }, 400);
+  const d = await env.DB.prepare('SELECT * FROM duels WHERE id = ?1').bind(id).first();
+  if (!d) return json({ error: 'not_found' }, 404);
+  const isA = d.a_uid === b.uid;
+
+  if (b.action === 'start') {
+    if (isA) return d.a_score == null ? json({ seed: d.seed, lv: d.lv, n: N_Q }) : json({ error: 'own' }, 409);
+    if (d.a_score == null) return json({ error: 'not_ready' }, 409);
+    if (d.b_score != null) return json({ error: 'done' }, 409);
+    if (now > d.expires) return json({ error: 'expired' }, 410);
+    if (d.b_uid && d.b_uid !== b.uid) return json({ error: 'taken' }, 409);
+    if (!d.b_uid) await env.DB.prepare('UPDATE duels SET b_uid = ?2, b_start = ?3, b_name = ?4 WHERE id = ?1 AND b_uid IS NULL').bind(id, b.uid, now, cleanName(b.name) || 'Rəqib').run();
+    const again = await env.DB.prepare('SELECT b_uid FROM duels WHERE id = ?1').bind(id).first();
+    if (again.b_uid !== b.uid) return json({ error: 'taken' }, 409);
+    return json({ seed: d.seed, lv: d.lv, n: N_Q });
+  }
+
+  if (b.action === 'play') {
+    const score = Math.max(0, Math.min(MAX_SCORE, Math.floor(Number(b.score) || 0)));
+    const correct = Math.max(0, Math.min(N_Q, Math.floor(Number(b.correct) || 0)));
+    const ms = Math.max(0, Math.min(3600e3, Math.floor(Number(b.ms) || 0)));
+    const name = cleanName(b.name) || (isA ? 'Oyunçu' : 'Rəqib'), look = lookJson(b.look, prem);
+    if (isA) {
+      if (d.a_score != null) return json({ error: 'done' }, 409);
+      await env.DB.prepare('UPDATE duels SET a_score = ?2, a_correct = ?3, a_ms = ?4, a_at = ?5, a_name = ?6, a_look = ?7, expires = ?8 WHERE id = ?1')
+        .bind(id, score, correct, ms, now, name, look, now + TTL).run();
+    } else {
+      if (d.b_uid !== b.uid) return json({ error: 'not_started' }, 409);
+      if (d.b_score != null) return json({ error: 'done' }, 409);
+      if (now > d.expires + 15 * 60e3) return json({ error: 'expired' }, 410);
+      await env.DB.prepare('UPDATE duels SET b_score = ?2, b_correct = ?3, b_ms = ?4, b_at = ?5, b_name = ?6, b_look = ?7 WHERE id = ?1')
+        .bind(id, score, correct, ms, now, name, look).run();
+    }
+    const nd = await env.DB.prepare('SELECT * FROM duels WHERE id = ?1').bind(id).first();
+    if (!isA) { const p = notifyA(env, nd, now); if (ctx.waitUntil) ctx.waitUntil(p); else await p; }
+    return json(view(nd, b.uid, now));
+  }
+  return json({ error: 'bad_action' }, 400);
+}

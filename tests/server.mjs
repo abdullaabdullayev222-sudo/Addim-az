@@ -11,7 +11,7 @@ async function gToken(sub, email, aud = GCID, exp = Math.floor(Date.now() / 1000
   const sig = await crypto.subtle.sign('RSASSA-PKCS1-v1_5', GKEY.privateKey, new TextEncoder().encode(h + '.' + p));
   return h + '.' + p + '.' + b64url(new Uint8Array(sig)); }
 const routes = {};
-for (const n of ['board','premium','admin','track','tts','ttscheck','push','push-run','feedback','stt','auth','sync']) routes[n] = (await import(path.join(root, 'functions/api/'+n+'.js'))).onRequest;
+for (const n of ['board','premium','admin','track','tts','ttscheck','push','push-run','feedback','stt','auth','sync','duel']) routes[n] = (await import(path.join(root, 'functions/api/'+n+'.js'))).onRequest;
 const onRequest = routes.board;
 const db = new DatabaseSync(':memory:');
 // Workers AI təqlidi: 1.5 saniyəlik səssiz WAV qaytarır, çağırışları sayır
@@ -57,7 +57,7 @@ http.createServer(async (req, res) => {
   if (u.pathname === '/__test/pushsub') { res.writeHead(200, { 'content-type': 'application/json' }); res.end(JSON.stringify(await fakeSub(u.searchParams.get('n') || 'x'))); return; }
   if (u.pathname === '/__test/pushlog') { res.writeHead(200, { 'content-type': 'application/json' }); res.end(JSON.stringify(pushLog)); return; }
   if (u.pathname === '/__test/ai') { if (u.searchParams.has('fail')) aiFail = u.searchParams.get('fail') === '1'; if (u.searchParams.has('mp3')) aiMp3 = u.searchParams.get('mp3') === '1'; if (u.searchParams.has('garble')) aiGarble = u.searchParams.get('garble') === '1'; if (u.searchParams.has('delay')) aiDelay = +u.searchParams.get('delay'); res.writeHead(200, { 'content-type': 'application/json' }); res.end(JSON.stringify({ aiCalls, aiFail, lastModel })); return; }
-  const m = u.pathname.match(/^\/api\/(board|premium|admin|track|ttscheck|tts|push|push-run|feedback|stt|auth|sync)$/);
+  const m = u.pathname.match(/^\/api\/(board|premium|admin|track|ttscheck|tts|push|push-run|feedback|stt|auth|sync|duel)$/);
   if (m) {
     const ch = []; for await (const c of req) ch.push(c); const body = Buffer.concat(ch);
     const r = await routes[m[1]]({ request: new Request('http://x' + req.url, { method: req.method, body: req.method === 'POST' ? body : undefined, headers: req.headers }), env: { DB: D1, AI, ADMIN_KEY: 'test-admin-key-123', PUSH_TEST: 1, GOOGLE_CLIENT_ID: GCID, TEST_JWKS } });
