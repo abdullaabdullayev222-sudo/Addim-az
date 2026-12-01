@@ -209,6 +209,13 @@ with sync_playwright() as p:
     check('liqa cədvəli yükləndi (vahid «Addım liqası»)', 'Addım liqası' in m.locator('#boardM').inner_text())
     check('virtual oyunçu qeydi yoxdur', 'virtual' not in m.locator('#boardM').inner_text())
     allb = json.load(urllib.request.urlopen(BASE + '/api/board?league=all&id=' + m.evaluate('S.me.id')))
+    post('/api/board', {'id': 'old-b1-user-0001', 'name': 'Köhnə B1', 'color': 1, 'xp': 2500, 'league': 'b1'})
+    post('/api/board', {'id': 'old-c1-user-0001', 'name': 'Köhnə C1', 'color': 2, 'xp': 2400, 'league': 'c1'})
+    ab2 = json.load(urllib.request.urlopen(BASE + '/api/board?league=all'))
+    nm = [x['name'] for x in ab2['top']]
+    check('köhnə səviyyə liqalarındakı real oyunçular da vahid liqada görünür', nm[:2] == ['Köhnə B1', 'Köhnə C1'], str(nm[:4]))
+    m.evaluate("location.hash='today'"); m.wait_for_timeout(300); m.evaluate("location.hash='league'"); m.wait_for_timeout(900)
+    check('liqa ekranında B1 və C1 oyunçuları birlikdə', 'Köhnə B1' in m.locator('#boardM').inner_text() and 'Köhnə C1' in m.locator('#boardM').inner_text())
     check('bütün səviyyələr bir liqada (istifadəçi «all» liqasında)', allb.get('league') == 'all' and allb.get('me') is not None, str(allb.get('me'))[:80])
     m.wait_for_timeout(1300)
     check('pyedestalda danışıq balonu çıxır', m.locator('#boardM .pbub.on').count() == 1 and len(m.locator('#boardM .pbub.on').inner_text()) > 3)
