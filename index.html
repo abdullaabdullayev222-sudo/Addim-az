@@ -102,7 +102,15 @@ textarea:focus,input[type=text]:focus{outline:3px solid var(--blue);outline-offs
 .league{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px;overflow:hidden}
 .lhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
 .lhead h2{margin:0}.lhead span{font-size:13px;color:var(--mut);font-weight:800}
-.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:8px;margin:16px 0 8px;text-align:center}
+.pav{position:relative;width:max-content;margin:0 auto}.pav .av{margin:0 auto 6px}
+.pod .shades{position:absolute;left:50%;top:30%;width:72%;transform:translate(-50%,-30px) rotate(-8deg);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .3s;pointer-events:none;z-index:2}
+.pod.cool .shades{opacity:1;transform:translate(-50%,0) rotate(0)}
+.pbub{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%) scale(.6);opacity:0;transition:opacity .25s,transform .3s cubic-bezier(.3,1.6,.5,1);background:#fff;border:2px solid #ffd84d;color:#3b2a00;font-size:12.5px;font-weight:800;line-height:1.25;padding:6px 9px;border-radius:12px;box-shadow:0 6px 14px #0002;width:max-content;max-width:140px;white-space:normal;z-index:5;pointer-events:none}
+.pbub:after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#ffd84d}
+.pbub.on{opacity:1;transform:translateX(-50%) scale(1)}.pod.p2 .pbub{left:-6px;transform:scale(.6);transform-origin:20% 100%}.pod.p2 .pbub.on{transform:scale(1)}.pod.p2 .pbub:after{left:34px}
+.pod.p3 .pbub{left:auto;right:-6px;transform:scale(.6);transform-origin:80% 100%}.pod.p3 .pbub.on{transform:scale(1)}.pod.p3 .pbub:after{left:auto;right:28px;transform:none}
+.btn.igdm{box-shadow:0 4px 0 #9b2a6a;display:flex;align-items:center;justify-content:center;gap:8px;margin:10px 0 4px;background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);color:#fff!important;text-decoration:none;border:0}
+.podium{overflow:visible;padding-top:46px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:8px;margin:16px 0 8px;text-align:center}
 .pod .av{margin:0 auto 6px}.pod .nm{font-weight:900;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pod .xp{font-size:13px;color:var(--mut);font-weight:800}
 .pod .blk{border-radius:14px 14px 4px 4px;margin-top:6px;display:grid;place-items:center;font-weight:900;font-size:22px;color:#fff}
@@ -758,8 +766,8 @@ const FWS={
   crackle:(p,at=.4)=>{const a=ac();if(!a)return;const out=FWS.out(a,p),t0=a.currentTime+at;for(let i=0;i<34;i++){const t=t0+Math.random()*1.1,n=FWS.noise(a,.012),hp=a.createBiquadFilter(),g=a.createGain();hp.type='highpass';hp.frequency.value=2500+Math.random()*3000;
     g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.18*Math.random()+.05,t+.001);g.gain.exponentialRampToValueAtTime(.0001,t+.012);n.connect(hp).connect(g).connect(out);n.start(t);n.stop(t+.015)}}
 };window.FWS=FWS;
-function medalCeremony(m){const LG=m.league.toUpperCase(),pl=m.place,txt=['Çempion!','Gümüş medal!','Bürünc medal!'][pl-1];
-  $('celBox').innerHTML=`<div class="medal-cer"><div class="medal-big">${medalSVG(pl,150).replace('<svg ','<svg class="mdsvg" ')}</div><h2>${txt}</h2><p>Keçən həftə <b>${LG} liqasında ${pl}-ci yeri</b> tutdun — ${m.xp} XP! Medal profilinə və liqadakı adının yanına əlavə olundu.</p><button class="btn sun" id="celOk">Super ⚡</button></div>`;
+function medalCeremony(m){const LG=m.league==='all'?'Addım':m.league.toUpperCase(),pl=m.place,txt=['Çempion!','Gümüş medal!','Bürünc medal!'][pl-1];
+  $('celBox').innerHTML=`<div class="medal-cer"><div class="medal-big">${medalSVG(pl,150).replace('<svg ','<svg class="mdsvg" ')}</div><h2>${txt}</h2><p>Keçən həftə <b>${LG} liqasında ${ord(pl)} yeri</b> tutdun — ${m.xp} XP! Medal profilinə və liqadakı adının yanına əlavə olundu.</p><button class="btn sun" id="celOk">Super ⚡</button></div>`;
   $('cel').classList.add('on','dark');play('rank');fireworks(4500);confettiOnly();$('celOk').onclick=()=>$('cel').classList.remove('on','dark');S.medalSeen=m.week;save()}
 let FW_SHOWN=false;window.medalsHTML=medalsHTML;window.medalCeremony=medalCeremony;
 
@@ -1411,17 +1419,16 @@ const azn=v=>String(v).replace(/[^\d,.]/g,'').replace(',','.')*1,fmtAzn=n=>(Math
 function PLANS(){const m=CFG.price||'5,9 AZN',y=CFG.priceYear||'49,9 AZN',mv=azn(m),yv=azn(y),save=mv&&yv?Math.round((1-yv/(mv*12))*100):0;
   return [{k:'m',name:'Aylıq',price:m,per:CFG.period||'ay',note:'İstədiyin vaxt dayandır',tag:''},
           {k:'y',name:'İllik',price:y,per:'il',note:`Ayda cəmi ~${fmtAzn(yv/12)} AZN`,tag:save>0?`${save}% qənaət`:'Sərfəli'}]}
-function renderPremium(){const b=$('prBox'),P=isPrem(),card=(CFG.card||'').trim();track('premium_view');
-  const contact=[CFG.whatsapp?`<a href="https://wa.me/${encodeURIComponent(CFG.whatsapp)}" target="_blank" rel="noopener">WhatsApp</a>`:'',CFG.instagram?`<a href="https://instagram.com/${encodeURIComponent(CFG.instagram)}" target="_blank" rel="noopener">Instagram</a>`:''].filter(Boolean).join(' və ya ');
+function renderPremium(){const b=$('prBox'),P=isPrem(),ig=(CFG.instagram||'career.m_').replace(/^@/,'');track('premium_view');
   b.innerHTML=`<div class="ph"><svg width="64" height="64" viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z" fill="#f5b800" stroke="#c98a00" stroke-width="1.2" stroke-linejoin="round"/></svg><h1>Addım Premium</h1><div class="plans">${PLANS().map(p=>`<button class="plan ${PLAN===p.k?'on':''}" data-k="${p.k}" aria-pressed="${PLAN===p.k}">${p.tag?`<span class="ptag">${esc(p.tag)}</span>`:''}<b>${esc(p.name)}</b><span class="pp">${esc(p.price)}<small>/${esc(p.per)}</small></span><span class="pn">${esc(p.note)}</span></button>`).join('')}</div><p class="pwarn">Qiymətlər sonradan qalxa bilər. İndi qoşulanlar abunəni vaxtında uzatdıqca bu qiymətlə davam edir.</p>${P?`<p style="margin:10px 0 0;font-weight:800">Premium aktivdir — ${new Date(S.prem.until).toLocaleDateString('az-AZ')} tarixinədək. Təşəkkürlər!</p>`:''}</div>
   <ul class="ben">${BEN.map(x=>`<li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="${x[2]}"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>${esc(x[0])}</b><span>${esc(x[1])}</span></span></li>`).join('')}</ul>
   <div class="card pay"><h2 style="margin:0">${P?'Müddəti uzat':'Necə qoşulmaq olar?'}</h2>
-    <ol><li>${card?`<b>${esc(PLANS().find(p=>p.k===PLAN).price)}</b> (${esc(PLANS().find(p=>p.k===PLAN).name.toLocaleLowerCase('az'))} plan) məbləğini bu karta köçür:<div class="cardno" id="cardNo">${esc(card)}</div>${CFG.cardHolder?`<span class="lim">${esc(CFG.cardHolder)}</span>`:''}<button class="w" id="cpCard" style="font-weight:800">Nömrəni kopyala</button>`:'Ödəniş məlumatı tezliklə əlavə olunacaq.'}</li>
-    <li>Ödəniş qəbzinin şəklini ${contact||'bizə'} göndər.</li>
-    <li>Sənə göndərilən aktivasiya kodunu aşağıya yaz — Premium dərhal açılacaq (aylıq plan — 30 gün, illik — 365 gün).</li></ol>
+    <ol><li>Instagram-da <b>@${esc(ig)}</b> səhifəmizə <b>Direct</b> yaz və <b>${esc(PLANS().find(p=>p.k===PLAN).name.toLocaleLowerCase('az'))} plan</b> (${esc(PLANS().find(p=>p.k===PLAN).price)}) istədiyini bildir.<a class="btn igdm" id="igDm" href="https://ig.me/m/${encodeURIComponent(ig)}" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>Instagram-da yaz</a></li>
+    <li>Ödənişi necə edəcəyini sənə Direct-də izah edəcəyik və aktivasiya kodunu göndərəcəyik.</li>
+    <li>Kodu aşağıya yaz — Premium dərhal açılacaq (aylıq plan — 30 gün, illik — 365 gün).</li></ol>
     <div class="row"><input type="text" id="prCode" placeholder="ADDIM-XXXX-XXXX" autocomplete="off" autocapitalize="characters" style="flex:1 1 200px;text-transform:uppercase"><button class="btn sun" id="prGo" style="flex:0 0 auto;width:auto;margin:0">Aktivləşdir</button></div><p class="note" id="prMsg"></p></div>`;
   b.querySelectorAll('.plan').forEach(x=>x.onclick=()=>{PLAN=x.dataset.k;renderPremium()});
-  if($('cpCard'))$('cpCard').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(card.replace(/\s/g,'')).then(()=>toast('Kart nömrəsi kopyalandı')).catch(()=>toast('Kopyalamaq alınmadı — əl ilə yaz'))};
+  $('igDm').onclick=()=>track('premium_dm');
   $('prGo').onclick=async()=>{const code=$('prCode').value.trim().toUpperCase();if(!/^ADDIM-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(code)){$('prMsg').textContent='Kod ADDIM-XXXX-XXXX formasında olmalıdır.';return}
     $('prGo').disabled=true;$('prMsg').textContent='Yoxlanılır…';
     try{const r=await fetch('/api/premium',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:S.uid,code})}),d=await r.json();
@@ -1439,27 +1446,41 @@ const avatar=(name,ci,look)=>{const l=look||{},fr=l.frame?' fr'+l.frame:'';const
   return a?`<div class="av has${fr}"><svg viewBox="0 0 64 64" aria-hidden="true">${a[2]}</svg></div>`:`<div class="av${fr}" style="background:${COLORS[ci%COLORS.length]||COLORS[0]}">${esc((name||'?').trim().charAt(0).toUpperCase())}</div>`};
 const nameHTML=(name,look,prem)=>{const l=look||{},c=(window.NAME_COLORS||[])[l.ncolor||0];const st=l.ncolor&&c?`background:${c[1]};-webkit-background-clip:text;background-clip:text;color:transparent`:'';
   return `<span class="ns${l.nstyle||0}" style="${st}">${esc(name)}</span>${prem?CROWN:''}`};
+
+/* ---------- liqa: pyedestaldakılar arabir danışır, 1-ci qara eynək taxır ---------- */
+const SHADES='<svg class="shades" viewBox="0 0 64 22" aria-hidden="true"><path d="M2 4h60v3H2z" fill="#111"/><path d="M5 6h23v5q0 9-11.5 9T5 11z" fill="#111"/><path d="M36 6h23v5q0 9-11.5 9T36 11z" fill="#111"/><path d="M9 9l6-2M40 9l6-2" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".8"/></svg>';
+const POD_TALK={1:['Mən möhtəşəməm 😎','Zirvədən heç kimi görmürəm 🔭','Tac mənə çox yaraşır 👑','Buradan mənzərə əladır ✨','Kim məni keçəcək? Heç kim! 😏','Aşağıdakılar, salam! 👋'],
+  2:['İkinciyəm, amma az qalıb 1-ci olacam 💪','Liderə yaxınlaşıram… 👀','Gümüş də parlayır 🥈','Bir dərs də — və zirvə mənimdir! ⚡','1-ci, arxana bax 😏'],
+  3:['Pyedestaldayam! 🥉','Yuxarıdakılar ehtiyatlı olsun 👀','Bürünc başlanğıcdır 🚀','İkinciyə az qalıb!','Hələ yarı yoldayam 😤']};
+const PODT=new WeakMap();
+function podChat(el){clearInterval(PODT.get(el));const pods=[...el.querySelectorAll('.pod')];if(!pods.length)return;let k=0;
+  const order=[1,2,1,3],say=()=>{if(!el.isConnected){clearInterval(PODT.get(el));return}if(!el.offsetParent)return;
+    const n=order[k++%order.length],pod=el.querySelector('.pod.p'+n);if(!pod)return;const b=pod.querySelector('.pbub'),L=POD_TALK[n];
+    b.textContent=L[Math.floor(Math.random()*L.length)];b.classList.remove('on');void b.offsetWidth;b.classList.add('on');
+    if(n===1){pod.classList.add('cool');setTimeout(()=>pod.classList.remove('cool'),3200)}setTimeout(()=>b.classList.remove('on'),3000)};
+  setTimeout(say,900);PODT.set(el,setInterval(say,4200))}
 function renderBoard(el){
-  const left=daysLeft(),head=`<div class="lhead"><h2>${esc(S.lvl.toUpperCase())} liqası</h2><span>${left?left+' gün qalıb':'bu gün bitir'}</span></div>`;
-  if(!S.me){el.innerHTML=head+`<p style="margin:12px 0 0">Hər səviyyənin öz liqası var — sən öz səviyyəndəki öyrənənlərlə yarışırsan. Bu həftə ən çox XP toplayanlar burada görünür.</p><button class="btn sun" data-join>Liqaya qoşul</button><p class="note">Hər bazar ertəsi liqa sıfırlanır — hər kəs yenidən başlayır.</p>`;el.querySelector('[data-join]').onclick=askName;return}
+  const left=daysLeft(),head=`<div class="lhead"><h2>Addım liqası</h2><span>${left?left+' gün qalıb':'bu gün bitir'}</span></div>`;
+  if(!S.me){el.innerHTML=head+`<p style="margin:12px 0 0">Bütün öyrənənlər — A1-dən C1-ə qədər — bir liqada yarışır. Bu həftə ən çox XP toplayanlar burada görünür.</p><button class="btn sun" data-join>Liqaya qoşul</button><p class="note">Hər bazar ertəsi liqa sıfırlanır — hər kəs yenidən başlayır.</p>`;el.querySelector('[data-join]').onclick=askName;return}
   if(!BOARD){el.innerHTML=head+`<p class="note">${boardErr?'Liqaya qoşulmaq üçün internet lazımdır. Bir az sonra yenidən yoxla.':'Yüklənir…'}</p>`;return}
   const top=BOARD.top||[],pod=[top[1],top[0],top[2]],cls=['p2','p1','p3'],num=[2,1,3];
-  const podium=top.length?`<div class="podium">${pod.map((p,i)=>p?`<div class="pod ${cls[i]}">${cls[i]==='p1'?'<span class="glow"></span><span class="spk" style="left:12%;top:4px"></span><span class="spk" style="right:14%;top:20px"></span><span class="spk" style="left:24%;top:46px"></span>':''}${avatar(p.name,p.color,p.look)}<div class="nm">${nameHTML(p.name,p.look,p.prem)}${medalsHTML(p.medals)}</div><div class="xp">${p.xp} XP${p.me?' · <b>sən</b>':''}</div><div class="blk">${num[i]}</div></div>`:'<div></div>').join('')}</div>`:'';
+  const podium=top.length?`<div class="podium">${pod.map((p,i)=>p?`<div class="pod ${cls[i]}">${cls[i]==='p1'?'<span class="glow"></span><span class="spk" style="left:12%;top:4px"></span><span class="spk" style="right:14%;top:20px"></span><span class="spk" style="left:24%;top:46px"></span>':''}<div class="pav"><span class="pbub"></span>${avatar(p.name,p.color,p.look)}${num[i]===1?SHADES:''}</div><div class="nm">${nameHTML(p.name,p.look,p.prem)}${medalsHTML(p.medals)}</div><div class="xp">${p.xp} XP${p.me?' · <b>sən</b>':''}</div><div class="blk">${num[i]}</div></div>`:'<div></div>').join('')}</div>`:'';
   const rest=top.slice(3).map((p,i)=>`<div class="lrow ${p.me?'me':''} ${p.prem?'prem':''}"><span class="rk">${i+4}</span>${avatar(p.name,p.color,p.look)}<span class="nm">${nameHTML(p.name,p.look,p.prem)}${medalsHTML(p.medals)}${p.me?' (sən)':''}</span><span class="xp">${p.xp} XP</span></div>`).join('');
   const me=BOARD.me,inTop=top.some(p=>p.me);
   const meRow=me&&!inTop?`<div class="lrow me ${isPrem()?'prem':''}"><span class="rk">${me.rank}</span>${avatar(S.me.name,S.me.color,S.look)}<span class="nm">${nameHTML(S.me.name,S.look,isPrem())} (sən)</span><span class="xp">${me.xp} XP</span></div>`:'';
   let msg='';
-  if(me&&me.xp===0)msg='Bu həftə hələ XP toplamamısan. Günün quizi ilə başla — 80 XP-yə qədər!';
+  if(me&&me.xp===0)msg='Bu həftə hələ XP toplamamısan. Bir dərs keç — 20 XP-yə qədər!';
   else if(me&&me.rank===1)msg='Liderlik səndədir! Yerini qorumaq üçün hər gün qayıt.';
   else if(me&&BOARD.above)msg=`${BOARD.above.xp-me.xp+1} XP qazan və ${ord(me.rank-1)} yerə qalx.`;
   if(me&&me.rank===1&&me.xp>0&&!FW_SHOWN&&el.offsetParent&&location.hash==='#league'){FW_SHOWN=true;setTimeout(()=>fireworks(3000),400)}
-  el.innerHTML=head+podium+rest+meRow+(msg?`<div class="lmsg">${esc(msg)}</div>`:'')+`<p class="note">Bu həftə ${BOARD.total} iştirakçı${BOARD.virtual?' (liqa boş qalmasın deyə bəziləri virtual oyunçudur)':''} · <a class="w" href="#profile" style="text-decoration:none">Profilimi bəzə</a></p>`;
+  el.innerHTML=head+podium+rest+meRow+(msg?`<div class="lmsg">${esc(msg)}</div>`:'')+`<p class="note">Bu həftə ${BOARD.total} iştirakçı · <a class="w" href="#profile" style="text-decoration:none">Profilimi bəzə</a></p>`;
+  podChat(el);
 }
 function renderBoards(){renderBoard($('boardD'));renderBoard($('boardM'));
   const n=$('nudgeM');if(!S.me){n.innerHTML=`${IC.league}<span><b>Həftəlik liqaya qoşul</b> — digər öyrənənlərlə yarış</span>`}else if(BOARD&&BOARD.me){n.innerHTML=`${IC.league}<span>Liqada <b>${ord(BOARD.me.rank)} yerdəsən</b> · ${BOARD.me.xp} XP</span>`}else n.innerHTML=`${IC.league}<span>Həftəlik liqa</span>`}
 async function sync(){
   if(!S.me)return renderBoards();
-  try{const r=await fetch('/api/board',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:S.me.id,name:S.me.name,color:S.me.color,xp:weekXP(),league:S.lvl,look:S.look})});
+  try{const r=await fetch('/api/board',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:S.me.id,name:S.me.name,color:S.me.color,xp:weekXP(),league:'all',look:S.look})});
     if(!r.ok)throw 0;BOARD=await r.json();boardErr=false;if(BOARD.medals){S.medals=BOARD.medals;save()}if(BOARD.medal&&S.medalSeen!==BOARD.medal.week)setTimeout(()=>medalCeremony(BOARD.medal),900);else rankCheck()}catch(e){boardErr=true}
   renderBoards();
 }

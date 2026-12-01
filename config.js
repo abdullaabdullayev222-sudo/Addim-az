@@ -12,9 +12,9 @@ window.ADDIM_CONFIG = {
   premiumXpBonus: 0.5,       // Premium-da dərs XP bonusu (0.5 = +50%)
   premiumXpLessons: 4,       // XP bonusu gündə neçə dərsə tətbiq olunsun (liqada ədalət üçün)
 
-  // Kartla ödəniş məlumatı — boş qalarsa, tətbiq "tezliklə" yazır
-  card: '4098 5844 7384 5319',
-  cardHolder: 'Abdulla Abdullayev',
+  // Ödəniş Instagram Direct vasitəsilə — kart nömrəsi tətbiqdə göstərilmir
+  card: '',
+  cardHolder: '',
   whatsapp: '',              // məs: '994501234567' (yalnız rəqəmlər)
   instagram: 'career.m_'
 };
