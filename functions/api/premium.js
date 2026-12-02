@@ -1,7 +1,9 @@
 // Addım — Premium statusu və aktivasiya kodu
 // GET  /api/premium?id=...        -> { premium, until }
 // POST /api/premium {id, code}    -> kodu aktivləşdirir: { ok, premium, until, days } və ya { error }
+// POST /api/premium {id, action:'trial'} -> bir dəfəlik 5 günlük hədiyyə Premium
 import { json, validId, ensureSchema, premiumUntil } from '../_shared.js';
+const TRIAL_DAYS = 5;
 
 export async function onRequest({ request, env }) {
   if (!env.DB) return json({ error: 'db_not_bound' }, 503);
@@ -16,6 +18,19 @@ export async function onRequest({ request, env }) {
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
 
   let b; try { b = await request.json(); } catch { return json({ error: 'bad_json' }, 400); }
+  // Hədiyyə: hər istifadəçiyə bir dəfə 5 günlük Premium (kodsuz)
+  if (b.action === 'trial') {
+    if (!validId(b.id)) return json({ error: 'bad_id' }, 400);
+    if (env.TRIAL_TEST_PREFIX && !b.id.startsWith(env.TRIAL_TEST_PREFIX)) return json({ already: true }); // yalnız testlər üçün
+    await env.DB.prepare('CREATE TABLE IF NOT EXISTS trials (id TEXT PRIMARY KEY, ts INTEGER NOT NULL, until INTEGER NOT NULL)').run();
+    const t = await env.DB.prepare('SELECT * FROM trials WHERE id = ?1').bind(b.id).first();
+    if (t) { const until = await premiumUntil(env.DB, b.id); return json({ already: true, trialUntil: t.until, premium: until > now, until }); }
+    const cur = await premiumUntil(env.DB, b.id), until = Math.max(cur, now) + TRIAL_DAYS * 864e5;
+    const ins = await env.DB.prepare('INSERT OR IGNORE INTO trials (id, ts, until) VALUES (?1, ?2, ?3)').bind(b.id, now, until).run();
+    if (ins.meta && ins.meta.changes === 0) return json({ already: true });
+    await env.DB.prepare('INSERT INTO premium (id, until) VALUES (?1, ?2) ON CONFLICT(id) DO UPDATE SET until = excluded.until').bind(b.id, until).run();
+    return json({ ok: true, gift: true, days: TRIAL_DAYS, premium: true, until, trialUntil: until, wasPremium: cur > now });
+  }
   const id = b.id, code = String(b.code || '').toUpperCase().replace(/\s+/g, '').trim();
   if (!validId(id) || !/^ADDIM-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(code)) return json({ error: 'invalid_code' }, 400);
 

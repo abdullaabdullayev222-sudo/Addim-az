@@ -39,6 +39,14 @@ function genGame(seed,lv){const P=gamePool(lv),r=mulberry(seed>>>0),used=new Set
   return plan.map((k,i)=>{const q=B[k]()||B.vAz()||B.vEn();if(q&&i===plan.length-1)q.boss=1;return q}).filter(Boolean)}
 window.genGame=genGame;
 
+/* ---------- səslər: oyun başlayan kimi hamısı arxa planda yüklənir (dinləmə sualı gecikməsin, telefonun pis səsinə keçməsin) ---------- */
+const GAU={};
+function gPrefetch(texts){if(!__A.aiOn()||__A.AI_DOWN)return;const q=[...new Set(texts)].filter(t=>t&&!GAU[t]);
+  q.forEach(t=>{let ok,ko;GAU[t]=new Promise((a,b)=>{ok=a;ko=b});GAU[t].catch(()=>{});GAU[t]._ok=ok;GAU[t]._ko=ko});
+  const worker=async()=>{while(q.length){const t=q.shift();try{const r=await fetch(__A.ttsUrl(t));if(!r.ok)throw 0;await r.arrayBuffer();GAU[t].done=1;GAU[t]._ok(1)}catch(e){GAU[t]._ko(e);delete GAU[t]}}};
+  worker();worker();worker()}
+const gReady=(t,ms)=>Promise.race([GAU[t]||Promise.resolve(),new Promise(r=>setTimeout(r,ms))]).catch(()=>{});
+
 /* ---------- oyun ---------- */
 let G=null,GACT=false;
 const gBolt=()=>{const b=$('bigBolt');if(!b)return '';const c=b.cloneNode(true);c.removeAttribute('id');c.setAttribute('class','gbolt bolt m-happy');return c.outerHTML};
@@ -46,6 +54,7 @@ function gSay(t,mood){const s=$('gSay'),b=document.querySelector('#gBox .gbolt')
   if(b){b.setAttribute('class','gbolt bolt m-'+(mood||'happy'));b.classList.remove('jump');void b.getBoundingClientRect();b.classList.add('jump')}}
 function startGame(o){G={mode:o.mode||'solo',duel:o.duel||null,lv:o.lv||S.lvl||'a1',seed:o.seed>>>0,qs:genGame(o.seed,o.lv||S.lvl||'a1'),i:0,score:0,correct:0,combo:0,ms:0,done:false};
   if(G.qs.length<5){toast('Bu səviyyə üçün sual tapılmadı');return}
+  gPrefetch(G.qs.filter(q=>q.k==='listen').map(q=>q.a).concat(G.qs.filter(q=>q.say).map(q=>q.say)));
   GACT=true;track('game',G.mode);location.hash='game';
   $('gBox').innerHTML=`<div class="gtop"><button class="xbtn" id="gQuit" aria-label="Oyundan çıx">×</button><div class="prog"><i id="gBar" style="width:0"></i></div><b class="gsc" id="gSc">0</b></div>
     <div class="gcom">${gBolt()}<span class="gsay" id="gSay"></span><span class="gcombo" id="gCombo" hidden></span></div>
@@ -65,12 +74,14 @@ function gShow(){if(!G||G.done)return;if(G.i>=G.qs.length)return gEnd();
   else if(q.k==='tf')box.innerHTML=head+`<p class="gsub">Tərcümə düzdürmü?</p><div class="gtf"><b>${esc(q.en)}</b><span>=</span><b>${esc(q.az)}</b></div><div class="gtfb"><button class="opt yes" data-v="1">✅ Düzdür</button><button class="opt no" data-v="0">❌ Səhvdir</button></div>`;
   else if(q.k==='spell')box.innerHTML=head+`<p class="gsub">Hərflərdən sözü düzəlt</p><p class="gq">«${esc(q.az)}»</p><div class="gslots" id="gSl">${q.a.split('').map(()=>'<i></i>').join('')}</div><div class="gtiles">${q.tiles.map((t,i)=>`<button class="gtile" data-i="${i}">${esc(t)}</button>`).join('')}</div><button class="w gback" id="gBk">⌫ sil</button>`;
   else box.innerHTML=head+`<p class="gsub">Cümləni qur</p><p class="gq gsm">«${esc(q.az)}»</p><div class="gline" id="gLn"></div><div class="gtiles">${q.tiles.map((t,i)=>`<button class="gtile w2" data-i="${i}">${esc(t)}</button>`).join('')}</div>`;
-  const tb=$('gTime');tb.style.transition='none';tb.style.width='100%';tb.classList.remove('low');void tb.offsetWidth;tb.style.transition=`width ${lim}ms linear`;tb.style.width='0%';
-  clearTimeout(G.lowT);G.lowT=setTimeout(()=>tb.classList.add('low'),lim*.7);
-  G.t0=performance.now();clearTimeout(G.tm);G.tm=setTimeout(()=>gAnswer(false,true),lim);
-  if(q.k==='mc'||q.k==='listen')box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const ok=q.o[+b.dataset.i]===q.a;
+  const tb=$('gTime'),go=()=>{if(!G||G.done||G.qs[G.i]!==q)return;G.locked=false;tb.style.transition='none';tb.style.width='100%';tb.classList.remove('low');void tb.offsetWidth;tb.style.transition=`width ${lim}ms linear`;tb.style.width='0%';
+    clearTimeout(G.lowT);G.lowT=setTimeout(()=>tb.classList.add('low'),lim*.7);G.t0=performance.now();clearTimeout(G.tm);G.tm=setTimeout(()=>gAnswer(false,true),lim)};
+  tb.style.transition='none';tb.style.width='100%';
+  if(q.k==='mc'||q.k==='listen')box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(G.locked)return;const ok=q.o[+b.dataset.i]===q.a;
     box.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(q.o[+x.dataset.i]===q.a)x.classList.add('right')});if(!ok)b.classList.add('wrong');gAnswer(ok)});
-  if(q.k==='listen'){const pl=()=>speak([{text:q.a}]);$('gPlay').onclick=pl;setTimeout(pl,250)}
+  if(q.k==='listen'){const pl=()=>speak([{text:q.a}]);$('gPlay').onclick=pl;G.locked=true;const pb=$('gPlay');pb.classList.add('wait');
+    gReady(q.a,7000).then(()=>{if(!G||G.qs[G.i]!==q)return;pb.classList.remove('wait');pl();setTimeout(go,350)})}
+  else go();
   if(q.k==='tf')box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const ok=(b.dataset.v==='1')===q.a;box.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if((x.dataset.v==='1')===q.a)x.classList.add('right')});if(!ok)b.classList.add('wrong');gAnswer(ok)});
   if(q.k==='spell'){const got=[],sl=[...$('gSl').children],tiles=[...box.querySelectorAll('.gtile')];
     const draw=()=>sl.forEach((s,i)=>s.textContent=got[i]!=null?q.tiles[got[i]]:'');
@@ -90,7 +101,7 @@ function gAnswer(ok,late){if(!G||G.locked||G.done)return;G.locked=true;clearTime
   if(ok){G.correct++;G.combo++;const mult=(G.combo>=5?2:G.combo>=3?1.5:1)*(q.boss?2:1),pts=Math.round((100+50*left)*mult);G.score+=pts;play('ok');
     const sc=$('gSc');sc.textContent=G.score;sc.classList.remove('pop');void sc.offsetWidth;sc.classList.add('pop');gFloat('+'+pts);
     if(G.combo===5||G.combo>5&&G.combo%2===1)gSay(pickL(G_SAY.c5),'love');else if(G.combo===3)gSay(pickL(G_SAY.c3),'laugh');else if(left>.65)gSay(pickL(G_SAY.fast),'laugh');else gSay(pickL(G_SAY.ok),'happy');
-    if(q.k==='mc'&&q.say&&/^[A-Za-z]/.test(q.say))setTimeout(()=>speak([{text:q.say}]),150)}
+    if(q.k==='mc'&&q.say&&(GAU[q.say]&&GAU[q.say].done||!__A.aiOn()))setTimeout(()=>speak([{text:q.say}]),150)}
   else{G.combo=0;play('no');if(late){gSay(pickL(G_SAY.late),'sleep');const r=$('gQ').querySelector('.opt.right')||null;$('gQ').querySelectorAll('.opt').forEach(x=>{const v=x.dataset.v!=null?(x.dataset.v==='1')===q.a:q.o&&q.o[+x.dataset.i]===q.a;if(v)x.classList.add('right')});
       if(q.k==='spell'||q.k==='order'){$('gQ').insertAdjacentHTML('beforeend',`<p class="gfix">✔ ${esc(q.a)}</p>`)}}else gSay(pickL(G_SAY.no),'sad')}
   const c=$('gCombo');c.hidden=G.combo<3;c.textContent='🔥 '+G.combo+' ardıcıl'+(G.combo>=5?' · ×2':' · ×1.5');
@@ -181,10 +192,11 @@ async function renderGames(){const g=GM(),P=isPrem(),b=$('gsBox');
   b.innerHTML=`<h2>Oyunlar 🎮</h2><p class="note" style="margin-top:-6px">Oyna, gül, öyrən. Oyunlar şimşəkcik xərcləmir.</p>
   <div class="gcard g1"><div class="gico">⚡</div><div><b>Şimşək Qarışığı</b><span>10 qarışıq sual: tərcümə, dinləmə, hərflərdən söz, cümlə qurma, doğru/səhv. Şimşək şərh edir!</span><small>Rekordun: <b>${g.best||0}</b> · hər düzgün cavab +1 XP</small></div><button class="btn" id="gsPlay">Oyna</button></div>
   <div class="gcard g2"><div class="gico">⚔️</div><div><b>Duel ${P?'':'<span class="pchip">👑 Premium</span>'}</b><span>Dostunu çağır: eyni 10 sual, hər kəs öz vaxtında oynayır. Qalib +${DUEL_XP.win} XP, iştirak +${DUEL_XP.loss} XP.</span><small>Sənə gələn çağırışları hamı pulsuz qəbul edə bilər.</small></div><button class="btn duelb" id="gsDuel">${P?'Duelə çağır':'Aç'}</button></div>
-  <div class="gsoon"><div class="gcard lock"><div class="gico">🔤</div><div><b>Söz Ovu <span class="pchip">👑 Premium</span></b><span>Hərf şəbəkəsində gizli sözləri tap.</span><small>Tezliklə</small></div></div>
-  <div class="gcard lock"><div class="gico">🕵️</div><div><b>Səs Detektivi <span class="pchip">👑 Premium</span></b><span>Danışıqda səhv sözü eşit və tut.</span><small>Tezliklə</small></div></div></div>
+  <h3 class="pgh">👑 Premium oyunlar</h3>
+  <div class="gcard g3"><div class="gico">🦉</div><div><b>Söz Ovu ${P?'':'<span class="pchip">👑 Premium</span>'}</b><span>Bayquş Ovçu ilə hərf şəbəkəsində gizlənmiş 6 sözü tap. Tərcüməsi ipucudur — 2 dəqiqə vaxtın var!</span><small>Rekordun: <b>${g.best_w||0}</b></small></div><button class="btn ${P?'':'ghost'}" id="gsWord">${P?'Oyna':'🔒 Aç'}</button></div>
+  <div class="gcard g4"><div class="gico">🕵️</div><div><b>Səs Detektivi ${P?'':'<span class="pchip">👑 Premium</span>'}</b><span>Detektiv Mırmır ilə cümləni dinlə və ekranda «yalan deyən» sözü tap. 8 sübut, hər biri 20 saniyə.</span><small>Rekordun: <b>${g.best_d||0}</b></small></div><button class="btn ${P?'':'ghost'}" id="gsDet">${P?'Oyna':'🔒 Aç'}</button></div>
   <h3 style="margin:22px 0 8px">Duellərim</h3><div id="gsList"><p class="note">Yüklənir…</p></div>`;
-  $('gsPlay').onclick=soloGame;$('gsDuel').onclick=createDuel;
+  $('gsPlay').onclick=soloGame;$('gsDuel').onclick=createDuel;$('gsWord').onclick=()=>wordHunt();$('gsDet').onclick=()=>detective();
   let r=null;try{r=await (await fetch('/api/duel?mine=1&uid='+encodeURIComponent(S.uid))).json()}catch(e){}
   const L=$('gsList');if(!L)return;const items=(r&&r.items)||[];
   if(!items.length){L.innerHTML=`<p class="note">Hələ duel yoxdur.${P?' Birinci dueli sən başlat! ⚔️':''}</p>`;return}
@@ -199,4 +211,4 @@ async function duelCheck(items){const g=GM();if(!items){if(!g.open.length)return
   if(location.hash==='#game'&&G&&!G.done)return;
   sheet('Duel nəticəsi ⚔️',`${vsHTML(d)}<p style="text-align:center"><b>${d.winner==='tie'?'Heç-heçə! 🤝':d.winner==='a'?'Qalib gəldin! 🏆':(esc(d.b.name)+' qalib gəldi 😅')}</b>${xp?` · +${xp} XP`:''}</p>`,`<button class="btn duelb" id="gRev2">⚔️ Revanş</button><button class="btn ghost" id="shClose">Bağla</button>`);
   if(xp)addXP(xp);if(d.winner==='a')gConf();$('gRev2').onclick=()=>{closeSheet();createDuel()};$('shClose').onclick=closeSheet}
-window.__games={genGame,gamePool,startGame,soloGame,openDuel,duelCheck,get G(){return G}};
+window.__games={GAU,genGame,gamePool,startGame,soloGame,openDuel,duelCheck,get G(){return G}};
