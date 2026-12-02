@@ -195,6 +195,18 @@ body:has(#v-game.on) #walker{display:none!important}.gcard span.pchip{display:in
 .wc.miss{color:#fff!important;box-shadow:0 0 0 3px #fff inset,0 0 0 2px #1e1b3a33;animation:wpop .35s both;background-image:repeating-linear-gradient(45deg,#ffffff22 0 4px,transparent 4px 8px)}
 .wtag{position:absolute;transform:translate(-50%,-100%);background:#1e1b3a;color:#ffd84d;font-weight:900;font-size:12px;padding:3px 8px;border-radius:10px;white-space:nowrap;z-index:3;pointer-events:none;animation:wtag .4s cubic-bezier(.3,1.6,.5,1)}
 @keyframes wtag{from{transform:translate(-50%,-60%) scale(.5);opacity:0}}
+/* canlı avatarlar: 16 saniyəlik dövr — göz qırpma, gülüş, qara eynək, əl yelləmə (hər avatar fərqli anda başlayır) */
+:is(.av,.avb) svg .e{transform-box:fill-box;transform-origin:center;animation:avBlink 16s infinite;animation-delay:var(--avD,0s)}
+:is(.av,.avb) svg .m1{opacity:0;animation:avSm1 16s infinite;animation-delay:var(--avD,0s)}:is(.av,.avb) svg .m0{animation:avSm0 16s infinite;animation-delay:var(--avD,0s)}
+:is(.av,.avb) svg .gl{opacity:0;animation:avGl 16s infinite;animation-delay:var(--avD,0s)}
+:is(.av,.avb) svg .pw{transform-box:fill-box;transform-origin:50% 90%;transform:translateY(26px);animation:avWave 16s infinite;animation-delay:var(--avD,0s)}
+:is(.av,.avb) svg .hd{transform-origin:32px 60px;animation:avTilt 16s infinite;animation-delay:var(--avD,0s)}:is(.av,.avb) svg .led{animation:avLed 1.4s infinite}
+@keyframes avBlink{0%,9%,11.5%,33%,35.5%,62%,64.5%,100%{transform:scaleY(1)}10.2%,34.2%,63.2%{transform:scaleY(.08)}}
+@keyframes avSm1{0%,17%,33%,72%,94%,100%{opacity:0}19%,31%,74%,92%{opacity:1}}@keyframes avSm0{0%,17%,33%,72%,94%,100%{opacity:1}19%,31%,74%,92%{opacity:0}}
+@keyframes avGl{0%,40%,62%,100%{opacity:0;transform:translateY(-16px)}44%{opacity:1;transform:translateY(1.5px)}46%,58%{opacity:1;transform:none}}
+@keyframes avWave{0%,71%,95%,100%{transform:translateY(26px) rotate(0)}75%{transform:translateY(0) rotate(0)}78%{transform:rotate(-20deg)}81%{transform:rotate(16deg)}84%{transform:rotate(-20deg)}87%{transform:rotate(16deg)}90%{transform:translateY(0) rotate(0)}}
+@keyframes avTilt{0%,72%,92%,100%{transform:none}78%,86%{transform:rotate(-4deg)}}@keyframes avLed{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){:is(.av,.avb) svg *{animation:none!important}}
 .pcard{text-align:center}.pcard>.av{width:84px;height:84px;margin:0 auto 6px}.pcn{font-size:20px;font-weight:900}.pcst{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:10px 0}.pcst span{display:inline-flex;align-items:center;gap:4px;background:#f6f4ff;border-radius:12px;padding:5px 10px;font-weight:800;font-size:14px}
 .ptabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}.ptab{border:2px solid #e4def9;background:#fff;border-radius:14px;padding:10px;font-weight:900;font-size:15px}.ptab.on{border-color:#7b56d6;background:#f3eeff}.ptab:disabled{opacity:.5}
 .pmsgs{display:flex;flex-direction:column;gap:6px}.pmsg{text-align:left;border:2px solid #eee9ff;background:#fff;border-radius:14px;padding:11px 12px;font-weight:700;font-size:15px}.pmsg:active{background:#f3eeff}
@@ -1521,7 +1533,7 @@ function renderProfile(){setTimeout(()=>window.renderFriends&&renderFriends(),0)
   <div class="row" style="margin-top:12px"><input type="text" id="pName" maxlength="20" placeholder="Adın və ya ləqəbin" value="${esc(nm)}" style="flex:1 1 180px"><button class="btn" id="pSave" style="flex:0 0 auto;width:auto;margin:0">Yadda saxla</button></div>
   <div class="shr"><div><b>Dostlarınla paylaş</b><span>Addımı dostlarına göndər — birlikdə öyrənmək daha maraqlıdır</span></div>
     <div class="shrb"><button class="btn sun" id="shGo">${SHR_I} Paylaş</button><a class="sb wa" id="shWa" target="_blank" rel="noopener">WhatsApp</a><a class="sb tg" id="shTg" target="_blank" rel="noopener">Telegram</a><button class="sb" id="shCp">Kopyala</button></div></div>
-  <h3>Avatar</h3><div class="avg">${AV.map((a,i)=>{const lock=i>=FREE&&!P;return `<button class="avb" data-a="${a[0]}" aria-label="${esc(a[1])}" aria-pressed="${L.avatar===a[0]}" ${lock?'data-lock="1"':''}><svg viewBox="0 0 64 64">${a[2]}</svg>${lock?`<span class="lk">${LOCKI}</span>`:''}</button>`}).join('')}</div>
+  <h3>Avatar</h3><div class="avg">${AV.map((a,i)=>{const lock=i>=FREE&&!P;return `<button class="avb" style="--avD:-${(i*2.7)%16}s" data-a="${a[0]}" aria-label="${esc(a[1])}" aria-pressed="${L.avatar===a[0]}" ${lock?'data-lock="1"':''}><svg viewBox="0 0 64 64">${a[2]}</svg>${lock?`<span class="lk">${LOCKI}</span>`:''}</button>`}).join('')}</div>
   <h3>Adının rəngi ${P?'':'<span class="badge">Premium</span>'}</h3><div class="chipsx" id="pCol">${(window.NAME_COLORS||[]).map((c,i)=>`<button class="chipx" data-i="${i}" aria-pressed="${(L.ncolor||0)===i}" ${i&&!P?'data-lock="1"':''}><span class="sw2" style="background:${c[1]}"></span>${esc(c[0])}${i&&!P?' '+LOCKI.replace('<svg','<svg width="14" height="14"'):''}</button>`).join('')}</div>
   <h3>Adının forması</h3><div class="chipsx" id="pSty">${(window.NAME_STYLES||[]).map((c,i)=>`<button class="chipx ns${i}" data-i="${i}" aria-pressed="${(L.nstyle||0)===i}" ${i&&!P?'data-lock="1"':''}>${esc(c)}</button>`).join('')}</div>
   <h3>Avatar çərçivəsi</h3><div class="chipsx" id="pFr">${(window.FRAMES||[]).map((c,i)=>`<button class="chipx" data-i="${i}" aria-pressed="${(L.frame||0)===i}" ${i&&!P?'data-lock="1"':''}>${esc(c)}</button>`).join('')}</div>
@@ -1569,7 +1581,8 @@ let BOARD=null,boardErr=false,syncT=null;
 const daysLeft=()=>{const d=new Date(today()+'T12:00:00Z').getUTCDay();return d===0?0:7-d};
 const AVMAP=Object.fromEntries((window.AVATARS||[]).map(a=>[a[0],a]));
 const avatar=(name,ci,look)=>{const l=look||{},fr=l.frame?' fr'+l.frame:'';const a=AVMAP[l.avatar];
-  return a?`<div class="av has${fr}"><svg viewBox="0 0 64 64" aria-hidden="true">${a[2]}</svg></div>`:`<div class="av${fr}" style="background:${COLORS[ci%COLORS.length]||COLORS[0]}">${esc((name||'?').trim().charAt(0).toUpperCase())}</div>`};
+  let h=7;for(const c of String(name||''))h=(h*31+c.charCodeAt(0))>>>0;
+  return a?`<div class="av has${fr}" style="--avD:-${(h%160)/10}s"><svg viewBox="0 0 64 64" aria-hidden="true">${a[2]}</svg></div>`:`<div class="av${fr}" style="background:${COLORS[ci%COLORS.length]||COLORS[0]}">${esc((name||'?').trim().charAt(0).toUpperCase())}</div>`};
 const nameHTML=(name,look,prem)=>{const l=look||{},c=(window.NAME_COLORS||[])[l.ncolor||0];const st=l.ncolor&&c?`background:${c[1]};-webkit-background-clip:text;background-clip:text;color:transparent`:'';
   return `<span class="ns${l.nstyle||0}" style="${st}">${esc(name)}</span>${prem?CROWN:''}`};
 
