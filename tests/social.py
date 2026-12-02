@@ -101,6 +101,15 @@ with sync_playwright() as p:
     close(g); g.evaluate("__social.giftShow()"); g.wait_for_timeout(300)
     check('təklif bir dəfə göstərilir', not g.locator('#sheet.on').count())
 
+    # artıq Premium olan istifadəçi: hədiyyə üstünə 5 gün əlavə olunur, il göstərilir
+    h = page(b)
+    code = post('/api/admin', {'key': 'test-admin-key-123', 'action': 'create', 'days': 365, 'count': 1})['codes'][0]
+    post('/api/premium', {'id': 'gift-user-0002', 'code': code})
+    h.evaluate("S.uid='gift-user-0002';S.onboarded=1;delete S.trial;save()"); h.evaluate("__social.giftCheck()"); h.wait_for_timeout(1500)
+    ht = h.inner_text('#sheet'); days = h.evaluate("(S.prem.until-Date.now())/864e5")
+    check('artıq Premium: «üstünə 5 gün», tarix ilə (370 gün)', 'üstünə 5 gün' in ht and abs(days - 370) < 0.1 and h.evaluate("azDate(S.prem.until)") in ht and h.evaluate("String(new Date(S.prem.until).getFullYear())") in ht, ht[:160])
+    close(h); h.evaluate("location.hash='home'"); h.wait_for_timeout(200); h.evaluate("location.hash='profile'"); h.wait_for_timeout(800)
+    check('profildə Premium tarixi «gün ay il» formatında', h.evaluate("azDate(S.prem.until)") in h.inner_text('#pBox'))
     # ---------- Premium oyunlar ----------
     n = page(b)
     n.evaluate("location.hash='games'"); n.wait_for_timeout(800)

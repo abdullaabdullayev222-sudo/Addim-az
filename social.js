@@ -74,21 +74,24 @@ async function frInbox(){if(!S.me)return;await frLoad();if(!FR)return;
     const sc=$('shClose');if(sc)sc.onclick=closeSheet;if($('ibGo'))$('ibGo').onclick=closeSheet;play('ok');fApi({action:'seen',n}).catch(()=>{});FR.inbox=[]}
   else if(newInc.length&&!busy){newInc.forEach(f=>seen[f.pid]=1);save();toast(`👋 ${newInc[0].name}${newInc.length>1?` və daha ${newInc.length-1} nəfər`:''} səninlə dost olmaq istəyir — Profil → Dostlar`)}}
 
+/* tarix: «7 dekabr 2026» (brauzerin dil dəstəyindən asılı olmasın) */
+function azDate(ms){const D=new Date(ms);return D.getDate()+' '+['yanvar','fevral','mart','aprel','may','iyun','iyul','avqust','sentyabr','oktyabr','noyabr','dekabr'][D.getMonth()]+' '+D.getFullYear()}
+window.azDate=azDate;
 /* ---------- 5 günlük hədiyyə Premium (hər istifadəçiyə bir dəfə, kodsuz) ---------- */
 let GIFT_BUSY=false;
 async function giftCheck(){if(!S.uid||GIFT_BUSY)return;
   if(!S.trial){GIFT_BUSY=true;try{const r=await fetch('/api/premium',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:S.uid,action:'trial'})});const d=await r.json();
-      if(d.ok){S.trial={until:d.trialUntil,shown:0};S.prem={until:d.until};save();drawHeader();try{renderNext()}catch(e){}track('premium','gift')}
+      if(d.ok){S.trial={until:d.trialUntil,shown:0,was:d.wasPremium?1:0};S.prem={until:d.until};save();drawHeader();try{renderNext()}catch(e){}track('premium','gift')}
       else if(d.already){S.trial={until:d.trialUntil||0,shown:1,old:1};if(d.until)S.prem={until:d.until};save()}}catch(e){}GIFT_BUSY=false}
   giftShow()}
 function giftShow(){const t=S.trial;if(!t)return;const h=location.hash.slice(1),busy=__A.LS||!S.onboarded||['welcome','lesson','quiz','game'].includes(h)||h.startsWith('duel/')||$('sheet').classList.contains('on')||$('cel').classList.contains('on');
   if(busy)return;
-  if(!t.shown){t.shown=1;save();const D=new Date(t.until),d=D.getDate()+' '+['yanvar','fevral','mart','aprel','may','iyun','iyul','avqust','sentyabr','oktyabr','noyabr','dekabr'][D.getMonth()];
+  if(!t.shown){t.shown=1;save();const d=azDate(t.until);
     sheet('Sənə hədiyyə! 🎁',`<div class="gift"><div class="gbox"><div class="glid"></div><div class="gbody"></div><div class="gstar">👑</div></div>
-      <h2>5 gün Premium — pulsuz!</h2><p>Kod lazım deyil — artıq aktivdir (<b>${d}</b> tarixinədək).</p>
+      <h2>${t.was?'+5 gün Premium — hədiyyə!':'5 gün Premium — pulsuz!'}</h2><p>${t.was?`Sənin Premium-un artıq aktiv idi — hədiyyə olaraq onun <b>üstünə 5 gün</b> əlavə etdik. İndi Premium <b>${d}</b> tarixinədək aktivdir.`:`Kod lazım deyil — artıq aktivdir (<b>${d}</b> tarixinədək).`}</p>
       <ul class="gperks"><li>⚡ Limitsiz şimşəkcik — istədiyin qədər dərs</li><li>🚀 Gündə ilk 4 dərsə +50% XP</li><li>⚔️ Dostlarını duelə çağır</li><li>🎮 Premium oyunlar: Söz Ovu və Səs Detektivi</li><li>👑 Tac, eynək və xüsusi profil bəzəkləri</li></ul></div>`,'<button class="btn sun" id="gfOk">Yaşasın! 🎉</button>');
     $('gfOk').onclick=closeSheet;play('rank');confettiOnly();return}
-  if(t.until&&!t.old&&Date.now()>t.until&&!t.endShown&&!isPrem()){t.endShown=1;save();const PC=window.ADDIM_CONFIG||{};
+  if(t.until&&!t.old&&!t.was&&Date.now()>t.until&&!t.endShown&&!isPrem()){t.endShown=1;save();const PC=window.ADDIM_CONFIG||{};
     sheet('Premium-u saxlamaq istəyirsən? 👑',`<p>5 günlük hədiyyə Premium-un bitdi. Bu günlərdə limitsiz dərs, duellər və Premium oyunlardan istifadə etdin.</p><p><b>${esc(PC.price||'5,9 AZN')}/${esc(PC.period||'ay')}</b> və ya <b>${esc(PC.priceYear||'49,9 AZN')}/il</b> ilə hamısını saxlaya bilərsən.</p>`,
       '<a class="btn sun" href="#premium" id="gfKeep">👑 Bəli, saxlamaq istəyirəm</a><button class="btn ghost" id="shClose">İndilik yox</button>');
     $('gfKeep').onclick=()=>{track('premium','keep');closeSheet()};$('shClose').onclick=closeSheet}}
