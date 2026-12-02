@@ -46,7 +46,9 @@ with sync_playwright() as p:
     check('5-ci tab «Oyun» var', m.locator('#tabs a[data-k="games"]').count()==1)
     check('ana səhifədə Oyunlar kartı', m.locator('#gamesCard').is_visible())
     m.click('#tabs a[data-k="games"]'); m.wait_for_timeout(700)
-    check('oyunlar səhifəsi: Şimşək Qarışığı + Duel + 2 tezliklə', m.locator('#gsBox .gcard').count()==4 and 'Şimşək Qarışığı' in m.inner_text('#gsBox'))
+    check('oyun zalı: 4 oyun kartı yan-yana + duel arenası', m.locator('#gsBox .gtile').count()==4 and 'Şimşək Qarışığı' in m.inner_text('#gsBox') and m.locator('#gsBox .arena').count()==1)
+    bx=[m.locator('#gsBox .gtile').nth(i).bounding_box() for i in range(2)]
+    check('telefonda kartlar 2-2 yan-yana', abs(bx[0]['y']-bx[1]['y'])<2 and bx[1]['x']>bx[0]['x'])
     # determinism and variety
     a=m.evaluate("JSON.stringify(genGame(12345,'a1'))"); a2=m.evaluate("JSON.stringify(genGame(12345,'a1'))"); c=m.evaluate("JSON.stringify(genGame(999,'a1'))")
     check('eyni seed = eyni suallar (duel ədaləti)', a==a2 and a!=c)
@@ -64,7 +66,7 @@ with sync_playwright() as p:
     check('oyun XP-si liqaya düşür (+10)', m.evaluate('S.days[today()]||0')-xp0==10, m.evaluate('S.days[today()]||0')-xp0)
     # timeout path on one question
     close(m); m.click('#gAgain'); m.wait_for_timeout(1000)
-    m.evaluate("__games.G.lim=1"); m.wait_for_timeout(200)
+    m.wait_for_function("__games.G&&!__games.G.locked", timeout=9000); m.evaluate("__games.G.lim=1"); m.wait_for_timeout(200)
     m.evaluate("(()=>{const g=__games.G;clearTimeout(g.tm);gAnswer(false,true)})()"); m.wait_for_timeout(300)
     check('vaxt bitəndə zarafatlı şərh', any(s in m.inner_text('#gSay') for s in ['Vaxt bitdi','Zzz','Saat']))
     m.click('#gQuit'); m.wait_for_timeout(200); m.click('#gLeave'); m.wait_for_timeout(500)
@@ -82,7 +84,8 @@ with sync_playwright() as p:
     m.evaluate("location.hash='home'"); m.wait_for_timeout(200); m.evaluate("location.hash='games'"); m.wait_for_timeout(600)
     m.click('#gsDuel'); m.wait_for_timeout(500)
     if m.locator('#gNm').count(): m.fill('#gNm','Abdulla'); m.click('#gNmOk'); m.wait_for_timeout(700)
-    m.wait_for_timeout(1200)
+    check('duel yarat: 3 seçim (dost / açıq / link)', m.locator('.dmode').count()==3)
+    m.click('.dmode[data-m="link"]'); m.wait_for_timeout(1500)
     check('premium: duel yaradıldı və oyun başladı', m.evaluate("__games.G&&__games.G.mode==='duel'&&__games.G.duel.role==='a'"))
     did=m.evaluate('__games.G.duel.id')
     answer_all(m, True)

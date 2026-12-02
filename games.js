@@ -143,18 +143,31 @@ function needName(then){if(S.me&&S.me.name)return then();
     S.me={id:S.uid,name:v,color:Math.floor(Math.random()*(__A.COLORS?__A.COLORS.length:6))};save();drawHeader();closeSheet();then()}}
 function duelPremSheet(why){track('duel','locked');sheet('Duel — Premium',`<p>${why||'Dostunu duelə çağırmaq'} <b>Premium</b> istifadəçilər üçündür. Sənə gələn duel çağırışlarını isə hər zaman pulsuz qəbul edə bilərsən.</p><p class="lim">Premium-da: limitsiz şimşəkcik, +50% XP, duellər və tezliklə yeni Premium oyunlar.</p>`,'<a class="btn sun" href="#premium" id="gPr">👑 Premium-a bax</a><button class="btn ghost" id="shClose">Sonra</button>');
   $('gPr').onclick=closeSheet;$('shClose').onclick=closeSheet}
+/* duel yarat: dosta, açıq lobbiyə və ya link ilə */
 function createDuel(){if(!isPrem())return duelPremSheet();
-  needName(async()=>{let r=null;try{r=await gApi({action:'create',lv:S.lvl||'a1'})}catch(e){}
-    if(!r||r.error){if(r&&r.error==='premium')return duelPremSheet();toast(r&&r.error==='limit'?'Bu gün çox duel yaratdın — sabah davam et.':'Duel yaradılmadı — interneti yoxla.');return}
-    track('duel','create');startGame({mode:'duel',duel:{id:r.id,role:'a'},seed:r.seed,lv:r.lv})})}
-function gResultDuelA(d){$('gQ').innerHTML=`<div class="gres"><div class="gbig">${G.score}</div><div class="note">xal · ${G.correct}/${G.qs.length} düzgün</div>
-  <h2>Növbən bitdi! ⚔️</h2><p>İndi linki dostuna göndər. O, eyni 10 suala istədiyi vaxt cavab verəcək (48 saat ərzində). Xalın ona gizli qalacaq 🤫</p>
-  ${duelLinks(d.id,G.score)}<a class="btn ghost" href="#games">Oyunlar</a></div>`;bindLinks(d.id,G.score);gSay('Göndər, qoy titrəsin! 😏','laugh')}
+  needName(()=>{sheet('Duel yarat ⚔️',`<p class="note" style="margin-top:-4px">Əvvəl sən oynayırsan, sonra rəqib eyni 10 suala istədiyi vaxt cavab verir (48 saat).</p><div class="dmodes">
+    <button class="dmode" data-m="friend"><span class="dmi">👥</span><span><b>Dostuna göndər</b><small>Yalnız seçdiyin dost qoşula bilər — ona bildiriş gedir</small></span></button>
+    <button class="dmode" data-m="public"><span class="dmi">🌍</span><span><b>Açıq duel</b><small>Lobbidə görünür — istənilən oyunçu qoşula bilər</small></span></button>
+    <button class="dmode" data-m="link"><span class="dmi">🔗</span><span><b>Link ilə</b><small>Linki WhatsApp, Instagram və ya istədiyin yerə göndər</small></span></button></div>`,'<button class="btn ghost" id="shClose">Bağla</button>');
+    $('shClose').onclick=closeSheet;document.querySelectorAll('.dmode').forEach(b=>b.onclick=()=>b.dataset.m==='friend'?pickFriend():doCreateDuel(b.dataset.m))})}
+async function pickFriend(){const F=window.__social?await __social.frLoad():null,list=(F&&F.friends)||[];
+  if(!list.length){sheet('Dost seç 👥','<p>Hələ dostun yoxdur. Liqada birinin adına toxunub dostluq göndər və ya Profil → Dostlar bölməsindən dost linkini paylaş.</p>','<a class="btn" href="#profile" id="pfGo">Dostlar bölməsinə keç</a><button class="btn ghost" id="shClose">Bağla</button>');$('pfGo').onclick=closeSheet;$('shClose').onclick=closeSheet;return}
+  sheet('Kimi çağırırsan? ⚔️',`<div class="fpick">${list.map(f=>`<button class="frow fp" data-p="${f.pid}">${avatar(f.name,f.color,f.look)}<span><b>${esc(f.name)}</b><small>${esc(f.tierName||'')} · 🔥 ${f.streak} · ⚡ ${f.xp} XP</small></span><span class="go">›</span></button>`).join('')}</div>`,'<button class="btn ghost" id="shClose">Geri</button>');
+  $('shClose').onclick=createDuel;document.querySelectorAll('.fp').forEach(b=>b.onclick=()=>doCreateDuel('friend',b.dataset.p))}
+async function doCreateDuel(mode,pid){closeSheet();let r=null;try{r=await gApi({action:'create',lv:S.lvl||'a1',mode,pid})}catch(e){}
+  if(!r||r.error){if(r&&r.error==='premium')return duelPremSheet();toast(r&&r.error==='limit'?'Bu gün çox duel yaratdın — sabah davam et.':r&&r.error==='not_friends'?'Bu istifadəçi dost siyahında deyil.':'Duel yaradılmadı — interneti yoxla.');return}
+  track('duel','create_'+mode);startGame({mode:'duel',duel:{id:r.id,role:'a',kind:r.mode,to:r.to},seed:r.seed,lv:r.lv})}
+function gResultDuelA(d){const k=G.duel.kind,to=G.duel.to;
+  const txt=k==='friend'?`<h2>Çağırış göndərildi! 📨</h2><p><b>${esc(to||'Dostun')}</b> bildiriş alacaq və eyni 10 suala 48 saat ərzində cavab verəcək. Xalın ona gizli qalacaq 🤫</p>`
+    :k==='public'?`<h2>Açıq duel lobbidədir! 🌍</h2><p>İstənilən oyunçu «Açıq duellər» siyahısından qoşula bilər. Kimsə oynayan kimi nəticəni bildirəcəyik. İstəsən, linki də paylaş:</p>`
+    :`<h2>Növbən bitdi! ⚔️</h2><p>İndi linki dostuna göndər. O, eyni 10 suala istədiyi vaxt cavab verəcək (48 saat ərzində). Xalın ona gizli qalacaq 🤫</p>`;
+  $('gQ').innerHTML=`<div class="gres"><div class="gbig">${G.score}</div><div class="note">xal · ${G.correct}/${G.qs.length} düzgün</div>${txt}
+  ${k==='friend'?'':duelLinks(d.id,G.score)}<a class="btn ghost" href="#games">Oyunlar</a></div>`;if(k!=='friend')bindLinks(d.id,G.score);gSay(k==='friend'?'Qoy cavab versin, görək! 😏':'Göndər, qoy titrəsin! 😏','laugh')}
 function vsHTML(d){const A=d.a,B=d.b||{name:'?',look:{}},w=d.winner;
   const side=(p,k)=>`<div class="vsp ${w===k?'win':''}">${w===k?'<span class="vscr">👑</span>':''}${avatar(p.name||'?',0,p.look)}<b>${esc(p.name||'?')}</b><span class="vss">${p.score!=null?p.score:'🤫'}</span><small>${p.correct!=null?p.correct+'/10':p.done?'gizli':'gözlənilir'}</small></div>`;
   return `<div class="vs">${side(A,'a')}<div class="vsx">VS</div>${side(B,'b')}</div>`}
 function duelXP(d){const g=GM(),t=today(),me=d.you;if(!me||d.status!=='done'||g.seen[d.id])return 0;g.seen[d.id]=1;g.duels[t]=(g.duels[t]||0)+1;save();
-  if(g.duels[t]>G_XP_DUELS)return 0;return d.winner==='tie'?DUEL_XP.tie:d.winner===me?DUEL_XP.win:DUEL_XP.loss}
+  if(d.winner===me)g.wins=(g.wins||0)+1;if(g.duels[t]>G_XP_DUELS)return 0;return d.winner==='tie'?DUEL_XP.tie:d.winner===me?DUEL_XP.win:DUEL_XP.loss}
 function gResultDuel(d){const me=d.you,won=d.winner===me,tie=d.winner==='tie',xp=duelXP(d),newbie=!S.onboarded;
   const title=tie?'Heç-heçə! 🤝':won?'Qalib gəldin! 🏆':'Bu dəfə uduzdun 😅',
     line=tie?'Eyni xal! Bu, ancaq revanşla həll olunar.':won?pickL(['Rəqibin indi lüğət axtarır 😂','Ağıllı və sürətli — qalib sənsən!','Zirvə səninlədir 👑']):pickL(['Amma az qalmışdı! Revanş?','Heç nə, növbəti dəfə sən qazanacaqsan 💪','Rəqibin yaxşı hazırlaşıb, sən daha yaxşı hazırlaş 😉']);
@@ -176,36 +189,50 @@ async function openDuel(id){id=String(id||'').toUpperCase().replace(/[^A-Z0-9]/g
   if(d.status==='done'){const xp=duelXP(d);q.innerHTML=`<div class="gres">${vsHTML(d)}<h2>${d.you?(d.winner==='tie'?'Heç-heçə 🤝':d.winner===d.you?'Qalib sənsən! 🏆':'Bu dəfə uduzdun 😅'):'Duel bitib'}</h2>${xp?`<p class="gxp" id="gXp">+${xp} XP</p>`:''}<button class="btn duelb" id="gRev">⚔️ Yeni duel${isPrem()?'':' <span class="pchip">👑 Premium</span>'}</button><a class="btn ghost" href="#games">Oyunlar</a></div>`;
     if(xp){if(d.winner===d.you){gConf()}setTimeout(()=>addXP(xp,null,$('gXp')),400)}$('gRev').onclick=()=>isPrem()?createDuel():duelPremSheet();return}
   if(d.you==='a'){q.innerHTML=`<div class="gres">${vsHTML(d)}<h2>${d.status==='expired'?'Rəqib gəlmədi ⌛':'Rəqibini gözləyirsən ⏳'}</h2><p>${d.status==='expired'?'48 saat ərzində heç kim oynamadı. Yeni duel yarat.':'Linki hələ göndərməmisənsə, indi göndər.'}</p>${d.status==='expired'?'':duelLinks(d.id)}<a class="btn ghost" href="#games">Oyunlar</a></div>`;if(d.status!=='expired')bindLinks(d.id);return}
-  if(d.status==='expired'||!d.canPlay){q.innerHTML=`<div class="card gres"><h2>${d.status==='expired'?'Duelin vaxtı bitib ⌛':'Bu duel artıq başqası tərəfindən qəbul edilib'}</h2><p>Narahat olma — özün oyna və rekord qır!</p><button class="btn" id="gSolo">⚡ Şimşək Qarışığı oyna</button></div>`;$('gSolo').onclick=soloGame;return}
+  if(d.status==='expired'||!d.canPlay){q.innerHTML=`<div class="card gres"><h2>${d.status==='expired'?'Duelin vaxtı bitib ⌛':d.private&&!d.forMe?'Bu duel başqası üçün nəzərdə tutulub 🔒':'Bu duel artıq başqası tərəfindən qəbul edilib'}</h2><p>Narahat olma — özün oyna və rekord qır!</p><button class="btn" id="gSolo">⚡ Şimşək Qarışığı oyna</button></div>`;$('gSolo').onclick=soloGame;return}
   const left=Math.max(1,Math.round((d.expires-Date.now())/3600e3));
-  q.innerHTML=`<div class="gres ginv">${avatar(d.a.name,0,d.a.look)}<h2><b>${esc(d.a.name)}</b> səni duelə çağırdı! ⚔️</h2>
+  q.innerHTML=`<div class="gres ginv">${avatar(d.a.name,0,d.a.look)}<h2>${d.pub&&!d.forMe?`<b>${esc(d.a.name)}</b> açıq duel açıb! 🌍`:`<b>${esc(d.a.name)}</b> səni duelə çağırdı! ⚔️`}</h2>
     <div class="ginfo"><span>📚 Səviyyə: <b>${esc(d.lv.toUpperCase())}</b></span><span>❓ 10 sual</span><span>🤫 Rəqibin xalı: gizli</span><span>⏳ ${left} saat qalıb</span></div>
     <p class="note">Eyni 10 sual: tərcümə, dinləmə, hərflərdən söz, cümlə qurma. Sürətli cavab daha çox xal gətirir, ardıcıl düzgün cavablar kombo verir 🔥</p>
     <button class="btn sun" id="gAcc">Qəbul et və başla</button><a class="btn ghost" href="#games">Sonra</a></div>`;
   $('gAcc').onclick=()=>needName(async()=>{const b=$('gAcc');if(b)b.disabled=true;let r=null;try{r=await gApi({action:'start',id:d.id})}catch(e){}
-    if(!r||r.error){toast(r&&r.error==='taken'?'Bu duel artıq qəbul edilib.':r&&r.error==='expired'?'Duelin vaxtı bitib.':'Başlamaq alınmadı — interneti yoxla.');if(b)b.disabled=false;return}
+    if(!r||r.error){toast(r&&r.error==='taken'?'Bu duel artıq qəbul edilib.':r&&r.error==='private'?'Bu duel başqası üçündür.':r&&r.error==='expired'?'Duelin vaxtı bitib.':'Başlamaq alınmadı — interneti yoxla.');if(b)b.disabled=false;return}
     track('duel','accept');startGame({mode:'duel',duel:{id:d.id,role:'b'},seed:r.seed,lv:r.lv})})}
 
 /* ---------- oyunlar səhifəsi ---------- */
 function soloGame(){startGame({mode:'solo',seed:Math.floor(Math.random()*2**31),lv:S.lvl||'a1'})}
-async function renderGames(){const g=GM(),P=isPrem(),b=$('gsBox');
-  b.innerHTML=`<h2>Oyunlar 🎮</h2><p class="note" style="margin-top:-6px">Oyna, gül, öyrən. Oyunlar şimşəkcik xərcləmir.</p>
-  <div class="gcard g1"><div class="gico">⚡</div><div><b>Şimşək Qarışığı</b><span>10 qarışıq sual: tərcümə, dinləmə, hərflərdən söz, cümlə qurma, doğru/səhv. Şimşək şərh edir!</span><small>Rekordun: <b>${g.best||0}</b> · hər düzgün cavab +1 XP</small></div><button class="btn" id="gsPlay">Oyna</button></div>
-  <div class="gcard g2"><div class="gico">⚔️</div><div><b>Duel ${P?'':'<span class="pchip">👑 Premium</span>'}</b><span>Dostunu çağır: eyni 10 sual, hər kəs öz vaxtında oynayır. Qalib +${DUEL_XP.win} XP, iştirak +${DUEL_XP.loss} XP.</span><small>Sənə gələn çağırışları hamı pulsuz qəbul edə bilər.</small></div><button class="btn duelb" id="gsDuel">${P?'Duelə çağır':'Aç'}</button></div>
-  <h3 class="pgh">👑 Premium oyunlar</h3>
-  <div class="gcard g3"><div class="gico">🦉</div><div><b>Söz Ovu ${P?'':'<span class="pchip">👑 Premium</span>'}</b><span>Bayquş Ovçu ilə hərf şəbəkəsində gizlənmiş 6 sözü tap. Tərcüməsi ipucudur — 2 dəqiqə vaxtın var!</span><small>Rekordun: <b>${g.best_w||0}</b></small></div><button class="btn ${P?'':'ghost'}" id="gsWord">${P?'Oyna':'🔒 Aç'}</button></div>
-  <div class="gcard g4"><div class="gico">🕵️</div><div><b>Səs Detektivi ${P?'':'<span class="pchip">👑 Premium</span>'}</b><span>Detektiv Mırmır ilə cümləni dinlə və ekranda «yalan deyən» sözü tap. 8 sübut, hər biri 20 saniyə.</span><small>Rekordun: <b>${g.best_d||0}</b></small></div><button class="btn ${P?'':'ghost'}" id="gsDet">${P?'Oyna':'🔒 Aç'}</button></div>
-  <h3 style="margin:22px 0 8px">Duellərim</h3><div id="gsList"><p class="note">Yüklənir…</p></div>`;
-  $('gsPlay').onclick=soloGame;$('gsDuel').onclick=createDuel;$('gsWord').onclick=()=>wordHunt();$('gsDet').onclick=()=>detective();
-  let r=null;try{r=await (await fetch('/api/duel?mine=1&uid='+encodeURIComponent(S.uid))).json()}catch(e){}
-  const L=$('gsList');if(!L)return;const items=(r&&r.items)||[];
-  if(!items.length){L.innerHTML=`<p class="note">Hələ duel yoxdur.${P?' Birinci dueli sən başlat! ⚔️':''}</p>`;return}
-  L.innerHTML=items.map(d=>{const op=d.you==='a'?d.b:d.a,st=d.status==='done'?(d.winner==='tie'?'🤝 Heç-heçə':d.winner===d.you?'🏆 Qazandın':'😅 Uduzdun'):d.status==='expired'?'⌛ Vaxtı bitdi':'⏳ Rəqib gözlənilir';
-    const sc=d.status==='done'?`${d.you==='a'?d.a.score:d.b.score} – ${d.you==='a'?d.b.score:d.a.score}`:'';
-    return `<a class="grow" href="#duel/${esc(d.id)}">${avatar(op&&op.name||'?',0,op&&op.look)}<span><b>${esc(op&&op.name||'Rəqib hələ yoxdur')}</b><small>${st}${sc?' · '+sc:''}</small></span><span class="go">›</span></a>`}).join('');
+const SWORDS=`<svg class="tsw" viewBox="0 0 120 110" aria-hidden="true"><g class="sw1"><path d="M22 14l58 58-6 6L16 20z" fill="#e8ecf3" stroke="#8b97ab" stroke-width="2"/><path d="M68 66l16-4-4 16z" fill="#ffd84d" stroke="#b8860b" stroke-width="2"/><path d="M78 76l14 14" stroke="#7b4a1e" stroke-width="8" stroke-linecap="round"/><circle cx="95" cy="93" r="6" fill="#ffd84d" stroke="#b8860b" stroke-width="2"/></g>
+  <g class="sw2"><path d="M98 14L40 72l6 6 58-58z" fill="#e8ecf3" stroke="#8b97ab" stroke-width="2"/><path d="M52 66l-16-4 4 16z" fill="#ffd84d" stroke="#b8860b" stroke-width="2"/><path d="M42 76L28 90" stroke="#7b4a1e" stroke-width="8" stroke-linecap="round"/><circle cx="25" cy="93" r="6" fill="#ffd84d" stroke="#b8860b" stroke-width="2"/></g>
+  <g class="spk"><path d="M60 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#fff"/></g><text x="60" y="108" text-anchor="middle" font-size="18" font-weight="900" fill="#fff" opacity=".9">VS</text></svg>`;
+function duelRow(d,kind){const op=kind==='mine'?(d.you==='a'?d.b:d.a):d.a,lv=esc(String(d.lv||'').toUpperCase());
+  if(kind!=='mine')return `<div class="grow">${avatar(op.name,0,op.look)}<span><b>${esc(op.name)}</b><small>${kind==='inv'?'səni duelə çağırdı ⚔️':'açıq duel 🌍'} · ${lv} · ⏳ ${Math.max(1,Math.round((d.expires-Date.now())/3600e3))} saat</small></span><a class="btn sm ${kind==='inv'?'sun':''}" href="#duel/${esc(d.id)}">${kind==='inv'?'Qəbul et':'Qoşul'}</a></div>`;
+  const st=d.status==='done'?(d.winner==='tie'?'🤝 Heç-heçə':d.winner===d.you?'🏆 Qazandın':'😅 Uduzdun'):d.status==='expired'?'⌛ Vaxtı bitdi':d.pub?'🌍 Lobbidə gözləyir':d.private?'📨 Dostun gözlənilir':'⏳ Rəqib gözlənilir';
+  const sc=d.status==='done'?`${d.you==='a'?d.a.score:d.b.score} – ${d.you==='a'?d.b.score:d.a.score}`:'';
+  return `<a class="grow" href="#duel/${esc(d.id)}">${avatar(op&&op.name||'?',0,op&&op.look)}<span><b>${esc(op&&op.name||'Rəqib hələ yoxdur')}</b><small>${st}${sc?' · '+sc:''}</small></span><span class="go">›</span></a>`}
+async function renderGames(){const g=GM(),P=isPrem(),b=$('gsBox'),t=today(),played=Math.min(G_XP_GAMES,g.games[t]||0);
+  const tile=(id,cls,art,title,sub,best,prem)=>`<button class="gtile ${cls}" id="${id}"><span class="tbg"></span><span class="ttag ${prem?'pt':''}">${prem?(P?'👑 Premium':'🔒 Premium'):'Hamı üçün'}</span><span class="tart">${art}</span><b>${title}</b><small>${sub}</small>${best!=null?`<span class="tbest">🏆 ${best}</span>`:''}</button>`;
+  b.innerHTML=`<div class="ghero"><div><h2>Oyun zalı 🎮</h2><p>Oyna, gül, öyrən — oyunlar şimşəkcik xərcləmir.</p></div>
+    <div class="gstats"><span>🎯 Bu gün <b>${played}/${G_XP_GAMES}</b> XP-li oyun</span><span>🏆 Rekord <b>${g.best||0}</b></span><span>⚔️ Duel qələbəsi <b>${g.wins||0}</b></span></div></div>
+  <div class="gwrap"><div class="ggrid">${tile('gsPlay','t-bolt',gBolt().replace('gbolt bolt m-happy','gbolt bolt m-happy tchr'),'Şimşək Qarışığı','10 qarışıq sual · kombo 🔥',g.best||0,false)}
+    ${tile('gsDuel','t-duel',SWORDS,'Duel','Eyni suallar, kim qalib?',null,true)}
+    ${tile('gsWord','t-owl',OWL,'Söz Ovu','Gizli sözləri tap 🔍',g.best_w||0,true)}
+    ${tile('gsDet','t-cat',CAT,'Səs Detektivi','Yalan deyən sözü tut 🎧',g.best_d||0,true)}</div></div>
+  <div class="arena"><div class="arh"><h3>⚔️ Duel arenası</h3><button class="btn sm duelb" id="gsNew">+ Duel yarat${P?'':' 👑'}</button></div>
+    <p class="note" style="margin-top:-4px">Duel yaratmaq — Premium. Çağırışları və açıq duelləri isə hamı pulsuz qəbul edə bilər.</p>
+    <div id="gsInv"></div><h4>🌍 Açıq duellər</h4><div id="gsOpen"><p class="note">Yüklənir…</p></div><h4>📜 Duellərim</h4><div id="gsList"><p class="note">Yüklənir…</p></div></div>`;
+  $('gsPlay').onclick=soloGame;$('gsDuel').onclick=createDuel;$('gsNew').onclick=createDuel;$('gsWord').onclick=()=>wordHunt();$('gsDet').onclick=()=>detective();
+  const U=encodeURIComponent(S.uid),J=u=>fetch(u).then(r=>r.json()).catch(()=>null);
+  const [mine,open,inv]=await Promise.all([J('/api/duel?mine=1&uid='+U),J('/api/duel?open=1&uid='+U),J('/api/duel?invites=1&uid='+U)]);
+  if(!$('gsList'))return;const items=(mine&&mine.items)||[],oi=(open&&open.items)||[],ii=(inv&&inv.items)||[];
+  $('gsInv').innerHTML=ii.length?`<h4>📨 Sənə gələn çağırışlar</h4>${ii.map(d=>duelRow(d,'inv')).join('')}`:'';
+  $('gsOpen').innerHTML=oi.length?oi.map(d=>duelRow(d,'open')).join(''):`<p class="note">Hazırda açıq duel yoxdur.${P?' Birincisini sən aç! 🌍':''}</p>`;
+  $('gsList').innerHTML=items.length?items.map(d=>duelRow(d,'mine')).join(''):`<p class="note">Hələ duel yoxdur.</p>`;
   duelCheck(items)}
 /* çağıranın duelləri bitəndə: XP və bildiriş (bir dəfə) */
-async function duelCheck(items){const g=GM();if(!items){if(!g.open.length)return;try{items=(await (await fetch('/api/duel?mine=1&uid='+encodeURIComponent(S.uid))).json()).items||[]}catch(e){return}}
+async function invCheck(){const g=GM();g.inv=g.inv||{};let r=null;try{r=await (await fetch('/api/duel?invites=1&uid='+encodeURIComponent(S.uid))).json()}catch(e){return}
+  const n=((r&&r.items)||[]).filter(d=>!g.inv[d.id]);if(!n.length)return;n.forEach(d=>g.inv[d.id]=1);save();
+  toast(`⚔️ ${n[0].a.name} səni duelə çağırdı! Oyun → Duel arenası`)}
+async function duelCheck(items){const g=GM();if(!items){invCheck();if(!g.open.length)return;try{items=(await (await fetch('/api/duel?mine=1&uid='+encodeURIComponent(S.uid))).json()).items||[]}catch(e){return}}
   const fresh=items.filter(d=>d.you==='a'&&d.status==='done'&&!g.seen[d.id]);g.open=items.filter(d=>d.you==='a'&&(d.status==='open'||d.status==='playing')).map(d=>d.id);save();
   if(!fresh.length)return;const d=fresh[0],xp=duelXP(d);fresh.slice(1).forEach(x=>{const v=duelXP(x);if(v)addXP(v)});
   if(location.hash==='#game'&&G&&!G.done)return;

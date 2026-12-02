@@ -39,9 +39,9 @@ const CAT_SAY={start:['Detektiv Mırmır işə başlayır! Diqqətlə dinlə �
 
 /* ---------- ümumi: Premium yoxlaması, nəticə ---------- */
 function premGame(name,fn){if(!isPrem()){track('pgame','locked');return sheet(name+' — Premium',`<p><b>${name}</b> Premium oyunudur. Premium ilə bütün oyunlar, duellər və limitsiz şimşəkcik açılır.</p>`,'<a class="btn sun" href="#premium" id="gPr">👑 Premium-a bax</a><button class="btn ghost" id="shClose">Sonra</button>'),$('gPr').onclick=closeSheet,$('shClose').onclick=closeSheet}fn()}
-function pgEnd(kind,score,correct,total,extra){const g=GM(),t=today(),k='best_'+kind,rec=score>(g[k]||0)&&score>0;if(rec)g[k]=score;g.games[t]=(g.games[t]||0)+1;save();
+function pgEnd(kind,score,correct,total,extra,host){const g=GM(),t=today(),k='best_'+kind,rec=score>(g[k]||0)&&score>0;if(rec)g[k]=score;g.games[t]=(g.games[t]||0)+1;save();
   const xp=g.games[t]<=G_XP_GAMES?Math.min(10,correct):0,c=document.querySelector('#gBox .chr');
-  $('gQ').innerHTML=`<div class="gres"><div class="gbig">${score}</div><div class="note">xal · ${correct}/${total} ${extra||''}</div>${rec?'<div class="grec">🏆 Yeni rekord!</div>':`<div class="note">Rekordun: <b>${g[k]||0}</b></div>`}
+  (host||$('gQ')).innerHTML=`<div class="gres"><div class="gbig">${score}</div><div class="note">xal · ${correct}/${total} ${extra||''}</div>${rec?'<div class="grec">🏆 Yeni rekord!</div>':`<div class="note">Rekordun: <b>${g[k]||0}</b></div>`}
     ${xp?`<p class="gxp" id="gXp">+${xp} XP</p>`:`<p class="lim">Bugünkü oyun XP-si ${G_XP_GAMES} oyunla məhdudlaşır.</p>`}
     <button class="btn" id="pgAgain">🔁 Yenə oyna</button><a class="btn ghost" href="#games">Oyunlar</a></div>`;
   if(correct>=total*.8){confettiOnly();if(rec)fireworks(2500)}if(xp)setTimeout(()=>addXP(xp,null,$('gXp')),400);
@@ -62,12 +62,12 @@ function wordHunt(){premGame('Söz Ovu',()=>{const lv=S.lvl||'a1',B=whBuild(lv);
   WH={...B,lv,score:0,found:0,combo:0,t0:performance.now(),lim:120e3,done:false,sel:null};G=null;GACT=true;track('pgame','wordhunt');gPrefetch(B.words.map(w=>w.w));location.hash='game';
   $('gBox').innerHTML=`<div class="gtop"><button class="xbtn" id="whQ" aria-label="Oyundan çıx">×</button><div class="prog"><i id="gBar" style="width:0"></i></div><b class="gsc" id="gSc">0</b></div>
     <div class="gcom chrrow">${OWL}<span class="gsay" id="cSay"></span></div><div class="gtime"><i id="gTime"></i></div>
-    <div id="gQ"><div class="whints" id="whH"></div><div class="wgrid" id="whG" style="--n:${B.N}">${B.grid.map((l,i)=>`<button class="wc" data-i="${i}">${l}</button>`).join('')}</div>
+    <div id="gQ"><div class="whints" id="whH"></div><div class="wgrid" id="whG" lang="en" style="--n:${B.N}">${B.grid.map((l,i)=>`<button class="wc" data-i="${i}">${l}</button>`).join('')}</div>
     <p class="note" style="text-align:center">Barmağını sözün üzərində sürüşdür — və ya ilk və son hərfə toxun. Sözlər → ↓ ↘${lv==='a1'||lv==='a2'?'':' ← ↗'} istiqamətdədir.</p></div>`;
   $('whQ').onclick=()=>{WH.done=true;clearTimeout(WH.tm);location.hash='games'};whHints();chrSay(pickL(OWL_SAY.start),'happy');
   const tb=$('gTime');tb.style.transition='none';tb.style.width='100%';void tb.offsetWidth;tb.style.transition=`width ${WH.lim}ms linear`;tb.style.width='0%';
   WH.lowT=setTimeout(()=>tb.classList.add('low'),WH.lim*.75);WH.tm=setTimeout(()=>whFinish(false),WH.lim);whInput()})}
-function whHints(){$('whH').innerHTML=WH.words.map((w,i)=>`<span class="wh ${w.found?'f c'+(i%6):''}">${w.found?`<b>${w.w}</b> · `:''}${esc(w.az)}${w.found?'':` <i>(${w.w.length})</i>`}</span>`).join('')}
+function whHints(end){$('whH').innerHTML=WH.words.map((w,i)=>w.found?`<span class="wh f c${i%6}" lang="en">✓ <b>${w.w}</b> · ${esc(w.az)}</span>`:end?`<span class="wh mi c${i%6}" data-w="${w.w}">✗ <b lang="en">${w.w}</b> · ${esc(w.az)}</span>`:`<span class="wh">${esc(w.az)} <i>(${w.w.length})</i></span>`).join('')}
 function whLine(a,b){const N=WH.N,ar=Math.floor(a/N),ac=a%N,br=Math.floor(b/N),bc=b%N,dr=Math.sign(br-ar),dc=Math.sign(bc-ac),n=Math.max(Math.abs(br-ar),Math.abs(bc-ac));
   if(!(ar===br||ac===bc||Math.abs(br-ar)===Math.abs(bc-ac)))return null;const out=[];for(let i=0;i<=n;i++)out.push((ar+dr*i)*N+ac+dc*i);return out}
 function whInput(){const grid=$('whG'),cells=[...grid.children];let start=null,cur=null,drag=false,moved=false;
@@ -87,11 +87,17 @@ function whCheck(l){const cells=[...$('whG').children],clear=()=>cells.forEach(c
   $('gSc').textContent=WH.score;$('gBar').style.width=(WH.found/WH.words.length*100)+'%';play('ok');gFloat('+'+pts);whHints();
   if(GAU[w.w]&&GAU[w.w].done||!__A.aiOn())speak([{text:w.w}]);
   const rest=WH.words.length-WH.found;chrSay(rest===1?pickL(OWL_SAY.last):pickL(OWL_SAY.ok),'happy');if(!rest)setTimeout(()=>whFinish(true,left),600)}
-function whFinish(all,left){if(WH.done)return;WH.done=true;clearTimeout(WH.tm);clearTimeout(WH.lowT);const cells=[...$('whG').children];
-  if(!all){WH.words.filter(w=>!w.found).forEach(w=>w.cells.forEach(i=>cells[i].classList.add('miss')));chrSay('Vaxt bitdi! Qalan sözlər qırmızı ilə göstərildi 🔍','sad')}
-  else{const bonus=Math.round((left||0)*300);WH.score+=bonus;chrSay(`Hamısını tapdın! Vaxt bonusu +${bonus} 🎉`,'happy')}
-  setTimeout(()=>{if(location.hash!=='#game')return;const box=$('gQ'),keep=box.innerHTML;pgEnd('w',WH.score,WH.found,WH.words.length,'söz tapıldı');
-    box.insertAdjacentHTML('afterbegin',`<details class="wrev"><summary>Sözlərə bax</summary><p>${WH.words.map(w=>`<b>${w.w}</b> — ${esc(w.az)}`).join('<br>')}</p></details>`)},all?1400:2600)}
+function whFinish(all,left){if(WH.done)return;WH.done=true;clearTimeout(WH.tm);clearTimeout(WH.lowT);const grid=$('whG');if(!grid)return;const cells=[...grid.children];grid.classList.add('over');
+  const miss=WH.words.filter(w=>!w.found);
+  if(!all){$('gTime').style.width='0%';chrSay(miss.length===1?'Vaxt bitdi! Bax, son söz burada gizlənmişdi 👇':`Vaxt bitdi! Tapılmayan ${miss.length} söz şəbəkədə göstərildi 👇`,'think');
+    // tapılmayan sözlər bir-bir, hərf-hərf göstərilir və üstündə sözün özü yazılır
+    // tapılmayan hər söz öz rəngi ilə hərf-hərf göstərilir; aşağıdakı siyahıda eyni rəngdə yazılır
+    miss.forEach((w,k)=>setTimeout(()=>{const c='c'+(WH.words.indexOf(w)%6);w.cells.forEach((i,n)=>setTimeout(()=>{cells[i].classList.remove('c0','c1','c2','c3','c4','c5');cells[i].classList.add('miss',c)},n*70));
+      const chip=document.querySelector('#whH .wh[data-w="'+w.w+'"]');if(chip){chip.classList.add('on');chip.scrollIntoView({block:'nearest'})}},k*650))}
+  else{const bonus=Math.round((left||0)*300);WH.score+=bonus;$('gSc').textContent=WH.score;chrSay(`Hamısını tapdın! Vaxt bonusu +${bonus} 🎉`,'happy')}
+  whHints(true);const note=$('gQ').querySelector('p.note');if(note)note.remove();
+  setTimeout(()=>{if(location.hash!=='#game'||!$('gQ'))return;$('gQ').insertAdjacentHTML('beforeend','<div id="whRes"></div>');pgEnd('w',WH.score,WH.found,WH.words.length,'söz tapıldı',$('whRes'));
+    $('whRes').scrollIntoView({behavior:'smooth',block:'nearest'})},all?1200:miss.length*650+900)}
 
 /* ================= SƏS DETEKTİVİ ================= */
 let DT=null;

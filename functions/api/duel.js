@@ -4,8 +4,12 @@
 // POST /api/duel {action:'play',   uid, id, name, look, score, correct, ms} -> duel
 // GET  /api/duel?id=...&uid=...                                  -> duel (rəqib oynamayana qədər çağıranın xalı gizlidir)
 // GET  /api/duel?uid=...&mine=1                                  -> son duellərin siyahısı
+// GET  /api/duel?uid=...&open=1                                  -> açıq duellər (hər kəs qoşula bilər)
+// GET  /api/duel?uid=...&invites=1                               -> dostlarımın mənə göndərdiyi çağırışlar
+// create: mode 'link' (link ilə), 'public' (açıq lobbi), 'friend' + pid (yalnız o dost qoşula bilər)
 import { json, validId, premiumUntil, ensureSchema, cleanCosmetics } from '../_shared.js';
 import { vapidKeys, sendPush, PUSH_SCHEMA } from '../_push.js';
+import { PEOPLE_SCHEMA, FRIEND_SCHEMAS, validPid } from '../_social.js';
 
 const SCHEMA = `CREATE TABLE IF NOT EXISTS duels (
   id TEXT PRIMARY KEY, seed INTEGER NOT NULL, lv TEXT NOT NULL, created INTEGER NOT NULL, expires INTEGER NOT NULL,
@@ -32,10 +36,20 @@ function view(d, uid, now) {
   // Çağıranın xalı rəqib oynayana qədər gizli qalır (maraq üçün)
   const showA = isA || bDone, showB = bDone;
   return { id: d.id, lv: d.lv, created: d.created, expires: d.expires, status, winner,
-    you: isA ? 'a' : isB ? 'b' : null, canPlay: (!isA && !bDone && !expired && aDone && (!d.b_uid || isB)),
+    you: isA ? 'a' : isB ? 'b' : null, pub: !!d.pub, private: !!d.target, forMe: !!d.target && d.target === uid,
+    canPlay: (!isA && !bDone && !expired && aDone && (!d.b_uid || isB) && (!d.target || d.target === uid)),
     a: side('a', showA), b: d.b_uid || d.b_name ? side('b', showB) : null };
 }
 
+async function pushTo(env, uid, msg) {
+  try {
+    await env.DB.prepare(PUSH_SCHEMA).run();
+    const s = await env.DB.prepare('SELECT * FROM push_subs WHERE uid = ?1').bind(uid).first();
+    if (!s) return;
+    const st = await sendPush(s, msg, await vapidKeys(env.DB));
+    if (st === 404 || st === 410) await env.DB.prepare('DELETE FROM push_subs WHERE uid = ?1').bind(uid).run();
+  } catch (e) { /* bildiriş vacib deyil */ }
+}
 async function notifyA(env, d, now) {
   try {
     await env.DB.prepare(PUSH_SCHEMA).run();
@@ -54,11 +68,19 @@ export async function onRequest(ctx) {
   const { request, env } = ctx;
   if (!env.DB) return json({ error: 'db_not_bound' }, 503);
   await env.DB.prepare(SCHEMA).run();
+  for (const c of ['target TEXT', 'pub INTEGER DEFAULT 0']) { try { await env.DB.prepare('ALTER TABLE duels ADD COLUMN ' + c).run(); } catch (e) { /* artıq var */ } }
   await ensureSchema(env.DB);
   const now = Date.now();
 
   if (request.method === 'GET') {
     const q = new URL(request.url).searchParams, uid = q.get('uid') || '';
+    if (q.get('open') || q.get('invites')) {
+      if (!validId(uid)) return json({ error: 'bad_uid' }, 400);
+      const sql = q.get('open') ? 'SELECT * FROM duels WHERE pub = 1 AND b_uid IS NULL AND a_score IS NOT NULL AND expires > ?2 AND a_uid != ?1 ORDER BY a_at DESC LIMIT 20'
+        : 'SELECT * FROM duels WHERE target = ?1 AND b_score IS NULL AND a_score IS NOT NULL AND expires > ?2 ORDER BY a_at DESC LIMIT 20';
+      const { results } = await env.DB.prepare(sql).bind(uid, now).all();
+      return json({ items: results.map(d => view(d, uid, now)) });
+    }
     if (q.get('mine')) {
       if (!validId(uid)) return json({ error: 'bad_uid' }, 400);
       const { results } = await env.DB.prepare('SELECT * FROM duels WHERE (a_uid = ?1 OR b_uid = ?1) AND created > ?2 ORDER BY created DESC LIMIT 20').bind(uid, now - 14 * 864e5).all();
@@ -83,9 +105,19 @@ export async function onRequest(ctx) {
     let id = newDuelId();
     for (let i = 0; i < 5 && await env.DB.prepare('SELECT 1 FROM duels WHERE id = ?1').bind(id).first(); i++) id = newDuelId();
     const seed = crypto.getRandomValues(new Uint32Array(1))[0] >>> 1;
-    await env.DB.prepare('INSERT INTO duels (id, seed, lv, created, expires, a_uid, a_name, a_look) VALUES (?1,?2,?3,?4,?5,?6,?7,?8)')
-      .bind(id, seed, lv, now, now + TTL, b.uid, cleanName(b.name) || 'Oyunçu', lookJson(b.look, prem)).run();
-    return json({ id, seed, lv, n: N_Q });
+    let target = null, tname = null;
+    const pub = b.mode === 'public' ? 1 : 0;
+    if (b.mode === 'friend') {
+      if (!validPid(b.pid)) return json({ error: 'bad_pid' }, 400);
+      await env.DB.prepare(PEOPLE_SCHEMA).run(); for (const sq of FRIEND_SCHEMAS) await env.DB.prepare(sq).run();
+      const p = await env.DB.prepare('SELECT id, name FROM people WHERE pid = ?1').bind(b.pid).first();
+      const fr = p && await env.DB.prepare("SELECT 1 FROM friends WHERE status = 'ok' AND ((a = ?1 AND b = ?2) OR (a = ?2 AND b = ?1))").bind(b.uid, p.id).first();
+      if (!fr) return json({ error: 'not_friends' }, 403);
+      target = p.id; tname = p.name;
+    }
+    await env.DB.prepare('INSERT INTO duels (id, seed, lv, created, expires, a_uid, a_name, a_look, target, pub) VALUES (?1,?2,?3,?4,?5,?6,?7,?8,?9,?10)')
+      .bind(id, seed, lv, now, now + TTL, b.uid, cleanName(b.name) || 'Oyunçu', lookJson(b.look, prem), target, pub).run();
+    return json({ id, seed, lv, n: N_Q, mode: target ? 'friend' : pub ? 'public' : 'link', to: tname });
   }
 
   const id = String(b.id || '').toUpperCase();
@@ -99,6 +131,7 @@ export async function onRequest(ctx) {
     if (d.a_score == null) return json({ error: 'not_ready' }, 409);
     if (d.b_score != null) return json({ error: 'done' }, 409);
     if (now > d.expires) return json({ error: 'expired' }, 410);
+    if (d.target && d.target !== b.uid) return json({ error: 'private' }, 403);
     if (d.b_uid && d.b_uid !== b.uid) return json({ error: 'taken' }, 409);
     if (!d.b_uid) await env.DB.prepare('UPDATE duels SET b_uid = ?2, b_start = ?3, b_name = ?4 WHERE id = ?1 AND b_uid IS NULL').bind(id, b.uid, now, cleanName(b.name) || 'Rəqib').run();
     const again = await env.DB.prepare('SELECT b_uid FROM duels WHERE id = ?1').bind(id).first();
@@ -124,6 +157,7 @@ export async function onRequest(ctx) {
     }
     const nd = await env.DB.prepare('SELECT * FROM duels WHERE id = ?1').bind(id).first();
     if (!isA) { const p = notifyA(env, nd, now); if (ctx.waitUntil) ctx.waitUntil(p); else await p; }
+    else if (nd.target) { const p = pushTo(env, nd.target, { title: '⚔️ Səni duelə çağırdılar!', body: `${nd.a_name} səni ingilis dili duelinə çağırır. Qəbul edirsən?`, url: '/#duel/' + nd.id, tag: 'duel-' + nd.id }); if (ctx.waitUntil) ctx.waitUntil(p); else await p; }
     return json(view(nd, b.uid, now));
   }
   return json({ error: 'bad_action' }, 400);
