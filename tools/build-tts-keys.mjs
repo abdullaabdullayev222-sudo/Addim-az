@@ -4,7 +4,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import vm from 'node:vm';
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const ctx = { window: {} }; vm.createContext(ctx);
-for (const f of ['course.js', 'course-extra.js', 'a1-more.js', 'a1-examples.js', 'examples-more.js', 'more-lib.js', 'more-a2.js', 'more-a2b.js', 'more-b1.js', 'more-b1b.js', 'more-b2.js', 'more-b2b.js', 'more-c1a.js', 'more-c1b.js', 'more-c1c.js', 'practice.js', 'practice-more.js', 'practice-c1.js']) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx);
+for (const f of ['course.js', 'course-extra.js', 'a1-more.js', 'a1-examples.js', 'examples-more.js', 'sent-a1.js', 'sent-a2.js', 'sent-b1.js', 'sent-b2.js', 'sent-c1.js', 'more-lib.js', 'more-a2.js', 'more-a2b.js', 'more-b1.js', 'more-b1b.js', 'more-b2.js', 'more-b2b.js', 'more-c1a.js', 'more-c1b.js', 'more-c1c.js', 'practice.js', 'practice-more.js', 'practice-c1.js']) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx);
 const texts = new Set();
 for (const l of ctx.window.COURSE) for (const u of l.units) for (const x of (u.lessons || [])) for (const it of x.items) {
   if (it.t === 'learn') it.ex.forEach(r => texts.add(r[0].replace(/ \/ /g, ', ')));
@@ -14,6 +14,7 @@ for (const l of ctx.window.COURSE) for (const u of l.units) for (const x of (u.l
 // A1 əlavə nümunələri (dairə dərsləri)
 for (const k in ctx.window.A1_EX) ctx.window.A1_EX[k].forEach(e => texts.add(e[0]));
 for (const k in ctx.window.EX_MORE) ctx.window.EX_MORE[k].forEach(e => texts.add(e[0]));
+for (const k in (ctx.window.MORE_SENT || {})) ctx.window.MORE_SENT[k].forEach(e => texts.add(String(e).split('|')[0]));
 // Dinləmə epizodları (practice.js)
 for (const e of ctx.window.PRAC.listening) e.lines.forEach(l => texts.add(l[1]));
 // index.html-dəki danışıq məşqi (SP) və səs sınağı cümlələri

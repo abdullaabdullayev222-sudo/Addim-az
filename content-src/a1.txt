@@ -1,0 +1,2520 @@
+@a1-u1-l1
+Good morning, teacher.|Sabahınız xeyir, müəllim.
+Good evening, Mrs Aliyeva.|Axşamınız xeyir, Əliyeva xanım.
+Hello, I am Nigar.|Salam, mən Nigaram.
+Hi, Tural! How are you?|Salam, Tural! Necəsən?
+I am fine, thank you.|Yaxşıyam, təşəkkür edirəm.
+I am very well, thanks.|Çox yaxşıyam, sağ ol.
+And you? How are you?|Bəs sən? Sən necəsən?
+I am OK, thank you.|Pis deyiləm, sağ ol.
+Goodbye, see you tomorrow.|Sağ ol, sabah görüşərik.
+See you later, Leyla!|Sonra görüşərik, Leyla!
+Good night, mum.|Gecən xeyrə qalsın, ana.
+Have a nice day!|Gününüz xoş keçsin!
+Nice to see you again.|Səni yenidən görməyə şadam.
+Thank you, you are very kind.|Təşəkkür edirəm, çox mehribansınız.
+You are welcome.|Dəyməz.
+Hello, my friend!|Salam, dostum!
+Good afternoon, everybody.|Hamıya günortanız xeyir.
+Bye, have a good evening!|Sağ ol, axşamın xoş keçsin!
+I am happy today.|Bu gün xoşbəxtəm.
+How is your family?|Ailən necədir?
+@a1-u1-l2
+I am a student.|Mən tələbəyəm.
+I am twenty years old.|Mənim iyirmi yaşım var.
+My name is Aysel.|Mənim adım Ayseldir.
+I am from Ganja.|Mən Gəncədənəm.
+I live in Baku.|Mən Bakıda yaşayıram.
+I am a doctor.|Mən həkiməm.
+I am married.|Mən evliyəm.
+I am single.|Mən subayam.
+I am eighteen.|Mən on səkkiz yaşındayam.
+My surname is Mammadov.|Mənim soyadım Məmmədovdur.
+I am a teacher at a school.|Mən məktəbdə müəlliməm.
+I am a new student here.|Mən burada yeni tələbəyəm.
+This is my friend Samir.|Bu mənim dostum Samirdir.
+He is from Sumgait.|O, Sumqayıtdandır.
+She is my classmate.|O, mənim sinif yoldaşımdır.
+I am happy to be here.|Burada olduğuma şadam.
+I am a good student.|Mən yaxşı tələbəyəm.
+My friend is an engineer.|Dostum mühəndisdir.
+We are from Azerbaijan.|Biz Azərbaycandanıq.
+They are my new friends.|Onlar mənim yeni dostlarımdır.
+@a1-u1-l3
+I am not a teacher.|Mən müəllim deyiləm.
+She is not at school today.|O, bu gün məktəbdə deyil.
+We aren't from Russia.|Biz Rusiyadan deyilik.
+He isn't my brother.|O, mənim qardaşım deyil.
+Are you a student?|Sən tələbəsən?
+Yes, I am.|Bəli, tələbəyəm.
+No, I'm not.|Xeyr, deyiləm.
+Is she your sister?|O, sənin bacındır?
+No, she isn't. She is my friend.|Xeyr. O, mənim dostumdur.
+Are they at work?|Onlar işdədirlər?
+Is it cold today?|Bu gün soyuqdur?
+It isn't cold, it's warm.|Soyuq deyil, istidir.
+Am I late?|Gecikmişəm?
+You aren't late.|Sən gecikməmisən.
+Is your teacher nice?|Müəllimin mehribandır?
+We are not hungry.|Biz ac deyilik.
+Are you tired?|Yorğunsan?
+I'm not tired, I'm hungry.|Yorğun deyiləm, acam.
+Is this your phone?|Bu sənin telefonundur?
+They aren't students, they are workers.|Onlar tələbə deyil, fəhlədirlər.
+@a1-u1-l4
+I have two sisters.|Mənim iki bacım var.
+She is nineteen years old.|O, on doqquz yaşındadır.
+There are fifteen students in the class.|Sinifdə on beş tələbə var.
+My bus number is twelve.|Mənim avtobusumun nömrəsi on ikidir.
+I have three cats.|Mənim üç pişiyim var.
+Room number seven, please.|Yeddi nömrəli otaq, zəhmət olmasa.
+My son is eight years old.|Oğlum səkkiz yaşındadır.
+Count from one to ten.|Birdən ona qədər say.
+Twenty minus five is fifteen.|İyirmidən beş çıxsaq, on beş qalır.
+Two plus two is four.|İki üstəgəl iki dörd edir.
+I have eleven books.|Mənim on bir kitabım var.
+The lesson is in room six.|Dərs altı nömrəli otaqdadır.
+My house number is fourteen.|Evimin nömrəsi on dörddür.
+There are seventeen chairs here.|Burada on yeddi stul var.
+She has four children.|Onun dörd uşağı var.
+I am sixteen years old.|Mən on altı yaşındayam.
+Page thirteen, please.|On üçüncü səhifə, zəhmət olmasa.
+We have nine apples.|Bizim doqquz almamız var.
+The number is eighteen.|Nömrə on səkkizdir.
+My brother is ten years old.|Qardaşım on yaşındadır.
+@a1-u1-l5
+Open your books, please.|Kitablarınızı açın, zəhmət olmasa.
+Close the door, please.|Qapını bağlayın, zəhmət olmasa.
+Can you speak slowly, please?|Yavaş danışa bilərsiniz?
+What does this word mean?|Bu söz nə deməkdir?
+I don't know the answer.|Cavabı bilmirəm.
+Listen and repeat.|Qulaq asın və təkrarlayın.
+Look at the board.|Lövhəyə baxın.
+Can I ask a question?|Sual verə bilərəm?
+How do you say this in English?|Bunu ingiliscə necə deyirlər?
+Write your name here.|Adınızı bura yazın.
+Sorry, I am late.|Bağışlayın, gecikdim.
+Please sit down.|Zəhmət olmasa, oturun.
+Work in pairs.|Cütlərlə işləyin.
+Read the text, please.|Mətni oxuyun, zəhmət olmasa.
+Is this correct?|Bu düzgündür?
+Can I go out, please?|Çölə çıxa bilərəm?
+I have a question.|Mənim bir sualım var.
+Please, say it again.|Zəhmət olmasa, bir də deyin.
+Where is my pen?|Mənim qələmim haradadır?
+Thank you, teacher.|Təşəkkür edirəm, müəllim.
+@a1-u1-l6
+He is from Turkey.|O, Türkiyədəndir.
+They are from England.|Onlar İngiltərədəndir.
+Where are you from?|Haradansan?
+I am Azerbaijani.|Mən azərbaycanlıyam.
+She is Turkish.|O, türkdür.
+My friend is from Iran.|Dostum İrandandır.
+Are you from Russia?|Rusiyadansan?
+He is Georgian.|O, gürcüdür.
+We are from Baku, Azerbaijan.|Biz Azərbaycanın Bakı şəhərindənik.
+My teacher is from America.|Müəllimim Amerikadandır.
+Is she English?|O, ingilisdir?
+No, she is American.|Xeyr, o, amerikalıdır.
+They are Italian.|Onlar italyandır.
+Paris is in France.|Paris Fransadadır.
+Berlin is in Germany.|Berlin Almaniyadadır.
+London is the capital of England.|London İngiltərənin paytaxtıdır.
+Baku is the capital of Azerbaijan.|Bakı Azərbaycanın paytaxtıdır.
+I speak Azerbaijani.|Mən Azərbaycan dilində danışıram.
+My cousin lives in Germany.|Əmioğlum Almaniyada yaşayır.
+Is your friend from Georgia?|Dostun Gürcüstandandır?
+@a1-u1-l7
+Can you spell that, please?|Bunu hərf-hərf deyə bilərsiniz?
+My name is Elvin. E, L, V, I, N.|Adım Elvindir. E, L, V, I, N.
+How do you spell it?|Bu necə yazılır?
+Is it with one S or two?|Bir S ilədir, yoxsa iki?
+It is with one S.|Bir S ilədir.
+My first name is Nigar.|Mənim adım Nigardır.
+What is your surname?|Soyadın nədir?
+Please write your name in capital letters.|Zəhmət olmasa, adınızı böyük hərflərlə yazın.
+The first letter is A.|Birinci hərf A-dır.
+Can you repeat the letters?|Hərfləri təkrar edə bilərsiniz?
+Sorry, is it B or P?|Bağışlayın, B-dir, yoxsa P?
+My name has five letters.|Adımda beş hərf var.
+His surname is Huseynov.|Onun soyadı Hüseynovdur.
+The English alphabet has twenty-six letters.|İngilis əlifbasında iyirmi altı hərf var.
+How do you spell your city?|Şəhərinin adı necə yazılır?
+It is B, A, K, U.|B, A, K, U.
+Is that double M?|Orada qoşa M var?
+Yes, double M.|Bəli, qoşa M.
+My surname is long.|Mənim soyadım uzundur.
+Please spell your email.|Zəhmət olmasa, e-poçtunuzu hərf-hərf deyin.
+@a1-u1-l8
+Good afternoon, Mrs Rzayeva.|Günortanız xeyir, Rzayeva xanım.
+This is Mr Aliyev, my teacher.|Bu, Əliyev müəllimdir, mənim müəllimim.
+Excuse me, madam.|Bağışlayın, xanım.
+Thank you, sir.|Təşəkkür edirəm, cənab.
+Mr Karimov is our manager.|Kərimov cənab bizim rəhbərimizdir.
+Ms Hasanova is a doctor.|Həsənova xanım həkimdir.
+Nice to meet you, Mr Smith.|Tanış olmağıma şadam, cənab Smit.
+Is Mrs Jafarova here?|Cəfərova xanım buradadır?
+Mr Ismayilov is in his office.|İsmayılov cənab öz ofisindədir.
+Can I help you, sir?|Sizə kömək edə bilərəm, cənab?
+Good morning, ladies and gentlemen.|Sabahınız xeyir, xanımlar və cənablar.
+Our teacher is Mrs Guliyeva.|Bizim müəllimimiz Quliyeva xanımdır.
+This is Mr Nabiyev from Ganja.|Bu, Gəncədən olan Nəbiyev cənabdır.
+Please come in, madam.|Buyurun, içəri keçin, xanım.
+Mr and Mrs Babayev are here.|Babayev cənab və xanım buradadırlar.
+Excuse me, are you Mr Ahmadov?|Bağışlayın, siz Əhmədov cənabsınız?
+Yes, I am. Nice to meet you.|Bəli, mənəm. Tanış olmağıma şadam.
+Ms Alieva is very kind.|Əliyeva xanım çox mehribandır.
+Our director is Mr Mammadli.|Bizim direktorumuz Məmmədli cənabdır.
+Goodbye, Mrs Huseynova.|Sağ olun, Hüseynova xanım.
+@a1-u1-l9
+What is your first name?|Adınız nədir?
+My email is aysel at gmail dot com.|E-poçtum aysel at gmail dot com-dur.
+My phone number is 050 123 45 67.|Telefon nömrəm 050 123 45 67-dir.
+Where do you live?|Harada yaşayırsınız?
+I live at 25 Nizami Street.|Mən Nizami küçəsi, 25-də yaşayıram.
+What is your date of birth?|Doğum tarixiniz nədir?
+My birthday is the fifth of May.|Ad günüm mayın beşidir.
+Please fill in this form.|Zəhmət olmasa, bu anketi doldurun.
+Are you married or single?|Evlisiniz, yoxsa subay?
+What is your job?|İşiniz nədir?
+I am a nurse.|Mən tibb bacısıyam.
+What is your nationality?|Milliyyətiniz nədir?
+My nationality is Azerbaijani.|Milliyyətim azərbaycanlıdır.
+Can I have your phone number?|Telefon nömrənizi ala bilərəm?
+Write your address here, please.|Ünvanınızı bura yazın, zəhmət olmasa.
+How old are you?|Neçə yaşınız var?
+I am thirty-two.|Otuz iki yaşım var.
+Sign here, please.|Burada imza edin, zəhmət olmasa.
+Is this your email address?|Bu sizin e-poçt ünvanınızdır?
+My postcode is AZ1000.|Poçt indeksim AZ1000-dir.
+@a1-u1-l10
+What is your name?|Sənin adın nədir?
+Where is the bus stop?|Avtobus dayanacağı haradadır?
+When is your birthday?|Ad günün nə vaxtdır?
+How are your parents?|Valideynlərin necədir?
+Who is that man?|O kişi kimdir?
+What is this?|Bu nədir?
+Where are my keys?|Açarlarım haradadır?
+How old is your sister?|Bacın neçə yaşındadır?
+Who is your teacher?|Müəllimin kimdir?
+When is the lesson?|Dərs nə vaxtdır?
+Where is your school?|Məktəbin haradadır?
+What is your favourite food?|Sevimli yeməyin nədir?
+How is the weather today?|Bu gün hava necədir?
+Who are those people?|O adamlar kimlərdir?
+Where is the teacher?|Müəllim haradadır?
+What time is it now?|İndi saat neçədir?
+How many brothers do you have?|Neçə qardaşın var?
+Why are you sad?|Niyə kədərlisən?
+Which bag is yours?|Hansı çanta səninkidir?
+What is your phone number?|Telefon nömrən nədir?
+@a1-u2-l1
+This is my mother.|Bu mənim anamdır.
+My father is an engineer.|Atam mühəndisdir.
+I have one brother and two sisters.|Mənim bir qardaşım və iki bacım var.
+My parents live in Shamakhi.|Valideynlərim Şamaxıda yaşayır.
+Her son is a student.|Onun oğlu tələbədir.
+His daughter is five years old.|Onun qızı beş yaşındadır.
+My sister is a teacher.|Bacım müəllimdir.
+This is my husband, Rashad.|Bu mənim ərim Rəşaddır.
+This is my wife, Gunay.|Bu mənim həyat yoldaşım Günaydır.
+My brother is older than me.|Qardaşım məndən böyükdür.
+My family is small.|Mənim ailəm kiçikdir.
+My mother is a good cook.|Anam yaxşı aşpazdır.
+We are a happy family.|Biz xoşbəxt ailəyik.
+My little sister is at school.|Kiçik bacım məktəbdədir.
+Is your brother married?|Qardaşın evlidir?
+My father is fifty years old.|Atamın əlli yaşı var.
+I love my family.|Ailəmi sevirəm.
+My parents are kind.|Valideynlərim mehribandır.
+Her brother is a pilot.|Onun qardaşı pilotdur.
+Our son is a baby.|Bizim oğlumuz körpədir.
+@a1-u2-l2
+My car is red.|Mənim maşınım qırmızıdır.
+Your bag is on the chair.|Sənin çantan stulun üstündədir.
+His name is Murad.|Onun adı Muraddır.
+Her name is Lala.|Onun adı Lalədir.
+Our teacher is young.|Bizim müəllimimiz gəncdir.
+Their dog is very big.|Onların iti çox böyükdür.
+Is this your book?|Bu sənin kitabındır?
+My room is small.|Mənim otağım kiçikdir.
+His phone is new.|Onun telefonu yenidir.
+Her eyes are green.|Onun gözləri yaşıldır.
+The cat is in its box.|Pişik öz qutusundadır.
+Our flat is on the third floor.|Bizim mənzilimiz üçüncü mərtəbədədir.
+Your English is very good.|Sənin ingiliscən çox yaxşıdır.
+Their children are at school.|Onların uşaqları məktəbdədir.
+My friends are here.|Dostlarım buradadır.
+What is his job?|Onun işi nədir?
+Her mother is a doctor.|Onun anası həkimdir.
+Our house is near the sea.|Bizim evimiz dənizə yaxındır.
+Is that their car?|O, onların maşınıdır?
+My favourite colour is blue.|Mənim sevimli rəngim mavidir.
+@a1-u2-l3
+I have a small car.|Mənim kiçik maşınım var.
+He has a new phone.|Onun yeni telefonu var.
+We have a dog and a cat.|Bizim bir itimiz və bir pişiyimiz var.
+They have a big garden.|Onların böyük bağı var.
+Do you have a brother?|Sənin qardaşın var?
+She has long hair.|Onun uzun saçı var.
+I have a lot of friends.|Mənim çoxlu dostum var.
+My grandparents have a house in the village.|Babamla nənəmin kənddə evi var.
+Does he have a car?|Onun maşını var?
+I have English on Monday.|Bazar ertəsi ingilis dili dərsim var.
+My father has a red car.|Atamın qırmızı maşını var.
+We have three bedrooms.|Bizim üç yataq otağımız var.
+She has two sons.|Onun iki oğlu var.
+I have a question for you.|Sənə bir sualım var.
+They have a new teacher.|Onların yeni müəllimi var.
+My sister has a beautiful voice.|Bacımın gözəl səsi var.
+He has a meeting at ten.|Onun saat onda görüşü var.
+I have a headache.|Başım ağrıyır.
+Our school has a big library.|Məktəbimizin böyük kitabxanası var.
+You have a nice smile.|Sənin gözəl təbəssümün var.
+@a1-u2-l4
+He is tall and thin.|O, hündür və arıqdır.
+She has curly hair.|Onun buruq saçı var.
+My father has a beard.|Atamın saqqalı var.
+My sister is short.|Bacım boyca balacadır.
+He has brown eyes.|Onun qəhvəyi gözləri var.
+She is very beautiful.|O, çox gözəldir.
+My brother has long black hair.|Qardaşımın uzun qara saçı var.
+My grandfather has grey hair.|Babamın saçı ağarıb.
+He is young and handsome.|O, gənc və yaraşıqlıdır.
+She wears glasses.|O, eynək taxır.
+My friend has a moustache.|Dostumun bığı var.
+Her hair is blond.|Onun saçı sarıdır.
+He isn't fat, he is slim.|O, kök deyil, arıqdır.
+My mother has a round face.|Anamın dəyirmi üzü var.
+What does he look like?|O, necə görünür?
+She is of medium height.|O, orta boyludur.
+He has big hands.|Onun böyük əlləri var.
+The baby has blue eyes.|Körpənin mavi gözləri var.
+My aunt is pretty.|Xalam qəşəngdir.
+My uncle is bald.|Əmimin başı dazdır.
+@a1-u2-l5
+This is my mother's car.|Bu anamın maşınıdır.
+Tural's sister is a doctor.|Turalın bacısı həkimdir.
+My friend's name is Ali.|Dostumun adı Əlidir.
+Whose bag is this?|Bu kimin çantasıdır?
+It's Nigar's bag.|Bu Nigarın çantasıdır.
+My father's job is interesting.|Atamın işi maraqlıdır.
+The teacher's desk is big.|Müəllimin masası böyükdür.
+My brother's room is messy.|Qardaşımın otağı səliqəsizdir.
+Whose pen is this?|Bu kimin qələmidir?
+It's my sister's pen.|Bu bacımın qələmidir.
+Aysel's house is near the park.|Ayselin evi parkın yanındadır.
+The dog's name is Rex.|İtin adı Reksdir.
+My parents' house is in Quba.|Valideynlərimin evi Qubadadır.
+Is this Samir's phone?|Bu Samirin telefonudur?
+My cousin's wedding is on Sunday.|Əmioğlumun toyu bazar günüdür.
+Leyla's son is two years old.|Leylanın oğlu iki yaşındadır.
+Whose keys are on the table?|Masanın üstündəki açarlar kimindir?
+This is my grandmother's recipe.|Bu nənəmin reseptidir.
+The boy's shoes are dirty.|Oğlanın ayaqqabıları çirklidir.
+My boss's office is on the fifth floor.|Müdirimin ofisi beşinci mərtəbədədir.
+@a1-u2-l6
+My aunt is a teacher.|Xalam müəllimdir.
+My grandfather is eighty years old.|Babamın səksən yaşı var.
+My cousins live in Lankaran.|Əmioğlularım Lənkəranda yaşayır.
+My uncle has two daughters.|Əmimin iki qızı var.
+My grandparents live in a village.|Babamla nənəm kənddə yaşayır.
+My nephew is very clever.|Qardaşım oğlu çox ağıllıdır.
+My niece is three years old.|Bacım qızı üç yaşındadır.
+We visit my grandmother on Sundays.|Bazar günləri nənəmə baş çəkirik.
+My aunt has a big house.|Bibimin böyük evi var.
+My grandmother makes delicious food.|Nənəm dadlı yeməklər bişirir.
+I have many cousins.|Mənim çoxlu əmioğlum və xalaqızım var.
+My uncle is a farmer.|Dayım fermerdir.
+My grandfather tells stories.|Babam nağıllar danışır.
+My cousin is my best friend.|Xalaoğlum mənim ən yaxın dostumdur.
+Our family is very big.|Bizim ailəmiz çox böyükdür.
+My aunt and uncle are on holiday.|Xalam və xalamın əri tətildədir.
+My grandmother has ten grandchildren.|Nənəmin on nəvəsi var.
+Do you have any cousins?|Əmioğlun, xalaqızın var?
+My uncle lives abroad.|Dayım xaricdə yaşayır.
+My grandparents are very kind.|Babamla nənəm çox mehribandır.
+@a1-u2-l7
+My friend is very kind.|Dostum çox mehribandır.
+He is lazy in the morning.|O, səhərlər tənbəl olur.
+She is friendly and funny.|O, dostcanlı və zarafatcıldır.
+My father is strict.|Atam sərtdir.
+My mother is patient.|Anam səbirlidir.
+Our neighbour is very nice.|Qonşumuz çox xoş adamdır.
+He is shy at school.|O, məktəbdə utancaqdır.
+She is clever and hardworking.|O, ağıllı və çalışqandır.
+My brother is noisy.|Qardaşım səs-küylüdür.
+Is your teacher strict?|Müəllimin sərtdir?
+My sister is very calm.|Bacım çox sakitdir.
+He is honest and polite.|O, dürüst və nəzakətlidir.
+My cat is lazy.|Pişiyim tənbəldir.
+She is a happy person.|O, şən insandır.
+My grandfather is very wise.|Babam çox müdrikdir.
+Tural is a little rude.|Tural bir az kobuddur.
+My boss is very serious.|Müdirim çox ciddidir.
+My best friend is generous.|Ən yaxın dostum səxavətlidir.
+Children are often curious.|Uşaqlar çox vaxt maraqcıl olurlar.
+She is never angry.|O, heç vaxt əsəbiləşmir.
+@a1-u2-l8
+I have three books.|Mənim üç kitabım var.
+There are two boxes on the table.|Masanın üstündə iki qutu var.
+She has two babies.|Onun iki körpəsi var.
+The children are in the garden.|Uşaqlar bağdadır.
+Two women are in the shop.|Mağazada iki qadın var.
+Three men work here.|Burada üç kişi işləyir.
+I need two tomatoes.|Mənə iki pomidor lazımdır.
+We have four classes today.|Bu gün dörd dərsimiz var.
+My feet are cold.|Ayaqlarım üşüyür.
+Brush your teeth.|Dişlərini fırçala.
+There are many buses in Baku.|Bakıda çoxlu avtobus var.
+I have two watches.|Mənim iki saatım var.
+The dishes are in the kitchen.|Qablar mətbəxdədir.
+There are five people in the room.|Otaqda beş nəfər var.
+These are my keys.|Bunlar mənim açarlarımdır.
+The cities are very beautiful.|Şəhərlər çox gözəldir.
+We need three glasses.|Bizə üç stəkan lazımdır.
+The mice are in the house.|Siçanlar evdədir.
+Many families live here.|Burada çoxlu ailə yaşayır.
+I have two dresses.|Mənim iki paltarım var.
+@a1-u2-l9
+This is my teacher.|Bu mənim müəllimimdir.
+These are my parents.|Bunlar mənim valideynlərimdir.
+This is my room.|Bu mənim otağımdır.
+These are my books.|Bunlar mənim kitablarımdır.
+This is my best friend, Rauf.|Bu mənim ən yaxın dostum Raufdur.
+These are my cousins.|Bunlar mənim xalaoğlularımdır.
+This is our house.|Bu bizim evimizdir.
+These are my brothers.|Bunlar mənim qardaşlarımdır.
+Is this your sister?|Bu sənin bacındır?
+Are these your shoes?|Bunlar sənin ayaqqabılarındır?
+This is my new phone.|Bu mənim yeni telefonumdur.
+These are photos of my family.|Bunlar ailəmin şəkilləridir.
+This is my grandfather.|Bu mənim babamdır.
+These are our neighbours.|Bunlar bizim qonşularımızdır.
+This is a present for you.|Bu sənin üçün hədiyyədir.
+These are my colleagues.|Bunlar mənim iş yoldaşlarımdır.
+This is my daughter, Sara.|Bu mənim qızım Saradır.
+These flowers are for my mother.|Bu güllər anam üçündür.
+This is my first day here.|Bu mənim burada ilk günümdür.
+These are my children.|Bunlar mənim uşaqlarımdır.
+@a1-u2-l10
+My name is Rashad, and this is my family.|Adım Rəşaddır və bu mənim ailəmdir.
+My father is a driver.|Atam sürücüdür.
+My mother is a housewife.|Anam evdar qadındır.
+I have a younger sister.|Mənim kiçik bacım var.
+My sister is a student.|Bacım tələbədir.
+We live in a flat in Baku.|Biz Bakıda mənzildə yaşayırıq.
+My brother is married.|Qardaşım evlidir.
+His wife is a teacher.|Onun həyat yoldaşı müəllimdir.
+They have a little son.|Onların balaca oğlu var.
+I am an only child.|Mən ailənin tək uşağıyam.
+My parents are teachers.|Valideynlərim müəllimdir.
+We have a cat called Mestan.|Bizim Məstan adlı pişiyimiz var.
+My family is very friendly.|Ailəm çox mehribandır.
+On Sundays we eat together.|Bazar günləri birlikdə yemək yeyirik.
+My grandmother lives with us.|Nənəm bizimlə yaşayır.
+My father works in a bank.|Atam bankda işləyir.
+My mother is forty-five years old.|Anamın qırx beş yaşı var.
+My older brother lives in Ganja.|Böyük qardaşım Gəncədə yaşayır.
+There are six people in our family.|Bizim ailəmizdə altı nəfər var.
+I love my big family.|Böyük ailəmi sevirəm.
+@a1-u3-l1
+I wake up at half past six.|Mən saat altının yarısında oyanıram.
+My father goes to work by car.|Atam işə maşınla gedir.
+We have lunch at one o'clock.|Biz saat birdə nahar edirik.
+She takes the bus to school.|O, məktəbə avtobusla gedir.
+I drink tea every morning.|Mən hər səhər çay içirəm.
+He works in an office.|O, ofisdə işləyir.
+My mother cooks dinner every day.|Anam hər gün şam yeməyi bişirir.
+I come home at five.|Mən saat beşdə evə gəlirəm.
+They watch TV in the evening.|Onlar axşam televizora baxırlar.
+I do my homework after school.|Dərsdən sonra ev tapşırığımı edirəm.
+She reads a book before bed.|O, yatmazdan əvvəl kitab oxuyur.
+We go to bed at eleven.|Biz saat on birdə yatırıq.
+He walks to work.|O, işə piyada gedir.
+I check my email every morning.|Hər səhər e-poçtumu yoxlayıram.
+My sister studies at university.|Bacım universitetdə oxuyur.
+The shop opens at nine.|Mağaza saat doqquzda açılır.
+I listen to music on the bus.|Avtobusda musiqiyə qulaq asıram.
+He plays football after work.|O, işdən sonra futbol oynayır.
+We eat dinner together.|Şam yeməyini birlikdə yeyirik.
+I call my mother every day.|Hər gün anama zəng edirəm.
+@a1-u3-l2
+I always drink tea in the morning.|Səhərlər həmişə çay içirəm.
+She usually walks to school.|O, adətən məktəbə piyada gedir.
+We often eat fish.|Biz tez-tez balıq yeyirik.
+He is never late.|O, heç vaxt gecikmir.
+I sometimes play chess.|Mən bəzən şahmat oynayıram.
+They rarely watch TV.|Onlar nadir hallarda televizora baxırlar.
+My father always reads the news.|Atam həmişə xəbərləri oxuyur.
+I usually go to bed early.|Mən adətən tez yatıram.
+She never eats meat.|O, heç vaxt ət yemir.
+We sometimes visit our grandparents.|Biz bəzən baba və nənəmizə baş çəkirik.
+Do you often go to the cinema?|Tez-tez kinoya gedirsən?
+He usually has coffee at work.|O, adətən işdə qəhvə içir.
+I always do my homework.|Mən həmişə ev tapşırığımı edirəm.
+It often rains in autumn.|Payızda tez-tez yağış yağır.
+My brother never cleans his room.|Qardaşım heç vaxt otağını yığışdırmır.
+We usually go to the beach in July.|Biz adətən iyulda çimərliyə gedirik.
+She often calls me in the evening.|O, axşamlar tez-tez mənə zəng edir.
+I am always happy on Fridays.|Cümə günləri həmişə şad oluram.
+They sometimes work on Saturdays.|Onlar bəzən şənbə günləri işləyirlər.
+I hardly ever eat sweets.|Mən demək olar ki, heç vaxt şirniyyat yemirəm.
+@a1-u3-l3
+I don't watch TV.|Mən televizora baxmıram.
+She doesn't drink coffee.|O, qəhvə içmir.
+Do you like music?|Musiqini sevirsən?
+Does he work here?|O, burada işləyir?
+We don't live in Baku.|Biz Bakıda yaşamırıq.
+They don't speak English.|Onlar ingiliscə danışmırlar.
+Does your sister drive?|Bacın maşın sürür?
+I don't eat meat.|Mən ət yemirəm.
+He doesn't like football.|O, futbolu sevmir.
+Do they go to school?|Onlar məktəbə gedirlər?
+Where do you work?|Harada işləyirsən?
+What does she do?|O, nə iş görür?
+My cat doesn't like water.|Pişiyim sudan xoşlanmır.
+Do you have a car?|Sənin maşının var?
+When does the film start?|Film nə vaxt başlayır?
+I don't understand this word.|Bu sözü başa düşmürəm.
+Does the bus stop here?|Avtobus burada dayanır?
+We don't work on Sundays.|Bazar günləri işləmirik.
+What time do you get up?|Saat neçədə oyanırsan?
+She doesn't know the answer.|O, cavabı bilmir.
+@a1-u3-l4
+My mother is a nurse.|Anam tibb bacısıdır.
+He is a taxi driver.|O, taksi sürücüsüdür.
+She works as a waitress.|O, ofisiant işləyir.
+My uncle is a police officer.|Dayım polisdir.
+I want to be a doctor.|Mən həkim olmaq istəyirəm.
+A teacher works at a school.|Müəllim məktəbdə işləyir.
+A chef cooks food.|Aşpaz yemək bişirir.
+My friend is a programmer.|Dostum proqramçıdır.
+He works in a hospital.|O, xəstəxanada işləyir.
+She is a shop assistant.|O, satıcıdır.
+My father is a builder.|Atam inşaatçıdır.
+A pilot flies planes.|Pilot təyyarə uçurur.
+Where does your sister work?|Bacın harada işləyir?
+She works in a bank.|O, bankda işləyir.
+I am a university student.|Mən universitet tələbəsiyəm.
+A farmer works on a farm.|Fermer fermada işləyir.
+My cousin is a dentist.|Xalaqızım diş həkimidir.
+He is an actor.|O, aktyordur.
+Do you like your job?|İşini sevirsən?
+My brother is a journalist.|Qardaşım jurnalistdir.
+@a1-u3-l5
+I like playing football.|Mən futbol oynamağı sevirəm.
+She loves painting.|O, rəsm çəkməyi çox sevir.
+My hobby is cooking.|Mənim hobbim yemək bişirməkdir.
+We like going to the park.|Biz parka getməyi sevirik.
+He enjoys swimming.|O, üzməkdən zövq alır.
+Do you like dancing?|Rəqs etməyi sevirsən?
+I don't like running.|Qaçmağı sevmirəm.
+My sister likes taking photos.|Bacım şəkil çəkməyi sevir.
+I play chess with my grandfather.|Babamla şahmat oynayıram.
+She collects stamps.|O, marka toplayır.
+I love listening to music.|Musiqiyə qulaq asmağı çox sevirəm.
+My father likes fishing.|Atam balıq tutmağı sevir.
+We often play computer games.|Biz tez-tez kompüter oyunları oynayırıq.
+What is your hobby?|Sənin hobbin nədir?
+I like watching films.|Film izləməyi sevirəm.
+He plays the piano.|O, piano çalır.
+She goes to yoga on Tuesdays.|O, çərşənbə axşamları yogaya gedir.
+I like travelling.|Səyahət etməyi sevirəm.
+My friend writes poems.|Dostum şeir yazır.
+We like walking by the sea.|Biz dəniz kənarında gəzməyi sevirik.
+@a1-u3-l6
+I wake up at seven o'clock.|Mən saat yeddidə oyanıram.
+I wash my face.|Üzümü yuyuram.
+I get dressed.|Geyinirəm.
+I make my bed.|Yatağımı yığışdırıram.
+I have breakfast with my family.|Ailəmlə səhər yeməyi yeyirəm.
+I drink a cup of coffee.|Bir fincan qəhvə içirəm.
+I comb my hair.|Saçımı darayıram.
+I leave home at eight.|Saat səkkizdə evdən çıxıram.
+My alarm rings at six thirty.|Zəngli saatım altı otuzda çalır.
+I take a quick shower.|Tez duş qəbul edirəm.
+She puts on her shoes.|O, ayaqqabılarını geyinir.
+I check my phone.|Telefonumu yoxlayıram.
+I walk to the bus stop.|Avtobus dayanacağına piyada gedirəm.
+He shaves every morning.|O, hər səhər üzünü qırxır.
+I eat bread and cheese.|Çörək və pendir yeyirəm.
+My son gets up late.|Oğlum gec oyanır.
+I am never hungry in the morning.|Səhərlər heç vaxt ac olmuram.
+We leave the house together.|Evdən birlikdə çıxırıq.
+I pack my bag.|Çantamı yığıram.
+I say goodbye to my mother.|Anamla sağollaşıram.
+@a1-u3-l7
+I come home at six.|Saat altıda evə gəlirəm.
+I cook dinner.|Şam yeməyi bişirirəm.
+We have dinner at seven.|Saat yeddidə şam edirik.
+I wash the dishes.|Qabları yuyuram.
+I watch the news.|Xəbərlərə baxıram.
+I talk to my friends online.|Dostlarımla onlayn danışıram.
+I read a book in bed.|Yataqda kitab oxuyuram.
+I go to bed at eleven.|Saat on birdə yatıram.
+My children do their homework.|Uşaqlarım ev tapşırığını edir.
+I take a bath.|Vanna qəbul edirəm.
+We drink tea after dinner.|Şam yeməyindən sonra çay içirik.
+I put on my pyjamas.|Pijamamı geyinirəm.
+I set my alarm.|Zəngli saatımı qururam.
+He walks the dog in the evening.|O, axşam iti gəzdirir.
+I relax on the sofa.|Divanda dincəlirəm.
+My father reads the newspaper.|Atam qəzet oxuyur.
+I turn off the light.|İşığı söndürürəm.
+I brush my teeth before bed.|Yatmazdan əvvəl dişlərimi fırçalayıram.
+We play board games.|Stolüstü oyunlar oynayırıq.
+I fall asleep quickly.|Tez yuxuya gedirəm.
+@a1-u3-l8
+On Saturdays I sleep late.|Şənbə günləri gec oyanıram.
+At the weekend we visit our friends.|Həftəsonu dostlarımıza qonaq gedirik.
+On Sundays I go shopping.|Bazar günləri alış-verişə gedirəm.
+We often go to the countryside.|Biz tez-tez şəhərdən kənara gedirik.
+I meet my friends in a café.|Dostlarımla kafedə görüşürəm.
+My family has a picnic.|Ailəm piknik edir.
+I watch a film at the weekend.|Həftəsonu film izləyirəm.
+He plays tennis on Saturday mornings.|O, şənbə səhərləri tennis oynayır.
+We clean the house on Sundays.|Bazar günləri evi təmizləyirik.
+I don't work at the weekend.|Həftəsonu işləmirəm.
+What do you do at the weekend?|Həftəsonu nə edirsən?
+I go to the gym on Saturday.|Şənbə günü idman zalına gedirəm.
+We go to the theatre once a month.|Ayda bir dəfə teatra gedirik.
+My parents visit us on Sundays.|Valideynlərim bazar günləri bizə gəlir.
+I cook something special at the weekend.|Həftəsonu xüsusi bir şey bişirirəm.
+We walk in the park.|Parkda gəzirik.
+I read books and relax.|Kitab oxuyub dincəlirəm.
+The children play outside.|Uşaqlar çöldə oynayır.
+I love weekends!|Həftəsonlarını çox sevirəm!
+We go to the seaside in summer.|Yayda dəniz kənarına gedirik.
+@a1-u3-l9
+Do you like tea? Yes, I do.|Çayı sevirsən? Bəli, sevirəm.
+Does he live here? No, he doesn't.|O, burada yaşayır? Xeyr, yaşamır.
+Do they speak English? Yes, they do.|Onlar ingiliscə danışırlar? Bəli, danışırlar.
+Does your mother work? Yes, she does.|Anan işləyir? Bəli, işləyir.
+Do you have a pet? No, I don't.|Ev heyvanın var? Xeyr, yoxdur.
+Does it snow in Baku? Yes, it does.|Bakıda qar yağır? Bəli, yağır.
+Do we have a test today? No, we don't.|Bu gün imtahanımız var? Xeyr, yoxdur.
+Does she like cats? Yes, she does.|O, pişikləri sevir? Bəli, sevir.
+Do you play the guitar? No, I don't.|Gitara çalırsan? Xeyr, çalmıram.
+Does the shop open at ten? Yes, it does.|Mağaza saat onda açılır? Bəli, açılır.
+Do your friends live near you?|Dostların sənə yaxın yaşayır?
+Yes, they do.|Bəli, yaxın yaşayırlar.
+Does Tural drink coffee? No, he doesn't.|Tural qəhvə içir? Xeyr, içmir.
+Do you work at night? No, I don't.|Gecələr işləyirsən? Xeyr, işləmirəm.
+Does the train stop here? Yes, it does.|Qatar burada dayanır? Bəli, dayanır.
+Do you know her? Yes, I do.|Onu tanıyırsan? Bəli, tanıyıram.
+Does your father cook? Sometimes.|Atan yemək bişirir? Bəzən.
+Do you eat breakfast? Yes, always.|Səhər yeməyi yeyirsən? Bəli, həmişə.
+Does she study English? Yes, she does.|O, ingilis dili öyrənir? Bəli, öyrənir.
+Do you understand me? Yes, I do.|Məni başa düşürsən? Bəli, başa düşürəm.
+@a1-u3-l10
+I start work at nine o'clock.|İşə saat doqquzda başlayıram.
+I finish work at six.|İşi saat altıda bitirirəm.
+I have a meeting every Monday.|Hər bazar ertəsi iclasım olur.
+My office is in the city centre.|Ofisim şəhər mərkəzindədir.
+I answer emails in the morning.|Səhərlər e-poçtlara cavab verirəm.
+I work with a computer.|Kompüterlə işləyirəm.
+My colleagues are very friendly.|İş yoldaşlarım çox mehribandır.
+We have a coffee break at eleven.|Saat on birdə qəhvə fasiləmiz olur.
+I eat lunch in the canteen.|Naharı yeməkxanada yeyirəm.
+I take the metro to work.|İşə metro ilə gedirəm.
+My boss is very busy.|Müdirim çox məşğuldur.
+I make phone calls to clients.|Müştərilərə zəng edirəm.
+I work five days a week.|Həftədə beş gün işləyirəm.
+I don't work on Saturday.|Şənbə günü işləmirəm.
+The working day is eight hours.|İş günü səkkiz saatdır.
+I write reports on Friday.|Cümə günü hesabat yazıram.
+My job is interesting but difficult.|İşim maraqlıdır, amma çətindir.
+We have lunch at one o'clock.|Saat birdə nahar edirik.
+I go home at half past six.|Saat altının yarısında evə gedirəm.
+I like my work.|İşimi sevirəm.
+@a1-u4-l1
+I'd like a sandwich, please.|Bir sendviç istərdim, zəhmət olmasa.
+Can I have some bread?|Bir az çörək ala bilərəm?
+I eat rice and chicken.|Mən düyü və toyuq yeyirəm.
+This soup is very tasty.|Bu şorba çox dadlıdır.
+We have fish for dinner.|Şam yeməyinə balığımız var.
+I'm hungry. Let's eat.|Acmışam. Gəlin yemək yeyək.
+Do you like pizza?|Pitsanı sevirsən?
+My favourite food is plov.|Mənim sevimli yeməyim plovdur.
+I don't eat fast food.|Mən fast-food yemirəm.
+Can I have the menu, please?|Menyunu ala bilərəm, zəhmət olmasa?
+The salad is fresh.|Salat təzədir.
+We eat a lot of vegetables.|Biz çoxlu tərəvəz yeyirik.
+She cooks dolma on Sundays.|O, bazar günləri dolma bişirir.
+This cake is delicious.|Bu tort çox dadlıdır.
+I'm thirsty. Can I have some juice?|Susamışam. Bir az şirə ala bilərəm?
+I eat an egg every morning.|Hər səhər bir yumurta yeyirəm.
+The meat is too salty.|Ət çox duzludur.
+I'd like some cheese, please.|Bir az pendir istərdim, zəhmət olmasa.
+We buy bread every day.|Biz hər gün çörək alırıq.
+Lunch is ready!|Nahar hazırdır!
+@a1-u4-l2
+Is there any water?|Su varmı?
+We have some eggs.|Bir neçə yumurtamız var.
+I don't have any money.|Heç pulum yoxdur.
+Are there any apples?|Alma varmı?
+There are some oranges in the bag.|Çantada bir neçə portağal var.
+I need some flour.|Mənə bir az un lazımdır.
+There isn't any bread.|Heç çörək yoxdur.
+Do you have any questions?|Sualınız varmı?
+Can I have some sugar?|Bir az şəkər ala bilərəm?
+We don't have any milk.|Heç südümüz yoxdur.
+There are some potatoes.|Bir neçə kartof var.
+I want some tea.|Bir az çay istəyirəm.
+Is there any cheese in the fridge?|Soyuducuda pendir varmı?
+Would you like some cake?|Bir az tort istərdinizmi?
+She doesn't have any brothers.|Onun heç qardaşı yoxdur.
+There are some biscuits on the plate.|Boşqabda bir neçə peçenye var.
+I have some good news.|Bir neçə yaxşı xəbərim var.
+Are there any onions?|Soğan varmı?
+Let's buy some fruit.|Gəlin bir az meyvə alaq.
+There is some soup in the pot.|Qazanda bir az şorba var.
+@a1-u4-l3
+A table for two, please.|İki nəfərlik masa, zəhmət olmasa.
+Can I see the menu?|Menyuya baxa bilərəm?
+I'll have a coffee, please.|Mən bir qəhvə alacağam.
+What would you like to drink?|Nə içmək istərdiniz?
+A cappuccino and a cake, please.|Bir kapuçino və bir tort, zəhmət olmasa.
+Is this table free?|Bu masa boşdur?
+Can we have the bill, please?|Hesabı gətirə bilərsiniz?
+How much is a cup of tea?|Bir fincan çay neçəyədir?
+It's three manats.|Üç manatdır.
+Do you have hot chocolate?|İsti şokoladınız varmı?
+I'd like a glass of orange juice.|Bir stəkan portağal şirəsi istərdim.
+Here you are.|Buyurun.
+Do you want anything else?|Başqa bir şey istəyirsiniz?
+No, thank you. That's all.|Xeyr, təşəkkür edirəm. Bu qədər.
+The coffee is too hot.|Qəhvə çox istidir.
+This café is very cosy.|Bu kafe çox rahatdır.
+Can I pay by card?|Kartla ödəyə bilərəm?
+We sit by the window.|Biz pəncərənin yanında otururuq.
+The waiter is very polite.|Ofisiant çox nəzakətlidir.
+Let's meet at the café at five.|Saat beşdə kafedə görüşək.
+@a1-u4-l4
+How much is this bag?|Bu çanta neçəyədir?
+It's twenty manats.|İyirmi manatdır.
+How much are these shoes?|Bu ayaqqabılar neçəyədir?
+They're fifty manats.|Əlli manatdır.
+That's very expensive.|Bu çox bahadır.
+This shirt is cheap.|Bu köynək ucuzdur.
+Do you have a smaller size?|Daha kiçik ölçünüz varmı?
+I'll take it.|Bunu götürürəm.
+How much is a kilo of tomatoes?|Bir kilo pomidor neçəyədir?
+Two manats a kilo.|Kilosu iki manatdır.
+Can I have a discount?|Endirim edə bilərsiniz?
+Here is your change.|Buyurun, qalığınız.
+How much is the ticket?|Bilet neçəyədir?
+It's free for children.|Uşaqlar üçün pulsuzdur.
+I have only ten manats.|Cəmi on manatım var.
+Where can I pay?|Harada ödəyə bilərəm?
+The total is thirty manats.|Cəmi otuz manatdır.
+Can I pay in cash?|Nağd ödəyə bilərəm?
+This is a good price.|Bu yaxşı qiymətdir.
+How much do I owe you?|Sizə nə qədər borcluyam?
+@a1-u4-l5
+I'd like a chicken soup, please.|Bir toyuq şorbası istərdim, zəhmət olmasa.
+Can I order now?|İndi sifariş verə bilərəm?
+What do you recommend?|Nə tövsiyə edirsiniz?
+I'd like the fish with rice.|Düyü ilə balıq istərdim.
+For dessert, I'll have ice cream.|Desert üçün dondurma alacağam.
+Would you like a salad?|Salat istərdinizmi?
+Yes, a Greek salad, please.|Bəli, yunan salatı, zəhmət olmasa.
+Can I have some more bread?|Bir az da çörək ala bilərəm?
+No sugar, please.|Şəkərsiz, zəhmət olmasa.
+I don't eat meat, I'm vegetarian.|Mən ət yemirəm, vegetarianam.
+Is this dish spicy?|Bu yemək acıdır?
+Not too spicy, please.|Çox acı olmasın, zəhmət olmasa.
+Could I have a glass of water?|Bir stəkan su ala bilərəm?
+We are ready to order.|Sifariş verməyə hazırıq.
+Two kebabs, please.|İki kabab, zəhmət olmasa.
+Can I take this away?|Bunu özümlə apara bilərəm?
+That's all, thank you.|Bu qədər, təşəkkür edirəm.
+The food is excellent!|Yemək əladır!
+I'd like to pay now.|İndi ödəmək istərdim.
+Can I have the bill, please?|Hesabı ala bilərəm, zəhmət olmasa?
+@a1-u4-l6
+I eat an apple every day.|Hər gün bir alma yeyirəm.
+Bananas are yellow.|Bananlar sarıdır.
+We need potatoes and onions.|Bizə kartof və soğan lazımdır.
+Carrots are good for your eyes.|Kök gözlər üçün faydalıdır.
+I like grapes and peaches.|Üzüm və şaftalını sevirəm.
+The cucumbers are fresh.|Xiyarlar təzədir.
+Pomegranates are from Goychay.|Narlar Göyçaydandır.
+I don't like peppers.|Bibəri sevmirəm.
+Watermelons are big and sweet.|Qarpızlar böyük və şirindir.
+This lemon is very sour.|Bu limon çox turşdur.
+Buy some cherries, please.|Bir az albalı al, zəhmət olmasa.
+I make a salad with tomatoes.|Pomidordan salat hazırlayıram.
+Strawberries are my favourite fruit.|Çiyələk mənim sevimli meyvəmdir.
+There are some pears on the table.|Masanın üstündə bir neçə armud var.
+Eat more fruit and vegetables.|Daha çox meyvə və tərəvəz ye.
+The market sells fresh vegetables.|Bazarda təzə tərəvəz satılır.
+Is this orange sweet?|Bu portağal şirindir?
+I buy fruit at the market.|Meyvəni bazardan alıram.
+My son doesn't eat vegetables.|Oğlum tərəvəz yemir.
+Garlic is good for colds.|Sarımsaq soyuqdəyməyə faydalıdır.
+@a1-u4-l7
+I drink water every day.|Hər gün su içirəm.
+Would you like coffee or tea?|Qəhvə istərdiniz, yoxsa çay?
+Black tea, please.|Qara çay, zəhmət olmasa.
+I don't drink cola.|Mən kola içmirəm.
+My father drinks coffee without sugar.|Atam qəhvəni şəkərsiz içir.
+A glass of milk, please.|Bir stəkan süd, zəhmət olmasa.
+Is the juice cold?|Şirə soyuqdur?
+I'd like some mineral water.|Bir az mineral su istərdim.
+Tea with milk, please.|Südlü çay, zəhmət olmasa.
+Azerbaijanis drink a lot of tea.|Azərbaycanlılar çox çay içirlər.
+This lemonade is very sweet.|Bu limonad çox şirindir.
+Do you want some ayran?|Bir az ayran istəyirsən?
+I drink green tea in the evening.|Axşamlar yaşıl çay içirəm.
+Two coffees, please.|İki qəhvə, zəhmət olmasa.
+The tea is too strong.|Çay çox tünddür.
+Can I have some ice?|Bir az buz ala bilərəm?
+She never drinks coffee at night.|O, gecə heç vaxt qəhvə içmir.
+I'm very thirsty now.|İndi çox susamışam.
+Let's have a cup of tea.|Gəlin bir fincan çay içək.
+Apple juice is my favourite drink.|Alma şirəsi mənim sevimli içkimdir.
+@a1-u4-l8
+I have breakfast at seven.|Saat yeddidə səhər yeməyi yeyirəm.
+I usually eat bread and cheese.|Adətən çörək və pendir yeyirəm.
+My children eat cereal with milk.|Uşaqlarım südlü dənli yemək yeyir.
+I like eggs with tomatoes.|Pomidorlu yumurtanı sevirəm.
+We drink tea at breakfast.|Səhər yeməyində çay içirik.
+She has toast and jam.|O, tost və cem yeyir.
+I never skip breakfast.|Səhər yeməyini heç vaxt buraxmıram.
+On Sundays we have a big breakfast.|Bazar günləri böyük səhər yeməyi edirik.
+My father eats honey and butter.|Atam bal və yağ yeyir.
+Breakfast is the most important meal.|Səhər yeməyi ən vacib yeməkdir.
+I eat porridge in winter.|Qışda sıyıq yeyirəm.
+Do you eat breakfast at home?|Səhər yeməyini evdə yeyirsən?
+I have a coffee and a croissant.|Bir qəhvə və bir kruassan yeyirəm.
+We eat olives and cucumbers.|Zeytun və xiyar yeyirik.
+My mother makes pancakes.|Anam blin bişirir.
+I'm not hungry in the morning.|Səhərlər ac olmuram.
+Breakfast is ready in the kitchen.|Səhər yeməyi mətbəxdə hazırdır.
+I eat yogurt with fruit.|Meyvəli qatıq yeyirəm.
+We have breakfast together.|Səhər yeməyini birlikdə yeyirik.
+What do you have for breakfast?|Səhər yeməyində nə yeyirsən?
+@a1-u4-l9
+I love chocolate.|Şokoladı çox sevirəm.
+I don't like fish.|Balığı sevmirəm.
+My sister hates onions.|Bacım soğana nifrət edir.
+Do you like spicy food?|Acı yeməyi sevirsən?
+He likes chicken very much.|O, toyuq ətini çox sevir.
+We love Azerbaijani food.|Biz Azərbaycan mətbəxini çox sevirik.
+I don't like cold soup.|Soyuq şorbanı sevmirəm.
+She likes fruit but not vegetables.|O, meyvəni sevir, amma tərəvəzi yox.
+My children love ice cream.|Uşaqlarım dondurmanı çox sevir.
+I really like your cake.|Sənin tortun çox xoşuma gəlir.
+He doesn't like coffee at all.|O, qəhvəni heç sevmir.
+What food do you like?|Hansı yeməyi sevirsən?
+I like sweet tea.|Şirin çay xoşuma gəlir.
+My father loves kebab.|Atam kababı çox sevir.
+I don't mind fish.|Balığa etirazım yoxdur.
+We all like pizza.|Hamımız pitsanı sevirik.
+She loves cooking for her family.|O, ailəsi üçün yemək bişirməyi çox sevir.
+Do you like your coffee strong?|Qəhvənin tünd olmasını sevirsən?
+I like eating at home.|Evdə yemək yeməyi sevirəm.
+My grandmother loves green tea.|Nənəm yaşıl çayı çox sevir.
+@a1-u4-l10
+The plates are in the cupboard.|Boşqablar şkafdadır.
+Put the milk in the fridge.|Südü soyuducuya qoy.
+Where is the knife?|Bıçaq haradadır?
+The cups are on the shelf.|Fincanlar rəfdədir.
+Can you pass me the salt?|Duzu mənə verə bilərsən?
+The oven is very hot.|Soba çox istidir.
+I cook rice in a pot.|Düyünü qazanda bişirirəm.
+Wash the vegetables, please.|Tərəvəzləri yu, zəhmət olmasa.
+The kettle is on.|Çaydan qaynayır.
+We need a big pan.|Bizə böyük tava lazımdır.
+The forks are in the drawer.|Çəngəllər siyirmədədir.
+Our kitchen is small but nice.|Mətbəximiz kiçikdir, amma gözəldir.
+Turn off the cooker, please.|Plitəni söndür, zəhmət olmasa.
+The bread is on the table.|Çörək masanın üstündədir.
+Can I have a clean glass?|Təmiz stəkan ala bilərəm?
+The dishwasher is full.|Qabyuyan maşın doludur.
+My mother is in the kitchen.|Anam mətbəxdədir.
+Cut the bread, please.|Çörəyi kəs, zəhmət olmasa.
+The fridge is empty.|Soyuducu boşdur.
+I make tea in the kitchen.|Mətbəxdə çay dəmləyirəm.
+@a1-u5-l1
+There is a big window in my room.|Otağımda böyük pəncərə var.
+There are three chairs in the kitchen.|Mətbəxdə üç stul var.
+Is there a garden?|Bağ varmı?
+There is a balcony in our flat.|Mənzilimizdə eyvan var.
+There are two bathrooms.|İki vanna otağı var.
+There isn't a lift in our building.|Binamızda lift yoxdur.
+My house has a red door.|Evimin qırmızı qapısı var.
+Our living room is very big.|Qonaq otağımız çox böyükdür.
+There is a TV on the wall.|Divarda televizor var.
+Are there any plants in your flat?|Mənzilində bitki varmı?
+There are many books in my bedroom.|Yataq otağımda çoxlu kitab var.
+I live on the second floor.|Mən ikinci mərtəbədə yaşayıram.
+There is a nice carpet on the floor.|Döşəmədə gözəl xalça var.
+My flat is small but comfortable.|Mənzilim kiçikdir, amma rahatdır.
+There is a park near my house.|Evimin yanında park var.
+There aren't any shops on my street.|Mənim küçəmdə heç mağaza yoxdur.
+Our house has two floors.|Evimiz iki mərtəbəlidir.
+Is there a washing machine?|Paltaryuyan maşın varmı?
+There is a lamp next to the bed.|Çarpayının yanında lampa var.
+I like my new home.|Yeni evimi bəyənirəm.
+@a1-u5-l2
+The book is on the table.|Kitab masanın üstündədir.
+The cat is under the bed.|Pişik çarpayının altındadır.
+My keys are in my bag.|Açarlarım çantamdadır.
+The lamp is next to the sofa.|Lampa divanın yanındadır.
+Where is my phone?|Telefonum haradadır?
+It's on the chair.|Stulun üstündədir.
+The shoes are under the table.|Ayaqqabılar masanın altındadır.
+The milk is in the fridge.|Süd soyuducudadır.
+Your glasses are on your head!|Eynəyin başının üstündədir!
+The picture is on the wall.|Şəkil divardadır.
+The ball is in the box.|Top qutunun içindədir.
+The dog is next to the door.|İt qapının yanındadır.
+My coat is in the wardrobe.|Paltom qarderobdadır.
+Where are the children?|Uşaqlar haradadır?
+They are in the garden.|Onlar bağdadırlar.
+The pen is under the book.|Qələm kitabın altındadır.
+The cups are on the shelf.|Fincanlar rəfin üstündədir.
+The bag is next to the chair.|Çanta stulun yanındadır.
+Is the remote on the sofa?|Pult divanın üstündədir?
+The money is in my wallet.|Pul pul kisəmdədir.
+@a1-u5-l3
+Where is the post office?|Poçt haradadır?
+Turn left at the bank.|Bankın yanında sola dön.
+Turn right at the traffic lights.|İşıqforda sağa dön.
+The hotel is on Nizami Street.|Otel Nizami küçəsindədir.
+Is there a supermarket near here?|Buralarda supermarket varmı?
+The museum is next to the park.|Muzey parkın yanındadır.
+Go along this street.|Bu küçə ilə get.
+The cinema is on the left.|Kinoteatr soldadır.
+The school is on the right.|Məktəb sağdadır.
+Excuse me, where is the hospital?|Bağışlayın, xəstəxana haradadır?
+It's near the metro station.|Metro stansiyasının yanındadır.
+Is the library open today?|Kitabxana bu gün açıqdır?
+There are many cafés in the centre.|Mərkəzdə çoxlu kafe var.
+Baku is a beautiful city.|Bakı gözəl şəhərdir.
+The old city is very interesting.|İçərişəhər çox maraqlıdır.
+Our city has a big park.|Şəhərimizin böyük parkı var.
+The pharmacy is open all night.|Aptek bütün gecə açıqdır.
+The bus station is far.|Avtovağzal uzaqdır.
+Where can I buy a map?|Xəritəni harada ala bilərəm?
+I live in the city centre.|Mən şəhər mərkəzində yaşayıram.
+@a1-u5-l4
+I go to school by bus.|Məktəbə avtobusla gedirəm.
+She goes to work on foot.|O, işə piyada gedir.
+We travel by train.|Biz qatarla səyahət edirik.
+He drives to work.|O, işə maşınla gedir.
+I take a taxi at night.|Gecələr taksi tuturam.
+The metro is fast and cheap.|Metro sürətli və ucuzdur.
+Where is the bus stop?|Avtobus dayanacağı haradadır?
+The bus is late again.|Avtobus yenə gecikir.
+I ride my bike to the park.|Parka velosipedlə gedirəm.
+How do you go to work?|İşə necə gedirsən?
+We fly to Istanbul in summer.|Yayda İstanbula təyyarə ilə uçuruq.
+The train leaves at eight.|Qatar saat səkkizdə yola düşür.
+I need a metro card.|Mənə metro kartı lazımdır.
+Is this bus going to the centre?|Bu avtobus mərkəzə gedir?
+The airport is far from the city.|Hava limanı şəhərdən uzaqdır.
+I go by metro every day.|Hər gün metro ilə gedirəm.
+My father has a car.|Atamın maşını var.
+The taxi is here.|Taksi gəldi.
+It takes twenty minutes by bus.|Avtobusla iyirmi dəqiqə çəkir.
+I like travelling by train.|Qatarla səyahət etməyi sevirəm.
+@a1-u5-l5
+It's cold today.|Bu gün soyuqdur.
+It's windy in Baku.|Bakıda külək var.
+It's raining again today.|Bu gün yenə yağış yağır.
+It's snowing in the mountains.|Dağlarda qar yağır.
+The sky is blue.|Səma mavidir.
+It's very hot in summer.|Yayda hava çox isti olur.
+It's cloudy today.|Bu gün hava buludludur.
+Take your umbrella.|Çətirini götür.
+It's a beautiful day!|Gözəl gündür!
+It's warm and sunny.|Hava isti və günəşlidir.
+It's twenty degrees today.|Bu gün iyirmi dərəcədir.
+It's foggy this morning.|Bu səhər duman var.
+The weather is nice today.|Bu gün hava gözəldir.
+It's very cold in winter.|Qışda hava çox soyuq olur.
+Is it hot outside?|Çöldə istidir?
+It's minus five today.|Bu gün mənfi beş dərəcədir.
+Wear a warm coat.|İsti palto geyin.
+The wind is very strong.|Külək çox güclüdür.
+It's a cool evening.|Sərin axşamdır.
+I like rainy days.|Yağışlı günləri sevirəm.
+@a1-u5-l6
+I have a big bed.|Mənim böyük çarpayım var.
+There is a table and four chairs.|Bir masa və dörd stul var.
+The sofa is very comfortable.|Divan çox rahatdır.
+We need a new wardrobe.|Bizə yeni qarderob lazımdır.
+There is a mirror in the bathroom.|Vanna otağında güzgü var.
+The armchair is next to the window.|Kreslo pəncərənin yanındadır.
+My desk is in my bedroom.|Yazı masam yataq otağımdadır.
+There is a bookshelf in the living room.|Qonaq otağında kitab rəfi var.
+The lamp is on the desk.|Lampa yazı masasının üstündədir.
+We have a new fridge.|Bizim yeni soyuducumuz var.
+The curtains are green.|Pərdələr yaşıldır.
+There is a carpet under the table.|Masanın altında xalça var.
+I put my clothes in the wardrobe.|Paltarlarımı qarderoba qoyuram.
+The chairs are old.|Stullar köhnədir.
+This sofa is too big.|Bu divan çox böyükdür.
+The TV is on the wall.|Televizor divardadır.
+I sit in the armchair.|Kresloda otururam.
+There is a cupboard in the kitchen.|Mətbəxdə şkaf var.
+My bed is next to the window.|Çarpayım pəncərənin yanındadır.
+We buy furniture in the shop.|Mebeli mağazadan alırıq.
+@a1-u5-l7
+This is the living room.|Bu qonaq otağıdır.
+The kitchen is small.|Mətbəx kiçikdir.
+My bedroom is upstairs.|Yataq otağım yuxarıdadır.
+The bathroom is on the left.|Vanna otağı soldadır.
+We eat in the dining room.|Yeməkxana otağında yemək yeyirik.
+There is a balcony in my bedroom.|Yataq otağımda eyvan var.
+The children's room is very bright.|Uşaq otağı çox işıqlıdır.
+Where is the toilet?|Tualet haradadır?
+It's at the end of the corridor.|Dəhlizin sonundadır.
+The hall is very long.|Dəhliz çox uzundur.
+I work in my study.|Mən iş otağımda işləyirəm.
+Our flat has three rooms.|Mənzilimiz üç otaqlıdır.
+The kitchen is next to the living room.|Mətbəx qonaq otağının yanındadır.
+My room is always clean.|Otağım həmişə təmizdir.
+The guest room is downstairs.|Qonaq otağı aşağıdadır.
+The garage is next to the house.|Qaraj evin yanındadır.
+I clean my room on Saturday.|Şənbə günü otağımı təmizləyirəm.
+The living room has a big window.|Qonaq otağının böyük pəncərəsi var.
+Our kitchen is modern.|Mətbəximiz müasirdir.
+Which room is yours?|Hansı otaq səninkidir?
+@a1-u5-l8
+There is a hospital near my house.|Evimin yanında xəstəxana var.
+The bakery opens early.|Çörək dükanı tez açılır.
+I buy medicine at the pharmacy.|Dərmanı aptekdən alıram.
+The post office is closed on Sunday.|Poçt bazar günü bağlıdır.
+We meet at the shopping centre.|Ticarət mərkəzində görüşürük.
+The library is very quiet.|Kitabxana çox sakitdir.
+Is there a bank near here?|Buralarda bank varmı?
+The stadium is very big.|Stadion çox böyükdür.
+I go to the market on Saturday.|Şənbə günü bazara gedirəm.
+The police station is on the corner.|Polis bölməsi tindədir.
+The school is opposite the park.|Məktəb parkın qarşısındadır.
+There is a mosque in the old city.|İçərişəhərdə məscid var.
+The cinema is next to the café.|Kinoteatr kafenin yanındadır.
+I go to the gym near my house.|Evimin yanındakı idman zalına gedirəm.
+The hotel is in the centre.|Otel mərkəzdədir.
+The museum opens at ten.|Muzey saat onda açılır.
+Is the bank open now?|Bank indi açıqdır?
+There are two cafés on my street.|Mənim küçəmdə iki kafe var.
+The bus station is next to the market.|Avtovağzal bazarın yanındadır.
+I like the park in my city.|Şəhərimdəki parkı sevirəm.
+@a1-u5-l9
+The bank is opposite the hotel.|Bank otelin qarşısındadır.
+The car is behind the house.|Maşın evin arxasındadır.
+I sit between my two friends.|Mən iki dostumun arasında otururam.
+The bus stop is in front of the school.|Avtobus dayanacağı məktəbin qarşısındadır.
+The garden is behind our house.|Bağ evimizin arxasındadır.
+The shop is between the bank and the café.|Mağaza bankla kafenin arasındadır.
+The cinema is opposite the park.|Kinoteatr parkın qarşısındadır.
+Wait for me in front of the cinema.|Məni kinoteatrın qarşısında gözlə.
+The cat is behind the sofa.|Pişik divanın arxasındadır.
+The pharmacy is opposite the hospital.|Aptek xəstəxananın qarşısındadır.
+The school is between two parks.|Məktəb iki parkın arasındadır.
+There is a tree in front of my window.|Pəncərəmin qarşısında ağac var.
+The teacher stands in front of the class.|Müəllim sinfin qarşısında dayanır.
+My house is behind the school.|Evim məktəbin arxasındadır.
+The table is between the sofa and the TV.|Masa divanla televizorun arasındadır.
+The hotel is opposite the station.|Otel vağzalın qarşısındadır.
+The park is behind the museum.|Park muzeyin arxasındadır.
+The bakery is between the bank and the shop.|Çörək dükanı bankla mağazanın arasındadır.
+Let's meet in front of the metro.|Metronun qarşısında görüşək.
+The parking is behind the supermarket.|Dayanacaq supermarketin arxasındadır.
+@a1-u5-l10
+Excuse me, how do I get to the station?|Bağışlayın, vağzala necə gedə bilərəm?
+Go straight and turn left.|Düz gedin və sola dönün.
+It's about five minutes on foot.|Piyada təxminən beş dəqiqədir.
+Is it near here?|Buraya yaxındır?
+Yes, it's very close.|Bəli, çox yaxındır.
+No, it's far. Take a bus.|Xeyr, uzaqdır. Avtobusa minin.
+Can you show me on the map?|Xəritədə göstərə bilərsiniz?
+Excuse me, I'm lost.|Bağışlayın, azmışam.
+Which bus goes to the centre?|Hansı avtobus mərkəzə gedir?
+Take bus number five.|Beş nömrəli avtobusa minin.
+Is this the way to the beach?|Çimərliyə yol buradır?
+Cross the street at the lights.|Küçəni işıqforda keçin.
+It's on your right.|Sağ tərəfinizdədir.
+You can't miss it.|Onu mütləq görəcəksiniz.
+Thank you for your help.|Köməyiniz üçün təşəkkür edirəm.
+Sorry, I'm not from here.|Bağışlayın, mən buralı deyiləm.
+Go past the bank.|Bankın yanından keçin.
+The hotel is at the end of the street.|Otel küçənin sonundadır.
+How far is the museum?|Muzey nə qədər uzaqdır?
+Walk for two blocks.|İki məhəllə piyada gedin.
+@a1-u6-l1
+It's half past three.|Saat üçün yarısıdır.
+It's quarter past nine.|Saat doqquzu on beş dəqiqə keçir.
+It's quarter to five.|Saat beşə on beş dəqiqə qalır.
+It's ten past two.|Saat ikini on dəqiqə keçir.
+It's twenty to eight.|Saat səkkizə iyirmi dəqiqə qalır.
+Excuse me, what's the time?|Bağışlayın, saat neçədir?
+It's exactly twelve o'clock.|Saat düz on ikidir.
+My watch is slow.|Saatım geri qalır.
+Is it late?|Gecdir?
+It's only six o'clock.|Saat cəmi altıdır.
+The class starts at nine thirty.|Dərs saat doqquz otuzda başlayır.
+It's five past eleven.|Saat on biri beş dəqiqə keçir.
+I get up at quarter to seven.|Yeddiyə on beş dəqiqə qalmış oyanıram.
+The film is at eight o'clock.|Film saat səkkizdədir.
+It's almost midnight.|Az qala gecə yarısıdır.
+The train leaves at ten to four.|Qatar dördə on dəqiqə qalmış yola düşür.
+We have lunch at noon.|Günorta nahar edirik.
+Sorry, I don't have a watch.|Bağışlayın, saatım yoxdur.
+It's twenty-five past one.|Saat biri iyirmi beş dəqiqə keçir.
+The shop closes at eight.|Mağaza saat səkkizdə bağlanır.
+@a1-u6-l2
+Today is Monday.|Bu gün bazar ertəsidir.
+Tomorrow is Tuesday.|Sabah çərşənbə axşamıdır.
+I have English on Wednesday.|Çərşənbə günü ingilis dili dərsim var.
+We don't work on Saturday and Sunday.|Şənbə və bazar günləri işləmirik.
+January is the first month.|Yanvar birinci aydır.
+It's cold in February.|Fevralda hava soyuq olur.
+Novruz is in March.|Novruz martdadır.
+My sister's birthday is in April.|Bacımın ad günü apreldədir.
+School finishes in May.|Məktəb mayda bitir.
+We go on holiday in August.|Avqustda tətilə gedirik.
+School starts in September.|Məktəb sentyabrda başlayır.
+What day is it today?|Bu gün həftənin hansı günüdür?
+Hooray, it's Friday today!|Ura, bu gün cümədir!
+There are seven days in a week.|Həftədə yeddi gün var.
+There are twelve months in a year.|İldə on iki ay var.
+I visit my parents every Thursday.|Hər cümə axşamı valideynlərimə baş çəkirəm.
+December is my favourite month.|Dekabr mənim sevimli ayımdır.
+The new year starts in January.|Yeni il yanvarda başlayır.
+It often rains in November.|Noyabrda tez-tez yağış yağır.
+My exam is on Monday.|İmtahanım bazar ertəsidir.
+@a1-u6-l3
+I wake up at six.|Saat altıda oyanıram.
+We have a test on Friday.|Cümə günü testimiz var.
+My birthday is in October.|Ad günüm oktyabrdadır.
+I go for a walk in the evening.|Axşam gəzintiyə çıxıram.
+I sleep at night.|Gecə yatıram.
+See you on Monday!|Bazar ertəsi görüşərik!
+He was born in 1995.|O, 1995-ci ildə doğulub.
+The shop is closed at night.|Gecə mağaza bağlıdır.
+We go skiing in winter.|Qışda xizək sürməyə gedirik.
+The meeting is at three o'clock.|Görüş saat üçdədir.
+I study in the afternoon.|Günortadan sonra dərs oxuyuram.
+The party is on Saturday.|Ziyafət şənbə günüdür.
+My son was born on the tenth of May.|Oğlum mayın onunda doğulub.
+I go to the gym at the weekend.|Həftəsonu idman zalına gedirəm.
+We have dinner at eight.|Saat səkkizdə şam edirik.
+It's hot in July.|İyulda hava isti olur.
+The concert is on Friday evening.|Konsert cümə günü axşamdır.
+I read the news in the morning.|Səhər xəbərləri oxuyuram.
+I see my friends on Sundays.|Bazar günləri dostlarımla görüşürəm.
+The lesson starts at nine.|Dərs saat doqquzda başlayır.
+@a1-u6-l4
+I get up at seven every day.|Hər gün saat yeddidə oyanıram.
+I leave home at eight.|Saat səkkizdə evdən çıxıram.
+I start work at nine.|İşə saat doqquzda başlayıram.
+I have a break at eleven.|Saat on birdə fasilə verirəm.
+I finish work at five.|İşi saat beşdə bitirirəm.
+I go to the gym at six.|Saat altıda idman zalına gedirəm.
+I cook dinner at seven.|Saat yeddidə şam yeməyi bişirirəm.
+I watch TV from eight to nine.|Səkkizdən doqquza qədər televizora baxıram.
+I read for half an hour.|Yarım saat kitab oxuyuram.
+I go to bed at half past ten.|Saat onun yarısında yatıram.
+My day is very busy.|Mənim günüm çox gərgindir.
+I have English lessons twice a week.|Həftədə iki dəfə ingilis dili dərsim olur.
+On Monday I have a meeting.|Bazar ertəsi iclasım var.
+On Wednesday I play football.|Çərşənbə günü futbol oynayıram.
+My plan for today is simple.|Bu gün üçün planım sadədir.
+First I go shopping.|Əvvəlcə alış-verişə gedirəm.
+Then I visit my grandmother.|Sonra nənəmə baş çəkirəm.
+I have a free afternoon.|Günortadan sonra boşam.
+I do my homework from four to five.|Dörddən beşə qədər ev tapşırığımı edirəm.
+I sleep eight hours every night.|Hər gecə səkkiz saat yatıram.
+@a1-u6-l5
+My birthday is on the twelfth of June.|Ad günüm iyunun on ikisidir.
+Happy birthday, my dear!|Ad günün mübarək, əzizim!
+How old are you today?|Bu gün neçə yaşın tamam olur?
+I'm twenty-five today.|Bu gün iyirmi beş yaşım tamam olur.
+We have a party at home.|Evdə ziyafət edirik.
+This present is for you.|Bu hədiyyə sənin üçündür.
+Thank you for the flowers!|Güllər üçün təşəkkür edirəm!
+My mother makes a big cake.|Anam böyük tort bişirir.
+There are twenty candles on the cake.|Tortun üstündə iyirmi şam var.
+Make a wish!|Arzu tut!
+When is your mother's birthday?|Ananın ad günü nə vaxtdır?
+It's on the first of December.|Dekabrın birindədir.
+I send a card to my friend.|Dostuma açıqca göndərirəm.
+We sing a birthday song.|Ad günü mahnısı oxuyuruq.
+My friends come to my party.|Dostlarım ziyafətimə gəlir.
+I get many presents.|Çoxlu hədiyyə alıram.
+My son's birthday is next week.|Oğlumun ad günü gələn həftədir.
+Is your birthday in summer?|Ad günün yaydadır?
+No, it's in winter.|Xeyr, qışdadır.
+Have a great birthday!|Ad günün çox gözəl keçsin!
+@a1-u6-l6
+In spring the trees are green.|Yazda ağaclar yaşıl olur.
+Summer is very hot in Baku.|Bakıda yay çox isti olur.
+In autumn the leaves are yellow.|Payızda yarpaqlar saralır.
+Winter is cold and snowy.|Qış soyuq və qarlı olur.
+I like autumn because it's cool.|Payızı sevirəm, çünki sərin olur.
+We swim in the sea in summer.|Yayda dənizdə üzürük.
+It rains a lot in autumn.|Payızda çox yağış yağır.
+Children play with snow in winter.|Uşaqlar qışda qarla oynayırlar.
+Flowers grow in spring.|Yazda çiçəklər açır.
+My favourite season is summer.|Mənim sevimli fəslim yaydır.
+Which season do you like?|Hansı fəsli sevirsən?
+I don't like winter.|Qışı sevmirəm.
+Novruz is in spring.|Novruz yazdadır.
+The days are long in summer.|Yayda günlər uzun olur.
+The nights are long in winter.|Qışda gecələr uzun olur.
+In autumn we pick apples.|Payızda alma yığırıq.
+Spring is the most beautiful season.|Yaz ən gözəl fəsildir.
+We go to the mountains in winter.|Qışda dağlara gedirik.
+It's very windy in autumn.|Payızda çox külək olur.
+There are four seasons in a year.|İldə dörd fəsil var.
+@a1-u6-l7
+In the morning I go to work.|Səhər işə gedirəm.
+At noon we have lunch.|Günorta nahar edirik.
+In the afternoon I have meetings.|Günortadan sonra görüşlərim olur.
+In the evening I relax.|Axşam dincəlirəm.
+At night I sleep.|Gecə yatıram.
+Good morning! Did you sleep well?|Sabahınız xeyir! Yaxşı yatdınız?
+I'm always tired in the evening.|Axşamlar həmişə yorğun oluram.
+The shops are busy in the evening.|Axşamlar mağazalar sıx olur.
+We walk in the park at night.|Gecə parkda gəzirik.
+I drink coffee in the morning.|Səhər qəhvə içirəm.
+I study English in the evening.|Axşam ingilis dili öyrənirəm.
+The baby sleeps in the afternoon.|Körpə günortadan sonra yatır.
+It's dark at night.|Gecə qaranlıq olur.
+I see the sunrise in the morning.|Səhər gün doğuşunu görürəm.
+We watch the sunset in the evening.|Axşam gün batımını seyr edirik.
+My father works at night.|Atam gecələr işləyir.
+I feel fresh in the morning.|Səhərlər özümü gümrah hiss edirəm.
+The streets are quiet at night.|Gecə küçələr sakit olur.
+I call my friend in the evening.|Axşam dostuma zəng edirəm.
+What do you do in the afternoon?|Günortadan sonra nə edirsən?
+@a1-u6-l8
+I visit my grandmother once a week.|Həftədə bir dəfə nənəmə baş çəkirəm.
+I clean my room every day.|Hər gün otağımı təmizləyirəm.
+We go to the cinema once a month.|Ayda bir dəfə kinoya gedirik.
+He goes swimming three times a week.|O, həftədə üç dəfə üzməyə gedir.
+How often do you go to the gym?|İdman zalına nə qədər tez-tez gedirsən?
+I go there twice a week.|Ora həftədə iki dəfə gedirəm.
+She travels twice a year.|O, ildə iki dəfə səyahət edir.
+I drink coffee three times a day.|Gündə üç dəfə qəhvə içirəm.
+We eat out once a week.|Həftədə bir dəfə çöldə yemək yeyirik.
+How often do you read books?|Nə qədər tez-tez kitab oxuyursan?
+I read every evening.|Hər axşam oxuyuram.
+They visit us every summer.|Onlar hər yay bizə gəlirlər.
+I wash my car once a month.|Maşınımı ayda bir dəfə yuyuram.
+My son plays football every Sunday.|Oğlum hər bazar günü futbol oynayır.
+I see the doctor once a year.|İldə bir dəfə həkimə gedirəm.
+We go to the theatre twice a year.|İldə iki dəfə teatra gedirik.
+I water the flowers every morning.|Hər səhər gülləri sulayıram.
+How often does the bus come?|Avtobus nə qədər tez-tez gəlir?
+It comes every ten minutes.|Hər on dəqiqədən bir gəlir.
+I check my phone many times a day.|Gün ərzində telefonumu dəfələrlə yoxlayıram.
+@a1-u6-l9
+We celebrate Novruz in spring.|Novruzu yazda qeyd edirik.
+We make samani for Novruz.|Novruz üçün səməni göyərdirik.
+Children jump over the fire.|Uşaqlar tonqalın üstündən tullanırlar.
+New Year is on the first of January.|Yeni il yanvarın birindədir.
+We decorate a tree for New Year.|Yeni il üçün yolka bəzəyirik.
+Happy Novruz to your family!|Ailənizin Novruz bayramı mübarək!
+We visit our relatives on holidays.|Bayramlarda qohumlarımıza baş çəkirik.
+My grandmother bakes shakarbura.|Nənəm şəkərbura bişirir.
+We have a holiday on the ninth of May.|Mayın doqquzunda bayramımız var.
+Independence Day is in October.|Müstəqillik günü oktyabrdadır.
+We give presents on New Year's Eve.|Yeni il gecəsi hədiyyə veririk.
+Children love holidays.|Uşaqlar bayramları çox sevir.
+There are fireworks at midnight.|Gecə yarısı atəşfəşanlıq olur.
+We cook plov for the holiday.|Bayram üçün plov bişiririk.
+Do you celebrate Christmas?|Milad bayramını qeyd edirsən?
+The city is beautiful during the holidays.|Bayram günlərində şəhər gözəl olur.
+We send greetings to our friends.|Dostlarımıza təbrik göndəririk.
+Schools are closed on holidays.|Bayramlarda məktəblər bağlı olur.
+I love the Novruz table.|Novruz süfrəsini çox sevirəm.
+What is your favourite holiday?|Sevimli bayramın hansıdır?
+@a1-u6-l10
+What time does the bank open?|Bank saat neçədə açılır?
+It opens at nine.|Saat doqquzda açılır.
+What time does the film finish?|Film saat neçədə bitir?
+It finishes at ten thirty.|Saat on otuzda bitir.
+What time do you have lunch?|Saat neçədə nahar edirsən?
+At one o'clock.|Saat birdə.
+What time is your flight?|Uçuşun saat neçədədir?
+My flight is at six in the morning.|Uçuşum səhər saat altıdadır.
+What time does the museum close?|Muzey saat neçədə bağlanır?
+The meeting starts at two.|İclas saat ikidə başlayır.
+What time do you go to bed?|Saat neçədə yatırsan?
+The bus comes at quarter past eight.|Avtobus saat səkkizi on beş dəqiqə keçəndə gəlir.
+What time do the children finish school?|Uşaqların dərsi saat neçədə bitir?
+They finish at half past one.|Saat birin yarısında bitir.
+What time is dinner?|Şam yeməyi saat neçədədir?
+The doctor is free at four.|Həkim saat dörddə boşdur.
+The shop opens at ten on Sundays.|Bazar günləri mağaza saat onda açılır.
+What time do we meet?|Saat neçədə görüşürük?
+Let's meet at seven.|Saat yeddidə görüşək.
+The train arrives at noon.|Qatar günorta gəlir.
+@a1-u7-l1
+I can swim.|Mən üzə bilirəm.
+He can play the piano.|O, piano çala bilir.
+We can't speak Chinese.|Biz çincə danışa bilmirik.
+Can you cook?|Yemək bişirə bilirsən?
+Yes, I can.|Bəli, bacarıram.
+No, I can't.|Xeyr, bacarmıram.
+My son can read now.|Oğlum artıq oxuya bilir.
+She can run very fast.|O, çox sürətlə qaça bilir.
+I can't sing well.|Mən yaxşı oxuya bilmirəm.
+Birds can fly.|Quşlar uça bilir.
+Can your sister dance?|Bacın rəqs edə bilir?
+They can play chess.|Onlar şahmat oynaya bilirlər.
+I can ride a horse.|Mən at minə bilirəm.
+My grandmother can't use a computer.|Nənəm kompüterdən istifadə edə bilmir.
+Can you write in English?|İngiliscə yaza bilirsən?
+I can draw pictures.|Mən şəkil çəkə bilirəm.
+He can't swim yet.|O, hələ üzə bilmir.
+We can help you.|Biz sənə kömək edə bilərik.
+My cat can open the door.|Pişiyim qapını aça bilir.
+What can you do well?|Nəyi yaxşı bacarırsan?
+@a1-u7-l2
+Can I sit here?|Burada otura bilərəm?
+Can I use your phone?|Telefonundan istifadə edə bilərəm?
+Can you close the window?|Pəncərəni bağlaya bilərsən?
+Can I come in?|İçəri girə bilərəm?
+Of course you can.|Əlbəttə, olar.
+Sorry, you can't park here.|Bağışlayın, burada maşın saxlamaq olmaz.
+Can you carry this bag?|Bu çantanı daşıya bilərsən?
+Can I have a glass of water?|Bir stəkan su ala bilərəm?
+Can you call me later?|Sonra mənə zəng edə bilərsən?
+Can I pay by card?|Kartla ödəyə bilərəm?
+Can you wait a minute?|Bir dəqiqə gözləyə bilərsən?
+Can I borrow your pen?|Qələmini götürə bilərəm?
+Sure, here you are.|Əlbəttə, buyur.
+Can you turn on the light?|İşığı yandıra bilərsən?
+Can I try this on?|Bunu geyinib yoxlaya bilərəm?
+Can we go home now?|İndi evə gedə bilərik?
+Can you speak louder, please?|Bir az ucadan danışa bilərsiniz?
+Can I take a photo?|Şəkil çəkə bilərəm?
+You can't smoke here.|Burada siqaret çəkmək olmaz.
+Can you send me the file?|Faylı mənə göndərə bilərsən?
+@a1-u7-l3
+I can speak three languages.|Mən üç dildə danışa bilirəm.
+I can write reports.|Hesabat yaza bilirəm.
+I can drive a car.|Maşın sürə bilirəm.
+I can make websites.|Vebsayt hazırlaya bilirəm.
+I can work under pressure.|Gərgin şəraitdə işləyə bilirəm.
+I can type fast.|Sürətlə çap edə bilirəm.
+I can solve problems.|Problemləri həll edə bilirəm.
+I can talk to customers.|Müştərilərlə danışa bilirəm.
+I can organise events.|Tədbirlər təşkil edə bilirəm.
+I can use social media well.|Sosial mediadan yaxşı istifadə edə bilirəm.
+I can learn new things quickly.|Yeni şeyləri tez öyrənə bilirəm.
+I can teach children.|Uşaqlara dərs deyə bilirəm.
+I can cook Azerbaijani food.|Azərbaycan yeməkləri bişirə bilirəm.
+I can fix computers.|Kompüter təmir edə bilirəm.
+I can take good photos.|Yaxşı şəkillər çəkə bilirəm.
+I can't speak French, but I can speak English.|Fransızca danışa bilmirəm, amma ingiliscə danışa bilirəm.
+I can manage my time.|Vaxtımı idarə edə bilirəm.
+I can lead a team.|Komandaya rəhbərlik edə bilirəm.
+I can write in Azerbaijani and English.|Azərbaycan və ingilis dillərində yaza bilirəm.
+I can present my ideas clearly.|Fikirlərimi aydın təqdim edə bilirəm.
+@a1-u7-l4
+I speak Azerbaijani and English.|Azərbaycan və ingilis dillərində danışıram.
+People in Spain speak Spanish.|İspaniyada insanlar ispanca danışır.
+They speak German in Germany.|Almaniyada almanca danışırlar.
+My friend speaks Turkish very well.|Dostum türkcə çox yaxşı danışır.
+Can you speak Russian?|Rusca danışa bilirsən?
+I can speak a little Arabic.|Bir az ərəbcə danışa bilirəm.
+English is an international language.|İngilis dili beynəlxalq dildir.
+In Japan people speak Japanese.|Yaponiyada insanlar yaponca danışır.
+How many languages can you speak?|Neçə dildə danışa bilirsən?
+I want to learn Italian.|İtalyan dilini öyrənmək istəyirəm.
+She is from Brazil. She speaks Portuguese.|O, Braziliyadandır. Portuqalca danışır.
+They speak English in Canada.|Kanadada ingiliscə danışırlar.
+My teacher speaks four languages.|Müəllimim dörd dildə danışır.
+Chinese is a difficult language.|Çin dili çətin dildir.
+I'm learning English now.|İndi ingilis dili öyrənirəm.
+Do you speak English at work?|İşdə ingiliscə danışırsan?
+In Iran people speak Persian.|İranda insanlar farsca danışır.
+French is a beautiful language.|Fransız dili gözəl dildir.
+My grandfather speaks Russian.|Babam rusca danışır.
+Which languages do you speak?|Hansı dillərdə danışırsan?
+@a1-u7-l5
+Excuse me, can you help me?|Bağışlayın, mənə kömək edə bilərsiniz?
+Could you show me the way?|Mənə yolu göstərə bilərsiniz?
+Could you carry this, please?|Bunu daşıya bilərsiniz, zəhmət olmasa?
+I need some help.|Mənə bir az kömək lazımdır.
+Can you explain this word?|Bu sözü izah edə bilərsiniz?
+Could you speak more slowly?|Daha yavaş danışa bilərsiniz?
+Can you take a photo of us?|Bizim şəklimizi çəkə bilərsiniz?
+Could you write it down?|Bunu yaza bilərsiniz?
+Can you help me with my homework?|Ev tapşırığımda mənə kömək edə bilərsən?
+Could you call a taxi for me?|Mənim üçün taksi çağıra bilərsiniz?
+Of course, no problem.|Əlbəttə, problem deyil.
+Sorry, I can't help you now.|Bağışlayın, indi sizə kömək edə bilmərəm.
+Could you open the door, please?|Qapını aça bilərsiniz, zəhmət olmasa?
+Can you check my English?|İngiliscəmi yoxlaya bilərsən?
+Could you lend me some money?|Mənə bir az borc pul verə bilərsən?
+Can you repeat the number?|Nömrəni təkrar edə bilərsiniz?
+Could you wait for me?|Məni gözləyə bilərsiniz?
+Thank you very much for your help.|Köməyiniz üçün çox sağ olun.
+Can you help me find my bag?|Çantamı tapmağa kömək edə bilərsən?
+Could you give me the salt?|Duzu mənə verə bilərsiniz?
+@a1-u7-l6
+I play basketball with my friends.|Dostlarımla basketbol oynayıram.
+He goes running every morning.|O, hər səhər qaçışa çıxır.
+We play volleyball on the beach.|Çimərlikdə voleybol oynayırıq.
+She does yoga at home.|O, evdə yoga edir.
+My brother likes boxing.|Qardaşım boksu sevir.
+Football is very popular in Azerbaijan.|Futbol Azərbaycanda çox populyardır.
+I go cycling at the weekend.|Həftəsonu velosiped sürməyə gedirəm.
+Do you play tennis?|Tennis oynayırsan?
+They watch football on TV.|Onlar televizorda futbola baxırlar.
+I go to the swimming pool on Fridays.|Cümə günləri hovuza gedirəm.
+My favourite sport is wrestling.|Sevimli idman növüm güləşdir.
+We play table tennis at school.|Məktəbdə stolüstü tennis oynayırıq.
+She goes skiing in Shahdag.|O, Şahdağda xizək sürməyə gedir.
+My son does karate.|Oğlum karate ilə məşğul olur.
+I don't like sport.|İdmanı sevmirəm.
+Our team wins every game.|Komandamız hər oyunda qalib gəlir.
+I go to the gym three times a week.|Həftədə üç dəfə idman zalına gedirəm.
+Chess is a sport too.|Şahmat da idman növüdür.
+He plays in a football team.|O, futbol komandasında oynayır.
+Let's play football after school.|Dərsdən sonra futbol oynayaq.
+@a1-u7-l7
+I listen to music every day.|Hər gün musiqiyə qulaq asıram.
+She plays the violin.|O, skripka çalır.
+My father likes mugham.|Atam muğamı sevir.
+Can you play the tar?|Tar çala bilirsən?
+I sing in the shower.|Duşda mahnı oxuyuram.
+He plays the drums in a band.|O, qrupda nağara çalır.
+What music do you like?|Hansı musiqini sevirsən?
+I like pop music.|Pop musiqisini sevirəm.
+My sister has a beautiful voice.|Bacımın gözəl səsi var.
+We go to concerts in summer.|Yayda konsertlərə gedirik.
+This song is very popular.|Bu mahnı çox populyardır.
+I can't play any instruments.|Heç bir alətdə çala bilmirəm.
+My son takes piano lessons.|Oğlum piano dərsləri alır.
+I listen to music on my phone.|Telefonumda musiqi dinləyirəm.
+She dances to the music.|O, musiqinin sədaları altında rəqs edir.
+Rock music is too loud for me.|Rok musiqisi mənim üçün çox səs-küylüdür.
+Who is your favourite singer?|Sevimli müğənnin kimdir?
+My grandfather plays the kamancha.|Babam kamança çalır.
+I love jazz.|Cazı çox sevirəm.
+We sing songs at parties.|Ziyafətlərdə mahnı oxuyuruq.
+@a1-u7-l8
+Can you swim? Yes, I can.|Üzə bilirsən? Bəli, bacarıram.
+Can he cook? No, he can't.|O, yemək bişirə bilir? Xeyr, bacarmır.
+Can you drive a car?|Maşın sürə bilirsən?
+Can your brother play chess?|Qardaşın şahmat oynaya bilir?
+Can you use a computer?|Kompüterdən istifadə edə bilirsən?
+Can they speak English?|Onlar ingiliscə danışa bilirlər?
+Can she dance? Yes, very well.|O, rəqs edə bilir? Bəli, çox yaxşı.
+Can you count to one hundred?|Yüzə qədər saya bilirsən?
+Can your dog swim?|İtin üzə bilir?
+Can you fix my bike?|Velosipedimi düzəldə bilərsən?
+Can you sing this song?|Bu mahnını oxuya bilirsən?
+Can you read my writing?|Yazımı oxuya bilirsən?
+Can you ski? No, I can't.|Xizək sürə bilirsən? Xeyr, bacarmıram.
+Can you speak Turkish?|Türkcə danışa bilirsən?
+Can your children read?|Uşaqların oxuya bilir?
+Can you make a cake?|Tort bişirə bilirsən?
+Can you see the sea from your house?|Evindən dənizi görə bilirsən?
+Can you hear me?|Məni eşidirsən?
+Can you play the guitar? A little.|Gitara çala bilirsən? Bir az.
+Can you take photos with this camera?|Bu kamera ilə şəkil çəkə bilirsən?
+@a1-u7-l9
+I can swim, but not very well.|Üzə bilirəm, amma çox yaxşı yox.
+She can cook very well.|O, çox yaxşı yemək bişirə bilir.
+I can't dance at all.|Mən heç rəqs edə bilmirəm.
+He can speak English quite well.|O, ingiliscə kifayət qədər yaxşı danışa bilir.
+I can play the piano a little.|Bir az piano çala bilirəm.
+My mother can sew perfectly.|Anam mükəmməl tikiş tikə bilir.
+We can understand French a bit.|Biz fransızcanı bir az başa düşə bilirik.
+My brother can draw beautifully.|Qardaşım gözəl şəkil çəkə bilir.
+I can't ride a bike very well.|Velosipedi çox yaxşı sürə bilmirəm.
+She can sing really well.|O, həqiqətən yaxşı oxuya bilir.
+Can you play chess well?|Şahmatı yaxşı oynaya bilirsən?
+I can type quite fast.|Kifayət qədər sürətlə çap edə bilirəm.
+He can't cook at all.|O, heç yemək bişirə bilmir.
+My son can read quite well now.|Oğlum indi kifayət qədər yaxşı oxuya bilir.
+I can speak Russian a little.|Bir az rusca danışa bilirəm.
+They can play football very well.|Onlar çox yaxşı futbol oynaya bilirlər.
+She can drive, but not at night.|O, maşın sürə bilir, amma gecə yox.
+I can run fast, but not for long.|Sürətlə qaça bilirəm, amma uzun müddət yox.
+How well can you speak English?|İngiliscə nə dərəcədə yaxşı danışa bilirsən?
+I can write emails quite well.|E-poçtları kifayət qədər yaxşı yaza bilirəm.
+@a1-u7-l10
+I can work with clients.|Müştərilərlə işləyə bilirəm.
+I can answer the phone in English.|Telefona ingiliscə cavab verə bilirəm.
+She can use Word and Excel.|O, Word və Excel-dən istifadə edə bilir.
+Can you work at the weekend?|Həftəsonu işləyə bilərsən?
+I can start next Monday.|Gələn bazar ertəsi başlaya bilərəm.
+He can repair cars.|O, maşın təmir edə bilir.
+A nurse can help sick people.|Tibb bacısı xəstələrə kömək edə bilər.
+I can work in a team.|Komandada işləyə bilirəm.
+Can you speak to customers in English?|Müştərilərlə ingiliscə danışa bilirsən?
+I can make good coffee.|Yaxşı qəhvə hazırlaya bilirəm.
+She can teach maths.|O, riyaziyyat dərsi deyə bilir.
+I can't work at night.|Gecələr işləyə bilmirəm.
+He can build houses.|O, ev tikə bilir.
+Can you drive a truck?|Yük maşını sürə bilirsən?
+I can work long hours.|Uzun saatlar işləyə bilirəm.
+A good waiter can remember orders.|Yaxşı ofisiant sifarişləri yadda saxlaya bilir.
+I can learn this job quickly.|Bu işi tez öyrənə bilərəm.
+She can design clothes.|O, paltar dizayn edə bilir.
+I can work from home.|Evdən işləyə bilirəm.
+What can you do for our company?|Şirkətimiz üçün nə edə bilərsiniz?
+@a1-u8-l1
+I'm writing an email now.|İndi e-poçt yazıram.
+She is cooking dinner.|O, şam yeməyi bişirir.
+They are playing football.|Onlar futbol oynayırlar.
+We are watching a film.|Biz film izləyirik.
+He is talking on the phone.|O, telefonla danışır.
+The baby is sleeping.|Körpə yatır.
+I'm drinking coffee.|Mən qəhvə içirəm.
+My mother is reading a magazine.|Anam jurnal oxuyur.
+The children are playing in the garden.|Uşaqlar bağda oynayırlar.
+It's raining outside.|Çöldə yağış yağır.
+I'm waiting for the bus.|Avtobusu gözləyirəm.
+She is wearing a red dress.|O, qırmızı paltar geyinib.
+We are having lunch now.|İndi nahar edirik.
+My father is driving to work.|Atam maşınla işə gedir.
+The students are listening to the teacher.|Tələbələr müəllimə qulaq asırlar.
+I'm learning English right now.|Hazırda ingilis dili öyrənirəm.
+He is sitting at his desk.|O, masasının arxasında oturur.
+The dog is running in the park.|İt parkda qaçır.
+They are laughing.|Onlar gülürlər.
+I'm thinking about you.|Səni düşünürəm.
+@a1-u8-l2
+She is dancing.|O, rəqs edir.
+I'm swimming in the sea.|Mən dənizdə üzürəm.
+He is running to school.|O, məktəbə qaçır.
+We are making a cake.|Biz tort bişiririk.
+They are getting ready.|Onlar hazırlaşırlar.
+The sun is shining.|Günəş parlayır.
+She is writing a letter.|O, məktub yazır.
+I'm sitting on the sofa.|Mən divanda oturmuşam.
+He is lying on the beach.|O, çimərlikdə uzanıb.
+We are planning a trip.|Biz səfər planlaşdırırıq.
+They are shopping at the market.|Onlar bazarda alış-veriş edirlər.
+Wait, I'm coming now!|Gözlə, indi gəlirəm!
+The boy is stopping the ball.|Oğlan topu dayandırır.
+My friends are chatting online.|Dostlarım onlayn söhbət edirlər.
+She is taking a photo.|O, şəkil çəkir.
+He is closing the shop.|O, mağazanı bağlayır.
+I'm putting on my coat.|Paltomu geyinirəm.
+The plane is flying over the sea.|Təyyarə dənizin üzərindən uçur.
+We are dying of hunger!|Acından ölürük!
+The girl is skipping in the yard.|Qız həyətdə tullanır.
+@a1-u8-l3
+I usually drink tea, but today I'm drinking coffee.|Adətən çay içirəm, amma bu gün qəhvə içirəm.
+She works in a bank, but now she is on holiday.|O, bankda işləyir, amma indi tətildədir.
+He often plays tennis. Now he is playing football.|O, tez-tez tennis oynayır. İndi futbol oynayır.
+We live in Baku, but this month we are staying in Quba.|Biz Bakıda yaşayırıq, amma bu ay Qubada qalırıq.
+I don't usually watch TV. Today I'm watching a match.|Adətən televizora baxmıram. Bu gün matça baxıram.
+My father reads every evening. He is reading now.|Atam hər axşam oxuyur. İndi oxuyur.
+It snows in winter. It's snowing now!|Qışda qar yağır. İndi qar yağır!
+She always wears jeans. Today she is wearing a dress.|O, həmişə cins geyinir. Bu gün paltar geyinib.
+I walk to work every day.|Hər gün işə piyada gedirəm.
+Look! The bus is coming.|Bax! Avtobus gəlir.
+Listen! Someone is singing.|Qulaq as! Kimsə mahnı oxuyur.
+He doesn't cook often, but he is cooking today.|O, tez-tez yemək bişirmir, amma bu gün bişirir.
+Babies sleep a lot.|Körpələr çox yatır.
+The baby is sleeping now. Be quiet.|Körpə indi yatır. Sakit ol.
+What do you do on Sundays?|Bazar günləri nə edirsən?
+What are you doing now?|İndi nə edirsən?
+I teach English. Today I'm teaching grammar.|İngilis dili dərsi deyirəm. Bu gün qrammatika keçirəm.
+They usually take the bus. Today they are walking.|Onlar adətən avtobusa minirlər. Bu gün piyada gedirlər.
+Water boils at one hundred degrees.|Su yüz dərəcədə qaynayır.
+The water is boiling. Make the tea.|Su qaynayır. Çayı dəmlə.
+@a1-u8-l4
+Hello, can I speak to Mr Aliyev?|Salam, Əliyev cənabla danışa bilərəm?
+Who is calling, please?|Kim zəng edir, zəhmət olmasa?
+This is Nigar from the bank.|Bankdan Nigardır.
+Sorry, he is busy right now.|Bağışlayın, o, hazırda məşğuldur.
+Can I leave a message?|Mesaj qoya bilərəm?
+Please call me back.|Zəhmət olmasa, mənə geri zəng edin.
+Hold on a minute, please.|Bir dəqiqə gözləyin, zəhmət olmasa.
+I can't hear you well.|Sizi yaxşı eşitmirəm.
+Sorry, wrong number.|Bağışlayın, səhv nömrədir.
+She is on the other line.|O, digər xətlə danışır.
+I'm calling about the job.|İş barədə zəng edirəm.
+Is Leyla there?|Leyla oradadır?
+Yes, just a moment.|Bəli, bir dəqiqə.
+My phone battery is low.|Telefonumun batareyası azdır.
+I'll call you later.|Sənə sonra zəng edəcəyəm.
+Can you speak up, please?|Bir az ucadan danışa bilərsiniz?
+Thanks for calling.|Zəng etdiyiniz üçün təşəkkür edirəm.
+What's your number again?|Nömrəniz nə idi?
+I'm calling from Baku.|Bakıdan zəng edirəm.
+Bye, talk to you soon.|Sağ ol, tezliklə danışarıq.
+@a1-u8-l5
+In this picture there is a big house.|Bu şəkildə böyük bir ev var.
+A man is walking his dog.|Bir kişi itini gəzdirir.
+A woman is sitting on a bench.|Bir qadın skamyada oturub.
+The sun is shining.|Günəş parlayır.
+Some people are eating ice cream.|Bəzi adamlar dondurma yeyir.
+On the left, there is a tree.|Solda bir ağac var.
+On the right, a boy is riding a bike.|Sağda bir oğlan velosiped sürür.
+In the middle, there is a fountain.|Ortada fəvvarə var.
+Two girls are taking photos.|İki qız şəkil çəkir.
+The children are smiling.|Uşaqlar gülümsəyir.
+An old man is reading a newspaper.|Yaşlı bir kişi qəzet oxuyur.
+The family is having a picnic.|Ailə piknik edir.
+There are many birds in the sky.|Səmada çoxlu quş var.
+A cat is sleeping under the car.|Pişik maşının altında yatır.
+The people look happy.|İnsanlar xoşbəxt görünür.
+A girl is wearing a yellow hat.|Bir qız sarı papaq geyinib.
+In the background, there are mountains.|Arxa planda dağlar var.
+A boy is flying a kite.|Bir oğlan uçurtma uçurur.
+It is a beautiful summer day.|Gözəl bir yay günüdür.
+I like this picture very much.|Bu şəkil çox xoşuma gəlir.
+@a1-u8-l6
+I'm on the bus now.|İndi avtobusdayam.
+I'm on my way home.|Evə gedirəm.
+Sorry, I'm running late.|Bağışla, gecikirəm.
+I'm waiting for you outside.|Səni çöldə gözləyirəm.
+Are you coming to the party?|Ziyafətə gəlirsən?
+I'm at the supermarket. Do we need milk?|Supermarketdəyəm. Süd lazımdır?
+I'm busy now. Call you later.|İndi məşğulam. Sonra zəng edərəm.
+We are having dinner. Come and join us!|Şam edirik. Gəl bizə qoşul!
+I'm studying for my exam.|İmtahanıma hazırlaşıram.
+My train is arriving in ten minutes.|Qatarım on dəqiqəyə gəlir.
+Where are you? I'm at the café.|Haradasan? Kafedəyəm.
+I'm leaving the office now.|İndi ofisdən çıxıram.
+The meeting is starting soon.|İclas tezliklə başlayır.
+I'm sending you the photos.|Şəkilləri sənə göndərirəm.
+I'm parking the car.|Maşını park edirəm.
+See you in five minutes!|Beş dəqiqəyə görüşərik!
+I'm feeling sick today.|Bu gün özümü pis hiss edirəm.
+Thanks for the message!|Mesaj üçün sağ ol!
+I'm watching the match. Talk later.|Matça baxıram. Sonra danışarıq.
+Can you buy some bread on your way?|Yolda bir az çörək ala bilərsən?
+@a1-u8-l7
+I'm cleaning the kitchen.|Mətbəxi təmizləyirəm.
+She is doing the laundry.|O, paltar yuyur.
+He is taking out the rubbish.|O, zibili çölə atır.
+I vacuum the carpet on Saturdays.|Şənbə günləri xalçanı tozsoranla təmizləyirəm.
+We share the housework.|Ev işlərini bölüşürük.
+My son makes his bed every day.|Oğlum hər gün yatağını yığışdırır.
+I'm ironing my shirts.|Köynəklərimi ütüləyirəm.
+Who does the shopping in your family?|Ailənizdə alış-verişi kim edir?
+My husband cooks on Sundays.|Ərim bazar günləri yemək bişirir.
+Please tidy your room.|Zəhmət olmasa, otağını səliqəyə sal.
+I hate washing the dishes.|Qab yumağa nifrət edirəm.
+She is dusting the shelves.|O, rəflərin tozunu silir.
+The children help with the housework.|Uşaqlar ev işlərinə kömək edir.
+I'm hanging the clothes outside.|Paltarları çölə sərirəm.
+We clean the windows in spring.|Yazda pəncərələri silirik.
+He is feeding the cat.|O, pişiyə yemək verir.
+I'm mopping the floor.|Döşəməni silirəm.
+The house is very clean now.|Ev indi tərtəmizdir.
+Can you help me with the dishes?|Qabları yumaqda mənə kömək edə bilərsən?
+I do housework every morning.|Hər səhər ev işləri görürəm.
+@a1-u8-l8
+Are you working today?|Bu gün işləyirsən?
+Is it raining now?|İndi yağış yağır?
+What are you cooking?|Nə bişirirsən?
+Is he sleeping?|O, yatır?
+Are they coming to dinner?|Onlar şam yeməyinə gəlirlər?
+Why are you laughing?|Niyə gülürsən?
+Where are you going?|Hara gedirsən?
+Who is singing?|Kim mahnı oxuyur?
+Is your sister studying?|Bacın dərs oxuyur?
+Yes, she is.|Bəli, oxuyur.
+No, she isn't.|Xeyr, oxumur.
+Are you enjoying the party?|Ziyafət xoşuna gəlir?
+What is she wearing?|O, nə geyinib?
+Are we going the right way?|Doğru yolla gedirik?
+Is the water boiling?|Su qaynayır?
+What are the children doing?|Uşaqlar nə edir?
+Are you waiting for someone?|Kimisə gözləyirsən?
+Why is the baby crying?|Körpə niyə ağlayır?
+Is anyone sitting here?|Burada kimsə oturur?
+What are you reading now?|İndi nə oxuyursan?
+@a1-u8-l9
+It's snowing outside!|Çöldə qar yağır!
+The wind is blowing hard.|Külək bərk əsir.
+It's getting cold.|Hava soyuyur.
+The sun is coming out.|Günəş çıxır.
+It's getting dark.|Hava qaralır.
+Look, it's raining again!|Bax, yenə yağış yağır!
+The rain is stopping.|Yağış dayanır.
+It's very hot today. Drink water.|Bu gün çox istidir. Su için.
+Put on your hat. It's freezing.|Papağını geyin. Hava şaxtalıdır.
+The clouds are coming.|Buludlar gəlir.
+Listen, it's thundering outside.|Qulaq as, çöldə göy gurlayır.
+The children are playing in the snow.|Uşaqlar qarda oynayırlar.
+Is it still raining?|Hələ yağış yağır?
+No, the sun is shining now.|Xeyr, indi günəş parlayır.
+The weather is changing.|Hava dəyişir.
+It's getting warmer every day.|Hər gün hava istiləşir.
+We are staying at home because of the rain.|Yağışa görə evdə qalırıq.
+Don't forget your umbrella.|Çətirini unutma.
+It's very windy at the seaside.|Dəniz kənarında çox külək var.
+What's the weather like now?|İndi hava necədir?
+@a1-u8-l10
+This week I'm studying for exams.|Bu həftə imtahanlara hazırlaşıram.
+I'm staying with my grandmother this week.|Bu həftə nənəmgildə qalıram.
+My brother is working in Ganja this month.|Qardaşım bu ay Gəncədə işləyir.
+We are painting our flat this week.|Bu həftə mənzilimizi rəngləyirik.
+She is learning to drive this month.|O, bu ay maşın sürməyi öyrənir.
+I'm reading a very good book these days.|Bu günlərdə çox yaxşı bir kitab oxuyuram.
+They are building a new school near us.|Bizə yaxın yeni məktəb tikirlər.
+I'm not eating sweets this month.|Bu ay şirniyyat yemirəm.
+My parents are travelling in Europe.|Valideynlərim Avropada səyahət edirlər.
+I'm taking an online course this week.|Bu həftə onlayn kurs keçirəm.
+We are preparing for the wedding.|Toya hazırlaşırıq.
+He is looking for a new job.|O, yeni iş axtarır.
+I'm getting up early this week.|Bu həftə tez oyanıram.
+My sister is visiting us these days.|Bu günlərdə bacım bizə qonaq gəlib.
+The company is growing fast.|Şirkət sürətlə böyüyür.
+I'm saving money for a car.|Maşın üçün pul yığıram.
+We are working on a big project.|Böyük bir layihə üzərində işləyirik.
+My English is getting better.|İngiliscəm yaxşılaşır.
+This week I'm going to the gym every day.|Bu həftə hər gün idman zalına gedirəm.
+What are you doing this weekend?|Bu həftəsonu nə edirsən?
+@a1-u9-l1
+The sky is blue today.|Bu gün səma mavidir.
+My favourite colour is green.|Sevimli rəngim yaşıldır.
+She has a pink bag.|Onun çəhrayı çantası var.
+The grass is green.|Ot yaşıldır.
+Snow is white.|Qar ağdır.
+I don't like brown shoes.|Qəhvəyi ayaqqabıları sevmirəm.
+His car is black.|Onun maşını qaradır.
+The sun is yellow.|Günəş sarıdır.
+What colour is your phone?|Telefonun hansı rəngdədir?
+My phone is dark grey.|Telefonum tünd boz rəngdədir.
+The flag of Azerbaijan is blue, red and green.|Azərbaycan bayrağı mavi, qırmızı və yaşıldır.
+Oranges are orange.|Portağallar narıncıdır.
+I'm painting my room purple.|Otağımı bənövşəyi rəngə boyayıram.
+She has dark brown eyes.|Onun tünd qəhvəyi gözləri var.
+I want a red apple.|Qırmızı alma istəyirəm.
+These flowers are light blue.|Bu çiçəklər açıq mavidir.
+My cat is black and white.|Pişiyim ağ-qaradır.
+Do you like bright colours?|Parlaq rəngləri sevirsən?
+The wall is white.|Divar ağdır.
+Red is the colour of love.|Qırmızı sevgi rəngidir.
+@a1-u9-l2
+I'm wearing a white shirt.|Ağ köynək geyinmişəm.
+She is wearing a long skirt.|O, uzun yubka geyinib.
+Put on your jacket. It's cold.|Gödəkçəni geyin. Soyuqdur.
+I need new trainers.|Mənə yeni idman ayaqqabıları lazımdır.
+He wears a tie to work.|O, işə qalstuk taxır.
+These jeans are too big.|Bu cins şalvar çox böyükdür.
+I like your new dress.|Yeni paltarın xoşuma gəlir.
+She has a warm scarf.|Onun isti şərfi var.
+Take off your shoes, please.|Ayaqqabılarını çıxar, zəhmət olmasa.
+My socks are wet.|Corablarım islanıb.
+I buy clothes online.|Paltarları onlayn alıram.
+He is wearing shorts and a T-shirt.|O, şort və futbolka geyinib.
+This coat is very warm.|Bu palto çox istidir.
+Where is my hat?|Papağım haradadır?
+I wear a uniform at school.|Məktəbdə forma geyinirəm.
+She has a lot of clothes.|Onun çoxlu paltarı var.
+My gloves are in my pocket.|Əlcəklərim cibimdədir.
+Can I try on these trousers?|Bu şalvarı geyinib yoxlaya bilərəm?
+This sweater is my favourite.|Bu sviter mənim sevimlimdir.
+I need a belt for these jeans.|Bu cins şalvara kəmər lazımdır.
+@a1-u9-l3
+This bag is mine.|Bu çanta mənimdir.
+That house is very old.|O ev çox köhnədir.
+Is this your coat?|Bu sənin paltondur?
+That man is my teacher.|O kişi mənim müəllimimdir.
+This coffee is very hot.|Bu qəhvə çox istidir.
+That car is very fast.|O maşın çox sürətlidir.
+This is my favourite song.|Bu mənim sevimli mahnımdır.
+Who is that girl?|O qız kimdir?
+This shirt is too small.|Bu köynək çox kiçikdir.
+Look at that bird!|O quşa bax!
+I like this book.|Bu kitabı bəyənirəm.
+That restaurant is expensive.|O restoran bahadır.
+This room is very bright.|Bu otaq çox işıqlıdır.
+Is that your dog?|O sənin itindir?
+This cake is delicious.|Bu tort dadlıdır.
+That building is the museum.|O bina muzeydir.
+This is a good idea.|Bu yaxşı fikirdir.
+What is that?|O nədir?
+That's my sister over there.|O tərəfdəki mənim bacımdır.
+This phone is new.|Bu telefon yenidir.
+@a1-u9-l4
+These apples are sweet.|Bu almalar şirindir.
+Those mountains are very high.|O dağlar çox hündürdür.
+These are my new shoes.|Bunlar mənim yeni ayaqqabılarımdır.
+Those people are tourists.|O adamlar turistdir.
+Are these your keys?|Bunlar sənin açarlarındır?
+I love these flowers.|Bu çiçəkləri çox sevirəm.
+Those boys are my students.|O oğlanlar mənim tələbələrimdir.
+These glasses are expensive.|Bu eynək bahadır.
+Look at those clouds!|O buludlara bax!
+These cookies are for you.|Bu peçenyelər sənin üçündür.
+Those houses are new.|O evlər yenidir.
+These books are very interesting.|Bu kitablar çox maraqlıdır.
+Who are those women?|O qadınlar kimdir?
+These trousers are too long.|Bu şalvar çox uzundur.
+Those birds are flying south.|O quşlar cənuba uçur.
+Are those your children?|O sənin uşaqlarındır?
+These questions are easy.|Bu suallar asandır.
+I don't like those colours.|O rəngləri bəyənmirəm.
+These are my best friends.|Bunlar mənim ən yaxın dostlarımdır.
+Those shoes are not mine.|O ayaqqabılar mənim deyil.
+@a1-u9-l5
+I'm wearing a blue jacket today.|Bu gün mavi gödəkçə geyinmişəm.
+She usually wears a dress.|O, adətən paltar geyinir.
+What are you wearing to the party?|Ziyafətə nə geyinirsən?
+I'm wearing my new shoes.|Yeni ayaqqabılarımı geyinmişəm.
+He never wears a hat.|O, heç vaxt papaq taxmır.
+In winter I wear a warm coat.|Qışda isti palto geyinirəm.
+In summer I wear shorts.|Yayda şort geyinirəm.
+My sister is wearing a beautiful necklace.|Bacım gözəl boyunbağı taxıb.
+What do you wear to work?|İşə nə geyinirsən?
+I wear a suit and a tie.|Kostyum geyinirəm və qalstuk taxıram.
+The children are wearing their school uniforms.|Uşaqlar məktəb formalarını geyiniblər.
+She is wearing sunglasses.|O, gün eynəyi taxıb.
+I'm not wearing a watch today.|Bu gün saat taxmamışam.
+He looks good in black.|Qara ona yaraşır.
+I always wear comfortable shoes.|Həmişə rahat ayaqqabı geyinirəm.
+Today I'm wearing my favourite T-shirt.|Bu gün sevimli futbolkamı geyinmişəm.
+She is wearing a red scarf.|O, qırmızı şərf taxıb.
+My father wears glasses.|Atam eynək taxır.
+Do you wear jeans at work?|İşdə cins geyinirsən?
+This colour looks nice on you.|Bu rəng sənə yaraşır.
+@a1-u10-l1
+My back hurts.|Belim ağrıyır.
+I have a pain in my leg.|Ayağımda ağrı var.
+Raise your hand.|Əlini qaldır.
+She has long legs.|Onun uzun ayaqları var.
+My knee hurts after running.|Qaçandan sonra dizim ağrıyır.
+Wash your face with cold water.|Üzünü soyuq su ilə yu.
+I hurt my finger.|Barmağımı zədələdim.
+Open your mouth, please.|Ağzınızı açın, zəhmət olmasa.
+He has broad shoulders.|Onun enli çiyinləri var.
+My feet are tired.|Ayaqlarım yorulub.
+Touch your nose.|Burnuna toxun.
+My stomach hurts.|Mədəm ağrıyır.
+She has small hands.|Onun kiçik əlləri var.
+Stand on one leg.|Bir ayaq üstə dur.
+My arm is broken.|Qolum sınıb.
+Keep your back straight.|Belini düz saxla.
+I have a pain in my neck.|Boynumda ağrı var.
+Clap your hands!|Əl çal!
+My eyes are tired from the computer.|Kompüterdən gözlərim yorulub.
+Bend your knees.|Dizlərini bük.
+@a1-u10-l2
+He has a big nose.|Onun böyük burnu var.
+She has beautiful blue eyes.|Onun gözəl mavi gözləri var.
+My baby has red cheeks.|Körpəmin yanaqları qırmızıdır.
+Open your eyes.|Gözlərini aç.
+He has a nice smile.|Onun gözəl təbəssümü var.
+She has long eyelashes.|Onun uzun kirpikləri var.
+My grandfather has a white beard.|Babamın ağ saqqalı var.
+Brush your teeth twice a day.|Gündə iki dəfə dişlərini fırçala.
+She has a small mouth.|Onun kiçik ağzı var.
+My ears are cold.|Qulaqlarım üşüyür.
+He has thick eyebrows.|Onun qalın qaşları var.
+Your face is red. Are you OK?|Üzün qızarıb. Yaxşısan?
+The girl has freckles.|Qızın çilləri var.
+I have a cut on my lip.|Dodağımda kəsik var.
+Look at me with both eyes.|Mənə iki gözünlə bax.
+She has a round face.|Onun dəyirmi üzü var.
+His hair covers his ears.|Onun saçı qulaqlarını örtür.
+My tooth hurts.|Dişim ağrıyır.
+Smile for the photo!|Şəkil üçün gülümsə!
+He has green eyes like his mother.|Onun anası kimi yaşıl gözləri var.
+@a1-u10-l3
+I have a sore throat.|Boğazım ağrıyır.
+I've got a headache.|Başım ağrıyır.
+He's got a bad cough.|Onun pis öskürəyi var.
+I feel sick.|Özümü pis hiss edirəm.
+She is at home with the flu.|O, qripə görə evdədir.
+I've got a fever.|Qızdırmam var.
+My nose is running.|Burnum axır.
+You need to see a doctor.|Həkimə getməlisən.
+Take this medicine twice a day.|Bu dərmanı gündə iki dəfə iç.
+Stay in bed and rest.|Yataqda qal və dincəl.
+I can't go to work today.|Bu gün işə gedə bilmirəm.
+Do you have a cold?|Soyuqdəymən var?
+I've got a stomachache.|Qarnım ağrıyır.
+My son is ill today.|Oğlum bu gün xəstədir.
+Drink a lot of hot tea.|Çoxlu isti çay iç.
+I feel better now, thanks.|İndi özümü daha yaxşı hiss edirəm, sağ ol.
+Where is the nearest pharmacy?|Ən yaxın aptek haradadır?
+I need some painkillers.|Mənə ağrıkəsici lazımdır.
+The doctor is checking my temperature.|Həkim hərarətimi ölçür.
+Get well soon!|Tezliklə sağal!
+@a1-u10-l4
+Sit down, please.|Oturun, zəhmət olmasa.
+Stand up, please.|Ayağa qalxın, zəhmət olmasa.
+Don't run in the corridor.|Dəhlizdə qaçma.
+Open the window, please.|Pəncərəni aç, zəhmət olmasa.
+Don't touch that!|Ona toxunma!
+Be careful on the stairs!|Pilləkəndə ehtiyatlı ol!
+Turn off your phone.|Telefonunu söndür.
+Don't be late.|Gecikmə.
+Close your books.|Kitablarınızı bağlayın.
+Come here, please.|Bura gəl, zəhmət olmasa.
+Don't eat too much sugar.|Çox şəkər yemə.
+Wait for me!|Məni gözlə!
+Be quiet, please.|Sakit olun, zəhmət olmasa.
+Take a deep breath.|Dərindən nəfəs al.
+Don't forget your keys.|Açarlarını unutma.
+Listen to me carefully.|Mənə diqqətlə qulaq as.
+Drink more water.|Daha çox su iç.
+Please don't shout.|Zəhmət olmasa, qışqırma.
+Have a seat.|Əyləşin.
+Call me tomorrow.|Sabah mənə zəng et.
+@a1-u10-l5
+I eat fruit every day.|Hər gün meyvə yeyirəm.
+Drink eight glasses of water a day.|Gündə səkkiz stəkan su iç.
+Sleep eight hours every night.|Hər gecə səkkiz saat yat.
+Don't eat fast food.|Fast-food yemə.
+I go to bed early.|Tez yatıram.
+Walking is good for your health.|Gəzmək sağlamlığa xeyirlidir.
+I don't smoke.|Mən siqaret çəkmirəm.
+She does exercise every morning.|O, hər səhər idman edir.
+Eat less sugar and salt.|Daha az şəkər və duz ye.
+I cycle to work.|İşə velosipedlə gedirəm.
+Healthy food makes you strong.|Sağlam qida səni güclü edir.
+I drink green tea, not coffee.|Qəhvə yox, yaşıl çay içirəm.
+Too much screen time is bad for you.|Ekran qarşısında çox vaxt keçirmək zərərlidir.
+We cook with olive oil.|Zeytun yağı ilə yemək bişiririk.
+I take the stairs, not the lift.|Liftlə yox, pilləkənlə qalxıram.
+My grandmother is ninety and very healthy.|Nənəmin doxsan yaşı var və çox sağlamdır.
+Fresh air is good for children.|Təmiz hava uşaqlar üçün faydalıdır.
+I eat vegetables with every meal.|Hər yeməkdə tərəvəz yeyirəm.
+Do you live a healthy life?|Sağlam həyat tərzi keçirirsən?
+Laughing is good for your health.|Gülmək sağlamlıq üçün faydalıdır.
+@a1-u11-l1
+I have a cat named Snow.|Mənim Qar adlı pişiyim var.
+My dog likes to play.|İtim oynamağı sevir.
+Do you have any pets?|Ev heyvanın var?
+She has a small bird.|Onun kiçik quşu var.
+My rabbit eats carrots.|Dovşanım kök yeyir.
+Our dog sleeps in the garden.|İtimiz bağda yatır.
+I feed my fish every day.|Balıqlarıma hər gün yem verirəm.
+My cat sleeps all day.|Pişiyim bütün günü yatır.
+He walks his dog every evening.|O, hər axşam itini gəzdirir.
+My hamster is very small.|Mənim xomyakım çox kiçikdir.
+Cats don't like water.|Pişiklər suyu sevmir.
+My parrot can talk.|Tutuquşum danışa bilir.
+Our dog is very friendly.|İtimiz çox mehribandır.
+I want a puppy for my birthday.|Ad günüm üçün bala it istəyirəm.
+The kitten is playing with a ball.|Pişik balası topla oynayır.
+My dog's name is Bars.|İtimin adı Barsdır.
+Pets need love and care.|Ev heyvanları sevgi və qayğıya ehtiyac duyur.
+My turtle is twenty years old.|Tısbağamın iyirmi yaşı var.
+I take my dog to the vet.|İtimi baytara aparıram.
+I love animals.|Heyvanları çox sevirəm.
+@a1-u11-l2
+Tigers are strong animals.|Pələnglər güclü heyvanlardır.
+Monkeys live in trees.|Meymunlar ağaclarda yaşayır.
+Bears like honey.|Ayılar balı sevir.
+Wolves live in the forest.|Canavarlar meşədə yaşayır.
+Snakes can be dangerous.|İlanlar təhlükəli ola bilər.
+Zebras are black and white.|Zebrlər ağ-qaradır.
+Camels live in the desert.|Dəvələr səhrada yaşayır.
+Foxes are clever animals.|Tülkülər ağıllı heyvanlardır.
+Dolphins are very smart.|Delfinlər çox ağıllıdır.
+Kangaroos live in Australia.|Kenquru Avstraliyada yaşayır.
+Lions sleep a lot during the day.|Şirlər gündüz çox yatırlar.
+A crocodile has big teeth.|Timsahın böyük dişləri var.
+Deer are very fast.|Maral çox sürətlidir.
+Penguins can't fly.|Pinqvinlər uça bilmir.
+The elephant is the biggest land animal.|Fil ən böyük quru heyvanıdır.
+There are bears in the Caucasus.|Qafqazda ayılar var.
+Eagles fly very high.|Qartallar çox yüksəkdə uçur.
+Gorillas are very strong.|Qorillalar çox güclüdür.
+Polar bears live in cold places.|Ağ ayılar soyuq yerlərdə yaşayır.
+Which wild animal do you like?|Hansı vəhşi heyvanı sevirsən?
+@a1-u11-l3
+Fish swim in the water.|Balıqlar suda üzür.
+Dogs bark at night.|İtlər gecələr hürür.
+Cats catch mice.|Pişiklər siçan tutur.
+Horses run fast.|Atlar sürətlə qaçır.
+Rabbits eat vegetables.|Dovşanlar tərəvəz yeyir.
+Bees make honey.|Arılar bal hazırlayır.
+Chickens give us eggs.|Toyuqlar bizə yumurta verir.
+Cows give us milk.|İnəklər bizə süd verir.
+Frogs jump very high.|Qurbağalar çox hündürə tullanır.
+Monkeys climb trees.|Meymunlar ağaclara dırmaşır.
+Owls sleep during the day.|Bayquşlar gündüz yatır.
+Sheep eat grass in the field.|Qoyunlar tarlada ot yeyir.
+Snakes don't have legs.|İlanların ayağı yoxdur.
+Ducks can swim and fly.|Ördəklər həm üzə, həm də uça bilir.
+A cat can see in the dark.|Pişik qaranlıqda görə bilir.
+Elephants drink a lot of water.|Fillər çoxlu su içir.
+Birds build nests.|Quşlar yuva qurur.
+Dogs can smell very well.|İtlər iyi çox yaxşı bilir.
+Bears sleep in winter.|Ayılar qışda yatır.
+A parrot can repeat words.|Tutuquşu sözləri təkrar edə bilir.
+@a1-u11-l4
+The mountains are beautiful in spring.|Yazda dağlar gözəl olur.
+There is a big lake near the village.|Kəndin yanında böyük göl var.
+The river is very long.|Çay çox uzundur.
+We walk in the forest.|Meşədə gəzirik.
+The Caspian Sea is very big.|Xəzər dənizi çox böyükdür.
+There are many trees in the park.|Parkda çoxlu ağac var.
+The flowers smell nice.|Çiçəklər gözəl iy verir.
+I love nature.|Təbiəti çox sevirəm.
+The beach is clean and quiet.|Çimərlik təmiz və sakitdir.
+Gabala has green forests.|Qəbələnin yaşıl meşələri var.
+The sky is full of stars.|Səma ulduzlarla doludur.
+There is a waterfall in the mountains.|Dağlarda şəlalə var.
+The air is fresh in the countryside.|Kənddə hava təmizdir.
+We have a picnic by the river.|Çay kənarında piknik edirik.
+The desert is hot and dry.|Səhra isti və quraqdır.
+Shahdag is a high mountain.|Şahdağ yüksək dağdır.
+There are many islands in the sea.|Dənizdə çoxlu ada var.
+Don't throw rubbish in nature.|Təbiətə zibil atma.
+The leaves are falling.|Yarpaqlar tökülür.
+We climb the hill.|Təpəyə dırmaşırıq.
+@a1-u11-l5
+The lions are sleeping.|Şirlər yatır.
+Look at the big elephant!|Bu böyük filə bax!
+The monkeys are eating bananas.|Meymunlar banan yeyir.
+Can we feed the animals?|Heyvanlara yem verə bilərik?
+No, you can't feed them.|Xeyr, onlara yem vermək olmaz.
+The zoo opens at ten.|Zoopark saat onda açılır.
+Children love the zoo.|Uşaqlar zooparkı çox sevir.
+The penguins are swimming.|Pinqvinlər üzür.
+The bear is very big.|Ayı çox böyükdür.
+The tiger is walking in its cage.|Pələng qəfəsində gəzir.
+Where are the giraffes?|Zürafələr haradadır?
+The zebras are next to the lions.|Zebrlər şirlərin yanındadır.
+The parrots are very colourful.|Tutuquşular çox rəngarəngdir.
+Tickets are cheap for children.|Uşaqlar üçün biletlər ucuzdur.
+The snake is sleeping.|İlan yatır.
+My son likes the monkeys best.|Oğlum ən çox meymunları sevir.
+Let's take a photo with the camel.|Dəvə ilə şəkil çəkdirək.
+The baby elephant is drinking water.|Fil balası su içir.
+We spend all day at the zoo.|Bütün günü zooparkda keçiririk.
+Don't put your hand in the cage.|Əlini qəfəsə salma.
+@a1-u12-l1
+Go straight on and turn left.|Düz gedin və sola dönün.
+Take the second street on the right.|Sağdakı ikinci küçəyə dönün.
+Go past the church.|Kilsənin yanından keçin.
+Turn right at the roundabout.|Dairəvi yolda sağa dönün.
+The bank is on your left.|Bank sizin solunuzdadır.
+Go to the end of the street.|Küçənin sonuna qədər gedin.
+Cross the bridge.|Körpünü keçin.
+It's at the corner.|Tindədir.
+Go up the hill.|Təpəyə qalxın.
+Go down the stairs.|Pilləkənlə aşağı düşün.
+Walk along the river.|Çay boyunca gedin.
+Turn left at the second traffic lights.|İkinci işıqforda sola dönün.
+It's next to the post office.|Poçtun yanındadır.
+Keep going for two minutes.|İki dəqiqə yolunuza davam edin.
+The station is straight ahead.|Vağzal düz qarşıdadır.
+Take the first left.|Birinci döngədən sola dönün.
+You can see it on the right.|Onu sağda görəcəksiniz.
+Follow this road.|Bu yolla gedin.
+It's not far from here.|Buradan uzaq deyil.
+Ask the police officer.|Polisdən soruşun.
+@a1-u12-l2
+I need a ticket to Ganja.|Mənə Gəncəyə bilet lazımdır.
+Does this bus go to the airport?|Bu avtobus hava limanına gedir?
+How much is a single ticket?|Birtərəfli bilet neçəyədir?
+A return ticket, please.|Gediş-gəliş bileti, zəhmət olmasa.
+When is the next train?|Növbəti qatar nə vaxtdır?
+Which platform is it?|Hansı perrondur?
+Get on at this stop.|Bu dayanacaqda minin.
+Change at the next station.|Növbəti stansiyada qatar dəyişin.
+The bus is full.|Avtobus doludur.
+Is this seat free?|Bu yer boşdur?
+Please give me a window seat.|Zəhmət olmasa, mənə pəncərə kənarında yer verin.
+How long is the journey?|Yol nə qədər çəkir?
+The train is delayed.|Qatar gecikir.
+Where do I get off?|Harada düşməliyəm?
+I'm getting off here.|Burada düşürəm.
+Show your tickets, please.|Biletlərinizi göstərin, zəhmət olmasa.
+The taxi driver is very friendly.|Taksi sürücüsü çox mehribandır.
+Please stop here.|Zəhmət olmasa, burada saxlayın.
+I want to go to the city centre.|Şəhər mərkəzinə getmək istəyirəm.
+The metro is crowded in the morning.|Səhərlər metro sıx olur.
+@a1-u12-l3
+I buy bread at the bakery.|Çörəyi çörək dükanından alıram.
+The bookshop is next to the café.|Kitab mağazası kafenin yanındadır.
+The supermarket is open until ten.|Supermarket saat ona qədər açıqdır.
+I need some medicine from the pharmacy.|Aptekdən dərman almalıyam.
+Where can I buy shoes?|Ayaqqabını harada ala bilərəm?
+The clothes shop has a sale.|Geyim mağazasında endirim var.
+The butcher sells fresh meat.|Qəssab təzə ət satır.
+The flower shop is very colourful.|Gül mağazası çox rəngarəngdir.
+Is the shop closed?|Mağaza bağlıdır?
+I buy fruit at the market.|Meyvəni bazardan alıram.
+This shop sells phones.|Bu mağaza telefon satır.
+The shopping centre is very big.|Ticarət mərkəzi çox böyükdür.
+Can I help you?|Sizə kömək edə bilərəm?
+I'm just looking, thanks.|Sadəcə baxıram, sağ olun.
+Do you have this in blue?|Bunun mavi rəngi varmı?
+Where is the cash desk?|Kassa haradadır?
+The shop assistant is very helpful.|Satıcı çox köməkcildir.
+I need a bag, please.|Mənə paket lazımdır, zəhmət olmasa.
+The toy shop is on the second floor.|Oyuncaq mağazası ikinci mərtəbədədir.
+We go shopping every Saturday.|Hər şənbə alış-verişə gedirik.
+@a1-u12-l4
+How far is the station from here?|Vağzal buradan nə qədər uzaqdır?
+It's about ten minutes on foot.|Piyada təxminən on dəqiqədir.
+It's five kilometres from here.|Buradan beş kilometrdir.
+Is it far to walk?|Piyada getmək üçün uzaqdır?
+It's very close.|Çox yaxındır.
+It takes an hour by train.|Qatarla bir saat çəkir.
+The beach is not far.|Çimərlik uzaq deyil.
+How long does it take by bus?|Avtobusla nə qədər çəkir?
+It's about half an hour.|Təxminən yarım saatdır.
+My school is near my house.|Məktəbim evimə yaxındır.
+The village is far from the city.|Kənd şəhərdən uzaqdır.
+It's two stops by metro.|Metro ilə iki stansiyadır.
+Sumgait is thirty kilometres from Baku.|Sumqayıt Bakıdan otuz kilometr məsafədədir.
+Is the hotel far from the beach?|Otel çimərlikdən uzaqdır?
+It's just around the corner.|Tinin o biri tərəfindədir.
+It's too far to walk.|Piyada getmək üçün çox uzaqdır.
+How far is your office?|Ofisin nə qədər uzaqdır?
+It takes me twenty minutes.|Mənə iyirmi dəqiqə çəkir.
+The airport is far from the centre.|Hava limanı mərkəzdən uzaqdır.
+We are almost there.|Az qalıb çatırıq.
+@a1-u12-l5
+Where is the tourist information centre?|Turist məlumat mərkəzi haradadır?
+Can I have a city map?|Şəhər xəritəsini ala bilərəm?
+What can we see here?|Burada nəyə baxa bilərik?
+Is there a guided tour?|Bələdçili ekskursiya varmı?
+How much is the entrance ticket?|Giriş bileti neçəyədir?
+Is the old city far?|İçərişəhər uzaqdır?
+What time does the tour start?|Ekskursiya saat neçədə başlayır?
+Where can I change money?|Pulu harada dəyişə bilərəm?
+Is there a good restaurant near here?|Buralarda yaxşı restoran varmı?
+Can you recommend a hotel?|Bir otel tövsiyə edə bilərsiniz?
+Where is the Maiden Tower?|Qız qalası haradadır?
+Can I take photos inside?|İçəridə şəkil çəkmək olar?
+Is it open on Monday?|Bazar ertəsi açıqdır?
+Do you speak English?|İngiliscə danışırsınız?
+Where is the toilet, please?|Bağışlayın, tualet haradadır?
+How do I get to the beach?|Çimərliyə necə gedə bilərəm?
+Is this place safe at night?|Bura gecə təhlükəsizdir?
+Where can I buy souvenirs?|Suvenirləri harada ala bilərəm?
+Is there free Wi-Fi here?|Burada pulsuz Wi-Fi varmı?
+We are tourists from Turkey.|Biz Türkiyədən olan turistlərik.
+@a1-u13-l1
+She was at school yesterday.|O, dünən məktəbdə idi.
+We were in Gabala last week.|Keçən həftə Qəbələdə idik.
+The weather was nice yesterday.|Dünən hava gözəl idi.
+I was tired last night.|Dünən gecə yorğun idim.
+The film was very good.|Film çox yaxşı idi.
+They were happy at the party.|Onlar ziyafətdə xoşbəxt idilər.
+Was he at work on Monday?|O, bazar ertəsi işdə idi?
+No, he wasn't. He was ill.|Xeyr, deyildi. O, xəstə idi.
+Were you at home last night?|Dünən gecə evdə idin?
+The shop wasn't open.|Mağaza açıq deyildi.
+The exam was easy.|İmtahan asan idi.
+My grandparents were teachers.|Babamla nənəm müəllim idilər.
+It was cold in the morning.|Səhər hava soyuq idi.
+We weren't late.|Biz gecikmədik.
+The food was delicious.|Yemək dadlı idi.
+I was born in 2000.|Mən 2000-ci ildə doğulmuşam.
+The tickets were expensive.|Biletlər baha idi.
+Was the museum interesting?|Muzey maraqlı idi?
+My first teacher was very kind.|İlk müəllimim çox mehriban idi.
+The streets were empty.|Küçələr boş idi.
+@a1-u13-l2
+Where were you yesterday?|Dünən harada idin?
+I was at my friend's house.|Dostumgildə idim.
+Where was she on Sunday?|O, bazar günü harada idi?
+She was at the beach.|O, çimərlikdə idi.
+Were you at the meeting?|İclasda idin?
+Yes, I was.|Bəli, orada idim.
+Where were your parents last summer?|Valideynlərin keçən yay harada idilər?
+They were in Turkey.|Onlar Türkiyədə idilər.
+I was at work all day.|Bütün günü işdə idim.
+We were at the cinema last night.|Dünən gecə kinoteatrda idik.
+Was he at the party?|O, ziyafətdə idi?
+No, he was at home.|Xeyr, o, evdə idi.
+Where was your phone?|Telefonun harada idi?
+It was in my bag.|Çantamda idi.
+I was in the library this morning.|Bu səhər kitabxanada idim.
+Were they at school today?|Onlar bu gün məktəbdə idilər?
+We were in the park at five.|Saat beşdə parkda idik.
+Where were you born?|Harada doğulmusan?
+I was born in Lankaran.|Lənkəranda doğulmuşam.
+Sorry, I was busy.|Bağışla, məşğul idim.
+@a1-u13-l3
+When I was a child, I lived in a village.|Uşaq olanda kənddə yaşayırdım.
+My first school was small.|İlk məktəbim kiçik idi.
+I was a happy child.|Mən xoşbəxt uşaq idim.
+My best friend was Rauf.|Ən yaxın dostum Rauf idi.
+We were always in the garden.|Biz həmişə bağda olurduq.
+My grandmother was very kind to me.|Nənəm mənə qarşı çox mehriban idi.
+I wasn't good at maths.|Riyaziyyatda yaxşı deyildim.
+My favourite teacher was Mrs Aliyeva.|Sevimli müəllimim Əliyeva xanım idi.
+Our house was near the river.|Evimiz çayın yanında idi.
+I was afraid of the dark.|Qaranlıqdan qorxurdum.
+My toys were very simple.|Oyuncaqlarım çox sadə idi.
+Summers were long and hot.|Yaylar uzun və isti olurdu.
+I was a naughty boy.|Mən dəcəl oğlan idim.
+My sister was very quiet.|Bacım çox sakit idi.
+Our dog was my best friend.|İtimiz ən yaxın dostum idi.
+I was ten years old then.|O vaxt on yaşım var idi.
+Life was very different.|Həyat çox fərqli idi.
+We weren't rich, but we were happy.|Varlı deyildik, amma xoşbəxt idik.
+My childhood was wonderful.|Uşaqlığım gözəl idi.
+Were you a good student?|Yaxşı şagird idin?
+@a1-u13-l4
+There was a big tree in our garden.|Bağımızda böyük ağac var idi.
+There were many children in my class.|Sinfimdə çoxlu uşaq var idi.
+There wasn't a supermarket in our village.|Kəndimizdə supermarket yox idi.
+There were no cars on the street.|Küçədə maşın yox idi.
+Was there a park near your house?|Evinin yanında park var idi?
+Yes, there was.|Bəli, var idi.
+There were twenty people at the party.|Ziyafətdə iyirmi nəfər var idi.
+There was a lot of snow last winter.|Keçən qış çoxlu qar var idi.
+There was a problem with my car.|Maşınımla bağlı problem var idi.
+There were some apples on the table.|Masanın üstündə bir neçə alma var idi.
+There wasn't any milk in the fridge.|Soyuducuda heç süd yox idi.
+There was a cinema here before.|Əvvəllər burada kinoteatr var idi.
+There were no phones then.|O vaxt telefon yox idi.
+Were there many people at the concert?|Konsertdə çox adam var idi?
+There was a cat in the box.|Qutuda pişik var idi.
+There was a long queue at the bank.|Bankda uzun növbə var idi.
+There were beautiful flowers in the garden.|Bağda gözəl çiçəklər var idi.
+There was a test yesterday.|Dünən test var idi.
+There were two cafés on this street.|Bu küçədə iki kafe var idi.
+There was nobody at home.|Evdə heç kim yox idi.
+@a1-u13-l5
+Nizami was born in Ganja.|Nizami Gəncədə doğulub.
+Fuzuli was a famous poet.|Füzuli məşhur şair idi.
+Natavan was a poet and a princess.|Natəvan şairə və xan qızı idi.
+Shakespeare was an English writer.|Şekspir ingilis yazıçısı idi.
+Einstein was a great scientist.|Eynşteyn böyük alim idi.
+Mozart was a famous composer.|Motsart məşhur bəstəkar idi.
+Lutfi Zadeh was a scientist from Baku.|Lütfi Zadə bakılı alim idi.
+Rashid Behbudov was a great singer.|Rəşid Behbudov böyük müğənni idi.
+Columbus was a sailor.|Kolumb dənizçi idi.
+Gagarin was the first man in space.|Qaqarin kosmosa çıxan ilk insan idi.
+They were very talented people.|Onlar çox istedadlı insanlar idilər.
+Frida Kahlo was a Mexican artist.|Frida Kalo meksikalı rəssam idi.
+Who was your hero as a child?|Uşaq vaxtı qəhrəmanın kim idi?
+My hero was my grandfather.|Mənim qəhrəmanım babam idi.
+Muslim Magomayev was a famous singer.|Müslüm Maqomayev məşhur müğənni idi.
+Leonardo da Vinci was a painter and inventor.|Leonardo da Vinçi rəssam və ixtiraçı idi.
+Was he famous in his country?|O, öz ölkəsində məşhur idi?
+Her books were very popular.|Onun kitabları çox populyar idi.
+Charlie Chaplin was a funny actor.|Çarli Çaplin gülməli aktyor idi.
+These people were important in history.|Bu insanlar tarixdə vacib idilər.
+@a1-u14-l1
+I want to buy a new phone.|Yeni telefon almaq istəyirəm.
+He wants to be a pilot.|O, pilot olmaq istəyir.
+Do you want to go to the cinema?|Kinoya getmək istəyirsən?
+I don't want to work today.|Bu gün işləmək istəmirəm.
+We want to travel to Italy.|İtaliyaya səyahət etmək istəyirik.
+She wants to learn to swim.|O, üzməyi öyrənmək istəyir.
+What do you want to eat?|Nə yemək istəyirsən?
+I want to visit my grandmother.|Nənəmə baş çəkmək istəyirəm.
+They want to buy a house.|Onlar ev almaq istəyirlər.
+My son wants to play outside.|Oğlum çöldə oynamaq istəyir.
+I want to speak English well.|İngiliscə yaxşı danışmaq istəyirəm.
+Do you want to come with me?|Mənimlə gəlmək istəyirsən?
+She doesn't want to get up.|O, oyanmaq istəmir.
+I want to sleep.|Yatmaq istəyirəm.
+He wants to watch the match.|O, matça baxmaq istəyir.
+We want to have a party.|Ziyafət etmək istəyirik.
+Where do you want to go?|Hara getmək istəyirsən?
+I want to find a good job.|Yaxşı iş tapmaq istəyirəm.
+My parents want to see you.|Valideynlərim səni görmək istəyirlər.
+I want to change my life.|Həyatımı dəyişmək istəyirəm.
+@a1-u14-l2
+I'd like to order a pizza.|Pitsa sifariş etmək istərdim.
+Would you like to dance?|Rəqs etmək istərdinizmi?
+I'd like to see the manager.|Müdirlə görüşmək istərdim.
+She'd like to visit Paris.|O, Parisə getmək istərdi.
+Would you like to have dinner with me?|Mənimlə şam etmək istərdinizmi?
+I'd like to buy a ticket.|Bilet almaq istərdim.
+We'd like to stay one more night.|Bir gecə də qalmaq istərdik.
+Would you like to sit down?|Oturmaq istərdinizmi?
+I'd like to try this dress.|Bu paltarı geyinib baxmaq istərdim.
+Would you like to come in?|İçəri keçmək istərdinizmi?
+I'd like to make an appointment.|Görüşə yazılmaq istərdim.
+He'd like to meet you.|O, sizinlə tanış olmaq istərdi.
+I'd like to change my room.|Otağımı dəyişmək istərdim.
+Would you like to try some?|Bir az dadmaq istərdinizmi?
+Yes, I'd love to.|Bəli, çox istərdim.
+I'd like to pay by card.|Kartla ödəmək istərdim.
+Would you like to watch a film tonight?|Bu axşam film izləmək istərdinmi?
+I'd like to ask a question.|Bir sual vermək istərdim.
+We'd like to book a room.|Bir otaq sifariş etmək istərdik.
+Where would you like to sit?|Harada oturmaq istərdiniz?
+@a1-u14-l3
+I'm going to study medicine.|Tibb təhsili alacağam.
+She is going to buy a car.|O, maşın alacaq.
+We are going to watch a film tonight.|Bu axşam film izləyəcəyik.
+They are going to get married.|Onlar evlənəcəklər.
+He is going to call you.|O, sənə zəng edəcək.
+I'm going to cook plov.|Plov bişirəcəyəm.
+It's going to rain.|Yağış yağacaq.
+Are you going to come?|Gələcəksən?
+I'm not going to tell anyone.|Heç kimə deməyəcəyəm.
+We are going to move to a new flat.|Yeni mənzilə köçəcəyik.
+What are you going to do tomorrow?|Sabah nə edəcəksən?
+I'm going to clean the house.|Evi təmizləyəcəyəm.
+She is going to have a baby.|Onun uşağı olacaq.
+My brother is going to start university.|Qardaşım universitetə başlayacaq.
+I'm going to learn English this year.|Bu il ingilis dili öyrənəcəyəm.
+We are going to play football after school.|Dərsdən sonra futbol oynayacağıq.
+He isn't going to work this weekend.|O, bu həftəsonu işləməyəcək.
+Are they going to sell their house?|Onlar evlərini satacaqlar?
+I'm going to save money.|Pul yığacağam.
+I'm going to visit my friend in Ganja.|Gəncədə dostuma qonaq gedəcəyəm.
+@a1-u14-l4
+We're going to go to the seaside.|Dəniz kənarına gedəcəyik.
+I'm going to book the tickets today.|Biletləri bu gün sifariş edəcəyəm.
+We're going to fly to Antalya.|Antalyaya uçacağıq.
+They're going to visit Sheki.|Onlar Şəkiyə gedəcəklər.
+I'm going to take a lot of photos.|Çoxlu şəkil çəkəcəyəm.
+We're going to stay for two weeks.|İki həftə qalacağıq.
+She's going to swim every day.|O, hər gün üzəcək.
+We're going to rent a car.|Maşın icarəyə götürəcəyik.
+I'm going to relax on the beach.|Çimərlikdə dincələcəyəm.
+Are you going to travel this summer?|Bu yay səyahət edəcəksən?
+We're going to try local food.|Yerli yeməkləri dadacağıq.
+He's going to climb a mountain.|O, dağa çıxacaq.
+I'm going to buy souvenirs.|Suvenir alacağam.
+We're going to leave on Friday.|Cümə günü yola düşəcəyik.
+I'm going to read three books on holiday.|Tətildə üç kitab oxuyacağam.
+We aren't going to stay in a hotel.|Oteldə qalmayacağıq.
+We're going to camp in the mountains.|Dağlarda çadırda qalacağıq.
+I'm going to send you a postcard.|Sənə açıqca göndərəcəyəm.
+They're going to come back on Sunday.|Onlar bazar günü qayıdacaqlar.
+Where are you going to stay?|Harada qalacaqsan?
+@a1-u14-l5
+We're going to invite all our friends.|Bütün dostlarımızı dəvət edəcəyik.
+I'm going to buy balloons.|Şar alacağam.
+She's going to wear a new dress.|O, yeni paltar geyinəcək.
+We're going to play music and dance.|Musiqi qoyub rəqs edəcəyik.
+My dad is going to cook kebab.|Atam kabab bişirəcək.
+We're going to decorate the room.|Otağı bəzəyəcəyik.
+The party is going to start at six.|Ziyafət saat altıda başlayacaq.
+I'm going to send the invitations today.|Dəvətnamələri bu gün göndərəcəyəm.
+We're going to buy a big cake.|Böyük tort alacağıq.
+My friends are going to bring presents.|Dostlarım hədiyyə gətirəcəklər.
+It's going to be a surprise party.|Bu, sürpriz ziyafət olacaq.
+We're going to sing "Happy Birthday".|«Ad günün mübarək» mahnısını oxuyacağıq.
+I'm going to take a lot of photos.|Çoxlu şəkil çəkəcəyəm.
+Who is going to come?|Kim gələcək?
+How many people are you going to invite?|Neçə nəfəri dəvət edəcəksən?
+We're going to play games.|Oyunlar oynayacağıq.
+I'm going to be twenty next week.|Gələn həftə iyirmi yaşım tamam olacaq.
+We're going to have the party in the garden.|Ziyafəti bağda keçirəcəyik.
+My sister is going to help me.|Bacım mənə kömək edəcək.
+It's going to be a great day!|Möhtəşəm bir gün olacaq!
+@a1-u15-l1
+Please call me tomorrow.|Zəhmət olmasa, sabah mənə zəng et.
+I love her very much.|Onu çox sevirəm.
+Can you see them?|Onları görə bilirsən?
+Tell him the news.|Xəbəri ona de.
+She is waiting for us.|O, bizi gözləyir.
+Give it to me, please.|Onu mənə ver, zəhmət olmasa.
+I don't know him.|Onu tanımıram.
+We visit them every week.|Hər həftə onlara baş çəkirik.
+Listen to her!|Ona qulaq as!
+Can you help us?|Bizə kömək edə bilərsən?
+He always helps me.|O, həmişə mənə kömək edir.
+I like it very much.|Bu, çox xoşuma gəlir.
+Send them an email.|Onlara e-poçt göndər.
+She gives him a present.|O, ona hədiyyə verir.
+Look at me!|Mənə bax!
+I'm talking to you.|Səninlə danışıram.
+Can I go with you?|Səninlə gedə bilərəm?
+Ask him, not me.|Ondan soruş, məndən yox.
+I miss them a lot.|Onlar üçün çox darıxıram.
+The teacher likes us.|Müəllim bizi sevir.
+@a1-u15-l2
+This book is yours.|Bu kitab səninkidir.
+That car is his.|O maşın onunkudur.
+The red bag is hers.|Qırmızı çanta onunkudur.
+These seats are ours.|Bu yerlər bizimkidir.
+That house is theirs.|O ev onlarınkıdır.
+Is this coffee yours or mine?|Bu qəhvə səninkidir, yoxsa mənimki?
+My phone is old, but yours is new.|Mənim telefonum köhnədir, amma səninki yenidir.
+The blue car is mine.|Mavi maşın mənimkidir.
+Whose umbrella is this? It's mine.|Bu kimin çətiridir? Mənimkidir.
+Our flat is smaller than theirs.|Bizim mənzil onlarınkından kiçikdir.
+Is this pen his?|Bu qələm onunkudur?
+No, it's hers.|Xeyr, o qızınkıdır.
+The choice is yours.|Seçim səninkidir.
+These keys aren't mine.|Bu açarlar mənim deyil.
+Your idea is better than mine.|Sənin fikrin mənimkindən yaxşıdır.
+Their garden is bigger than ours.|Onların bağı bizimkindən böyükdür.
+That jacket is mine, not yours.|O gödəkçə mənimkidir, səninki deyil.
+Is that dog yours?|O it səninkidir?
+The money is ours.|Pul bizimkidir.
+This room is hers.|Bu otaq onunkudur.
+@a1-u15-l3
+Whose bag is this?|Bu kimin çantasıdır?
+It's my sister's.|Bacımınkıdır.
+Whose car is outside?|Çöldəki maşın kimindir?
+Whose phone is ringing?|Kimin telefonu zəng çalır?
+Whose turn is it?|Növbə kimindir?
+It's your turn.|Növbə səninkidir.
+Whose book is this?|Bu kimin kitabıdır?
+It's the teacher's.|Müəlliminkidir.
+Whose shoes are these?|Bu ayaqqabılar kimindir?
+They're my brother's.|Qardaşımınkıdır.
+Whose house is that?|O ev kimindir?
+It's my grandparents'.|Babamla nənəminkidir.
+Whose idea was it?|Bu kimin fikri idi?
+Whose coat is on the chair?|Stulun üstündəki palto kimindir?
+Whose dog is this?|Bu it kimindir?
+I don't know whose it is.|Kimin olduğunu bilmirəm.
+Whose glasses are these?|Bu eynək kimindir?
+They're Leyla's glasses.|Bu, Leylanın eynəyidir.
+Whose birthday is today?|Bu gün kimin ad günüdür?
+Whose children are they?|Onlar kimin uşaqlarıdır?
+@a1-u15-l4
+Rauf is my best friend.|Rauf mənim ən yaxın dostumdur.
+We are friends from school.|Biz məktəb dostlarıyıq.
+My friend lives next door.|Dostum qonşuluqda yaşayır.
+We play football together.|Biz birlikdə futbol oynayırıq.
+A good friend always helps you.|Yaxşı dost həmişə sənə kömək edir.
+I have a lot of friends at work.|İşdə çoxlu dostum var.
+My friends are very funny.|Dostlarım çox zarafatcıldır.
+We often chat on the phone.|Biz tez-tez telefonla söhbət edirik.
+My friend and I like the same music.|Dostumla mən eyni musiqini sevirik.
+I meet my friends every Friday.|Hər cümə dostlarımla görüşürəm.
+She is a very good friend.|O, çox yaxşı dostdur.
+We know each other very well.|Biz bir-birimizi çox yaxşı tanıyırıq.
+My friend is always there for me.|Dostum həmişə yanımdadır.
+I trust my friends.|Dostlarıma güvənirəm.
+We are friends for ten years.|On ildir ki, dostuq.
+My new friend is from Spain.|Yeni dostum İspaniyadandır.
+We travel together every summer.|Hər yay birlikdə səyahət edirik.
+I miss my old friends.|Köhnə dostlarım üçün darıxıram.
+Friends are very important to me.|Dostlar mənim üçün çox vacibdir.
+Let's be friends!|Gəl dost olaq!
+@a1-u15-l5
+I give my father a book.|Atama kitab verirəm.
+He buys his wife flowers.|O, həyat yoldaşına gül alır.
+My friends send me presents.|Dostlarım mənə hədiyyə göndərir.
+This present is from my aunt.|Bu hədiyyə xalamdandır.
+I want to buy her a watch.|Ona saat almaq istəyirəm.
+Do you like your present?|Hədiyyən xoşuna gəlir?
+I love it! Thank you!|Çox xoşuma gəlir! Təşəkkür edirəm!
+We give children sweets on holidays.|Bayramlarda uşaqlara şirniyyat veririk.
+What can I buy for my mother?|Anama nə ala bilərəm?
+She gives her son a new bike.|O, oğluna yeni velosiped verir.
+I wrap the present in red paper.|Hədiyyəni qırmızı kağıza bükürəm.
+They give us a lot of help.|Onlar bizə çox kömək edirlər.
+My grandmother knits me a scarf.|Nənəm mənə şərf toxuyur.
+This is a small present for you.|Bu, sənin üçün kiçik bir hədiyyədir.
+I send my cousin a card.|Xalaoğluma açıqca göndərirəm.
+He shows me his new phone.|O, mənə yeni telefonunu göstərir.
+Can you lend me your car?|Maşınını mənə verə bilərsən?
+I bring my teacher flowers.|Müəllimimə gül gətirirəm.
+Please give him this letter.|Zəhmət olmasa, bu məktubu ona ver.
+The best present is time with family.|Ən yaxşı hədiyyə ailə ilə keçirilən vaxtdır.
+@a1-u16-l1
+Hello, my name is Kamran.|Salam, mənim adım Kamrandır.
+I'm twenty-three years old.|İyirmi üç yaşım var.
+I'm from Sumgait, but I live in Baku.|Sumqayıtdanam, amma Bakıda yaşayıram.
+I work as a programmer.|Proqramçı işləyirəm.
+I have a brother and a sister.|Bir qardaşım və bir bacım var.
+I like reading and swimming.|Kitab oxumağı və üzməyi sevirəm.
+I can speak three languages.|Üç dildə danışa bilirəm.
+I'm learning English now.|İndi ingilis dili öyrənirəm.
+My favourite food is dolma.|Sevimli yeməyim dolmadır.
+I'm a friendly person.|Mən dostcanlı insanam.
+I live with my parents.|Valideynlərimlə yaşayıram.
+At the weekend I meet my friends.|Həftəsonu dostlarımla görüşürəm.
+I don't like getting up early.|Tez oyanmağı sevmirəm.
+I'm going to travel to London.|Londona səyahət edəcəyəm.
+My dream is to work abroad.|Arzum xaricdə işləməkdir.
+I have a cat called Toplan.|Toplan adlı pişiyim var.
+I study at the university.|Universitetdə oxuyuram.
+I'm interested in music.|Musiqi ilə maraqlanıram.
+That's all about me.|Mənim haqqımda bu qədər.
+Nice to meet you all!|Hamınızla tanış olmağıma şadam!
+@a1-u16-l2
+My favourite place is my grandmother's garden.|Sevimli yerim nənəmin bağıdır.
+It's very quiet and green.|Orası çox sakit və yaşıllıqdır.
+There are many fruit trees.|Çoxlu meyvə ağacı var.
+I go there every summer.|Ora hər yay gedirəm.
+I read books under the trees.|Ağacların altında kitab oxuyuram.
+The air is very fresh there.|Orada hava çox təmizdir.
+I feel happy in this place.|Bu yerdə özümü xoşbəxt hiss edirəm.
+My favourite café is in the old city.|Sevimli kafem İçərişəhərdədir.
+They make very good coffee.|Orada çox yaxşı qəhvə hazırlayırlar.
+I love the view from the window.|Pəncərədən görünən mənzərəni çox sevirəm.
+The boulevard is beautiful at night.|Gecə bulvar gözəl olur.
+I walk there with my friends.|Ora dostlarımla gəzməyə gedirəm.
+There is a small library near my house.|Evimin yanında kiçik kitabxana var.
+It is my favourite place to study.|Ora dərs oxumaq üçün sevimli yerimdir.
+The mountains in Guba are amazing.|Qubadakı dağlar heyrətamizdir.
+I like the sound of the sea.|Dənizin səsini sevirəm.
+My room is my favourite place at home.|Otağım evdəki sevimli yerimdir.
+It's not big, but it's cosy.|Böyük deyil, amma rahatdır.
+What is your favourite place?|Sevimli yerin haradır?
+I want to show you my favourite park.|Sənə sevimli parkımı göstərmək istəyirəm.
+@a1-u16-l3
+I get up at seven o'clock.|Saat yeddidə oyanıram.
+After that, I take a shower.|Ondan sonra duş qəbul edirəm.
+Then I have breakfast.|Sonra səhər yeməyi yeyirəm.
+At eight I leave home.|Saat səkkizdə evdən çıxıram.
+I go to work by metro.|İşə metro ilə gedirəm.
+I work from nine to five.|Doqquzdan beşə qədər işləyirəm.
+At one o'clock I have lunch.|Saat birdə nahar edirəm.
+After work, I go to the gym.|İşdən sonra idman zalına gedirəm.
+In the evening I cook dinner.|Axşam şam yeməyi bişirirəm.
+After dinner, I watch TV.|Şam yeməyindən sonra televizora baxıram.
+Sometimes I call my friends.|Bəzən dostlarıma zəng edirəm.
+Before bed, I read a book.|Yatmazdan əvvəl kitab oxuyuram.
+Finally, I go to bed at eleven.|Nəhayət, saat on birdə yatıram.
+My days are busy but happy.|Günlərim gərgin, amma xoşdur.
+On Fridays I finish work early.|Cümə günləri işi tez bitirirəm.
+I usually have coffee at eleven.|Adətən saat on birdə qəhvə içirəm.
+I walk home from the metro.|Metrodan evə piyada gedirəm.
+I help my mother in the evening.|Axşam anama kömək edirəm.
+I check my emails in the morning.|Səhər e-poçtlarımı yoxlayıram.
+This is a normal day for me.|Bu, mənim üçün adi bir gündür.
+@a1-u16-l4
+I'm so happy to write to you.|Sənə yazdığım üçün çox şadam.
+I hope you are well.|Ümid edirəm ki, yaxşısan.
+I'm writing to tell you my news.|Sənə xəbərlərimi danışmaq üçün yazıram.
+I have a new job!|Yeni işim var!
+I work in a big company now.|İndi böyük bir şirkətdə işləyirəm.
+My colleagues are very nice.|İş yoldaşlarım çox xoş insanlardır.
+I'm also learning English.|Həm də ingilis dili öyrənirəm.
+I can write letters in English now!|İndi ingiliscə məktub yaza bilirəm!
+How is your family?|Ailən necədir?
+Please say hello to your parents.|Valideynlərinə salam söylə.
+When are you coming to Baku?|Bakıya nə vaxt gəlirsən?
+I want to show you the city.|Sənə şəhəri göstərmək istəyirəm.
+Write to me soon.|Mənə tezliklə yaz.
+I miss our long talks.|Uzun söhbətlərimiz üçün darıxıram.
+The weather here is sunny and warm.|Burada hava günəşli və istidir.
+I'm going to visit you in summer.|Yayda sənə qonaq gələcəyəm.
+Thank you for your last letter.|Son məktubun üçün təşəkkür edirəm.
+I send you my best wishes.|Sənə ən xoş arzularımı göndərirəm.
+With love, your friend Leyla.|Sevgilərlə, dostun Leyla.
+See you soon!|Tezliklə görüşərik!
+@a1-u16-l5
+I can introduce myself in English.|Özümü ingiliscə təqdim edə bilirəm.
+I can talk about my family.|Ailəm haqqında danışa bilirəm.
+I can order food in a café.|Kafedə yemək sifariş edə bilirəm.
+I can ask for directions.|Yolu soruşa bilirəm.
+I can tell the time.|Saatı deyə bilirəm.
+I can talk about my day.|Günüm haqqında danışa bilirəm.
+I can describe my house.|Evimi təsvir edə bilirəm.
+I can talk about the past.|Keçmiş haqqında danışa bilirəm.
+I can talk about my plans.|Planlarım haqqında danışa bilirəm.
+I know many new words.|Çoxlu yeni söz bilirəm.
+My English is better now.|İngiliscəm indi daha yaxşıdır.
+I'm proud of myself.|Özümlə fəxr edirəm.
+Learning English is fun.|İngilis dili öyrənmək maraqlıdır.
+I practise every day.|Hər gün məşq edirəm.
+I want to learn more.|Daha çox öyrənmək istəyirəm.
+Next I'm going to study A2.|Növbəti mərhələdə A2 öyrənəcəyəm.
+I'm not afraid to speak English now.|Artıq ingiliscə danışmaqdan qorxmuram.
+Thank you for learning with us!|Bizimlə öyrəndiyin üçün təşəkkürlər!
+Let's go to the next step!|Növbəti addıma keçək!
+I did it!|Bacardım!

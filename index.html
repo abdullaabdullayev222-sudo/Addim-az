@@ -728,6 +728,11 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
 <script src="a1-more.js"></script>
 <script src="a1-examples.js"></script>
 <script src="examples-more.js"></script>
+<script src="sent-a1.js"></script>
+<script src="sent-a2.js"></script>
+<script src="sent-b1.js"></script>
+<script src="sent-b2.js"></script>
+<script src="sent-c1.js"></script>
 <script src="more-lib.js"></script>
 <script src="more-a2.js"></script>
 <script src="more-a2b.js"></script>
@@ -1318,6 +1323,8 @@ function circlePool(x){
   learns.forEach(l=>l.ex.forEach(e=>addS(e[0],e[1])));
   x.items.forEach(i=>{if(i.t==='order'||i.t==='speak')addS([].concat(i.en)[0],i.az);if(i.t==='listen'||i.t==='dict')addS(i.en,'')});
   ((window.A1_EX||{})[x.id]||(window.EX_MORE||{})[x.id]||[]).forEach(e=>addS(e[0],e[1]));
+  // əlavə cümlə bankı (sent-*.js): hər dərsə mövzusuna uyğun ~20 yeni cümlə — dərslər təkrarçı olmasın
+  ((window.MORE_SENT||{})[x.id]||[]).forEach(e=>{const [en,az]=String(e).split('|');addS(en,az)});
   return {learns,mcs,vocab,sents}}
 function circleItems(x,part){const P=circlePool(x),S2=P.sents,V=P.vocab,az=S2.filter(s=>s.az);
   const at=(arr,i)=>arr.length?arr[((i%arr.length)+arr.length)%arr.length]:null;
@@ -1334,7 +1341,8 @@ function circleItems(x,part){const P=circlePool(x),S2=P.sents,V=P.vocab,az=S2.fi
   const vAz=w=>ok2(w&&w.az&&{t:'mc',q:'«'+w.az+'» ingiliscə necədir?',o:[w.en].concat(others(V.filter(o=>o===w||o.az!==w.az),w,3,o=>o.en)),e:w.en+' — '+w.az});
   const vEn=w=>ok2(w&&w.az&&{t:'mc',q:'«'+w.en+'» nə deməkdir?',o:[w.az].concat(others(V,w,3,o=>o.az)),e:w.en+' — '+w.az});
   const vListen=w=>ok2(w&&V.length>=3&&{t:'listen',en:w.en,o:[w.en].concat(others(V,w,2,o=>o.en))});
-  const M=P.mcs,used=new Set();let it=[],ca=part*3,cs=part*3+1;
+  // hər hissə cümlə bankının öz payından başlayır — 4 dərs eyni cümlələri təkrarlamasın
+  const M=P.mcs,used=new Set();let it=[],ca=Math.floor(part*az.length/4),cs=Math.floor(part*S2.length/4)+Math.floor(S2.length/8);
   const pick=(arr,st)=>{if(!arr.length)return null;for(let j=0;j<arr.length;j++){const s=arr[(st+j)%arr.length];if(!used.has(s.en)){used.add(s.en);return s}}return arr[st%arr.length]};
   const A=()=>pick(az,ca++),Sx=()=>pick(S2,cs++);
   if(part===0)it=[...P.learns,at(M,0),vAz(at(V,0)),at(M,1),vAz(at(V,1)),vListen(at(V,0)),listenS(Sx()),vEn(at(V,2)),orderS(A()),trEn(A()),dictS(Sx()),vAz(at(V,3)),orderS(A()),speakS(A())];
