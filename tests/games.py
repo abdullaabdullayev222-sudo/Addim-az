@@ -46,8 +46,8 @@ with sync_playwright() as p:
     check('5-ci tab «Oyun» var', m.locator('#tabs a[data-k="games"]').count()==1)
     check('ana səhifədə Oyunlar kartı', m.locator('#gamesCard').is_visible())
     m.click('#tabs a[data-k="games"]'); m.wait_for_timeout(700)
-    check('oyun zalı: 4 oyun kartı yan-yana + duel arenası', m.locator('#gsBox .gtile').count()==4 and 'Şimşək Qarışığı' in m.inner_text('#gsBox') and m.locator('#gsBox .arena').count()==1)
-    bx=[m.locator('#gsBox .gtile').nth(i).bounding_box() for i in range(2)]
+    check('oyun zalı: 4 oyun kartı yan-yana + duel arenası', m.locator('#gsBox .ghtile').count()==4 and 'Şimşək Qarışığı' in m.inner_text('#gsBox') and m.locator('#gsBox .arena').count()==1)
+    bx=[m.locator('#gsBox .ghtile').nth(i).bounding_box() for i in range(2)]
     check('telefonda kartlar 2-2 yan-yana', abs(bx[0]['y']-bx[1]['y'])<2 and bx[1]['x']>bx[0]['x'])
     # determinism and variety
     a=m.evaluate("JSON.stringify(genGame(12345,'a1'))"); a2=m.evaluate("JSON.stringify(genGame(12345,'a1'))"); c=m.evaluate("JSON.stringify(genGame(999,'a1'))")

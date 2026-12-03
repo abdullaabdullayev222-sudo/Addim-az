@@ -175,14 +175,14 @@ body:has(#v-game.on) #walker{display:none!important}.gcard span.pchip{display:in
 .ghero{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px;padding:18px;border-radius:24px;margin-bottom:14px;color:#fff;background:radial-gradient(circle at 85% 20%,#ffffff33 0 18%,transparent 19%),linear-gradient(135deg,#5b3cc4,#db2777);box-shadow:0 10px 24px #5b3cc433}
 .ghero h2{margin:0;color:#fff;font-size:26px}.ghero p{margin:4px 0 0;opacity:.9;font-weight:600}.gstats{display:flex;flex-wrap:wrap;gap:6px}.gstats span{background:#ffffff26;border:1px solid #ffffff40;border-radius:12px;padding:5px 10px;font-size:13px;font-weight:700}
 .gwrap{container-type:inline-size}.ggrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@container (min-width:640px){.ggrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
-.gtile{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;border:0;border-radius:26px;padding:14px 10px 14px;cursor:pointer;color:#fff;min-height:200px;height:auto;font:inherit;transition:transform .15s,box-shadow .15s;-webkit-tap-highlight-color:transparent}
-.gtile:hover{transform:translateY(-3px)}.gtile:active{transform:translateY(2px) scale(.98)}
-.gtile .tbg{position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#ffffff40 0 30%,transparent 31%),radial-gradient(circle at 15% 85%,#ffffff1f 0 14%,transparent 15%);pointer-events:none}
-.gtile b{position:relative;font-size:17px;line-height:1.15;text-shadow:0 2px 0 #0002}.gtile small{position:relative;opacity:.92;font-weight:700;font-size:12.5px}
+.ghtile{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;border:0;border-radius:26px;padding:14px 10px 14px;cursor:pointer;color:#fff;min-height:200px;height:auto;font:inherit;transition:transform .15s,box-shadow .15s;-webkit-tap-highlight-color:transparent}
+.ghtile:hover{transform:translateY(-3px)}.ghtile:active{transform:translateY(2px) scale(.98)}
+.ghtile .tbg{position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#ffffff40 0 30%,transparent 31%),radial-gradient(circle at 15% 85%,#ffffff1f 0 14%,transparent 15%);pointer-events:none}
+.ghtile b{position:relative;font-size:17px;line-height:1.15;text-shadow:0 2px 0 #0002}.ghtile small{position:relative;opacity:.92;font-weight:700;font-size:12.5px}
 .ttag{position:absolute;top:10px;left:10px;font-size:10.5px;font-weight:900;background:#ffffff30;border-radius:10px;padding:3px 7px}.ttag.pt{background:#1e1b3acc;color:#ffd84d}
 .tbest{position:relative;margin-top:6px;font-size:12px;font-weight:900;background:#0000002a;border-radius:10px;padding:3px 8px}
 .tart{position:relative;height:104px;width:100%;display:grid;place-items:center;margin:14px 0 4px}.tart svg{width:96px;height:100px;animation:tfloat 3.2s ease-in-out infinite;filter:drop-shadow(0 6px 6px #0003)}
-.gtile:nth-child(2) .tart svg{animation-delay:-.8s}.gtile:nth-child(3) .tart svg{animation-delay:-1.6s}.gtile:nth-child(4) .tart svg{animation-delay:-2.4s}@keyframes tfloat{50%{transform:translateY(-6px)}}
+.ghtile:nth-child(2) .tart svg{animation-delay:-.8s}.ghtile:nth-child(3) .tart svg{animation-delay:-1.6s}.ghtile:nth-child(4) .tart svg{animation-delay:-2.4s}@keyframes tfloat{50%{transform:translateY(-6px)}}
 .t-bolt{background:linear-gradient(160deg,#ffcf3d,#ff8a1c);box-shadow:0 6px 0 #d96a00}.t-duel{background:linear-gradient(160deg,#8b5cf6,#db2777);box-shadow:0 6px 0 #8a1a5a}
 .t-owl{background:linear-gradient(160deg,#f6a54c,#b4632a);box-shadow:0 6px 0 #7d3f14}.t-cat{background:linear-gradient(160deg,#38bdf8,#2f5fe1);box-shadow:0 6px 0 #1e3a9a}
 .tsw .sw1{transform-origin:60px 55px;animation:sw1 2s ease-in-out infinite}.tsw .sw2{transform-origin:60px 55px;animation:sw2 2s ease-in-out infinite}.tsw .spk{transform-origin:60px 40px;animation:spk 2s infinite}
@@ -1290,7 +1290,7 @@ const isDone=id=>S.course[id]!=null;
 const LVORD=['a1','a2','b1','b2','c1'];
 const unlocked=id=>{const lvid=ALL.find(b=>b.x.id===id).lv.id;if(S.placed&&LVORD.indexOf(lvid)<LVORD.indexOf(S.placed))return true;const seq=ALL.filter(a=>a.lv.id===ALL.find(b=>b.x.id===id).lv.id),i=seq.findIndex(a=>a.x.id===id);return i===0||isDone(id)||isDone(seq[i-1].x.id)};
 const nextLesson=()=>ALL.find(a=>a.lv.id===S.lvl&&!isDone(a.x.id))||ALL.find(a=>!isDone(a.x.id))||null;
-const norm2=s=>String(s).toLowerCase().replace(/[’`]/g,"'").replace(/[^a-z0-9' ]/g,' ').replace(/\s+/g,' ').trim();
+const norm2=s=>String(s).toLowerCase().replace(/[’`]/g,"'").replace(/(\d),(\d)/g,'$1$2').replace(/[^a-z0-9' ]/g,' ').replace(/\s+/g,' ').trim();
 const toks=s=>s.split(' ').map(w=>w.replace(/[.,!?]/g,'')).filter(Boolean);
 function renderNext(){const n=nextLesson(),el=$('nextCard');
   if(!n){el.innerHTML=`<div class="lv">${IC.course}</div><span><small>Kurs</small><strong>Bütün dərsləri keçdin! Yeni bölmələr tezliklə.</strong></span>`;el.onclick=null;return}
@@ -1331,7 +1331,7 @@ function circleItems(x,part){const P=circlePool(x),S2=P.sents,V=P.vocab,az=S2.fi
   const others=(arr,cur,k,f)=>arr.filter(o=>o!==cur).map(f).filter((v,i,a)=>v&&v!==f(cur)&&a.indexOf(v)===i).slice(0,k);
   const ok2=i=>i&&i.o&&i.o.length>=2?i:null;
   const toks2=s=>new Set(s.toLowerCase().replace(/[.,!?]/g,'').split(/\s+/));
-  const extra=s=>{const t=toks2(s.en);return S2.filter(o=>o!==s).flatMap(o=>o.en.replace(/[.,!?]/g,'').split(/\s+/)).map(w=>w.toLowerCase()).filter((w,i,a)=>w.length>2&&!t.has(w)&&a.indexOf(w)===i).slice(0,2)};
+  const extra=s=>{const t=toks2(s.en);return S2.filter(o=>o!==s).flatMap(o=>o.en.replace(/[.,!?]/g,'').split(/\s+/)).map(w=>/^i('|$)/i.test(w)?'I'+w.slice(1).toLowerCase():w.toLowerCase()).filter((w,i,a)=>w.length>2&&!t.has(w.toLowerCase())&&a.indexOf(w)===i).slice(0,2)};
   const listenS=s=>ok2(s&&{t:'listen',en:s.en,o:[s.en].concat(others(S2,s,2,o=>o.en))});
   const orderS=s=>s&&(s.az?{t:'order',az:s.az,en:s.en,extra:extra(s)}:{t:'dict',en:s.en,extra:extra(s)});
   const dictS=s=>s&&{t:'dict',en:s.en,extra:extra(s)};

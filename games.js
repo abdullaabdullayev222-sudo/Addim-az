@@ -27,14 +27,15 @@ function gamePool(lv){if(GPOOL[lv])return GPOOL[lv];
   return GPOOL[lv]={words,sents,lis}}
 function genGame(seed,lv){const P=gamePool(lv),r=mulberry(seed>>>0),used=new Set();
   const pick=(arr,f)=>{if(!arr.length)return null;for(let t=0;t<80;t++){const x=arr[Math.floor(r()*arr.length)],k=x.en||x;if(!used.has(k)&&(!f||f(x))){used.add(k);return x}}return null};
-  const dist=(arr,cur,k,g)=>{const out=[],seen=new Set([g(cur)]);for(let t=0;t<300&&out.length<k;t++){const v=g(arr[Math.floor(r()*arr.length)]);if(v&&!seen.has(v)){seen.add(v);out.push(v)}}return out};
+  const dist=(arr,cur,k,g,ok)=>{const out=[],seen=new Set([g(cur)]);for(let t=0;t<300&&out.length<k;t++){const x=arr[Math.floor(r()*arr.length)],v=g(x);if(v&&!seen.has(v)&&(!ok||ok(x))){seen.add(v);out.push(v)}}return out};
+  const same=(a,b)=>String(a).toLowerCase().trim()===String(b).toLowerCase().trim();
   const B={
-    vAz:()=>{const w=pick(P.words);return w&&{k:'mc',q:`«${w.az}»`,sub:'ingiliscə necədir?',a:w.en,o:shuffle([w.en,...dist(P.words,w,3,o=>o.en)],r),say:w.en}},
-    vEn:()=>{const w=pick(P.words);return w&&{k:'mc',q:`«${w.en}»`,sub:'nə deməkdir?',a:w.az,o:shuffle([w.az,...dist(P.words,w,3,o=>o.az)],r),say:w.en}},
+    vAz:()=>{const w=pick(P.words);return w&&{k:'mc',q:`«${w.az}»`,sub:'ingiliscə necədir?',a:w.en,o:shuffle([w.en,...dist(P.words,w,3,o=>o.en,o=>!same(o.az,w.az))],r),say:w.en}},
+    vEn:()=>{const w=pick(P.words);return w&&{k:'mc',q:`«${w.en}»`,sub:'nə deməkdir?',a:w.az,o:shuffle([w.az,...dist(P.words,w,3,o=>o.az,o=>!same(o.az,w.az))],r),say:w.en}},
     listen:()=>{const s=pick(P.lis);return s&&{k:'listen',a:s,o:shuffle([s,...dist(P.lis,s,2,o=>o)],r)}},
-    tf:()=>{const w=pick(P.words);if(!w)return null;const t=r()<.5,f=dist(P.words,w,1,o=>o.az)[0];return {k:'tf',en:w.en,az:t||!f?w.az:f,a:t||!f}},
+    tf:()=>{const w=pick(P.words);if(!w)return null;const t=r()<.5,f=dist(P.words,w,1,o=>o.az,o=>!same(o.az,w.az)&&!same(o.en,w.en))[0];return {k:'tf',en:w.en,az:t||!f?w.az:f,a:t||!f}},
     spell:()=>{const w=pick(P.words,x=>/^[a-z]{3,8}$/i.test(x.en));if(!w)return null;const a=w.en.toLowerCase();let t=a.split('');for(let i=0;i<6&&t.join('')===a;i++)t=shuffle(t,r);return {k:'spell',az:w.az,a,tiles:t}},
-    order:()=>{const s=pick(P.sents);if(!s)return null;const toks=s.en.split(/\s+/);let t=toks;for(let i=0;i<6&&t.join(' ')===s.en;i++)t=shuffle(toks,r);return {k:'order',az:s.az,a:s.en,tiles:t}}};
+    order:()=>{const s=pick(P.sents);if(!s)return null;const toks=s.en.split(/\s+/).map(w=>w.replace(/[.,!?;:]+$/,'')).filter(Boolean),plain=toks.join(' ');let t=toks;for(let i=0;i<6&&t.join(' ')===plain;i++)t=shuffle(toks,r);return {k:'order',az:s.az,a:s.en,tiles:t}}};
   const plan=shuffle(['vAz','vEn','listen','tf','spell','order','vAz','tf','listen'],r).concat([r()<.5?'order':'spell']);
   return plan.map((k,i)=>{const q=B[k]()||B.vAz()||B.vEn();if(q&&i===plan.length-1)q.boss=1;return q}).filter(Boolean)}
 window.genGame=genGame;
@@ -92,7 +93,7 @@ function gShow(){if(!G||G.done)return;if(G.i>=G.qs.length)return gEnd();
     const draw=()=>{ln.innerHTML=got.map((i,n)=>`<button class="gtile w2 in" data-n="${n}">${esc(q.tiles[i])}</button>`).join('');
       ln.querySelectorAll('.in').forEach(b=>b.onclick=()=>{if(G.locked)return;const [i]=got.splice(+b.dataset.n,1);tiles[i].disabled=false;draw()})};
     tiles.forEach(t=>t.onclick=()=>{if(G.locked||t.disabled)return;play('tap');t.disabled=true;got.push(+t.dataset.i);draw();
-      if(got.length===q.tiles.length){const norm=s=>s.toLowerCase().replace(/[.,!?]/g,'').trim(),ok=norm(got.map(i=>q.tiles[i]).join(' '))===norm(q.a);
+      if(got.length===q.tiles.length){const norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/(\d),(\d)/g,'$1$2').replace(/[^a-z0-9' ]/g,' ').replace(/\s+/g,' ').trim(),ok=norm(got.map(i=>q.tiles[i]).join(' '))===norm(q.a);
         ln.classList.add(ok?'ok':'bad');if(!ok)ln.insertAdjacentHTML('afterend',`<p class="gfix">✔ ${esc(q.a)}</p>`);gAnswer(ok)}})}}
 function gAnswer(ok,late){if(!G||G.locked||G.done)return;G.locked=true;clearTimeout(G.tm);clearTimeout(G.lowT);
   const q=G.qs[G.i],used=Math.min(G.lim,performance.now()-G.t0),left=1-used/G.lim;G.ms+=Math.round(used);
@@ -210,7 +211,7 @@ function duelRow(d,kind){const op=kind==='mine'?(d.you==='a'?d.b:d.a):d.a,lv=esc
   const sc=d.status==='done'?`${d.you==='a'?d.a.score:d.b.score} – ${d.you==='a'?d.b.score:d.a.score}`:'';
   return `<a class="grow" href="#duel/${esc(d.id)}">${avatar(op&&op.name||'?',0,op&&op.look)}<span><b>${esc(op&&op.name||'Rəqib hələ yoxdur')}</b><small>${st}${sc?' · '+sc:''}</small></span><span class="go">›</span></a>`}
 async function renderGames(){const g=GM(),P=isPrem(),b=$('gsBox'),t=today(),played=Math.min(G_XP_GAMES,g.games[t]||0);
-  const tile=(id,cls,art,title,sub,best,prem)=>`<button class="gtile ${cls}" id="${id}"><span class="tbg"></span><span class="ttag ${prem?'pt':''}">${prem?(P?'👑 Premium':'🔒 Premium'):'Hamı üçün'}</span><span class="tart">${art}</span><b>${title}</b><small>${sub}</small>${best!=null?`<span class="tbest">🏆 ${best}</span>`:''}</button>`;
+  const tile=(id,cls,art,title,sub,best,prem)=>`<button class="ghtile ${cls}" id="${id}"><span class="tbg"></span><span class="ttag ${prem?'pt':''}">${prem?(P?'👑 Premium':'🔒 Premium'):'Hamı üçün'}</span><span class="tart">${art}</span><b>${title}</b><small>${sub}</small>${best!=null?`<span class="tbest">🏆 ${best}</span>`:''}</button>`;
   b.innerHTML=`<div class="ghero"><div><h2>Oyun zalı 🎮</h2><p>Oyna, gül, öyrən — oyunlar şimşəkcik xərcləmir.</p></div>
     <div class="gstats"><span>🎯 Bu gün <b>${played}/${G_XP_GAMES}</b> XP-li oyun</span><span>🏆 Rekord <b>${g.best||0}</b></span><span>⚔️ Duel qələbəsi <b>${g.wins||0}</b></span></div></div>
   <div class="gwrap"><div class="ggrid">${tile('gsPlay','t-bolt',gBolt().replace('gbolt bolt m-happy','gbolt bolt m-happy tchr'),'Şimşək Qarışığı','10 qarışıq sual · kombo 🔥',g.best||0,false)}
