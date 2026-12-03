@@ -17,6 +17,11 @@ const G_SAY={
   boss:['Son sual — BOSS! İkiqat xal 💣','Final! Bütün güc bura 💣']};
 const G_TITLE=c=>c>=10?['İngilis Dili Kralı 👑','Mükəmməl! Səndən müəllim çıxar.']:c>=8?['Lüğət Ninjası 🥷','Sürətli və dəqiq — çox az qalmışdı.']:c>=6?['Söz Ovçusu 🏹','Yaxşıdır! Bir az da məşq və zirvədəsən.']:c>=4?['Cəsur Tələbə 🎒','Başlanğıc pis deyil — yenə oyna, xalı qaldır.']:['Gələcəyin Ulduzu 🌱','Hər səhv bir dərsdir. Yenə cəhd et!'];
 
+
+/* oyun içi hərf/söz kartları: zal kartlarının stilindən asılı olmasın (köhnə keşdə belə düz görünsün) */
+(function(){if(document.getElementById('gTileFix'))return;const st=document.createElement('style');st.id='gTileFix';
+st.textContent='#gQ .gtile{position:static;display:inline-flex;align-items:center;justify-content:center;flex-direction:row;min-width:44px;min-height:0;height:48px;padding:0 12px;border-radius:14px;border:2px solid #d9d3f5;background:#fff;color:#1e1b3a;font-size:22px;font-weight:900;box-shadow:0 3px 0 #d9d3f5;overflow:visible;transform:none}#gQ .gtile.w2{font-size:17px;height:44px}#gQ .gtile:disabled{opacity:.25;box-shadow:none}#gQ .gtile.in{opacity:1}';
+document.head.appendChild(st)})();
 /* ---------- suallar: eyni seed + səviyyə = eyni suallar (duel üçün vacibdir) ---------- */
 const GPOOL={};
 function gamePool(lv){if(GPOOL[lv])return GPOOL[lv];

@@ -1692,7 +1692,7 @@ const h=new Date().getHours();$('greet').textContent=(h<12?'Sabahın xeyir!':h<1
 load();if(!S.uid){S.uid=S.me?S.me.id:newId();save()}if(AUTH)setTimeout(acctPull,300);if(S.me&&S.me.id!==S.uid)S.me.id=S.uid;drawSnd();drawHeader();fetchPrem();if(S.trk!==today()){S.trk=today();save();track('open')}applyFreeze();lostCheck();renderHome();if(S.pushDay!==today())setTimeout(pushSubscribe,2500);renderVideo($('vidHome'));if(!S.onboarded&&!location.hash)location.hash='welcome';route();setTimeout(()=>duelCheck(),3500);setTimeout(()=>{giftCheck();frInbox()},2200);sync();
 
 /* ---------- PWA ---------- */
-if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{});let had=!!navigator.serviceWorker.controller,rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl&&!(typeof GACT!=='undefined'&&GACT)){rl=true;location.reload()}})});
 const isStandalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 let deferred=null,dismissed=false;
