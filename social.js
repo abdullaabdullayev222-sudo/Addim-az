@@ -89,7 +89,7 @@ function giftShow(){const t=S.trial;if(!t)return;const h=location.hash.slice(1),
   if(!t.shown){t.shown=1;save();const d=azDate(t.until);
     sheet('Sənə hədiyyə! 🎁',`<div class="gift"><div class="gbox"><div class="glid"></div><div class="gbody"></div><div class="gstar">👑</div></div>
       <h2>${t.was?'+5 gün Premium — hədiyyə!':'5 gün Premium — pulsuz!'}</h2><p>${t.was?`Sənin Premium-un artıq aktiv idi — hədiyyə olaraq onun <b>üstünə 5 gün</b> əlavə etdik. İndi Premium <b>${d}</b> tarixinədək aktivdir.`:`Kod lazım deyil — artıq aktivdir (<b>${d}</b> tarixinədək).`}</p>
-      <ul class="gperks"><li>⚡ Limitsiz şimşəkcik — istədiyin qədər dərs</li><li>🚀 Gündə ilk 4 dərsə +50% XP</li><li>⚔️ Dostlarını duelə çağır</li><li>🎮 Premium oyunlar: Söz Ovu və Səs Detektivi</li><li>👑 Tac, eynək və xüsusi profil bəzəkləri</li></ul></div>`,'<button class="btn sun" id="gfOk">Yaşasın! 🎉</button>');
+      <ul class="gperks"><li>⚡ Limitsiz şimşəkcik — istədiyin qədər dərs</li><li>🚀 Gündə ilk 4 dərsə +50% XP</li><li>⚔️ Limitsiz duellər — istənilən oyunda</li><li>💬 Premium oyun: «Söhbət Ustası» — rol dialoqları</li><li>👑 Tac, eynək və xüsusi profil bəzəkləri</li></ul></div>`,'<button class="btn sun" id="gfOk">Yaşasın! 🎉</button>');
     $('gfOk').onclick=closeSheet;play('rank');confettiOnly();return}
   if(t.until&&!t.old&&!t.was&&Date.now()>t.until&&!t.endShown&&!isPrem()){t.endShown=1;save();const PC=window.ADDIM_CONFIG||{};
     sheet('Premium-u saxlamaq istəyirsən? 👑',`<p>5 günlük hədiyyə Premium-un bitdi. Bu günlərdə limitsiz dərs, duellər və Premium oyunlardan istifadə etdin.</p><p><b>${esc(PC.price||'5,9 AZN')}/${esc(PC.period||'ay')}</b> və ya <b>${esc(PC.priceYear||'49,9 AZN')}/il</b> ilə hamısını saxlaya bilərsən.</p>`,

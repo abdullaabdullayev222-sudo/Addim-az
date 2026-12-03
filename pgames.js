@@ -43,30 +43,30 @@ function pgEnd(kind,score,correct,total,extra,host){const g=GM(),t=today(),k='be
   const xp=g.games[t]<=G_XP_GAMES?Math.min(10,correct):0,c=document.querySelector('#gBox .chr');
   (host||$('gQ')).innerHTML=`<div class="gres"><div class="gbig">${score}</div><div class="note">xal · ${correct}/${total} ${extra||''}</div>${rec?'<div class="grec">🏆 Yeni rekord!</div>':`<div class="note">Rekordun: <b>${g[k]||0}</b></div>`}
     ${xp?`<p class="gxp" id="gXp">+${xp} XP</p>`:`<p class="lim">Bugünkü oyun XP-si ${G_XP_GAMES} oyunla məhdudlaşır.</p>`}
-    <button class="btn" id="pgAgain">🔁 Yenə oyna</button><a class="btn ghost" href="#games">Oyunlar</a></div>`;
+    <button class="btn" id="pgAgain">🔁 Yenə oyna</button><button class="btn duelb" id="pgDuel">⚔️ Dostunu duelə çağır</button><a class="btn ghost" href="#games">Oyunlar</a></div>`;
   if(correct>=total*.8){confettiOnly();if(rec)fireworks(2500)}if(xp)setTimeout(()=>addXP(xp,null,$('gXp')),400);
-  $('pgAgain').onclick=kind==='w'?wordHunt:detective;return c}
+  $('pgAgain').onclick=()=>kind==='w'?wordHunt():kind==='t'?__talk.start():detective();$('pgDuel').onclick=()=>__games.createDuel(kind==='w'?'word':kind==='t'?'talk':'det');return c}
 
 /* ================= SÖZ OVU ================= */
 let WH=null;
-function whBuild(lv){const P=gamePool(lv),N=8,cand=shuffle(P.words.filter(w=>/^[a-z]{3,7}$/i.test(w.en)));
+function whBuild(lv,rnd){rnd=rnd||Math.random;const P=gamePool(lv),N=8,cand=shuffle(P.words.filter(w=>/^[a-z]{3,7}$/i.test(w.en)),rnd);
   const dirs=lv==='a1'||lv==='a2'?[[0,1],[1,0],[1,1]]:[[0,1],[1,0],[1,1],[0,-1],[-1,1]];
   const G=Array.from({length:N},()=>Array(N).fill('')),words=[],seen=new Set();
   for(const w of cand){if(words.length>=6)break;const W=w.en.toLowerCase();if(seen.has(W)||words.some(x=>x.w.includes(W)||W.includes(x.w)))continue;
-    for(let t=0;t<60;t++){const [dr,dc]=dirs[Math.floor(Math.random()*dirs.length)],r=Math.floor(Math.random()*N),c=Math.floor(Math.random()*N),er=r+dr*(W.length-1),ec=c+dc*(W.length-1);
+    for(let t=0;t<60;t++){const [dr,dc]=dirs[Math.floor(rnd()*dirs.length)],r=Math.floor(rnd()*N),c=Math.floor(rnd()*N),er=r+dr*(W.length-1),ec=c+dc*(W.length-1);
       if(er<0||er>=N||ec<0||ec>=N)continue;let ok=true;for(let i=0;i<W.length;i++){const x=G[r+dr*i][c+dc*i];if(x&&x!==W[i]){ok=false;break}}if(!ok)continue;
       const cells=[];for(let i=0;i<W.length;i++){G[r+dr*i][c+dc*i]=W[i];cells.push((r+dr*i)*N+c+dc*i)}words.push({w:W,az:w.az,cells,found:false});seen.add(W);break}}
-  const L='eeeeaaaiiooonnrrsstttlldhcmupgbfwyk';for(let r=0;r<N;r++)for(let c=0;c<N;c++)if(!G[r][c])G[r][c]=L[Math.floor(Math.random()*L.length)];
+  const L='eeeeaaaiiooonnrrsstttlldhcmupgbfwyk';for(let r=0;r<N;r++)for(let c=0;c<N;c++)if(!G[r][c])G[r][c]=L[Math.floor(rnd()*L.length)];
   return {N,grid:G.flat(),words}}
-function wordHunt(){premGame('Söz Ovu',()=>{const lv=S.lvl||'a1',B=whBuild(lv);if(B.words.length<4)return toast('Söz tapılmadı');
-  WH={...B,lv,score:0,found:0,combo:0,t0:performance.now(),lim:120e3,done:false,sel:null};G=null;GACT=true;track('pgame','wordhunt');gPrefetch(B.words.map(w=>w.w));location.hash='game';
+function wordHunt(o){o=o||{};{const lv=o.lv||S.lvl||'a1',B=whBuild(lv,o.seed!=null?mulberry(o.seed>>>0):null);if(B.words.length<4)return toast('Söz tapılmadı');
+  WH={...B,lv,score:0,found:0,combo:0,t0:performance.now(),lim:120e3,done:false,sel:null,duel:o.duel||null};if(WH.duel)__games.DLIVE=()=>({duel:WH.duel,score:WH.score,correct:WH.found,ms:performance.now()-WH.t0});G=null;GACT=true;track('pgame','wordhunt');gPrefetch(B.words.map(w=>w.w));location.hash='game';
   $('gBox').innerHTML=`<div class="gtop"><button class="xbtn" id="whQ" aria-label="Oyundan çıx">×</button><div class="prog"><i id="gBar" style="width:0"></i></div><b class="gsc" id="gSc">0</b></div>
     <div class="gcom chrrow">${OWL}<span class="gsay" id="cSay"></span></div><div class="gtime"><i id="gTime"></i></div>
     <div id="gQ"><div class="whints" id="whH"></div><div class="wgrid" id="whG" lang="en" style="--n:${B.N}">${B.grid.map((l,i)=>`<button class="wc" data-i="${i}">${l}</button>`).join('')}</div>
     <p class="note" style="text-align:center">Barmağını sözün üzərində sürüşdür — və ya ilk və son hərfə toxun. Sözlər → ↓ ↘${lv==='a1'||lv==='a2'?'':' ← ↗'} istiqamətdədir.</p></div>`;
-  $('whQ').onclick=()=>{WH.done=true;clearTimeout(WH.tm);location.hash='games'};whHints();chrSay(pickL(OWL_SAY.start),'happy');
+  $('whQ').onclick=()=>{if(WH.duel&&!WH.done){whFinish(false);return}WH.done=true;clearTimeout(WH.tm);location.hash='games'};whHints();chrSay(pickL(OWL_SAY.start),'happy');
   const tb=$('gTime');tb.style.transition='none';tb.style.width='100%';void tb.offsetWidth;tb.style.transition=`width ${WH.lim}ms linear`;tb.style.width='0%';
-  WH.lowT=setTimeout(()=>tb.classList.add('low'),WH.lim*.75);WH.tm=setTimeout(()=>whFinish(false),WH.lim);whInput()})}
+  WH.lowT=setTimeout(()=>tb.classList.add('low'),WH.lim*.75);WH.tm=setTimeout(()=>whFinish(false),WH.lim);whInput()}}
 function whHints(end){$('whH').innerHTML=WH.words.map((w,i)=>w.found?`<span class="wh f c${i%6}" lang="en">✓ <b>${w.w}</b> · ${esc(w.az)}</span>`:end?`<span class="wh mi c${i%6}" data-w="${w.w}">✗ <b lang="en">${w.w}</b> · ${esc(w.az)}</span>`:`<span class="wh">${esc(w.az)} <i>(${w.w.length})</i></span>`).join('')}
 function whLine(a,b){const N=WH.N,ar=Math.floor(a/N),ac=a%N,br=Math.floor(b/N),bc=b%N,dr=Math.sign(br-ar),dc=Math.sign(bc-ac),n=Math.max(Math.abs(br-ar),Math.abs(bc-ac));
   if(!(ar===br||ac===bc||Math.abs(br-ar)===Math.abs(bc-ac)))return null;const out=[];for(let i=0;i<=n;i++)out.push((ar+dr*i)*N+ac+dc*i);return out}
@@ -96,25 +96,25 @@ function whFinish(all,left){if(WH.done)return;WH.done=true;clearTimeout(WH.tm);c
       const chip=document.querySelector('#whH .wh[data-w="'+w.w+'"]');if(chip){chip.classList.add('on');chip.scrollIntoView({block:'nearest'})}},k*650))}
   else{const bonus=Math.round((left||0)*300);WH.score+=bonus;$('gSc').textContent=WH.score;chrSay(`Hamısını tapdın! Vaxt bonusu +${bonus} 🎉`,'happy')}
   whHints(true);const note=$('gQ').querySelector('p.note');if(note)note.remove();
-  setTimeout(()=>{if(location.hash!=='#game'||!$('gQ'))return;$('gQ').insertAdjacentHTML('beforeend','<div id="whRes"></div>');pgEnd('w',WH.score,WH.found,WH.words.length,'söz tapıldı',$('whRes'));
+  const W=WH;setTimeout(()=>{if(location.hash!=='#game'||!$('gQ'))return;$('gQ').insertAdjacentHTML('beforeend','<div id="whRes"></div>');if(W.duel)__games.duelFinish({game:'word',score:W.score,correct:W.found,total:W.words.length,ms:performance.now()-W.t0,duel:W.duel,host:$('whRes')});else pgEnd('w',W.score,W.found,W.words.length,'söz tapıldı',$('whRes'));
     $('whRes').scrollIntoView({behavior:'smooth',block:'nearest'})},all?1200:miss.length*650+900)}
 
 /* ================= SƏS DETEKTİVİ ================= */
 let DT=null;
-function dtBuild(lv){const P=gamePool(lv),out=[],used=new Set(),vocab=P.words.map(w=>w.en.toLowerCase()).filter(w=>/^[a-z]{3,9}$/.test(w));
-  const sents=shuffle(P.lis.filter(s=>{const n=s.split(/\s+/).length;return n>=4&&n<=10}));
+function dtBuild(lv,rnd){rnd=rnd||Math.random;const P=gamePool(lv),out=[],used=new Set(),vocab=P.words.map(w=>w.en.toLowerCase()).filter(w=>/^[a-z]{3,9}$/.test(w));
+  const sents=shuffle(P.lis.filter(s=>{const n=s.split(/\s+/).length;return n>=4&&n<=10}),rnd);
   for(const s of sents){if(out.length>=8)break;if(used.has(s))continue;const toks=s.split(/\s+/),idx=toks.map((t,i)=>[t.replace(/[^A-Za-z']/g,''),i]).filter(([w])=>w.length>=3);if(!idx.length)continue;
-    const [orig,i]=idx[Math.floor(Math.random()*idx.length)],lo=orig.toLowerCase();
+    const [orig,i]=idx[Math.floor(rnd()*idx.length)],lo=orig.toLowerCase();
     const pool=vocab.filter(v=>v!==lo&&Math.abs(v.length-lo.length)<=2&&!toks.some(t=>t.toLowerCase().replace(/[^a-z']/g,'')===v)),same=pool.filter(v=>v[0]===lo[0]);
-    const rep=(same.length?same:pool)[Math.floor(Math.random()*(same.length?same:pool).length)];if(!rep)continue;
+    const rep=(same.length?same:pool)[Math.floor(rnd()*(same.length?same:pool).length)];if(!rep)continue;
     const fake=orig[0]===orig[0].toUpperCase()?rep[0].toUpperCase()+rep.slice(1):rep;used.add(s);
     out.push({s,i,orig,fake,toks:toks.map((t,k)=>k===i?t.replace(orig,fake):t)})}
   return out}
-function detective(){premGame('Səs Detektivi',()=>{const lv=S.lvl||'a1',R=dtBuild(lv);if(R.length<5)return toast('Cümlə tapılmadı');
-  DT={R,i:0,score:0,correct:0,combo:0,done:false};G=null;GACT=true;track('pgame','detective');gPrefetch(R.map(r=>r.s));location.hash='game';
+function detective(o){o=o||{};{const lv=o.lv||S.lvl||'a1',R=dtBuild(lv,o.seed!=null?mulberry(o.seed>>>0):null);if(R.length<5)return toast('Cümlə tapılmadı');
+  DT={R,i:0,score:0,correct:0,combo:0,done:false,ms:0,duel:o.duel||null};if(DT.duel)__games.DLIVE=()=>({duel:DT.duel,score:DT.score,correct:DT.correct,ms:DT.ms});G=null;GACT=true;track('pgame','detective');gPrefetch(R.map(r=>r.s));location.hash='game';
   $('gBox').innerHTML=`<div class="gtop"><button class="xbtn" id="dtQ" aria-label="Oyundan çıx">×</button><div class="prog"><i id="gBar" style="width:0"></i></div><b class="gsc" id="gSc">0</b></div>
     <div class="gcom chrrow">${CAT}<span class="gsay" id="cSay"></span></div><div class="gtime"><i id="gTime"></i></div><div id="gQ"></div>`;
-  $('dtQ').onclick=()=>{DT.done=true;clearTimeout(DT.tm);stopSpeech&&stopSpeech();location.hash='games'};chrSay(pickL(CAT_SAY.start),'think');setTimeout(dtShow,900)})}
+  $('dtQ').onclick=()=>{if(DT.duel&&!DT.done){clearTimeout(DT.tm);clearTimeout(DT.lowT);stopSpeech&&stopSpeech();dtEnd();return}DT.done=true;clearTimeout(DT.tm);stopSpeech&&stopSpeech();location.hash='games'};chrSay(pickL(CAT_SAY.start),'think');setTimeout(dtShow,900)}}
 function dtShow(){if(!DT||DT.done)return;if(DT.i>=DT.R.length)return dtEnd();const r=DT.R[DT.i],lim=20e3;DT.lock=true;DT.replay=2;
   $('gBar').style.width=(DT.i/DT.R.length*100)+'%';
   $('gQ').innerHTML=`<div class="gnum">Sübut ${DT.i+1} / ${DT.R.length}</div><p class="gsub">Dinlə: ekranda <b>bir söz</b> eşitdiyindən fərqlidir. O sözə toxun!</p>
@@ -126,13 +126,13 @@ function dtShow(){if(!DT||DT.done)return;if(DT.i>=DT.R.length)return dtEnd();con
   $('dRe').onclick=()=>{if(DT.replay<=0)return;DT.replay--;$('dRe').textContent=`🔁 Yenidən dinlə (${DT.replay})`;if(!DT.replay)$('dRe').disabled=true;pl()};
   $('dS').querySelectorAll('.dw').forEach(b=>b.onclick=()=>{if(!DT.lock)dtPick(+b.dataset.k,b)});
   gReady(r.s,7000).then(()=>{if(!DT||DT.R[DT.i]!==r)return;pl();setTimeout(go,400)})}
-function dtPick(k,btn){if(!DT||DT.lock||DT.done)return;DT.lock=true;clearTimeout(DT.tm);clearTimeout(DT.lowT);const r=DT.R[DT.i],ok=k===r.i,left=Math.max(0,1-(performance.now()-DT.t0)/20e3);
+function dtPick(k,btn){if(!DT||DT.lock||DT.done)return;DT.lock=true;clearTimeout(DT.tm);clearTimeout(DT.lowT);const r=DT.R[DT.i],ok=k===r.i,left=Math.max(0,1-(performance.now()-DT.t0)/20e3);DT.ms+=Math.min(20e3,performance.now()-DT.t0);
   const tb=$('gTime');tb.style.transition='none';tb.style.width=(left*100)+'%';const words=[...$('dS').children],tw=words[r.i];
   if(ok){DT.correct++;DT.combo++;const pts=Math.round((100+60*left)*(DT.combo>=3?1.5:1));DT.score+=pts;$('gSc').textContent=DT.score;gFloat('+'+pts);play('ok');chrSay(pickL(CAT_SAY.ok),'happy')}
   else{DT.combo=0;play('no');if(btn)btn.classList.add('bad');chrSay(k<0?pickL(CAT_SAY.late):pickL(CAT_SAY.no),'sad')}
   tw.classList.add('caught');tw.innerHTML=`<s>${esc(r.fake)}</s> <b>${esc(r.toks[r.i].replace(r.fake,r.orig))}</b>`;
   const mg=document.createElement('span');mg.className='dmag';tw.appendChild(mg);
   words.forEach(w=>w.disabled=true);$('dRe').disabled=true;setTimeout(()=>{if(!DT||DT.done)return;DT.i++;dtShow()},ok?1500:2400)}
-function dtEnd(){DT.done=true;$('gBar').style.width='100%';pgEnd('d',DT.score,DT.correct,DT.R.length,'şübhəli tapıldı');
+function dtEnd(){DT.done=true;$('gBar').style.width='100%';if(DT.duel){__games.DLIVE=null;return __games.duelFinish({game:'det',score:DT.score,correct:DT.correct,total:DT.R.length,ms:DT.ms,duel:DT.duel,host:$('gQ')})}pgEnd('d',DT.score,DT.correct,DT.R.length,'şübhəli tapıldı');
   chrSay(DT.correct>=7?'Sən əsl detektivsən! Şerlok qısqanır 🎩':DT.correct>=4?'Yaxşı iş! Növbəti işdə daha diqqətli 🔍':'Hər detektiv səhv edir. Yenə cəhd et! 🐾',DT.correct>=4?'happy':'sad')}
 window.__pg={wordHunt,detective,whBuild,dtBuild,get WH(){return WH},get DT(){return DT}};

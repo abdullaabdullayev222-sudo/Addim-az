@@ -1,0 +1,856 @@
+# Söhbət Ustası — səhnələr. Başlıq: @səviyyə|id|emoji|ad|A rolu|A emoji|B rolu|B emoji|məqsəd
+# Sətir: rol(A/B)|düzgün|qrammatik səhv|kobud və ya yersiz|tərcümə
+@a1|cafe1|☕|Kafedə sifariş|Ofisiant|🧑‍🍳|Müştəri|🙂|Müştəri istədiyini rahat sifariş etsin
+A|Hello! What would you like?|Hello! What you would like?|What do you want? Hurry up.|Salam! Nə istərdiniz?
+B|A cup of tea, please.|A cup of tea, pleases.|Tea. Now.|Bir fincan çay, zəhmət olmasa.
+A|Do you want sugar?|Do you wants sugar?|Sugar is bad for you, you know.|Şəkər istəyirsiniz?
+B|No, thank you.|No, thanks you.|Don't ask me stupid questions.|Yox, təşəkkür edirəm.
+A|Here you are. That's two manats.|Here you are. That two manats.|Pay me first.|Buyurun. İki manatdır.
+B|Thank you. Here's the money.|Thank you. Here are the money.|Expensive! Terrible café.|Təşəkkür edirəm. Pul buyurun.
+@a1|market1|🛒|Marketdə alış-veriş|Satıcı|🧑‍💼|Alıcı|🙂|Alıcı lazım olanı tapıb alsın
+A|Good morning! Can I help you?|Good morning! Can I helps you?|What are you looking at?|Sabahınız xeyir! Kömək edə bilərəm?
+B|Yes, I need some bread.|Yes, I needs some bread.|Help? I don't need you.|Bəli, mənə bir az çörək lazımdır.
+A|The bread is over there.|The bread are over there.|Find it yourself.|Çörək oradadır.
+B|How much is it?|How much it is?|Why is everything so expensive here?|Neçəyədir?
+A|It's one manat.|It one manat.|Can't you read the price?|Bir manatdır.
+B|Great, I'll take two.|Great, I take twos.|Fine, whatever.|Əla, iki dənə götürəcəyəm.
+@a1|class1|🏫|Sinifdə ilk gün|Müəllim|👩‍🏫|Şagird|🧒|Şagird özünü təqdim etsin
+A|Hello! What's your name?|Hello! What your name is?|Sit down and be quiet.|Salam! Adın nədir?
+B|My name is Murad.|My name are Murad.|Why do you want to know?|Adım Muraddır.
+A|Nice to meet you, Murad. How old are you?|Nice to meet you, Murad. How old you are?|You look very young.|Tanış olmağıma şadam, Murad. Neçə yaşın var?
+B|I'm ten years old.|I have ten years old.|That's a secret.|On yaşım var.
+A|Do you like English?|Do you likes English?|English is very hard for you.|İngilis dilini sevirsən?
+B|Yes, I like it very much.|Yes, I likes it very much.|No, it's boring.|Bəli, çox sevirəm.
+@a1|friend1|👋|Yeni dostla tanışlıq|Leyla|👩|Sən|🙂|Yeni tanışlıq xoş başlasın
+A|Hi! I'm Leyla. Are you new here?|Hi! I'm Leyla. Is you new here?|Who are you?|Salam! Mən Leylayam. Sən burada yenisən?
+B|Yes, I am. I'm from Ganja.|Yes, I is. I'm from Ganja.|Yes. Leave me alone.|Bəli. Mən Gəncədənəm.
+A|Welcome! Do you like Baku?|Welcome! Does you like Baku?|Ganja is boring.|Xoş gəlmisən! Bakını bəyənirsən?
+B|Yes, it's a beautiful city.|Yes, it a beautiful city.|It's too noisy.|Bəli, gözəl şəhərdir.
+A|Do you want to have lunch together?|Do you want have lunch together?|You can pay for my lunch.|Birlikdə nahar etmək istəyirsən?
+B|Sure, that's a great idea.|Sure, that a great idea.|No, I eat alone.|Əlbəttə, əla fikirdir.
+@a1|taxi1|🚕|Taksidə|Sürücü|🧔|Sərnişin|🙂|Sərnişin istədiyi yerə çatsın
+A|Hello! Where are you going?|Hello! Where you are going?|Get in quickly.|Salam! Hara gedirsiniz?
+B|To the airport, please.|To airport, please.|Just drive.|Hava limanına, zəhmət olmasa.
+A|OK. Is this your bag?|OK. Is this you bag?|Your bag is very big.|Yaxşı. Bu sizin çantanızdır?
+B|Yes, it is. Thank you.|Yes, it are. Thank you.|Don't touch my bag.|Bəli. Təşəkkür edirəm.
+A|We're here. That's twenty manats.|We're here. That's twenty manat is.|Twenty manats. No discount.|Çatdıq. İyirmi manatdır.
+B|Here you are. Have a nice day!|Here you is. Have a nice day!|That's too much!|Buyurun. Gününüz xoş keçsin!
+@a1|shop1|👕|Paltar mağazası|Satıcı|🧑‍💼|Alıcı|🙂|Alıcı uyğun ölçünü tapsın
+A|Hello! Can I help you?|Hello! Can I to help you?|Don't touch the clothes.|Salam! Kömək edə bilərəm?
+B|Yes, I like this T-shirt.|Yes, I likes this T-shirt.|No. I'm just looking. Go away.|Bəli, bu futbolkanı bəyənirəm.
+A|What size are you?|What size you are?|It's too small for you.|Hansı ölçüdə geyinirsiniz?
+B|Medium, please.|Mediums, please.|Guess.|Orta ölçü, zəhmət olmasa.
+A|Here you are. The changing room is there.|Here you are. The changing room are there.|Try it fast.|Buyurun. Paltar dəyişmə otağı oradadır.
+B|Thank you. It's perfect!|Thank you. It perfect!|It's ugly.|Təşəkkür edirəm. Mükəmməldir!
+@a1|doctor1|🩺|Həkim qəbulunda|Həkim|👨‍⚕️|Xəstə|🤒|Xəstə problemini aydın izah etsin
+A|Hello. What's the problem?|Hello. What the problem is?|Why are you here?|Salam. Nə problem var?
+B|I have a headache.|I has a headache.|You're the doctor. You tell me.|Başım ağrıyır.
+A|Do you have a temperature?|Do you has a temperature?|Don't cry.|Hərarətiniz var?
+B|Yes, a little.|Yes, a littles.|I don't know. Check it.|Bəli, bir az.
+A|Take this medicine and rest.|Take this medicine and rests.|Go home. Next!|Bu dərmanı qəbul edin və dincəlin.
+B|Thank you, doctor.|Thank you, doctors.|That's all?|Təşəkkür edirəm, həkim.
+@a1|hotel1|🏨|Otelə gəliş|Resepsionist|💁|Qonaq|🧳|Qonaq rahat yerləşsin
+A|Good evening! Welcome to our hotel.|Good evening! Welcome to we hotel.|Yes? What?|Axşamınız xeyir! Otelimizə xoş gəlmisiniz.
+B|Hello. I have a room for two nights.|Hello. I has a room for two nights.|I want a room. Now.|Salam. İki gecəlik otağım var.
+A|What's your name, please?|What your name, please?|Show me your passport.|Adınız, zəhmət olmasa?
+B|My name is Aysel Aliyeva.|My name is Aysel Aliyeva is.|Can't you find it?|Adım Aysel Əliyevadır.
+A|Here is your key. Room 25.|Here are your key. Room 25.|Take the key.|Açarınız buyurun. 25-ci otaq.
+B|Thank you very much.|Thank you very much you.|Is that all?|Çox sağ olun.
+@a1|bus1|🚌|Avtobusda yol soruşmaq|Sərnişin|👵|Turist|🧳|Turist düz dayanacaqda düşsün
+A|Excuse me, do you need help?|Excuse me, do you needs help?|You look lost.|Bağışlayın, köməyə ehtiyacınız var?
+B|Yes. Does this bus go to the centre?|Yes. Do this bus go to the centre?|Leave me alone.|Bəli. Bu avtobus mərkəzə gedir?
+A|Yes, it does.|Yes, it do.|Every bus goes there.|Bəli, gedir.
+B|Where do I get off?|Where I get off?|Tell me where.|Harada düşməliyəm?
+A|Get off at the third stop.|Get of at the third stop.|Ask the driver.|Üçüncü dayanacaqda düşün.
+B|Thank you for your help!|Thank you for you help!|OK.|Köməyinizə görə təşəkkür edirəm!
+@a1|phone1|📞|Telefonla dosta zəng|Rauf|👦|Sən|🙂|Həftəsonu üçün görüş təyin edilsin
+A|Hi! What are you doing?|Hi! What you are doing?|Why didn't you call me?|Salam! Nə edirsən?
+B|I'm reading a book.|I reading a book.|Nothing. Why?|Kitab oxuyuram.
+A|Do you want to play football on Saturday?|Do you want play football on Saturday?|You are bad at football.|Şənbə günü futbol oynamaq istəyirsən?
+B|Yes! What time?|Yes! What time it is?|Maybe. I don't know.|Hə! Saat neçədə?
+A|At ten o'clock in the park.|At ten o'clocks in the park.|Early. Don't be late.|Saat onda, parkda.
+B|Great! See you on Saturday.|Great! See you in Saturday.|OK, bye.|Əla! Şənbə görüşərik.
+@a1|bakery1|🥐|Çörək sexində|Satıcı|👩‍🍳|Alıcı|🙂|Alıcı istədiyi şirniyyatı alsın
+A|Hello! These cakes are fresh.|Hello! These cakes is fresh.|Buy something or go.|Salam! Bu tortlar təzədir.
+B|They look delicious!|They looks delicious!|They look old.|Çox dadlı görünürlər!
+A|Do you want chocolate or lemon?|Do you wants chocolate or lemon?|Chocolate is not for you.|Şokoladlı istəyirsiniz, yoxsa limonlu?
+B|Chocolate, please. Two pieces.|Chocolate, please. Two piece.|Lemon is terrible.|Şokoladlı, zəhmət olmasa. İki dilim.
+A|Here you are. Enjoy!|Here you is. Enjoy!|That's it?|Buyurun. Nuş olsun!
+B|Thank you. Have a nice day!|Thank you. Has a nice day!|Bye.|Təşəkkür edirəm. Gününüz xoş keçsin!
+@a1|library1|📚|Kitabxanada|Kitabxanaçı|👩‍💼|Oxucu|🙂|Oxucu kitab götürsün
+A|Hello. Can I help you?|Hello. Can I helping you?|Be quiet in the library.|Salam. Kömək edə bilərəm?
+B|Yes, I want a book about animals.|Yes, I want a book about animal.|Give me a book.|Bəli, heyvanlar haqqında kitab istəyirəm.
+A|They are on the second floor.|They is on the second floor.|Look for it yourself.|Onlar ikinci mərtəbədədir.
+B|Can I take two books?|Can I takes two books?|I want ten books.|İki kitab götürə bilərəm?
+A|Yes, you can. Bring them back in two weeks.|Yes, you can. Bring it back in two week.|Don't lose them.|Bəli, olar. İki həftəyə geri qaytarın.
+B|OK, thank you very much.|OK, thanks you very much.|Maybe I'll bring them back.|Yaxşı, çox sağ olun.
+@a1|park1|🌳|Parkda itlə gəzinti|İt sahibi|🧑|Uşaq|🧒|Uşaq iti nəzakətlə sığallasın
+A|Hello! Do you like dogs?|Hello! Do you likes dogs?|Don't touch my dog!|Salam! İtləri sevirsən?
+B|Yes, I love dogs! What's his name?|Yes, I love dogs! What his name?|Your dog is ugly.|Bəli, itləri çox sevirəm! Adı nədir?
+A|His name is Max. He's very friendly.|His name is Max. He very friendly.|Why do you ask?|Adı Maksdır. Çox mehribandır.
+B|Can I touch him?|Can I touches him?|I'm touching him now.|Ona toxuna bilərəm?
+A|Yes, of course. He likes children.|Yes, of course. He like children.|Be careful, he bites.|Bəli, əlbəttə. Uşaqları sevir.
+B|He's so soft! Thank you.|He's so soft! Thanks you.|He's dirty.|Çox yumşaqdır! Təşəkkür edirəm.
+@a1|fruit1|🍎|Bazarda meyvə|Satıcı|👨‍🌾|Alıcı|🙂|Alıcı təzə meyvə alsın
+A|Fresh apples! Very sweet!|Fresh apples! Very sweets!|Buy something.|Təzə alma! Çox şirindir!
+B|How much is a kilo?|How much are a kilo?|They look small.|Kilosu neçəyədir?
+A|Two manats a kilo.|Two manat a kilos.|Two manats. Don't argue.|Kilosu iki manatdır.
+B|Can I have three kilos, please?|Can I have three kilo, please?|Give me three kilos. Fast.|Üç kilo ala bilərəm, zəhmət olmasa?
+A|Of course. Anything else?|Of course. Anything elses?|That's a lot of apples.|Əlbəttə. Başqa bir şey?
+B|No, that's all. Thank you!|No, that all. Thank you!|No. Bye.|Yox, bu qədər. Təşəkkür edirəm!
+@a1|birthday1|🎂|Ad günü dəvəti|Nigar|👧|Sən|🙂|Dəvəti mehribanlıqla qəbul et
+A|Hi! It's my birthday on Friday.|Hi! It my birthday on Friday.|Did you forget my birthday?|Salam! Cümə günü ad günümdür.
+B|Happy birthday! How old are you?|Happy birthday! How old you are?|So what?|Ad günün mübarək! Neçə yaşın olur?
+A|I'm twelve. Can you come to my party?|I'm twelve. Can you comes to my party?|Bring a big present.|On iki. Qonaqlığıma gələ bilərsən?
+B|Yes, I'd love to come!|Yes, I'd love come!|Maybe. Is there cake?|Bəli, gəlmək istərdim!
+A|The party starts at five.|The party start at five.|Don't be late again.|Qonaqlıq beşdə başlayır.
+B|Great! See you on Friday.|Great! See you at Friday.|OK, OK.|Əla! Cümə görüşərik.
+@a1|pharmacy1|💊|Aptekdə|Əczaçı|🧑‍⚕️|Müştəri|🙂|Müştəri lazım olan dərmanı alsın
+A|Hello! How can I help you?|Hello! How I can help you?|What do you want?|Salam! Necə kömək edə bilərəm?
+B|I have a cold. Do you have something for it?|I have a cold. Do you has something for it?|Give me medicine.|Soyuqlamışam. Bunun üçün bir şeyiniz var?
+A|Yes. Take one tablet three times a day.|Yes. Take one tablet three time a day.|Read the box.|Bəli. Gündə üç dəfə bir həb qəbul edin.
+B|How much is it?|How much is its?|Is it cheap?|Neçəyədir?
+A|It's five manats.|It five manats.|Five manats. Pay.|Beş manatdır.
+B|Here you are. Thank you.|Here you are. Thanks you.|Expensive.|Buyurun. Təşəkkür edirəm.
+@a1|neighbour1|🏠|Yeni qonşu|Qonşu|👩|Sən|🙂|Yeni qonşu ilə xoş tanışlıq
+A|Hello! Are you our new neighbour?|Hello! Are you our new neighbours?|Are you noisy?|Salam! Siz bizim yeni qonşumuzsunuz?
+B|Yes! I live in flat 12.|Yes! I lives in flat 12.|Yes. Why?|Bəli! 12-ci mənzildə yaşayıram.
+A|Welcome! I'm Sevda from flat 10.|Welcome! I'm Sevda from flat 10 is.|Don't park in my place.|Xoş gəlmisiniz! Mən 10-cu mənzildən Sevdayam.
+B|Nice to meet you, Sevda.|Nice to meets you, Sevda.|OK.|Tanış olmağıma şadam, Sevda.
+A|If you need anything, just ask.|If you needs anything, just ask.|Don't ask me for anything.|Bir şey lazım olsa, sadəcə soruşun.
+B|Thank you, that's very kind.|Thank you, that very kind.|I don't need help.|Təşəkkür edirəm, çox mehribansınız.
+@a1|cinema1|🎬|Kinoteatr kassası|Kassir|🧑‍💼|Tamaşaçı|🍿|Tamaşaçı bilet alsın
+A|Hello! Which film do you want to see?|Hello! Which film you want to see?|Hurry, the film is starting.|Salam! Hansı filmə baxmaq istəyirsiniz?
+B|Two tickets for the comedy, please.|Two ticket for the comedy, please.|The comedy. Is it any good?|Komediyaya iki bilet, zəhmət olmasa.
+A|For seven o'clock or nine o'clock?|For seven o'clock or nine o'clocks?|Choose quickly.|Saat yeddiyə, yoxsa doqquza?
+B|Seven o'clock, please.|Seven o'clock, pleases.|Whatever.|Saat yeddiyə, zəhmət olmasa.
+A|That's ten manats. Enjoy the film!|That's ten manat. Enjoy the film!|Ten manats. Next!|On manatdır. Xoş seyrlər!
+B|Thank you!|Thanks you!|Ten manats? Too expensive.|Təşəkkür edirəm!
+@a1|restaurant1|🍽️|Restoranda masa|Ofisiant|🧑‍🍳|Qonaq|🙂|Qonaqlar rahat oturub sifariş etsin
+A|Good evening! A table for two?|Good evening! A table for twos?|How many?|Axşamınız xeyir! İki nəfərlik masa?
+B|Yes, please. Near the window.|Yes, please. Near the windows.|Yes. A good table, not this one.|Bəli, zəhmət olmasa. Pəncərənin yanında.
+A|Here is the menu.|Here are the menu.|The menu. Read it.|Menyu buyurun.
+B|Thank you. What do you recommend?|Thank you. What you recommend?|Everything looks bad.|Təşəkkür edirəm. Nə tövsiyə edirsiniz?
+A|The kebab is very good today.|The kebab are very good today.|Just choose something.|Bu gün kabab çox yaxşıdır.
+B|Great, we'll have two kebabs.|Great, we have two kebab.|Fine. Bring it fast.|Əla, iki kabab alarıq.
+@a1|lost1|🗺️|Yolu soruşmaq|Yerli sakin|🧑|Turist|🧳|Turist muzeyi tapsın
+A|Hello! Are you lost?|Hello! Is you lost?|What are you looking for?|Salam! Yolu azmısınız?
+B|Yes. Where is the museum?|Yes. Where the museum is?|Of course I'm lost.|Bəli. Muzey haradadır?
+A|Go straight and turn left.|Go straight and turns left.|It's far. Take a taxi.|Düz gedin və sola dönün.
+B|Is it far from here?|Is it far of here?|Why is everything so far?|Buradan uzaqdır?
+A|No, it's about five minutes.|No, it about five minutes.|For you, maybe.|Yox, təxminən beş dəqiqədir.
+B|Thank you so much!|Thank you so much you!|OK, bye.|Çox sağ olun!
+@a1|gym1|🏋️|İdman zalında|Məşqçi|💪|Yeni üzv|🙂|Yeni üzv məşqə başlasın
+A|Welcome to the gym! Is this your first time?|Welcome to the gym! Is this you first time?|You need exercise.|İdman zalına xoş gəldiniz! İlk dəfədir?
+B|Yes, it is. I want to get fit.|Yes, it is. I want get fit.|Yes. Don't shout at me.|Bəli. Formaya düşmək istəyirəm.
+A|Great! How often can you come?|Great! How often you can come?|Every day, no excuses.|Əla! Nə qədər tez-tez gələ bilərsiniz?
+B|Three times a week.|Three time a week.|When I want.|Həftədə üç dəfə.
+A|Perfect. Let's start with a warm-up.|Perfect. Let's starts with a warm-up.|Run. Now.|Mükəmməl. İsinmə ilə başlayaq.
+B|OK, I'm ready!|OK, I ready!|This is boring.|Yaxşı, hazıram!
+@a1|post1|📮|Poçtda|Poçt işçisi|🧑‍💼|Müştəri|🙂|Bağlama göndərilsin
+A|Hello! What can I do for you?|Hello! What I can do for you?|Next, please. Quickly.|Salam! Sizin üçün nə edə bilərəm?
+B|I want to send this parcel to London.|I want send this parcel to London.|Take this parcel.|Bu bağlamanı Londona göndərmək istəyirəm.
+A|Please put it on the scale.|Please puts it on the scale.|It's very heavy.|Zəhmət olmasa, onu tərəziyə qoyun.
+B|How long does it take?|How long it takes?|Is it fast or slow?|Nə qədər vaxt aparır?
+A|About one week.|About one weeks.|I don't know. Maybe never.|Təxminən bir həftə.
+B|OK. Thank you for your help.|OK. Thank you for you help.|One week? Terrible.|Yaxşı. Köməyinizə görə təşəkkür edirəm.
+@a1|haircut1|💇|Bərbərxanada|Bərbər|💈|Müştəri|🙂|Müştəri istədiyi saçı alsın
+A|Hello! Sit down, please.|Hello! Sits down, please.|Your hair is a mess.|Salam! Zəhmət olmasa, oturun.
+B|Thank you. Just a little shorter, please.|Thank you. Just a little more short, please.|Make it nice, OK?|Təşəkkür edirəm. Sadəcə bir az qısa, zəhmət olmasa.
+A|Do you want to wash your hair?|Do you want wash your hair?|Your hair is dirty.|Saçınızı yumaq istəyirsiniz?
+B|Yes, please.|Yes, pleased.|What do you think?|Bəli, zəhmət olmasa.
+A|Here you are. Do you like it?|Here you are. Do you likes it?|It's done. Pay.|Buyurun. Bəyəndiniz?
+B|Yes, it looks great. Thank you!|Yes, it look great. Thank you!|It's OK, I guess.|Bəli, əla görünür. Təşəkkür edirəm!
+@a1|family1|👨‍👩‍👧|Ailə şəkli|Dost|🧑|Sən|🙂|Ailəni dostuna təqdim et
+A|Is this your family?|Is this you family?|Who are these people?|Bu sənin ailəndir?
+B|Yes. This is my mother and my father.|Yes. This are my mother and my father.|None of your business.|Bəli. Bu, anam və atamdır.
+A|And who is this little girl?|And who are this little girl?|She looks funny.|Bəs bu balaca qız kimdir?
+B|She's my sister, Lala.|She my sister, Lala.|Why do you ask?|O, bacım Laladır.
+A|You have a lovely family.|You has a lovely family.|My family is bigger.|Çox gözəl ailən var.
+B|Thank you! I love them very much.|Thank you! I loves them very much.|I know.|Təşəkkür edirəm! Onları çox sevirəm.
+@a1|ice1|🍦|Dondurma|Satıcı|🧑‍🍳|Uşaq|🧒|Uşaq istədiyi dondurmanı alsın
+A|Hi! Which flavour do you want?|Hi! Which flavour you want?|We have no time. Choose.|Salam! Hansı dadı istəyirsən?
+B|Strawberry, please.|Strawberrys, please.|The best one.|Çiyələkli, zəhmət olmasa.
+A|In a cup or a cone?|In a cup or an cone?|Cup. It's cleaner for kids.|Stəkanda, yoxsa vafli qıfda?
+B|In a cone, please.|In a cones, please.|I don't care.|Vafli qıfda, zəhmət olmasa.
+A|Here you are. That's one manat.|Here you are. That's one manats.|One manat. Don't drop it.|Buyur. Bir manatdır.
+B|Thank you! It's yummy!|Thank you! It yummy!|It's too small.|Təşəkkür edirəm! Çox dadlıdır!
+@a1|weather1|☀️|Hava haqqında söhbət|Qonşu|👵|Sən|🙂|Qonşu ilə xoş söhbət et
+A|Good morning! It's a lovely day.|Good morning! It a lovely day.|It's too hot today.|Sabahınız xeyir! Gözəl gündür.
+B|Yes, it's very sunny.|Yes, it's very sun.|I hate the sun.|Bəli, çox günəşlidir.
+A|Are you going to the beach?|Are you go to the beach?|You need a hat.|Çimərliyə gedirsən?
+B|Yes, with my friends.|Yes, with my friend's.|Maybe. Why?|Bəli, dostlarımla.
+A|Have a great time!|Have a great times!|Don't get burned.|Yaxşı vaxt keçirin!
+B|Thank you! See you later.|Thank you! See you laters.|Bye.|Təşəkkür edirəm! Sonra görüşərik.
+@a1|train1|🚆|Qatar bileti|Kassir|🧑‍💼|Sərnişin|🧳|Sərnişin Gəncəyə bilet alsın
+A|Hello! Where do you want to go?|Hello! Where you want to go?|Be quick, there's a queue.|Salam! Hara getmək istəyirsiniz?
+B|One ticket to Ganja, please.|One tickets to Ganja, please.|Ganja. Hurry.|Gəncəyə bir bilet, zəhmət olmasa.
+A|One way or return?|One way or returns?|Return is better for you.|Birtərəfli, yoxsa gediş-dönüş?
+B|Return, please.|Returns, please.|I don't know. You decide.|Gediş-dönüş, zəhmət olmasa.
+A|The train leaves at eight. Platform two.|The train leave at eight. Platform two.|Don't miss it.|Qatar saat səkkizdə yola düşür. İkinci platforma.
+B|Thank you very much.|Thank you very many.|OK, OK.|Çox sağ olun.
+@a1|lunch1|🥪|Məktəbdə nahar|Sinif yoldaşı|👦|Sən|🙂|Yeməyini dostunla bölüş
+A|Hi! Can I sit here?|Hi! Can I sits here?|Move, this is my seat.|Salam! Burada otura bilərəm?
+B|Sure! Sit down.|Sure! Sits down.|No, it's my place.|Əlbəttə! Otur.
+A|What's in your sandwich?|What in your sandwich?|Your sandwich smells bad.|Sendviçinin içində nə var?
+B|Cheese and tomato. Do you want some?|Cheese and tomato. Do you wants some?|It's mine. Don't look at it.|Pendir və pomidor. Bir az istəyirsən?
+A|Yes, please! Thank you.|Yes, please! Thanks you.|Give me all of it.|Hə, zəhmət olmasa! Təşəkkür edirəm.
+B|You're welcome.|You welcome.|Don't eat it all.|Dəyməz.
+@a1|toy1|🧸|Oyuncaq mağazası|Satıcı|🧑‍💼|Valideyn|🙂|Uşaq üçün hədiyyə seçilsin
+A|Hello! Are you looking for a present?|Hello! Are you look for a present?|Kids break everything.|Salam! Hədiyyə axtarırsınız?
+B|Yes, for my son. He's six.|Yes, for my son. He six.|Yes. Something cheap.|Bəli, oğlum üçün. Altı yaşı var.
+A|Does he like cars?|Does he likes cars?|All boys like cars.|O, maşınları sevir?
+B|Yes, he loves them.|Yes, he love them.|Of course.|Bəli, çox sevir.
+A|This red car is very popular.|This red car are very popular.|Buy this one. It's expensive.|Bu qırmızı maşın çox populyardır.
+B|Perfect. I'll take it.|Perfect. I take its.|Fine.|Mükəmməl. Onu götürürəm.
+@a1|shoes1|👟|Ayaqqabı mağazası|Satıcı|🧑‍💼|Alıcı|🙂|Alıcı rahat ayaqqabı tapsın
+A|Hello! Do you need any help?|Hello! Do you needs any help?|Don't try on everything.|Salam! Köməyə ehtiyacınız var?
+B|Yes. Do you have these shoes in size 40?|Yes. Do you has these shoes in size 40?|Find my size. Quickly.|Bəli. Bu ayaqqabının 40 ölçüsü var?
+A|Yes, we do. Here you are.|Yes, we does. Here you are.|Your feet are big.|Bəli, var. Buyurun.
+B|They're very comfortable.|They very comfortable.|They're OK, I guess.|Çox rahatdır.
+A|They are on sale today.|They is on sale today.|They're expensive, but buy them.|Bu gün endirimdədir.
+B|Great! I'll take them.|Great! I take them tomorrow yesterday.|Fine. Give them to me.|Əla! Bunları götürürəm.
+@a2|holiday2|🏖️|Tətildən sonra|İş yoldaşı|🧑‍💼|Sən|🙂|Tətil təəssüratlarını bölüş
+A|Welcome back! How was your holiday?|Welcome back! How was you holiday?|You look tired. Was it bad?|Xoş gəldin! Tətilin necə keçdi?
+B|It was amazing. We went to Gabala.|It was amazing. We goed to Gabala.|Why do you care?|Möhtəşəm idi. Qəbələyə getdik.
+A|Really? What did you do there?|Really? What you did there?|Gabala is boring.|Doğrudan? Orada nə etdiniz?
+B|We walked in the mountains and swam in the lake.|We walked in the mountains and swimmed in the lake.|Nothing interesting.|Dağlarda gəzdik və göldə üzdük.
+A|That sounds wonderful. Did you take any photos?|That sounds wonderful. Did you took any photos?|I don't want to see your photos.|Çox gözəl səslənir. Şəkil çəkdin?
+B|Yes, lots! I'll show you at lunch.|Yes, lots! I show you at lunch tomorrow yesterday.|Maybe. If I have time.|Hə, çoxlu! Naharda sənə göstərərəm.
+@a2|complain2|🍲|Soyuq şorba|Müştəri|🙂|Ofisiant|🧑‍🍳|Problem nəzakətlə həll olunsun
+A|Excuse me, my soup is cold.|Excuse me, my soup are cold.|This soup is disgusting!|Bağışlayın, şorbam soyuqdur.
+B|I'm so sorry. I'll bring you a hot one.|I'm so sorry. I bringing you a hot one.|It was hot five minutes ago.|Çox üzr istəyirəm. Sizə isti şorba gətirərəm.
+A|Thank you. Could you also bring some bread?|Thank you. Could you also bringing some bread?|And be faster this time.|Təşəkkür edirəm. Bir az çörək də gətirə bilərsiniz?
+B|Of course. Would you like anything else?|Of course. Would you like anything elses?|Bread costs extra.|Əlbəttə. Başqa bir şey istərdiniz?
+A|No, that's all, thanks.|No, that all, thanks.|Just do your job.|Yox, bu qədər, sağ olun.
+B|Here you are. The soup is on us today.|Here you are. The soup is in us today.|Here. Happy now?|Buyurun. Bu gün şorba bizdəndir.
+@a2|plans2|📅|Həftəsonu planı|Dost|👩|Sən|🙂|Birlikdə həftəsonu planı qurun
+A|What are you doing this weekend?|What are you do this weekend?|You never do anything fun.|Bu həftəsonu nə edirsən?
+B|Nothing special. Why?|Nothing specially. Why?|Why do you always ask?|Xüsusi bir şey yoxdur. Niyə?
+A|There's a concert on Saturday. Would you like to come?|There's a concert on Saturday. Would you like come?|I have an extra ticket. It's boring alone.|Şənbə konsert var. Gəlmək istərdin?
+B|I'd love to! What time does it start?|I'd love to! What time it starts?|Is it free?|Çox istərdim! Saat neçədə başlayır?
+A|At eight. Let's meet at seven thirty.|At eight. Let's meeting at seven thirty.|Don't be late like always.|Səkkizdə. Yeddi yarımda görüşək.
+B|Perfect. I'm really looking forward to it.|Perfect. I'm really looking forward to see it.|OK, if I remember.|Mükəmməl. Səbirsizliklə gözləyirəm.
+@a2|flat2|🔑|Kirayə mənzil|Ev sahibi|🧔|Kirayəçi|🙂|Mənzilə baxış uğurlu keçsin
+A|Come in. This is the living room.|Come in. This are the living room.|Don't touch anything.|Buyurun. Bu, qonaq otağıdır.
+B|It's bigger than I expected.|It's more big than I expected.|It's smaller than in the photos.|Gözlədiyimdən böyükdür.
+A|There are two bedrooms and a balcony.|There is two bedrooms and a balcony.|The balcony is small, but it's fine.|İki yataq otağı və eyvan var.
+B|How much is the rent?|How much are the rent?|Is it cheap? It should be.|Kirayə nə qədərdir?
+A|It's four hundred manats a month.|It's four hundreds manats a month.|Four hundred. Take it or leave it.|Ayda dörd yüz manatdır.
+B|That's fine. When can I move in?|That's fine. When I can move in?|That's too much for this old flat.|Yaxşıdır. Nə vaxt köçə bilərəm?
+@a2|doctor2|🩺|Həkimə ikinci gəliş|Həkim|👨‍⚕️|Xəstə|🤒|Xəstə müalicə barədə dəqiq soruşsun
+A|How are you feeling today?|How are you feel today?|You look worse.|Bu gün özünüzü necə hiss edirsiniz?
+B|Better, but I still have a cough.|Better, but I still has a cough.|Terrible. Your medicine didn't work.|Daha yaxşı, amma hələ də öskürürəm.
+A|Have you taken the medicine every day?|Have you took the medicine every day?|Did you even take the medicine?|Dərmanı hər gün qəbul etmisiniz?
+B|Yes, I have. Should I take it for longer?|Yes, I have. Should I taking it for longer?|Of course I did.|Bəli. Daha uzun müddət qəbul etməliyəm?
+A|Yes, for one more week. And drink a lot of water.|Yes, for one more week. And drink a lot of waters.|Do what I say.|Bəli, daha bir həftə. Çoxlu su da için.
+B|OK. Thank you for your advice.|OK. Thank you for your advices.|Fine.|Yaxşı. Məsləhətinizə görə təşəkkür edirəm.
+@a2|interview2|💼|Yay işi müsahibəsi|Menecer|👩‍💼|Namizəd|🙂|Namizəd özünü yaxşı təqdim etsin
+A|Why do you want to work in our café?|Why do you want work in our café?|Why should I hire you?|Niyə kafemizdə işləmək istəyirsən?
+B|I enjoy working with people.|I enjoy work with people.|I need money.|İnsanlarla işləməyi sevirəm.
+A|Have you ever worked in a café before?|Have you ever work in a café before?|You look too young.|Əvvəllər kafedə işləmisən?
+B|Yes, I worked in a bakery last summer.|Yes, I work in a bakery last summer.|No. Is that a problem?|Bəli, keçən yay çörək sexində işləmişəm.
+A|Great. Can you work at weekends?|Great. Can you working at weekends?|You'll work every weekend.|Əla. Həftəsonları işləyə bilərsən?
+B|Yes, I'm free on Saturdays and Sundays.|Yes, I'm free in Saturdays and Sundays.|Only if you pay more.|Bəli, şənbə və bazar günləri boşam.
+@a2|return2|🔄|Məhsulu qaytarmaq|Müştəri|🙂|Satıcı|🧑‍💼|Qaytarma nəzakətlə həll olunsun
+A|Hi. I'd like to return this jacket.|Hi. I'd like return this jacket.|This jacket is terrible. Take it back.|Salam. Bu gödəkçəni qaytarmaq istərdim.
+B|Of course. What's wrong with it?|Of course. What's wrong with its?|Did you wear it?|Əlbəttə. Nə problemi var?
+A|It's too small for me.|It's too much small for me.|You sold me the wrong size.|Mənə çox kiçikdir.
+B|Do you have the receipt?|Do you has the receipt?|No receipt, no money.|Qəbziniz var?
+A|Yes, here it is.|Yes, here it are.|Of course I have it.|Bəli, buyurun.
+B|Would you like a bigger size or your money back?|Would you like a more big size or your money back?|You can only get a voucher.|Daha böyük ölçü istərdiniz, yoxsa pulunuzu?
+@a2|lostbag2|🧳|İtmiş baqaj|İşçi|🧑‍✈️|Sərnişin|😟|Baqaj tapılsın
+A|Good afternoon. How can I help you?|Good afternoon. How I can help you?|Another lost bag? Great.|Günortanız xeyir. Necə kömək edə bilərəm?
+B|My suitcase didn't arrive.|My suitcase didn't arrived.|You lost my suitcase!|Çamadanım gəlmədi.
+A|I'm sorry. What does it look like?|I'm sorry. What it looks like?|All suitcases look the same.|Təəssüf edirəm. Necə görünür?
+B|It's a large blue suitcase with a red tag.|It's a large blue suitcase with an red tag.|It's a suitcase. You know.|Qırmızı etiketli böyük göy çamadandır.
+A|We'll find it and send it to your hotel.|We'll find it and sending it to your hotel.|Maybe we'll find it. Maybe not.|Onu tapıb otelinizə göndərəcəyik.
+B|Thank you. Here's my phone number.|Thank you. Here are my phone number.|You'd better find it.|Təşəkkür edirəm. Telefon nömrəm budur.
+@a2|teacher2|📝|Ev tapşırığı|Müəllim|👨‍🏫|Şagird|🧒|Şagird səbəbi dürüst izah etsin
+A|Where is your homework, Aynur?|Where is you homework, Aynur?|You never do your homework.|Ev tapşırığın haradadır, Aynur?
+B|I'm sorry, I forgot it at home.|I'm sorry, I forget it at home yesterday.|The dog ate it.|Bağışlayın, evdə unutmuşam.
+A|Did you finish it?|Did you finished it?|I don't believe you.|Bitirmisən?
+B|Yes, I did. Can I bring it tomorrow?|Yes, I did. Can I bringing it tomorrow?|Maybe. Why does it matter?|Bəli. Sabah gətirə bilərəm?
+A|OK, but please don't forget again.|OK, but please don't forgot again.|Last chance.|Yaxşı, amma xahiş edirəm, bir də unutma.
+B|I won't. Thank you, teacher.|I won't. Thank you, teachers.|Fine.|Unutmaram. Təşəkkür edirəm, müəllim.
+@a2|apology2|🤝|Dostdan üzr istəmək|Dost|😒|Sən|🙂|Küsmüş dostunla barış
+A|Why didn't you come to my party yesterday?|Why you didn't come to my party yesterday?|You're a terrible friend.|Dünən niyə ad günümə gəlmədin?
+B|I'm really sorry. My grandmother was ill.|I'm really sorry. My grandmother were ill.|I had better things to do.|Çox üzr istəyirəm. Nənəm xəstə idi.
+A|Oh no! Is she OK now?|Oh no! Is she OK nows?|You could call me.|Ay aman! İndi yaxşıdır?
+B|Yes, she's much better. I should have called you.|Yes, she's much more better. I should have called you.|It doesn't matter.|Bəli, xeyli yaxşıdır. Sənə zəng etməli idim.
+A|It's OK. I understand.|It's OK. I understanding.|Next time, call me.|Eybi yox. Başa düşürəm.
+B|Let me take you out for coffee this weekend.|Let me to take you out for coffee this weekend.|So we're fine now?|İcazə ver, bu həftəsonu səni qəhvəyə dəvət edim.
+@a2|hotel2|🛎️|Oteldə problem|Qonaq|😟|Resepsionist|💁|Problem tez həll olunsun
+A|Excuse me, the air conditioner in my room isn't working.|Excuse me, the air conditioner in my room not working.|Your hotel is terrible!|Bağışlayın, otağımdakı kondisioner işləmir.
+B|I'm very sorry. Which room are you in?|I'm very sorry. Which room you are in?|Did you break it?|Çox üzr istəyirəm. Hansı otaqdasınız?
+A|Room 304. It's very hot.|Room 304. It's very hotly.|Find it yourself.|304-cü otaq. Çox istidir.
+B|I'll send someone right away.|I'll sending someone right away.|Open the window.|Dərhal birini göndərirəm.
+A|Thank you. How long will it take?|Thank you. How long it will take?|They'd better hurry.|Təşəkkür edirəm. Nə qədər çəkəcək?
+B|About ten minutes. Would you like a cold drink while you wait?|About ten minutes. Would you like a cold drinks while you wait?|I don't know. Maybe an hour.|Təxminən on dəqiqə. Gözləyərkən soyuq içki istərdiniz?
+@a2|bank2|🏦|Bankda hesab açmaq|Bank işçisi|👩‍💼|Müştəri|🙂|Müştəri hesab açsın
+A|Good morning. How can I help you?|Good morning. How I can help you?|Take a number and wait.|Sabahınız xeyir. Necə kömək edə bilərəm?
+B|I'd like to open a bank account.|I'd like opening a bank account.|I want an account. Quickly.|Bank hesabı açmaq istərdim.
+A|Certainly. Do you have your ID card?|Certainly. Do you have you ID card?|No ID, no account.|Əlbəttə. Şəxsiyyət vəsiqəniz var?
+B|Yes, here it is. Is there a monthly fee?|Yes, here it is. Is there a month fee?|Do I have to pay you?|Bəli, buyurun. Aylıq ödəniş var?
+A|No, the account is free for students.|No, the account is free for student.|Everything costs money.|Yox, hesab tələbələr üçün pulsuzdur.
+B|Great. When will I get my card?|Great. When I will get my card?|Hurry up with the card.|Əla. Kartımı nə vaxt alacağam?
+@a2|cook2|👩‍🍳|Yemək resepti|Nənə|👵|Nəvə|🧒|Nənədən resept öyrən
+A|Do you want to learn how to make dolma?|Do you want learn how to make dolma?|You can't cook anything.|Dolma bişirməyi öyrənmək istəyirsən?
+B|Yes, please! What do we need?|Yes, please! What we need?|Is it difficult? I'm lazy.|Hə, zəhmət olmasa! Nə lazımdır?
+A|We need meat, rice, onions and vine leaves.|We need meat, rices, onions and vine leaves.|Everything. Go to the shop.|Ət, düyü, soğan və üzüm yarpağı lazımdır.
+B|How long does it take to cook?|How long it takes to cook?|Too long. Let's order food.|Bişirmək nə qədər çəkir?
+A|About an hour. Can you wash the leaves?|About a hour. Can you wash the leaves?|Stop asking questions.|Təxminən bir saat. Yarpaqları yuya bilərsən?
+B|Sure. I'll do it now.|Sure. I'll doing it now.|Why me?|Əlbəttə. İndi edirəm.
+@a2|museum2|🏛️|Muzeydə|Bələdçi|🧑‍🏫|Ziyarətçi|🙂|Ziyarətçi maraqlı suallar versin
+A|Welcome! This carpet is more than two hundred years old.|Welcome! This carpet is more than two hundreds years old.|Don't touch the carpet!|Xoş gəlmisiniz! Bu xalça iki yüz ildən çox yaşa malikdir.
+B|Wow! Where was it made?|Wow! Where it was made?|It looks old and dirty.|Vay! Harada toxunub?
+A|It was made in Shusha.|It was maked in Shusha.|Read the sign.|Şuşada toxunub.
+B|Can I take a photo of it?|Can I take a photo of its?|I'm taking photos anyway.|Onun şəklini çəkə bilərəm?
+A|Yes, but please don't use the flash.|Yes, but please don't using the flash.|No. Rules are rules.|Bəli, amma zəhmət olmasa, işıqdan istifadə etməyin.
+B|Of course. Thank you for the information.|Of course. Thank you for the informations.|Boring tour.|Əlbəttə. Məlumata görə təşəkkür edirəm.
+@a2|delivery2|📦|Gecikən sifariş|Müştəri|😟|Operator|🎧|Sifarişin vəziyyəti aydınlaşsın
+A|Hello. My order hasn't arrived yet.|Hello. My order hasn't arrive yet.|Where is my order?! It's late!|Salam. Sifarişim hələ gəlməyib.
+B|I'm sorry about that. What's your order number?|I'm sorry about that. What your order number is?|Maybe it's lost.|Buna görə üzr istəyirəm. Sifariş nömrəniz nədir?
+A|It's 4592. I ordered it last Monday.|It's 4592. I order it last Monday.|Can't you find it yourself?|4592. Keçən bazar ertəsi sifariş etmişəm.
+B|It's on its way. It will arrive tomorrow.|It's on it's way. It will arrives tomorrow.|It'll come when it comes.|Yoldadır. Sabah çatacaq.
+A|Can it be delivered in the afternoon?|Can it be deliver in the afternoon?|It'd better come in the morning.|Günortadan sonra çatdırıla bilər?
+B|Yes, I'll make a note for the driver.|Yes, I'll make a notes for the driver.|I can't promise anything.|Bəli, sürücü üçün qeyd edəcəyəm.
+@a2|cinema2|🍿|Film seçimi|Dost|🧑|Sən|🙂|Hər ikisinin bəyənəcəyi film seçilsin
+A|Which film do you want to watch tonight?|Which film you want to watch tonight?|Not another boring film.|Bu axşam hansı filmə baxmaq istəyirsən?
+B|What about the new comedy?|What about the new comedies?|I always choose. You choose.|Yeni komediyaya nə deyirsən?
+A|I'd prefer something more exciting.|I'd prefer something more excited.|Comedies are stupid.|Daha həyəcanlı bir şey istərdim.
+B|OK, how about the action film?|OK, how about the action films is?|Fine, whatever you want.|Yaxşı, bəs döyüş filmi?
+A|Good idea. It got great reviews.|Good idea. It get great reviews.|OK, but you buy the popcorn.|Yaxşı fikirdir. Çox yaxşı rəylər alıb.
+B|Great. I'll book the tickets online.|Great. I'll booking the tickets online.|You book them.|Əla. Biletləri onlayn sifariş edəcəyəm.
+@a2|phone2|📱|Telefon təmiri|Usta|🧑‍🔧|Müştəri|🙂|Telefon təmirə verilsin
+A|Hi. What's the problem with your phone?|Hi. What's the problem with you phone?|Did you drop it again?|Salam. Telefonunuzun nə problemi var?
+B|The screen is broken. I dropped it.|The screen is broke. I dropped it.|It just stopped working. Fix it.|Ekranı sınıb. Yerə saldım.
+A|I can repair it, but it'll take two days.|I can repair it, but it'll takes two days.|That's your fault.|Təmir edə bilərəm, amma iki gün çəkəcək.
+B|How much will it cost?|How much it will cost?|Two days? That's too slow.|Nə qədər başa gələcək?
+A|About fifty manats.|About fifty manat's.|A lot. Screens are expensive.|Təxminən əlli manat.
+B|OK. I'll come back on Thursday.|OK. I'll come back in Thursday.|Fifty? Are you joking?|Yaxşı. Cümə axşamı qayıdaram.
+@a2|club2|⚽|Futbol klubuna yazılmaq|Məşqçi|🧑‍🏫|Uşaq|🧒|Uşaq kluba qəbul olunsun
+A|Hi there! Do you want to join our team?|Hi there! Do you want join our team?|Can you even run?|Salam! Komandamıza qoşulmaq istəyirsən?
+B|Yes! I've played football since I was six.|Yes! I play football since I was six.|Maybe. Is your team good?|Bəli! Altı yaşımdan futbol oynayıram.
+A|Great. What position do you play?|Great. What position you play?|You're small for a footballer.|Əla. Hansı mövqedə oynayırsan?
+B|I usually play in defence.|I usually plays in defence.|Wherever I want.|Adətən müdafiədə oynayıram.
+A|Training is on Tuesdays and Thursdays.|Training is in Tuesdays and Thursdays.|Don't miss any training.|Məşqlər çərşənbə axşamı və cümə axşamıdır.
+B|Perfect. I'll be there on Tuesday.|Perfect. I'll be there in Tuesday.|Only if I'm not busy.|Mükəmməl. Çərşənbə axşamı orada olacağam.
+@a2|garden2|🌻|Qonşuya kömək|Qonşu|👴|Sən|🙂|Yaşlı qonşuna kömək təklif et
+A|Good morning. These bags are so heavy.|Good morning. These bags is so heavy.|Young people never help.|Sabahın xeyir. Bu çantalar çox ağırdır.
+B|Let me help you with them.|Let me to help you with them.|Why did you buy so much?|İcazə verin, sizə kömək edim.
+A|Thank you, that's very kind of you.|Thank you, that's very kind from you.|Be careful with the eggs.|Təşəkkür edirəm, çox mehribansınız.
+B|No problem. Where should I put them?|No problem. Where I should put them?|They're really heavy.|Problem deyil. Hara qoyum?
+A|In the kitchen, please. Would you like some tea?|In the kitchen, please. Would you like some teas?|There. And don't break anything.|Mətbəxə, zəhmət olmasa. Çay istərdin?
+B|I'd love some, thank you.|I'd love some, thanks you.|No, I'm busy.|Çox istərdim, təşəkkür edirəm.
+@a2|ticket2|🎫|Konsert bileti|Kassir|🧑‍💼|Musiqisevər|🎵|Ən yaxşı yerlər alınsın
+A|Hello. Which concert are you interested in?|Hello. Which concert are you interesting in?|We're almost sold out.|Salam. Hansı konsertlə maraqlanırsınız?
+B|The jazz concert on Friday. Are there any tickets left?|The jazz concert on Friday. Is there any tickets left?|Give me the best tickets.|Cümə günkü caz konserti. Bilet qalıb?
+A|Yes, but only a few. Where would you like to sit?|Yes, but only a few. Where would you like sit?|Only the bad seats are left.|Bəli, amma az qalıb. Harada oturmaq istərdiniz?
+B|As close to the stage as possible, please.|As close to the stage as possibly, please.|In the best place, of course.|Mümkün qədər səhnəyə yaxın, zəhmət olmasa.
+A|Row three is available. It's thirty manats.|Row three is available. It's thirty manat's.|Thirty manats. Pay now or leave.|Üçüncü sıra boşdur. Otuz manatdır.
+B|That's perfect. I'll take two.|That's perfect. I'll take twos.|Thirty? That's crazy.|Mükəmməldir. İki bilet götürürəm.
+@a2|wrongorder2|🍕|Səhv sifariş|Müştəri|🙂|Kuryer|🛵|Səhv nəzakətlə düzəlsin
+A|Excuse me, I ordered a cheese pizza, not a meat pizza.|Excuse me, I order a cheese pizza, not a meat pizza.|You brought the wrong pizza, idiot!|Bağışlayın, mən ət yox, pendirli pizza sifariş etmişdim.
+B|Oh, I'm so sorry! Let me check the receipt.|Oh, I'm so sorry! Let me checking the receipt.|It's the same thing.|Ay, çox üzr istəyirəm! İcazə verin, qəbzə baxım.
+A|Here it is. It says cheese.|Here it is. It say cheese.|Can't you read?|Buyurun. Pendirli yazılıb.
+B|You're right. I'll bring the correct one in twenty minutes.|You're right. I'll bring the correct one in twenty minute.|I can't do anything now.|Haqlısınız. Düzgününü iyirmi dəqiqəyə gətirərəm.
+A|OK, thank you. Can I keep this one too?|OK, thank you. Can I keeping this one too?|Fine, but hurry.|Yaxşı, təşəkkür edirəm. Bunu da saxlaya bilərəm?
+B|Of course, it's free. Sorry again!|Of course, it's freely. Sorry again!|No, give it back.|Əlbəttə, pulsuzdur. Bir daha üzr istəyirəm!
+@a2|study2|📖|İmtahana hazırlıq|Sinif yoldaşı|👩|Sən|🙂|Birlikdə imtahana hazırlaşmağı razılaşdırın
+A|Are you ready for the exam on Monday?|Are you ready for the exam in Monday?|You never study, right?|Bazar ertəsi imtahanına hazırsan?
+B|Not really. I'm worried about grammar.|Not really. I'm worried for grammar.|Who cares about exams?|Elə də yox. Qrammatikadan narahatam.
+A|Shall we study together tomorrow?|Shall we studying together tomorrow?|You can copy my notes. Ten manats.|Sabah birlikdə oxuyaq?
+B|That's a great idea. Where shall we meet?|That's a great idea. Where shall we meeting?|OK, if you help me with everything.|Əla fikirdir. Harada görüşək?
+A|At the library at three o'clock.|At the library on three o'clock.|At my house. Bring food.|Saat üçdə kitabxanada.
+B|Great. I'll bring my notes.|Great. I bring my notes tomorrow yesterday.|OK, maybe.|Əla. Qeydlərimi gətirəcəyəm.
+@a2|trip2|🚗|Səfərə hazırlıq|Ata|👨|Övlad|🧒|Səfər planı razılaşdırılsın
+A|We're going to Sheki tomorrow. Have you packed?|We're going to Sheki tomorrow. Have you pack?|Hurry up, you're always slow.|Sabah Şəkiyə gedirik. Əşyalarını yığmısan?
+B|Not yet. What should I take?|Not yet. What I should take?|Why do we always go to Sheki?|Hələ yox. Nə götürməliyəm?
+A|Take warm clothes. It's colder in the mountains.|Take warm clothes. It's more cold in the mountains.|Take whatever you want.|İsti paltar götür. Dağlarda daha soyuqdur.
+B|OK. What time are we leaving?|OK. What time we are leaving?|Early again?|Yaxşı. Saat neçədə yola düşürük?
+A|At seven. We'll have breakfast on the way.|At seven. We'll having breakfast on the way.|Very early. Don't complain.|Yeddidə. Səhər yeməyini yolda yeyəcəyik.
+B|Great! I'm going to pack now.|Great! I'm going pack now.|Fine.|Əla! İndi əşyalarımı yığıram.
+@a2|vet2|🐶|Baytarda|Baytar|👩‍⚕️|İt sahibi|🙂|İtin problemi aydınlaşsın
+A|Hello. What's the matter with your dog?|Hello. What's the matter with you dog?|Why didn't you come earlier?|Salam. İtinizin nəyi var?
+B|He hasn't eaten anything since yesterday.|He hasn't ate anything since yesterday.|He's sick. You're the vet.|Dünəndən bəri heç nə yeməyib.
+A|Has he been playing normally?|Has he been play normally?|Did you give him bad food?|Normal oynayırdı?
+B|No, he's been very quiet and sleepy.|No, he's been very quietly and sleepy.|I don't watch him all day.|Yox, çox sakit və yuxulu idi.
+A|I'll examine him now. Don't worry.|I'll examining him now. Don't worry.|This could be expensive.|İndi onu müayinə edəcəyəm. Narahat olmayın.
+B|Thank you so much, doctor.|Thank you so much, doctors.|Please be quick.|Çox sağ olun, həkim.
+@a2|gift2|🎁|Hədiyyə seçimi|Satıcı|🧑‍💼|Alıcı|🙂|Anaya uyğun hədiyyə tapılsın
+A|Hello! Are you looking for something special?|Hello! Are you looking for something specially?|Just tell me your budget.|Salam! Xüsusi bir şey axtarırsınız?
+B|Yes, a present for my mother's birthday.|Yes, a present for my mothers birthday.|Something cheap but nice.|Bəli, anamın ad günü üçün hədiyyə.
+A|What does she like?|What does she likes?|Mothers like everything.|O, nəyi sevir?
+B|She loves gardening and reading.|She love gardening and reading.|I don't know. You choose.|Bağçılığı və oxumağı çox sevir.
+A|How about this book about flowers?|How about this book about flower?|Buy flowers. Simple.|Güllər haqqında bu kitaba nə deyirsiniz?
+B|That's perfect! Could you wrap it, please?|That's perfect! Could you wrapping it, please?|Is that all you have?|Mükəmməldir! Bükə bilərsiniz, zəhmət olmasa?
+@a2|repair2|🔧|Usta çağırmaq|Ev sahibi|🙂|Santexnik|🧑‍🔧|Problem tez həll olunsun
+A|Hello. The kitchen tap is leaking.|Hello. The kitchen tap is leak.|Come now. It's an emergency.|Salam. Mətbəx kranı sızır.
+B|When did it start?|When it started?|Did you break it?|Nə vaxt başladı?
+A|This morning. There's water on the floor.|This morning. There are water on the floor.|I don't know. Just come.|Bu səhər. Yerdə su var.
+B|Turn off the water. I'll be there in an hour.|Turn off the water. I'll be there in a hour.|I'm busy today.|Suyu bağlayın. Bir saata orada olaram.
+A|Thank you. How much will it cost?|Thank you. How much it will cost?|It'd better be cheap.|Təşəkkür edirəm. Nə qədər başa gələcək?
+B|Probably about thirty manats.|Probably about thirty manat.|We'll see.|Yəqin təxminən otuz manat.
+@a2|sport2|🏃|Marafona yazılmaq|Könüllü|🧑|İştirakçı|🏃|Qeydiyyat uğurla bitsin
+A|Hi! Are you here to register for the race?|Hi! Are you here to registering for the race?|Have you ever run before?|Salam! Yarışa qeydiyyat üçün gəlmisiniz?
+B|Yes. Is it too late to sign up?|Yes. Is it too late to sign on?|I want the best number.|Bəli. Yazılmaq üçün gec deyil ki?
+A|No, you're just in time. Which distance?|No, you're just on time. Which distance?|You look tired already.|Yox, tam vaxtında gəlmisiniz. Hansı məsafə?
+B|The five-kilometre race, please.|The five-kilometres race, please.|The easiest one.|Beş kilometrlik yarış, zəhmət olmasa.
+A|Here's your number. The race starts at nine.|Here's your number. The race start at nine.|Don't lose it.|Nömrəniz buyurun. Yarış doqquzda başlayır.
+B|Thank you! I'm really excited.|Thank you! I'm really exciting.|OK.|Təşəkkür edirəm! Çox həyəcanlıyam.
+@a2|neighbour2|🔊|Səs-küylü qonşu|Sən|🙂|Qonşu|🎸|Səs-küy məsələsi dostcasına həll olunsun
+A|Hi. Sorry to bother you, but the music is very loud.|Hi. Sorry to bother you, but the music is very loudly.|Turn that noise off!|Salam. Narahat etdiyim üçün üzr istəyirəm, amma musiqi çox ucadır.
+B|Oh, I'm sorry! I didn't realise it was so loud.|Oh, I'm sorry! I didn't realised it was so loud.|It's my flat. I can do what I want.|Ay, bağışlayın! Bu qədər uca olduğunu anlamamışam.
+A|My baby is trying to sleep.|My baby is try to sleep.|Some people work, you know.|Körpəm yatmağa çalışır.
+B|I'll turn it down right now.|I'll turning it down right now.|Close your windows.|İndi səsini azaldıram.
+A|Thank you, I really appreciate it.|Thank you, I really appreciating it.|Finally.|Təşəkkür edirəm, çox minnətdaram.
+B|No problem. Let me know if it happens again.|No problem. Let me know if it happen again.|Whatever.|Problem deyil. Yenə olsa, xəbər verin.
+@b1|flight3|✈️|Reys ləğv olundu|Aviaşirkət işçisi|🧑‍✈️|Sərnişin|😟|Sərnişinə yeni reys tapılsın
+A|I'm afraid your flight has been cancelled.|I'm afraid your flight has been cancel.|Flights get cancelled. It's normal.|Təəssüf ki, reysiniz ləğv olunub.
+B|Oh no. I have an important meeting tomorrow morning.|Oh no. I have a important meeting tomorrow morning.|That's ridiculous! Your airline is useless.|Ay aman. Sabah səhər vacib görüşüm var.
+A|I understand. I can put you on the next flight at six.|I understand. I can put you in the next flight at six.|There's nothing I can do.|Başa düşürəm. Sizi saat altıdakı növbəti reysə yaza bilərəm.
+B|Would I get there before nine?|Would I got there before nine?|Six? That's too early. Find something better.|Doqquzdan əvvəl çatardımmı?
+A|Yes, it lands at eight fifteen. We'll also give you a hotel room tonight.|Yes, it lands at eight fifteen. We'll also giving you a hotel room tonight.|Probably. I can't promise.|Bəli, səkkiz on beşdə enir. Bu gecə üçün sizə otel otağı da verəcəyik.
+B|That's very helpful. Thank you for sorting this out.|That's very helpful. Thank you for sort this out.|You should give me compensation too.|Çox köməyiniz dəydi. Məsələni həll etdiyiniz üçün təşəkkür edirəm.
+@b1|feedback3|📊|Layihə rəyi|Rəhbər|👩‍💼|İşçi|🧑‍💻|Rəy konstruktiv qəbul olunsun
+A|I've read your report. It's good, but it's a bit too long.|I've read your report. It's good, but it's a bit too much long.|Your report was a disaster.|Hesabatını oxudum. Yaxşıdır, amma bir az uzundur.
+B|Thanks for the feedback. Which parts should I cut?|Thanks for the feedback. Which parts I should cut?|I worked very hard on it, you know.|Rəyə görə təşəkkürlər. Hansı hissələri qısaltmalıyam?
+A|The introduction could be shorter, and the charts need titles.|The introduction could be more short, and the charts need titles.|Just fix everything.|Giriş daha qısa ola bilər, diaqramlara da başlıq lazımdır.
+B|That makes sense. When do you need the new version?|That makes sense. When do you need the new versions?|Why didn't you tell me before?|Məntiqlidir. Yeni variant nə vaxt lazımdır?
+A|By Thursday, if possible.|By Thursday, if it possible.|Tomorrow morning. No excuses.|Mümkünsə, cümə axşamına qədər.
+B|No problem. I'll send it to you on Wednesday.|No problem. I'll sending it to you on Wednesday.|I'll try, but I'm very busy.|Problem deyil. Çərşənbə günü sizə göndərəcəyəm.
+@b1|roommate3|🧹|Ev yoldaşı ilə təmizlik|Ev yoldaşı|😤|Sən|🙂|Təmizlik qaydası razılaşdırılsın
+A|The kitchen was a mess again this morning.|The kitchen were a mess again this morning.|You're so lazy. Clean up your mess!|Bu səhər mətbəx yenə qarmaqarışıq idi.
+B|Sorry, I got home late and didn't have time to clean.|Sorry, I got home late and didn't had time to clean.|It wasn't only me.|Bağışla, evə gec gəldim, təmizləməyə vaxtım olmadı.
+A|Maybe we should make a cleaning schedule.|Maybe we should making a cleaning schedule.|I'm not your mother.|Bəlkə təmizlik cədvəli hazırlayaq.
+B|Good idea. I could do the kitchen on Mondays and Thursdays.|Good idea. I could doing the kitchen on Mondays and Thursdays.|Fine, but you do the bathroom.|Yaxşı fikirdir. Bazar ertəsi və cümə axşamı mətbəxi mən edə bilərəm.
+A|Great. Then I'll do it on the other days.|Great. Then I'll doing it on the other days.|And don't forget again.|Əla. Onda qalan günlər mən edərəm.
+B|Deal. I'm glad we talked about it.|Deal. I'm glad we talk about it yesterday tomorrow.|OK, but stop complaining.|Razılaşdıq. Yaxşı ki, bu barədə danışdıq.
+@b1|guest3|🍽️|Qonaq kimi şam yeməyi|Ev sahibəsi|👩|Qonaq|🙂|Qonaq nəzakətli davransın
+A|Welcome! Please, make yourself at home.|Welcome! Please, make yourself in home.|Take off your shoes. The floor is clean.|Xoş gəlmisiniz! Zəhmət olmasa, özünüzü evdəki kimi hiss edin.
+B|Thank you for inviting me. I brought you some flowers.|Thank you for invite me. I brought you some flowers.|I'm hungry. When do we eat?|Dəvətə görə təşəkkür edirəm. Sizə gül gətirmişəm.
+A|They're beautiful! Dinner will be ready in ten minutes.|They're beautiful! Dinner will be ready in ten minute.|You didn't have to.|Çox gözəldir! Şam yeməyi on dəqiqəyə hazır olacaq.
+B|It smells wonderful. Can I help with anything?|It smells wonderfully. Can I help with anything?|What are we eating? I hope it's not fish.|Çox gözəl iyi gəlir. Bir şeyə kömək edə bilərəm?
+A|No, thank you. Just sit and relax.|No, thank you. Just sit and relaxing.|You can wash the dishes later.|Yox, sağ olun. Sadəcə oturun və dincəlin.
+B|This is delicious. You must give me the recipe.|This is delicious. You must to give me the recipe.|It's OK, a bit salty.|Çox dadlıdır. Resepti mütləq mənə verməlisiniz.
+@b1|gym3|🏋️|Abunəni dayandırmaq|Müştəri|🙂|Menecer|🧑‍💼|Abunə problemsiz dayandırılsın
+A|Hi. I'd like to cancel my gym membership.|Hi. I'd like to cancelling my gym membership.|Your gym is terrible. I'm leaving.|Salam. İdman zalı abunəliyimi ləğv etmək istərdim.
+B|I'm sorry to hear that. May I ask why?|I'm sorry to hear that. May I asking why?|You can't cancel. Read the contract.|Bunu eşitdiyimə təəssüf edirəm. Səbəbini soruşa bilərəm?
+A|I'm moving to another city next month.|I'm move to another city next month.|That's none of your business.|Gələn ay başqa şəhərə köçürəm.
+B|I see. You need to give us thirty days' notice.|I see. You need to give us thirty day notice.|Then you'll pay for three more months.|Başa düşürəm. Bizə otuz gün əvvəlcədən xəbər verməlisiniz.
+A|That's fine. Can I fill in the form today?|That's fine. Can I fill on the form today?|Thirty days? That's a joke.|Yaxşı. Formanı bu gün doldura bilərəm?
+B|Of course. And good luck in your new city!|Of course. And good luck in you new city!|Fine. Here.|Əlbəttə. Yeni şəhərinizdə uğurlar!
+@b1|job3|🧑‍💼|İş müsahibəsi|Müsahibə aparan|👩‍💼|Namizəd|🙂|Namizəd güclü tərəflərini göstərsin
+A|Tell me a little about yourself.|Tell me a little about you.|Why are you here?|Özünüz haqqında bir az danışın.
+B|I studied marketing and I've worked in sales for two years.|I studied marketing and I work in sales for two years.|Everything is in my CV. Didn't you read it?|Marketinq oxumuşam və iki ildir satışda işləyirəm.
+A|What's your biggest strength?|What your biggest strength is?|Do you have any strengths?|Ən güclü cəhətiniz nədir?
+B|I'm good at building relationships with customers.|I'm good in building relationships with customers.|I'm perfect at everything.|Müştərilərlə münasibət qurmağı bacarıram.
+A|Can you give me an example?|Can you give me a example?|Prove it.|Nümunə gətirə bilərsiniz?
+B|Last year I increased sales to our top client by twenty percent.|Last year I increase sales to our top client by twenty percent.|Not really. Just trust me.|Keçən il ən böyük müştərimizə satışları iyirmi faiz artırdım.
+@b1|tech3|💻|Texniki dəstək|Dəstək işçisi|🎧|İstifadəçi|😟|Problem addım-addım həll olunsun
+A|Thanks for calling. What seems to be the problem?|Thanks for calling. What seems to being the problem?|Did you try turning it off? Obviously not.|Zəng etdiyiniz üçün təşəkkürlər. Problem nədir?
+B|My laptop won't connect to the Wi-Fi.|My laptop won't connecting to the Wi-Fi.|Your internet doesn't work. Fix it.|Noutbukum Wi-Fi-a qoşulmur.
+A|Have you tried restarting the router?|Have you tried restart the router?|That's probably your fault.|Routeri yenidən başlatmağa cəhd etmisiniz?
+B|Yes, I've already done that twice.|Yes, I've already did that twice.|Of course! I'm not stupid.|Bəli, artıq iki dəfə etmişəm.
+A|OK. Let's check your network settings together.|OK. Let's checking your network settings together.|Then I can't help you.|Yaxşı. Gəlin şəbəkə ayarlarınızı birlikdə yoxlayaq.
+B|Sure. I'm in the settings menu now.|Sure. I'm on the settings menu now.|This is taking too long.|Əlbəttə. İndi ayarlar menyusundayam.
+@b1|travel3|🧭|Tur agentliyində|Agent|💁|Müştəri|🙂|Uyğun tətil paketi seçilsin
+A|Where would you like to go this summer?|Where would you like going this summer?|Everywhere is expensive in summer.|Bu yay hara getmək istərdiniz?
+B|Somewhere warm, but not too crowded.|Somewhere warm, but not too much crowded.|Somewhere cheap. Very cheap.|İsti, amma çox sıx olmayan bir yerə.
+A|Have you ever been to Montenegro?|Have you ever went to Montenegro?|Nowhere is empty in summer.|Heç Monteneqroda olmusunuz?
+B|No, I haven't. What's it like?|No, I didn't. What's it like?|Never heard of it.|Yox, olmamışam. Necə yerdir?
+A|It has beautiful beaches and it's cheaper than Italy.|It has beautiful beaches and it's more cheap than Italy.|It's OK. Just book it.|Gözəl çimərlikləri var və İtaliyadan ucuzdur.
+B|That sounds great. Could you send me some offers?|That sounds great. Could you sending me some offers?|Fine, but it'd better be good.|Çox yaxşı səslənir. Mənə bir neçə təklif göndərə bilərsiniz?
+@b1|parent3|🏫|Valideyn-müəllim görüşü|Müəllim|👨‍🏫|Valideyn|👩|Uşağın inkişafı birlikdə müzakirə olunsun
+A|Thank you for coming. Kamal is doing well in maths.|Thank you for coming. Kamal is doing good in maths.|Your son talks too much.|Gəldiyiniz üçün təşəkkürlər. Kamal riyaziyyatda yaxşı oxuyur.
+B|That's great to hear. How is he doing in English?|That's great to hear. How he is doing in English?|And what about the other subjects?|Bunu eşitmək çox xoşdur. İngilis dilində necədir?
+A|He's improving, but he needs to read more.|He's improving, but he needs read more.|Not good. He's lazy.|İnkişaf edir, amma daha çox oxumalıdır.
+B|What kind of books would you recommend?|What kind of books you would recommend?|He doesn't like reading. That's your job.|Hansı kitabları tövsiyə edərdiniz?
+A|Simple stories with pictures would be perfect.|Simple stories with pictures would being perfect.|Any books. Just make him read.|Şəkilli sadə hekayələr mükəmməl olardı.
+B|Thank you. We'll start reading together at home.|Thank you. We'll start read together at home.|OK, I'll tell him.|Təşəkkür edirəm. Evdə birlikdə oxumağa başlayacağıq.
+@b1|car3|🚗|Avtomobil icarəsi|İcarə agenti|🧑‍💼|Turist|🧳|Maşın aydın şərtlərlə götürülsün
+A|Good morning. Do you have a reservation?|Good morning. Do you have an reservation?|Name? Quickly.|Sabahınız xeyir. Bronunuz var?
+B|Yes, under the name Hasanov, for three days.|Yes, under the name Hasanov, for three day.|Of course I do.|Bəli, Həsənov adına, üç günlük.
+A|Would you like to add full insurance?|Would you like add full insurance?|You'll need insurance. Trust me.|Tam sığorta əlavə etmək istərdiniz?
+B|How much extra would that be?|How much extra would that being?|Is it really necessary?|Bu, nə qədər əlavə olardı?
+A|Ten manats a day. It covers any damage.|Ten manats a day. It cover any damage.|Too much for you?|Gündə on manat. İstənilən zədəni əhatə edir.
+B|OK, I'll take it. Better safe than sorry.|OK, I'll take it. Better safe that sorry.|No. I'm a good driver.|Yaxşı, götürürəm. Ehtiyat igidin yaraşığıdır.
+@b1|friend3|💬|Dostun qərarı|Dost|😟|Sən|🙂|Dostuna faydalı məsləhət ver
+A|I've been offered a job in Dubai, but I'm not sure.|I've been offer a job in Dubai, but I'm not sure.|You'll never understand my problems.|Mənə Dubayda iş təklif olunub, amma əmin deyiləm.
+B|That's exciting! What's worrying you?|That's exciting! What's worry you?|Just go. What's the problem?|Bu, çox maraqlıdır! Səni nə narahat edir?
+A|I'd have to leave my family and friends.|I'd have to leaving my family and friends.|Everything worries me.|Ailəmi və dostlarımı tərk etməli olardım.
+B|If I were you, I'd try it for a year.|If I was you, I'd tried it for a year.|Who cares? You can make new friends.|Sənin yerində olsaydım, bir il sınayardım.
+A|You're right. I can always come back.|You're right. I can always comes back.|Easy for you to say.|Haqlısan. Həmişə qayıda bilərəm.
+B|Exactly. And we'll visit you, I promise.|Exactly. And we'll visiting you, I promise.|Maybe. If tickets are cheap.|Elədir. Sənə qonaq gələcəyik, söz verirəm.
+@b1|shop3|🧾|Zəmanətli məhsul|Müştəri|🙂|Mağaza meneceri|🧑‍💼|Zəmanət hüququ istifadə olunsun
+A|I bought this coffee machine a month ago and it's stopped working.|I bought this coffee machine a month ago and it's stop working.|You sold me rubbish!|Bu qəhvə maşınını bir ay əvvəl almışam və işləmir.
+B|I'm sorry about that. Is it still under warranty?|I'm sorry about that. Is it still on warranty?|Did you read the instructions?|Buna görə üzr istəyirəm. Hələ zəmanət müddətindədir?
+A|Yes, the warranty lasts for two years.|Yes, the warranty last for two years.|Of course. Check yourself.|Bəli, zəmanət iki il qüvvədədir.
+B|Then we can repair it or give you a new one.|Then we can repairing it or give you a new one.|Repairs take three months.|Onda onu təmir edə və ya sizə yenisini verə bilərik.
+A|I'd prefer a new one, if that's possible.|I'd prefer a new one, if that possible.|Give me a new one. Now.|Mümkünsə, yenisini üstün tuturam.
+B|No problem. I'll get one from the storeroom.|No problem. I'll getting one from the storeroom.|I'll see what I can do.|Problem deyil. Anbardan birini gətirərəm.
+@b1|volunteer3|🤲|Könüllü olmaq|Koordinator|🧑|Könüllü|🙂|Könüllü uyğun işə yönəldilsin
+A|Thanks for coming! Why do you want to volunteer with us?|Thanks for coming! Why you want to volunteer with us?|We don't pay anything, you know.|Gəldiyin üçün sağ ol! Niyə bizimlə könüllü olmaq istəyirsən?
+B|I want to help people and gain some experience.|I want help people and gain some experience.|It looks good on my CV.|İnsanlara kömək etmək və təcrübə qazanmaq istəyirəm.
+A|What skills do you have?|What skills you have?|Can you actually do anything?|Hansı bacarıqların var?
+B|I'm good with children and I speak three languages.|I'm good in children and I speak three languages.|Lots. Just give me an easy job.|Uşaqlarla yaxşı davranıram və üç dil bilirəm.
+A|Perfect. Could you help at our weekend reading club?|Perfect. Could you helping at our weekend reading club?|You'll clean the office.|Mükəmməl. Həftəsonu oxu klubumuzda kömək edə bilərsən?
+B|I'd be happy to. When does it start?|I'd be happy to. When it starts?|Weekends? I'm busy.|Məmnuniyyətlə. Nə vaxt başlayır?
+@b1|noise3|🏢|Ofisdə səs-küy|İş yoldaşı|😩|Sən|🙂|İş mühiti hər kəs üçün rahat olsun
+A|Could you speak a bit more quietly on the phone?|Could you speak a bit more quiet on the phone?|You're so loud. Shut up.|Telefonda bir az sakit danışa bilərsən?
+B|Oh, sorry! Was I disturbing you?|Oh, sorry! Was I disturb you?|It's an office, not a library.|Ay, bağışla! Sənə mane olurdum?
+A|A little. I'm trying to finish an important report.|A little. I'm trying finish an important report.|Yes, always.|Bir az. Vacib bir hesabatı bitirməyə çalışıram.
+B|I'll take my calls in the meeting room from now on.|I'll take my calls in the meeting room from now in.|Wear headphones then.|Bundan sonra zəngləri iclas otağında edəcəyəm.
+A|Thanks, I really appreciate it.|Thanks, I really appreciating it.|Good.|Sağ ol, həqiqətən minnətdaram.
+B|No problem. Good luck with the report!|No problem. Good luck for the report!|Whatever.|Problem deyil. Hesabatda uğurlar!
+@b1|exam3|🎓|İmtahan nəticəsi|Tələbə|😟|Müəllim|👩‍🏫|Qiymət ədalətlə izah olunsun
+A|Excuse me, could I ask about my exam result?|Excuse me, could I asking about my exam result?|My grade is unfair! Change it.|Bağışlayın, imtahan nəticəm barədə soruşa bilərəm?
+B|Of course. What would you like to know?|Of course. What you would like to know?|I'm busy. Be quick.|Əlbəttə. Nəyi bilmək istərdin?
+A|I lost a lot of points on the essay. Why was that?|I lost a lot of points on the essay. Why was it that?|You didn't read my essay properly.|Essedə çox bal itirdim. Bunun səbəbi nə idi?
+B|You didn't answer the question directly.|You didn't answered the question directly.|It was a bad essay.|Suala birbaşa cavab verməmisən.
+A|I see. How can I improve next time?|I see. How I can improve next time?|That's not fair.|Başa düşdüm. Növbəti dəfə necə yaxşılaşdıra bilərəm?
+B|Plan your answer before you start writing.|Plan your answer before you starting writing.|Just study more.|Yazmağa başlamazdan əvvəl cavabını planlaşdır.
+@b1|neighbour3|🚗|Park yeri|Qonşu|😠|Sən|🙂|Mübahisə sakitliklə həll olunsun
+A|Excuse me, you've parked in my space again.|Excuse me, you've park in my space again.|Move your car right now!|Bağışlayın, maşınınızı yenə mənim yerimə qoymusunuz.
+B|I'm so sorry. I thought it was a free space.|I'm so sorry. I thought it were a free space.|There's no name on it.|Çox üzr istəyirəm. Boş yer olduğunu düşünürdüm.
+A|It's marked with my flat number.|It's mark with my flat number.|Can't you read?|Mənzil nömrəmlə işarələnib.
+B|You're right. I'll move it straight away.|You're right. I'll moving it straight away.|In five minutes, I'm busy.|Haqlısınız. Dərhal çıxarıram.
+A|Thank you. It happens.|Thank you. It happen.|Don't do it again.|Təşəkkür edirəm. Olur belə şeylər.
+B|It won't happen again. Sorry for the trouble.|It won't happen again. Sorry for the troubles.|OK, OK.|Bir daha olmayacaq. Narahatlığa görə üzr istəyirəm.
+@b1|restaurant3|🥗|Allergiya və sifariş|Müştəri|🙂|Ofisiant|🧑‍🍳|Allergiya nəzərə alınsın
+A|I'm allergic to nuts. Does this salad contain any?|I'm allergic for nuts. Does this salad contain any?|If there are nuts, I'll sue you.|Qoz-fındığa allergiyam var. Bu salatda var?
+B|Let me check with the chef. One moment, please.|Let me checking with the chef. One moment, please.|I don't know. Just try it.|İcazə verin, aşpazdan soruşum. Bir dəqiqə, zəhmət olmasa.
+A|Thank you. I need to be very careful.|Thank you. I need being very careful.|Hurry up, I'm hungry.|Təşəkkür edirəm. Çox diqqətli olmalıyam.
+B|The chef says it has walnuts, but he can make it without them.|The chef says it has walnuts, but he can make it without its.|It has nuts. Choose something else.|Aşpaz deyir ki, içində qoz var, amma qozsuz da hazırlaya bilər.
+A|That would be great. Thank you for checking.|That would be great. Thank you for check.|Fine.|Əla olardı. Yoxladığınız üçün təşəkkür edirəm.
+B|You're welcome. I'll tell the kitchen about your allergy.|You're welcome. I'll tell to the kitchen about your allergy.|OK.|Dəyməz. Mətbəxə allergiyanız barədə deyəcəyəm.
+@b1|startup3|💡|İdeya təqdimatı|Dost|🧑|Sən|💡|Biznes ideyası aydın izah olunsun
+A|So, what's your business idea?|So, what your business idea is?|Another crazy idea?|Bəs biznes ideyan nədir?
+B|An app that helps students find cheap rooms.|An app that help students find cheap rooms.|You wouldn't understand.|Tələbələrə ucuz otaq tapmağa kömək edən tətbiq.
+A|Interesting. How will you make money?|Interesting. How you will make money?|Nobody will pay for that.|Maraqlıdır. Necə pul qazanacaqsan?
+B|Landlords will pay a small fee to advertise.|Landlords will paying a small fee to advertise.|I'll think about that later.|Ev sahibləri elan vermək üçün kiçik ödəniş edəcəklər.
+A|Have you talked to any students about it?|Have you talk to any students about it?|Students have no money.|Bu barədə tələbələrlə danışmısan?
+B|Yes, I've interviewed thirty, and most of them loved it.|Yes, I've interview thirty, and most of them loved it.|No, but I know it's a good idea.|Bəli, otuzu ilə müsahibə etmişəm, çoxu bəyənib.
+@b1|clinic3|🦷|Diş həkimi növbəsi|Qeydiyyatçı|💁|Pasiyent|🙂|Növbə uyğun vaxta keçirilsin
+A|Good morning, dental clinic. How can I help?|Good morning, dental clinic. How I can help?|Hurry, there are other calls.|Sabahınız xeyir, diş klinikası. Necə kömək edə bilərəm?
+B|I need to change my appointment on Friday.|I need change my appointment on Friday.|I can't come on Friday. Change it.|Cümə günkü növbəmi dəyişməliyəm.
+A|Of course. When would suit you?|Of course. When would suits you?|We're very busy, you know.|Əlbəttə. Sizə nə vaxt uyğun olardı?
+B|Is there anything next Tuesday afternoon?|Are there anything next Tuesday afternoon?|Any time. Just not early.|Gələn çərşənbə axşamı günortadan sonra boş vaxt var?
+A|Yes, we have a free slot at three.|Yes, we have a free slot on three.|Only at eight in the morning.|Bəli, saat üçdə boş vaxtımız var.
+B|Perfect, I'll take it. Thanks a lot.|Perfect, I'll take it. Thanks a lots.|Fine.|Mükəmməl, onu götürürəm. Çox sağ olun.
+@b1|news3|📰|Xəbəri müzakirə|İş yoldaşı|🧑|Sən|🙂|Fikir ayrılığı hörmətlə ifadə olunsun
+A|Did you hear that the city wants to ban cars in the centre?|Did you heard that the city wants to ban cars in the centre?|What a stupid idea, right?|Şəhərin mərkəzdə maşınları qadağan etmək istədiyini eşitdin?
+B|Yes, I think it's a good idea.|Yes, I think it a good idea.|Only idiots drive in the centre.|Bəli, məncə yaxşı fikirdir.
+A|Really? But how will people get to work?|Really? But how people will get to work?|You don't even have a car.|Doğrudan? Bəs insanlar işə necə gedəcək?
+B|They could use the metro and buses more.|They could using the metro and buses more.|That's their problem.|Metro və avtobuslardan daha çox istifadə edə bilərlər.
+A|I see your point, but buses are already crowded.|I see your point, but buses are already crowd.|You're wrong.|Fikrini başa düşürəm, amma avtobuslar onsuz da sıxdır.
+B|True. They should add more buses first.|True. They should adding more buses first.|Then walk.|Doğrudur. Əvvəlcə daha çox avtobus əlavə etməlidirlər.
+@b1|hotel3|🛏️|Otel bronu|Resepsionist|💁|Zəng edən|📞|Bron dəqiq edilsin
+A|Hotel Caspian, how can I help you?|Hotel Caspian, how I can help you?|What do you want?|Kaspi oteli, necə kömək edə bilərəm?
+B|I'd like to book a double room for next weekend.|I'd like booking a double room for next weekend.|I need a room. Is it cheap?|Gələn həftəsonu üçün ikinəfərlik otaq sifariş etmək istərdim.
+A|Certainly. Would you like a sea view?|Certainly. Would you like a sea views?|Sea view costs a lot more.|Əlbəttə. Dəniz mənzərəli istərdiniz?
+B|Yes, please, if it's available. Is breakfast included?|Yes, please, if it's available. Is breakfast include?|Of course. Is breakfast free?|Bəli, boşdursa. Səhər yeməyi daxildir?
+A|Yes, breakfast is served from seven to ten.|Yes, breakfast is serve from seven to ten.|Breakfast is extra.|Bəli, səhər yeməyi yeddidən onadək verilir.
+B|Wonderful. Could you send me a confirmation by email?|Wonderful. Could you sending me a confirmation by email?|OK. Don't lose my booking.|Əla. Mənə e-poçtla təsdiq göndərə bilərsiniz?
+@b1|teamwork3|🤝|Qrup layihəsi|Qrup yoldaşı|😕|Sən|🙂|Tapşırıqlar ədalətlə bölünsün
+A|I feel like I'm doing most of the work in our group.|I feel like I'm doing most of the works in our group.|You're all useless.|Mənə elə gəlir ki, qrupumuzda işin çoxunu mən görürəm.
+B|I'm sorry you feel that way. Let's divide the tasks clearly.|I'm sorry you feel that way. Let's divide the task clearly.|That's not true.|Belə hiss etdiyinə təəssüf edirəm. Gəl tapşırıqları aydın bölək.
+A|Good idea. Could you do the research part?|Good idea. Could you doing the research part?|You do everything this time.|Yaxşı fikirdir. Araşdırma hissəsini sən edə bilərsən?
+B|Sure. And I'll ask Elvin to make the slides.|Sure. And I'll ask Elvin make the slides.|Research is boring.|Əlbəttə. Elvindən də slaydları hazırlamağı xahiş edəcəyəm.
+A|Thanks. That would really help.|Thanks. That would really helps.|Finally.|Sağ ol. Bu, həqiqətən kömək edərdi.
+B|Let's meet on Friday to check our progress.|Let's meet on Friday to checking our progress.|Fine, but don't complain again.|Cümə günü irəliləyişimizi yoxlamaq üçün görüşək.
+@b1|pharmacy3|💊|Dərman məsləhəti|Əczaçı|🧑‍⚕️|Müştəri|🙂|Dərman düzgün qəbul edilsin
+A|Have you taken this medicine before?|Have you took this medicine before?|Just take it and you'll be fine.|Bu dərmanı əvvəllər qəbul etmisiniz?
+B|No, I haven't. How often should I take it?|No, I haven't. How often I should take it?|No. Is it dangerous?|Yox. Nə qədər tez-tez qəbul etməliyəm?
+A|Twice a day, after meals.|Twice a day, after meal.|Whenever you want.|Gündə iki dəfə, yeməkdən sonra.
+B|Can I drink coffee while I'm taking it?|Can I drink coffee while I'm take it?|I'll drink what I want.|Qəbul edərkən qəhvə içə bilərəm?
+A|It's better to avoid coffee for a few days.|It's better to avoiding coffee for a few days.|No. Read the label.|Bir neçə gün qəhvədən uzaq durmaq daha yaxşıdır.
+B|OK, I'll remember that. Thank you.|OK, I'll remembering that. Thank you.|That's annoying.|Yaxşı, yadımda saxlayaram. Təşəkkür edirəm.
+@b1|movingout3|📦|Evdən köçmək|Övlad|🧑|Ana|👩|Ana razılıq versin
+A|Mum, I've decided to rent a flat with my friends.|Mum, I've decide to rent a flat with my friends.|I'm leaving and you can't stop me.|Ana, dostlarımla mənzil kirayələməyə qərar vermişəm.
+B|Really? Are you sure you can afford it?|Really? Are you sure you can afford its?|You'll come back in a month.|Doğrudan? Pulunun çatacağına əminsən?
+A|Yes, we'll share the rent, so it's not expensive.|Yes, we'll share the rent, so it not expensive.|Of course. I'm not a child.|Bəli, kirayəni bölüşəcəyik, ona görə baha deyil.
+B|I'll miss you, but I think it's a good experience.|I'll miss you, but I think it's a good experiences.|Who will cook for you?|Sənin üçün darıxacağam, amma məncə yaxşı təcrübədir.
+A|Thanks, Mum. I'll visit you every Sunday.|Thanks, Mum. I'll visiting you every Sunday.|Maybe I'll visit.|Sağ ol, ana. Hər bazar günü sənə baş çəkəcəyəm.
+B|You'd better! And call me if you need anything.|You'd better! And call me if you needs anything.|Don't forget to do your washing.|Mütləq! Bir şey lazım olsa, zəng et.
+@b2|salary4|💰|Maaş danışığı|HR meneceri|👩‍💼|Namizəd|🙂|Namizəd ədalətli maaş razılaşdırsın
+A|We'd like to offer you the position with a salary of 1800 manats.|We'd like to offer you the position with a salary from 1800 manats.|That's our final offer. Take it or leave it.|Sizə bu vəzifəni 1800 manat maaşla təklif etmək istərdik.
+B|Thank you, I'm delighted. Based on my experience, I was hoping for around 2200.|Thank you, I'm delighted. Based on my experience, I was hoping around for 2200.|That's an insult. I won't work for that.|Təşəkkür edirəm, çox şadam. Təcrübəmə əsasən, təxminən 2200 gözləyirdim.
+A|I understand. Our budget is limited, but we could offer 2000.|I understand. Our budget is limit, but we could offer 2000.|Nobody gets 2200 here.|Başa düşürəm. Büdcəmiz məhduddur, amma 2000 təklif edə bilərik.
+B|Would it be possible to review the salary after six months?|Would it be possibly to review the salary after six months?|Fine, but I'll leave if I find something better.|Altı aydan sonra maaşa yenidən baxmaq mümkün olardımı?
+A|Yes, provided that you meet your targets, we can do that.|Yes, provided that you meet your target, we can doing that.|Maybe. We'll see.|Bəli, hədəflərinizə çatsanız, bunu edə bilərik.
+B|In that case, I'm happy to accept the offer.|In that case, I'm happy to accepting the offer.|OK. Whatever.|Belə olan halda, təklifi məmnuniyyətlə qəbul edirəm.
+@b2|complaint4|🛠️|Rəsmi şikayət|Müştəri|😤|Müştəri xidmətləri|🎧|Şikayət peşəkar şəkildə həll olunsun
+A|I've called three times about my broken internet, and nothing has been done.|I've called three times about my broken internet, and nothing has done.|Your company is a joke!|Xarab internetimlə bağlı üç dəfə zəng etmişəm və heç nə edilməyib.
+B|I'm very sorry for the inconvenience. Let me look into it right away.|I'm very sorry for the inconvenience. Let me look onto it right away.|Did you pay your bill?|Narahatlığa görə çox üzr istəyirəm. Dərhal araşdırım.
+A|I work from home, so this is costing me money.|I work from home, so this is cost me money.|Do your job properly for once.|Evdən işləyirəm, bu, mənə pula başa gəlir.
+B|I completely understand. I'll send a technician tomorrow morning.|I completely understand. I'll sent a technician tomorrow morning.|That's not our problem.|Tamamilə başa düşürəm. Sabah səhər texnik göndərəcəyəm.
+A|I'd also like some compensation for the days without service.|I'd also like some compensations for the days without service.|And I want my money back. All of it.|Xidmətsiz qaldığım günlərə görə kompensasiya da istərdim.
+B|Of course. We'll credit your account for this month.|Of course. We'll credit you account for this month.|I can't promise anything.|Əlbəttə. Bu ayın ödənişini hesabınıza qaytaracağıq.
+@b2|meeting4|📋|İclası idarə etmək|İclas sədri|🧑‍💼|Komanda üzvü|🧑‍💻|İclas məqsədyönlü keçsin
+A|Let's get started. The main item today is the new website.|Let's get start. The main item today is the new website.|Hurry up, I don't have all day.|Başlayaq. Bu günün əsas məsələsi yeni saytdır.
+B|Before we begin, could I raise a quick point about the deadline?|Before we begin, could I rise a quick point about the deadline?|The deadline is impossible. Everyone knows that.|Başlamazdan əvvəl son tarixlə bağlı qısa bir məsələ qaldıra bilərəmmi?
+A|Sure, go ahead.|Sure, go ahead you.|Make it quick.|Əlbəttə, buyurun.
+B|I'm concerned that two weeks won't be enough for testing.|I'm concerned that two weeks won't be enough to testing.|Your deadline is ridiculous.|Narahatam ki, iki həftə test üçün kifayət etməyəcək.
+A|That's a fair point. What would you suggest?|That's a fair point. What would you suggesting?|Then work faster.|Haqlı fikirdir. Nə təklif edərdiniz?
+B|We could launch a basic version first and add features later.|We could launch a basic version first and adding features later.|Just move the deadline.|Əvvəlcə sadə versiyanı buraxıb sonra funksiyalar əlavə edə bilərik.
+@b2|landlord4|🏚️|Ev sahibi ilə problem|Kirayəçi|🙂|Ev sahibi|🧔|Təmir ədalətli həll olunsun
+A|There's been a leak in the bathroom ceiling for a week.|There's been a leak in the bathroom ceiling since a week.|Your flat is falling apart!|Bir həftədir hamamın tavanından su sızır.
+B|I'm sorry to hear that. Why didn't you tell me earlier?|I'm sorry to hear that. Why you didn't tell me earlier?|Did you cause it?|Bunu eşitdiyimə təəssüf edirəm. Niyə əvvəl demədiniz?
+A|I thought it would stop, but it's getting worse.|I thought it would stopped, but it's getting worse.|Because you never answer your phone.|Dayanacağını düşünürdüm, amma pisləşir.
+B|I'll have a plumber look at it tomorrow.|I'll have a plumber looking at it tomorrow.|I'll come when I have time.|Sabah santexnikə baxdıraram.
+A|Thank you. Could you also check the ceiling for damage?|Thank you. Could you also checking the ceiling for damage?|And you'll pay for my ruined towels.|Təşəkkür edirəm. Tavanı zədəyə görə də yoxlaya bilərsinizmi?
+B|Of course. If it's damaged, I'll get it repaired.|Of course. If it's damaged, I'll get it repair.|We'll see.|Əlbəttə. Zədələnibsə, təmir etdirəcəyəm.
+@b2|debate4|🎤|Debat: uzaqdan iş|Opponent|🧑|Sən|🙂|Arqumentlər hörmətlə qarşılaşdırılsın
+A|Remote work makes people less productive.|Remote work makes people more less productive.|Only lazy people want to work from home.|Uzaqdan iş insanları daha az məhsuldar edir.
+B|I'd argue the opposite. Many studies show productivity actually increases.|I'd argue the opposite. Many studies shows productivity actually increases.|That's nonsense.|Mən əksini iddia edərdim. Bir çox araşdırma məhsuldarlığın əslində artdığını göstərir.
+A|But what about teamwork and communication?|But what about teamwork and communications is?|You obviously haven't managed a team.|Bəs komanda işi və ünsiyyət?
+B|That's a valid concern, but online tools have improved a lot.|That's a valid concern, but online tools have improve a lot.|Just use video calls.|Haqlı narahatlıqdır, amma onlayn alətlər xeyli təkmilləşib.
+A|Still, younger employees learn more in the office.|Still, younger employees learn more on the office.|You're not convincing anyone.|Yenə də gənc işçilər ofisdə daha çox öyrənirlər.
+B|I agree to some extent, so perhaps a hybrid model is the answer.|I agree to some extend, so perhaps a hybrid model is the answer.|Whatever. I'm right.|Müəyyən dərəcədə razıyam, bəlkə də hibrid model cavabdır.
+@b2|supplier4|🚚|Təchizatçı ilə danışıq|Alıcı|🧑‍💼|Təchizatçı|🧔|Hər iki tərəf razı qalsın
+A|We'd like to place a large order, but your prices are a bit high.|We'd like to place a large order, but your prices are a bit higher.|Your prices are robbery.|Böyük sifariş vermək istərdik, amma qiymətləriniz bir az yüksəkdir.
+B|For orders over a thousand units, we can offer a five percent discount.|For orders over a thousand units, we can offer a five percents discount.|Our prices are fixed.|Min ədəddən çox sifarişlər üçün beş faiz endirim edə bilərik.
+A|Could you go up to ten percent if we sign a one-year contract?|Could you go up to ten percent if we will sign a one-year contract?|Ten percent or we go elsewhere.|Bir illik müqavilə imzalasaq, on faizə qədər çıxa bilərsinizmi?
+B|We could do eight percent, as long as you pay within thirty days.|We could do eight percent, as long you pay within thirty days.|Ten is impossible. Forget it.|Otuz gün ərzində ödəmək şərtilə səkkiz faiz edə bilərik.
+A|That sounds reasonable. Let's agree on eight percent.|That sounds reasonably. Let's agree on eight percent.|Fine, but you're too greedy.|Məntiqli səslənir. Səkkiz faizdə razılaşaq.
+B|Excellent. I'll send you the contract this afternoon.|Excellent. I'll send to you the contract this afternoon.|Don't change your mind.|Əla. Müqaviləni bu gün günortadan sonra göndərəcəyəm.
+@b2|mentor4|🧭|Karyera məsləhəti|Mentor|👩‍🏫|Gənc mütəxəssis|🧑|Gələcək addımlar aydınlaşsın
+A|So, where do you see yourself in five years?|So, where you see yourself in five years?|Probably in the same job.|Bəs beş ildən sonra özünü harada görürsən?
+B|I'd like to lead a small team, but I lack management experience.|I'd like to lead a small team, but I lack of management experience.|I want your job.|Kiçik bir komandaya rəhbərlik etmək istərdim, amma idarəetmə təcrübəm çatışmır.
+A|Have you thought about taking on a project to lead?|Have you thought about take on a project to lead?|Then forget about it.|Rəhbərlik edəcəyin bir layihəni öhdəyə götürmək barədə düşünmüsən?
+B|Not yet, but that's a great idea. I could ask my manager.|Not yet, but that's a great idea. I could asking my manager.|My manager would never let me.|Hələ yox, amma əla fikirdir. Menecerimdən soruşa bilərəm.
+A|Exactly. And a short course in leadership would help too.|Exactly. And a short course on leadership would helps too.|Courses are a waste of money.|Elədir. Liderlik üzrə qısa kurs da kömək edərdi.
+B|Thank you. I'll look into it and let you know.|Thank you. I'll look into it and let you knowing.|Maybe.|Təşəkkür edirəm. Araşdırıb sizə xəbər verəcəyəm.
+@b2|doctor4|🏥|Müayinə nəticələri|Həkim|👨‍⚕️|Pasiyent|😟|Nəticələr aydın başa düşülsün
+A|Your test results came back, and most of them are normal.|Your test results came back, and most of them is normal.|You should take better care of yourself.|Analiz nəticələriniz gəldi, əksəriyyəti normaldır.
+B|That's a relief. Is there anything I should worry about?|That's a relief. Is there anything I should to worry about?|Then why did you call me in?|Ürəyim rahatladı. Narahat olmalı olduğum bir şey varmı?
+A|Your cholesterol is slightly high, so you should cut down on fatty food.|Your cholesterol is slightly high, so you should cut down fatty food on.|You eat too much junk food.|Xolesterininiz bir qədər yüksəkdir, yağlı yeməkləri azaltmalısınız.
+B|I see. Should I take any medication for it?|I see. Should I taking any medication for it?|I eat whatever I want.|Başa düşdüm. Bunun üçün dərman qəbul etməliyəmmi?
+A|Not at this stage. Let's see if a change in diet helps first.|Not at this stage. Let's see if a change in diet help first.|Maybe later, if you don't listen.|Bu mərhələdə yox. Əvvəlcə pəhriz dəyişikliyinin kömək edib-etmədiyini görək.
+B|That makes sense. I'll come back for another test in three months.|That makes sense. I'll come back for another test in three month.|OK, if I remember.|Məntiqlidir. Üç aydan sonra yenidən analizə gələcəyəm.
+@b2|press4|🎙️|Jurnalist müsahibəsi|Jurnalist|🧑‍💼|Bələdiyyə rəhbəri|👔|Suallara aydın və dürüst cavab verilsin
+A|Residents say the new parking fees are too high. How do you respond?|Residents say the new parking fees are too high. How you respond?|Why are you robbing drivers?|Sakinlər yeni parkinq haqlarının çox yüksək olduğunu deyirlər. Necə cavab verirsiniz?
+B|I understand their concerns, but the money will fund public transport.|I understand their concerns, but the money will funds public transport.|Residents always complain.|Narahatlıqlarını başa düşürəm, amma pul ictimai nəqliyyatın maliyyələşdirilməsinə gedəcək.
+A|Can you guarantee that will actually happen?|Can you guarantee that will actually happens?|Nobody believes that.|Bunun həqiqətən baş verəcəyinə zəmanət verə bilərsinizmi?
+B|Yes, we'll publish a report on how every manat is spent.|Yes, we'll publish a report on how every manat are spent.|You'll have to trust me.|Bəli, hər manatın necə xərcləndiyi barədə hesabat dərc edəcəyik.
+A|When will residents see the first improvements?|When residents will see the first improvements?|So, never?|Sakinlər ilk yaxşılaşmaları nə vaxt görəcəklər?
+B|Three new bus routes will open by the end of the year.|Three new bus routes will be open by the end of the year.|When they're ready.|İlin sonuna qədər üç yeni avtobus marşrutu açılacaq.
+@b2|wedding4|💍|Toy planlaşdırılması|Planlaşdırıcı|💁|Gəlin|👰|Toy büdcəyə uyğun planlaşdırılsın
+A|Have you decided how many guests you'd like to invite?|Have you decided how many guests would you like to invite?|Azerbaijani weddings always have five hundred people.|Neçə qonaq dəvət etmək istədiyinizə qərar vermisiniz?
+B|Around two hundred, although my mother wants more.|Around two hundreds, although my mother wants more.|As many as possible. Money isn't a problem.|Təxminən iki yüz, baxmayaraq ki, anam daha çox istəyir.
+A|With your budget, two hundred would be ideal.|With your budget, two hundred would being ideal.|Then your mother should pay.|Büdcənizə görə iki yüz ideal olardı.
+B|Could you suggest a venue that isn't too expensive?|Could you suggest a venue that isn't too much expensive?|Find me the best place in Baku. Cheap.|Çox bahalı olmayan bir məkan təklif edə bilərsinizmi?
+A|There's a lovely garden hall outside the city with a good price.|There's a lovely garden hall outside of the city with a good price.|Cheap places are terrible.|Şəhərdən kənarda münasib qiymətə gözəl bir bağ zalı var.
+B|That sounds perfect. Could we visit it this weekend?|That sounds perfect. Could we visiting it this weekend?|I'll think about it.|Mükəmməl səslənir. Bu həftəsonu ona baxa bilərikmi?
+@b2|coworker4|😓|Həddən artıq iş|Rəhbər|👨‍💼|İşçi|🙂|İş yükü məsələsi nəzakətlə qaldırılsın
+A|Could you take on the Hasanov project as well?|Could you take on the Hasanov project as good?|You'll have to do it. Everyone is busy.|Həsənov layihəsini də öhdənə götürə bilərsənmi?
+B|I'd like to help, but I'm already working on three projects.|I'd like to help, but I'm already working at three projects.|No. I already do everything here.|Kömək etmək istərdim, amma artıq üç layihə üzərində işləyirəm.
+A|I see. Which of them is the least urgent?|I see. Which of them is the less urgent?|Work at the weekend then.|Başa düşürəm. Onlardan hansı ən az təcilidir?
+B|The training manual could probably wait until next month.|The training manual could probably waiting until next month.|None of them. They're all urgent.|Təlim kitabçası, yəqin ki, gələn aya qədər gözləyə bilər.
+A|OK, let's postpone that and you can start on Hasanov.|OK, let's postpone that and you can starting on Hasanov.|Fine, but don't complain later.|Yaxşı, onu təxirə salaq, sən də Həsənova başla.
+B|That works for me. Thanks for understanding.|That works to me. Thanks for understanding.|I guess I have no choice.|Bu, mənə uyğundur. Anlayışınız üçün təşəkkür edirəm.
+@b2|travelclaim4|🧾|Sığorta tələbi|Sığorta agenti|🎧|Müştəri|😟|Sığorta tələbi düzgün rəsmiləşsin
+A|I understand your phone was stolen on holiday. Did you report it to the police?|I understand your phone was stole on holiday. Did you report it to the police?|Are you sure you didn't just lose it?|Başa düşdüyümə görə, tətildə telefonunuz oğurlanıb. Polisə məlumat vermisiniz?
+B|Yes, I have a copy of the police report.|Yes, I have a copy from the police report.|Why would I lie?|Bəli, polis protokolunun surəti məndədir.
+A|Great. You'll also need the original receipt for the phone.|Great. You'll also need the original receipt of the phone is.|No receipt, no money.|Əla. Telefonun orijinal qəbzi də lazım olacaq.
+B|I'm afraid I can't find it. Would a bank statement be enough?|I'm afraid I can't find it. Would a bank statement being enough?|That's ridiculous. Who keeps receipts?|Təəssüf ki, tapa bilmirəm. Bank çıxarışı kifayət edərmi?
+A|Yes, as long as it shows the purchase clearly.|Yes, as long as it show the purchase clearly.|Probably not.|Bəli, alışı aydın göstərirsə.
+B|Perfect. I'll email both documents today.|Perfect. I'll email the both documents today.|Fine. Pay me quickly.|Mükəmməl. Hər iki sənədi bu gün e-poçtla göndərəcəyəm.
+@b2|group4|🎓|Professorla görüş|Tələbə|🧑‍🎓|Professor|👨‍🏫|Tədqiqat mövzusu dəqiqləşsin
+A|I was wondering if you'd be willing to supervise my thesis.|I was wondering if you'd be willing to supervising my thesis.|You have to supervise me. It's your job.|Dissertasiyama rəhbərlik etməyə razı olub-olmadığınızı soruşmaq istəyirdim.
+B|Possibly. What topic are you thinking of?|Possibly. What topic you are thinking of?|I'm far too busy for students.|Ola bilər. Hansı mövzunu düşünürsünüz?
+A|I'd like to research how social media affects young voters.|I'd like to research how social media effects young voters.|Something easy that won't take long.|Sosial medianın gənc seçicilərə təsirini araşdırmaq istərdim.
+B|Interesting, but quite broad. Could you narrow it down?|Interesting, but quite broad. Could you narrow it on?|That's been done a thousand times.|Maraqlıdır, amma çox genişdir. Daralda bilərsinizmi?
+A|I could focus on first-time voters in Azerbaijan.|I could focusing on first-time voters in Azerbaijan.|Why? It's fine as it is.|Azərbaycanda ilk dəfə səs verənlərə fokuslana bilərəm.
+B|That's much better. Send me a one-page proposal by Friday.|That's much more better. Send me a one-page proposal by Friday.|Fine, whatever.|Bu, xeyli yaxşıdır. Cümə gününə qədər mənə bir səhifəlik təklif göndərin.
+@b2|neighbour4|🌳|Ağac mübahisəsi|Qonşu|😠|Sən|🙂|Qonşuluq münasibətləri qorunsun
+A|Your tree is blocking all the light into my garden.|Your tree is blocking all the lights into my garden.|Cut down that ugly tree!|Ağacınız bağçama gələn bütün işığı kəsir.
+B|I hadn't realised it was causing a problem. I'm sorry.|I hadn't realise it was causing a problem. I'm sorry.|It's my tree. I can do what I want.|Problem yaratdığını anlamamışdım. Üzr istəyirəm.
+A|I don't want it cut down, but could it be trimmed?|I don't want it cut down, but could it being trimmed?|Do something about it, or I will.|Kəsilməsini istəmirəm, amma budana bilərmi?
+B|That's reasonable. I'll get a gardener to trim it next week.|That's reasonable. I'll get a gardener trim it next week.|Maybe in the autumn.|Məntiqlidir. Gələn həftə bağbana budatdıraram.
+A|Thank you. I'm happy to share the cost.|Thank you. I'm happy for sharing the cost.|You should pay for everything.|Təşəkkür edirəm. Xərci bölüşməyə hazıram.
+B|That's very kind of you. Let's split it then.|That's very kind from you. Let's split it then.|Fine, you pay half.|Çox mehribansınız. Onda yarı-yarı bölək.
+@b2|presentation4|📈|Təqdimatdan sonra suallar|Tamaşaçı|🙋|Natiq|🎤|Suallara inamla cavab verilsin
+A|Thank you for the talk. How reliable are these sales forecasts?|Thank you for the talk. How reliable is these sales forecasts?|Did you just invent these numbers?|Çıxışa görə təşəkkür edirəm. Bu satış proqnozları nə dərəcədə etibarlıdır?
+B|That's a good question. They're based on data from the last three years.|That's a good question. They're base on data from the last three years.|They're reliable. Trust me.|Yaxşı sualdır. Son üç ilin məlumatlarına əsaslanır.
+A|But the market has changed a lot recently, hasn't it?|But the market has changed a lot recently, isn't it?|So they're useless.|Amma bazar son vaxtlar xeyli dəyişib, elə deyilmi?
+B|You're right, which is why we've included a more cautious scenario too.|You're right, which is why we've include a more cautious scenario too.|I don't think so.|Haqlısınız, ona görə daha ehtiyatlı ssenari də daxil etmişik.
+A|Could you share the detailed figures after the meeting?|Could you share the detailed figures after of the meeting?|Show us the real numbers.|Ətraflı rəqəmləri iclasdan sonra paylaşa bilərsinizmi?
+B|Of course. I'll email the full report to everyone this afternoon.|Of course. I'll email the full report to everyone in this afternoon.|If I have time.|Əlbəttə. Bu gün günortadan sonra tam hesabatı hamıya göndərəcəyəm.
+@b2|charity4|🎗️|Sponsor axtarışı|Könüllü|🙂|Şirkət direktoru|👔|Sponsorluq razılaşdırılsın
+A|Thank you for meeting me. We're raising money for a children's library.|Thank you for meeting me. We're raising money for a children library.|We need your money.|Görüşə görə təşəkkür edirəm. Uşaq kitabxanası üçün pul toplayırıq.
+B|That sounds like a worthwhile cause. How much do you need?|That sounds like a worthwhile cause. How much you need?|Why should my company care?|Dəyərli bir işə bənzəyir. Nə qədər lazımdır?
+A|We need ten thousand manats, and we've already raised half.|We need ten thousand manats, and we've already raise half.|As much as you can give.|On min manat lazımdır, yarısını artıq toplamışıq.
+B|What would our company get in return?|What would our company gets in return?|Nothing, probably.|Şirkətimiz bunun müqabilində nə əldə edərdi?
+A|Your logo would appear on the library wall and our website.|Your logo would appear at the library wall and our website.|A thank-you letter.|Loqonuz kitabxananın divarında və saytımızda yer alardı.
+B|In that case, we'd be happy to contribute two thousand.|In that case, we'd be happy contributing two thousand.|Maybe a hundred.|Belə olan halda, iki min manat ianə etməkdən məmnun olarıq.
+@b2|apology4|🙏|Səhvini etiraf etmək|İşçi|😔|Müştəri|😠|Müştərinin etibarı bərpa olunsun
+A|I'm calling to apologise. We sent you the wrong invoice.|I'm calling to apologise. We sent you the wrong invoices.|There was a small mistake. It's nothing.|Üzr istəmək üçün zəng edirəm. Sizə səhv hesab-faktura göndərmişik.
+B|Yes, I noticed. It's the second time this has happened.|Yes, I noticed. It's the second time this has happen.|Your company is incompetent.|Bəli, gördüm. Bu, ikinci dəfədir belə olur.
+A|You're absolutely right, and I take full responsibility.|You're absolutely right, and I take full responsibilities.|It's not my fault. It's the system.|Tamamilə haqlısınız və tam məsuliyyəti öz üzərimə götürürəm.
+B|What will you do to make sure it doesn't happen again?|What will you do to make sure it doesn't happens again?|Just fix it.|Bir daha olmaması üçün nə edəcəksiniz?
+A|From now on, I'll personally check every invoice before it's sent.|From now on, I'll personally checking every invoice before it's sent.|We'll try, but mistakes happen.|Bundan sonra hər hesab-fakturanı göndərilməzdən əvvəl şəxsən yoxlayacağam.
+B|I appreciate that. Thank you for being honest.|I appreciate that. Thank you for be honest.|We'll see.|Bunu qiymətləndirirəm. Dürüst olduğunuz üçün təşəkkür edirəm.
+@b2|recycle4|♻️|İcma iclası|Sakin|🧑|Bələdiyyə nümayəndəsi|👩‍💼|Konkret həll yolu razılaşdırılsın
+A|Our street still doesn't have recycling bins. Why is that?|Our street still doesn't has recycling bins. Why is that?|You never do anything for us.|Küçəmizdə hələ də təkrar emal qutuları yoxdur. Niyə?
+B|Bins were supposed to be installed in spring, but there were delays.|Bins were supposed to installed in spring, but there were delays.|Recycling isn't a priority.|Qutular yazda quraşdırılmalı idi, amma gecikmələr oldu.
+A|When can we realistically expect them?|When we can realistically expect them?|We've heard that before.|Onları real olaraq nə vaxt gözləyə bilərik?
+B|They should be in place by the end of next month.|They should be on place by the end of next month.|Sometime next year.|Gələn ayın sonuna qədər yerində olmalıdır.
+A|Could residents be informed about which materials go where?|Could residents be inform about which materials go where?|People won't use them anyway.|Sakinlərə hansı materialların hara getdiyi barədə məlumat verilə bilərmi?
+B|Good idea. We'll send leaflets to every household.|Good idea. We'll send leaflets for every household.|Look it up online.|Yaxşı fikirdir. Hər evə vərəqə göndərəcəyik.
+@b2|freelance4|💻|Frilans sifariş|Müştəri|👔|Frilanser|🧑‍💻|Layihə şərtləri aydın razılaşdırılsın
+A|We need a new logo and website. How long would that take?|We need a new logo and website. How long would that takes?|It can't be that hard. Two days?|Bizə yeni loqo və sayt lazımdır. Nə qədər vaxt aparardı?
+B|Around four weeks, depending on how many revisions you need.|Around four weeks, depending of how many revisions you need.|As long as it takes.|Neçə düzəliş lazım olmasından asılı olaraq, təxminən dörd həftə.
+A|And what would the total cost be?|And what would be the total cost be?|I hope you're cheap.|Ümumi xərc nə qədər olardı?
+B|It's 1500 manats, with half paid upfront.|It's 1500 manats, with half pay upfront.|A lot. Quality isn't cheap.|1500 manatdır, yarısı əvvəlcədən ödənilir.
+A|Could we pay a third upfront instead?|Could we paying a third upfront instead?|We'll pay at the end. If we like it.|Bunun əvəzinə üçdə birini əvvəlcədən ödəyə bilərikmi?
+B|That's fine, as long as it's agreed in writing.|That's fine, as long it's agreed in writing.|No. Half or nothing.|Yazılı razılaşdırılsa, olar.
+@b2|feedback4|🗣️|Çətin rəy vermək|Menecer|👩‍💼|İşçi|🙂|Rəy motivasiyanı qırmadan verilsin
+A|I wanted to talk about the client meeting yesterday.|I wanted to talk about the client meeting on yesterday.|You embarrassed us yesterday.|Dünənki müştəri görüşü barədə danışmaq istəyirdim.
+B|Of course. Did something go wrong?|Of course. Did something went wrong?|What now?|Əlbəttə. Nəsə pis getdi?
+A|Your ideas were great, but you interrupted the client several times.|Your ideas were great, but you interrupted the client several time.|You talk too much.|Fikirlərin əla idi, amma müştərinin sözünü bir neçə dəfə kəsdin.
+B|I didn't realise that. I'll be more careful next time.|I didn't realised that. I'll be more careful next time.|He was talking nonsense.|Bunun fərqinə varmamışdım. Növbəti dəfə daha diqqətli olacağam.
+A|Thanks. Try pausing before you respond.|Thanks. Try pause before you respond.|You'd better.|Sağ ol. Cavab verməzdən əvvəl bir az fasilə verməyə çalış.
+B|That's useful advice. Thanks for telling me.|That's useful advice. Thanks for tell me.|OK, fine.|Faydalı məsləhətdir. Mənə dediyiniz üçün təşəkkür edirəm.
+@b2|carbuy4|🚙|İşlənmiş maşın|Alıcı|🙂|Satıcı|🧔|Ədalətli qiymətə razılaşılsın
+A|The car looks good, but it has quite a lot of kilometres.|The car looks good, but it has quite a lot of kilometre.|This car is a piece of junk.|Maşın yaxşı görünür, amma kilometri xeyli çoxdur.
+B|That's true, but it's been serviced regularly.|That's true, but it's been service regularly.|Everyone wants to pay nothing.|Doğrudur, amma müntəzəm servisə aparılıb.
+A|Would you accept twelve thousand instead of fourteen?|Would you accept twelve thousand instead fourteen?|I'll give you ten. Final offer.|On dörd əvəzinə on iki min qəbul edərdinizmi?
+B|I couldn't go below thirteen, I'm afraid.|I couldn't go below of thirteen, I'm afraid.|Are you joking? Get out.|Təəssüf ki, on üç mindən aşağı düşə bilmərəm.
+A|If you include new tyres, we have a deal at thirteen.|If you will include new tyres, we have a deal at thirteen.|Thirteen? That's crazy.|Yeni təkərləri də daxil etsəniz, on üç mində razılaşırıq.
+B|Agreed. Let's shake hands on it.|Agreed. Let's shake hand on it.|Fine, but no tyres.|Razıyam. Əl sıxışaq.
+@c1|defence5|🎓|Dissertasiya müdafiəsi|Komissiya üzvü|👨‍🏫|Doktorant|🧑‍🎓|Tənqidi suala inamla cavab verilsin
+A|Your sample seems rather small. How can you generalise from it?|Your sample seems rather small. How you can generalise from it?|Your sample is useless.|Nümunəniz kifayət qədər kiçik görünür. Ondan necə ümumiləşdirmə apara bilərsiniz?
+B|That's a fair point. I don't claim the findings apply universally.|That's a fair point. I don't claim the findings applies universally.|It's big enough. I don't see the problem.|Haqlı fikirdir. Tapıntıların hər yerə aid olduğunu iddia etmirəm.
+A|Then what exactly is the contribution of your study?|Then what exactly is the contribution from your study is?|So what's the point?|Bəs tədqiqatınızın dəqiq töhfəsi nədir?
+B|It offers in-depth insights into a group that has rarely been studied.|It offers in-depth insights into a group that has rarely been study.|It's original. That's enough.|Nadir hallarda öyrənilmiş bir qrup haqqında dərin anlayış təqdim edir.
+A|Would you do anything differently if you started again?|Would you do anything differently if you would start again?|Admit that you made mistakes.|Yenidən başlasaydınız, nəyisə fərqli edərdinizmi?
+B|Admittedly, I would combine the interviews with a larger survey.|Admittedly, I would combine the interviews with a more large survey.|No. Everything was done correctly.|Etiraf edim ki, müsahibələri daha geniş sorğu ilə birləşdirərdim.
+@c1|crisis5|📢|Böhran bəyanatı|Jurnalist|🎙️|Şirkət sözçüsü|👔|Etibar qorunsun
+A|Customers' personal data was leaked. Why weren't they informed sooner?|Customers' personal data was leaked. Why they weren't informed sooner?|You tried to hide it, didn't you?|Müştərilərin şəxsi məlumatları sızdırılıb. Niyə onlara daha tez məlumat verilmədi?
+B|We needed to establish the scale of the breach before making any statement.|We needed to establish the scale of the breach before to make any statement.|That's not your business.|Hər hansı bəyanat verməzdən əvvəl sızmanın miqyasını müəyyənləşdirməli idik.
+A|Some say that delay was unacceptable.|Some say that delay were unacceptable.|Everyone thinks you're lying.|Bəziləri bu gecikmənin qəbuledilməz olduğunu deyir.
+B|With hindsight, we should have communicated earlier, and we apologise for that.|With hindsight, we should have communicate earlier, and we apologise for that.|People complain about everything.|Geriyə baxanda, daha tez məlumat verməli idik və buna görə üzr istəyirik.
+A|What are you doing to protect customers now?|What you are doing to protect customers now?|Nothing, I suppose.|Müştəriləri qorumaq üçün indi nə edirsiniz?
+B|Every affected customer will receive free credit monitoring for two years.|Every affected customer will receive free credit monitoring for two year.|They should change their passwords.|Təsirlənən hər müştəri iki il pulsuz kredit monitorinqi alacaq.
+@c1|board5|🏛️|İdarə heyəti iclası|Direktor|👩‍💼|Strategiya rəhbəri|🧑‍💼|Riskli təklif əsaslandırılsın
+A|Expanding into Georgia seems risky given the current economic climate.|Expanding into Georgia seems risky giving the current economic climate.|This is a terrible idea.|Mövcud iqtisadi şəraiti nəzərə alsaq, Gürcüstana genişlənmək riskli görünür.
+B|I appreciate the concern, but our research suggests strong demand there.|I appreciate the concern, but our research suggest strong demand there.|Nothing is risky if you're brave.|Narahatlığı başa düşürəm, amma araşdırmamız orada güclü tələbat olduğunu göstərir.
+A|What happens if the market doesn't respond as expected?|What happens if the market won't respond as expected?|Then you'll lose your job.|Bazar gözlənildiyi kimi reaksiya verməsə nə olacaq?
+B|We'd start with a small pilot, which limits our exposure considerably.|We'd start with a small pilot, which limit our exposure considerably.|It will respond. Trust me.|Kiçik pilot layihə ilə başlayardıq, bu da riskimizi xeyli məhdudlaşdırır.
+A|And how soon would we know whether it's working?|And how soon we would know whether it's working?|Probably never.|Bəs işlədiyini nə qədər tez biləcəyik?
+B|Within six months. Should the results disappoint, we'd withdraw.|Within six months. Should the results disappointing, we'd withdraw.|Eventually.|Altı ay ərzində. Nəticələr məyus etsə, geri çəkilərdik.
+@c1|mediation5|⚖️|İki komanda arasında vasitəçilik|Vasitəçi|🧑‍⚖️|Komanda rəhbəri|😤|Münaqişə konstruktiv həll olunsun
+A|I'd like to understand your perspective before we discuss solutions.|I'd like to understand your perspective before we discussing solutions.|Let's not waste time on feelings.|Həll yollarını müzakirə etməzdən əvvəl baxış bucağınızı anlamaq istərdim.
+B|Frankly, my team feels that marketing keeps changing priorities at short notice.|Frankly, my team feels that marketing keep changing priorities at short notice.|Marketing are idiots. That's my perspective.|Açığı, komandam marketinqin prioritetləri qısa müddətdə dəyişdiyini düşünür.
+A|That must be frustrating. How does it affect your work?|That must be frustrating. How it affects your work?|Maybe your team is too sensitive.|Bu, yəqin ki, əsəbləşdiricidir. İşinizə necə təsir edir?
+B|We end up redoing work, which means we miss our own deadlines.|We end up redo work, which means we miss our own deadlines.|It ruins everything.|İşi yenidən görməli oluruq və bu, öz son tarixlərimizi qaçırmağımıza səbəb olur.
+A|Would a weekly planning meeting with both teams help?|Would a weekly planning meeting with both teams helps?|Just do what marketing says.|Hər iki komanda ilə həftəlik planlaşdırma iclası kömək edərdimi?
+B|It might, provided that changes are agreed there and nowhere else.|It might, provided that changes is agreed there and nowhere else.|Another meeting? No thanks.|Kömək edə bilər, bir şərtlə ki, dəyişikliklər yalnız orada razılaşdırılsın.
+@c1|investor5|🚀|İnvestor qarşısında|İnvestor|🧐|Təsisçi|🧑‍💼|İnvestorun şübhələri aradan qaldırılsın
+A|Your growth looks impressive, but your costs are rising even faster.|Your growth looks impressive, but your costs are rising even more fast.|You're burning money.|Artımınız təsirli görünür, amma xərcləriniz daha da sürətlə artır.
+B|That's deliberate. We're investing heavily in acquiring customers this year.|That's deliberate. We're investing heavy in acquiring customers this year.|Every startup loses money. Relax.|Bu, qəsdəndir. Bu il müştəri cəlb etməyə böyük sərmayə qoyuruq.
+A|When do you expect to become profitable?|When do you expect becoming profitable?|Never, right?|Nə vaxt mənfəətə çıxacağınızı gözləyirsiniz?
+B|We project break-even within eighteen months, assuming current retention rates.|We project break-even within eighteen months, assuming current retention rate is.|Soon. Probably.|Mövcud saxlama göstəricilərini nəzərə alsaq, on səkkiz ay ərzində xərcləri ödəməyi proqnozlaşdırırıq.
+A|And what makes you confident those rates will hold?|And what makes you confident those rates will holds?|That sounds like a guess.|Bəs bu göstəricilərin qalacağına sizi nə əmin edir?
+B|Our customers who stay beyond three months rarely leave, and that pattern has been consistent.|Our customers who stays beyond three months rarely leave, and that pattern has been consistent.|I just know.|Üç aydan çox qalan müştərilərimiz nadir hallarda gedir və bu, sabit tendensiyadır.
+@c1|ethics5|🤖|Süni intellekt etikası|Professor|👩‍🏫|Tələbə|🧑‍🎓|Fikir nüanslı şəkildə müdafiə olunsun
+A|Should companies be held responsible for decisions made by their algorithms?|Should companies be held responsible for decisions make by their algorithms?|Obviously not. Machines decide.|Şirkətlər alqoritmlərinin verdiyi qərarlara görə məsuliyyət daşımalıdırmı?
+B|I'd argue they should, since they design and deploy those systems.|I'd argue they should, since they designs and deploy those systems.|Yes, punish them all.|Məncə, daşımalıdırlar, çünki bu sistemləri onlar layihələndirir və tətbiq edir.
+A|But algorithms often behave in ways their creators didn't predict.|But algorithms often behave in ways their creators didn't predicted.|That's a weak argument.|Amma alqoritmlər çox vaxt yaradıcılarının gözləmədiyi şəkildə davranırlar.
+B|Granted, but that's precisely why rigorous testing should be required.|Granted, but that's precisely why rigorous testing should be require.|Then they shouldn't use them.|Qəbul edirəm, amma məhz buna görə ciddi sınaq tələb olunmalıdır.
+A|Wouldn't strict rules slow down innovation?|Wouldn't strict rules slowing down innovation?|You clearly hate technology.|Ciddi qaydalar innovasiyanı ləngitməzdimi?
+B|To some extent, yes, but public trust is essential for long-term progress.|To some extend, yes, but public trust is essential for long-term progress.|Who cares about innovation?|Müəyyən dərəcədə bəli, amma uzunmüddətli tərəqqi üçün ictimai etimad vacibdir.
+@c1|negotiation5|🤝|Beynəlxalq müqavilə|Tərəfdaş|🧑‍💼|Sən|🙂|Dalandan çıxış yolu tapılsın
+A|I'm afraid we can't accept the delivery terms you've proposed.|I'm afraid we can't accept the delivery terms you've propose.|Your terms are unacceptable. Final answer.|Təəssüf ki, təklif etdiyiniz çatdırılma şərtlərini qəbul edə bilmərik.
+B|I see. Could you help me understand which aspect is the main obstacle?|I see. Could you help me understand which aspect is the main obstacles?|Then we have nothing to discuss.|Başa düşürəm. Əsas maneənin hansı məqam olduğunu anlamağa kömək edə bilərsinizmi?
+A|Thirty days is simply too long for our production schedule.|Thirty days is simply too much long for our production schedule.|Everything about it.|Otuz gün istehsal qrafikimiz üçün sadəcə çox uzundur.
+B|What if we split deliveries, with the first half arriving within two weeks?|What if we split deliveries, with the first half arrive within two weeks?|Then find another supplier.|Çatdırılmaları bölsək, ilk yarısı iki həftə ərzində gəlsə necə?
+A|That could work, but we'd need a guarantee in the contract.|That could work, but we'd need a guarantee on the contract.|Fine, but don't be late.|Bu, işləyə bilər, amma müqavilədə zəmanət lazım olardı.
+B|Absolutely. We'd be willing to include a penalty clause for delays.|Absolutely. We'd be willing including a penalty clause for delays.|We never give guarantees.|Mütləq. Gecikmələrə görə cərimə bəndini daxil etməyə hazırıq.
+@c1|review5|📝|Elmi məqaləyə rəy|Redaktor|👨‍💼|Müəllif|🧑‍🔬|Rəyçilərin tənqidi qəbul edilsin
+A|The reviewers felt your conclusions overstate what the data shows.|The reviewers felt your conclusions overstates what the data shows.|Your paper was rejected. Bad luck.|Rəyçilər hesab edir ki, nəticələriniz məlumatların göstərdiyini şişirdir.
+B|That's helpful feedback. I can certainly adopt more cautious wording.|That's helpful feedback. I can certainly adopt more cautiously wording.|The reviewers obviously didn't read it.|Faydalı rəydir. Əlbəttə, daha ehtiyatlı ifadələr işlədə bilərəm.
+A|They also asked for a discussion of alternative explanations.|They also asked for a discussion about alternative explanation.|And rewrite half the paper.|Onlar həmçinin alternativ izahların müzakirəsini istəyiblər.
+B|I'll add a section addressing those, along with the study's limitations.|I'll add a section addressing those, along with the study limitation's.|There are no alternative explanations.|Bunlara və tədqiqatın məhdudiyyətlərinə toxunan bir bölmə əlavə edəcəyəm.
+A|If these issues are resolved, the paper is likely to be accepted.|If these issues will be resolved, the paper is likely to be accepted.|Maybe. Don't get your hopes up.|Bu məsələlər həll olunsa, məqalənin qəbul olunması ehtimalı yüksəkdir.
+B|Thank you. I'll resubmit the revised version within a month.|Thank you. I'll resubmit the revised version within an month.|About time.|Təşəkkür edirəm. Düzəldilmiş variantı bir ay ərzində yenidən təqdim edəcəyəm.
+@c1|layoff5|📉|Pis xəbəri çatdırmaq|Rəhbər|👨‍💼|İşçi|😟|Xəbər insani və aydın çatdırılsın
+A|I'm afraid I have some difficult news. Your position is being made redundant.|I'm afraid I have some difficult news. Your position is been made redundant.|You're fired. Sorry.|Təəssüf ki, çətin bir xəbərim var. Vəzifəniz ixtisar olunur.
+B|I see. Could you tell me why this decision was made?|I see. Could you tell me why was this decision made?|After everything I've done for you?|Başa düşürəm. Bu qərarın niyə verildiyini deyə bilərsinizmi?
+A|The department is being restructured, and it has nothing to do with your performance.|The department is being restructure, and it has nothing to do with your performance.|Ask HR, not me.|Şöbə yenidən qurulur və bunun sizin fəaliyyətinizlə heç bir əlaqəsi yoxdur.
+B|I appreciate you being honest. What support will be available?|I appreciate you being honest. What support will available?|This is so unfair.|Dürüst olduğunuz üçün minnətdaram. Hansı dəstək veriləcək?
+A|You'll receive three months' pay and help finding a new role.|You'll receive three month's pay and help finding a new role.|Not much, honestly.|Üç aylıq maaş və yeni vəzifə tapmaqda kömək alacaqsınız.
+B|Thank you. I'd also be grateful for a reference.|Thank you. I'd also be grateful for an reference.|I'll find a better job anyway.|Təşəkkür edirəm. Tövsiyə məktubu üçün də minnətdar olardım.
+@c1|conference5|🎤|Konfransda Q&A|Moderator|🧑‍💼|Məruzəçi|👩‍🔬|Mübahisəli sual peşəkar şəkildə cavablansın
+A|A member of the audience asks whether your findings were funded by industry.|A member of the audience ask whether your findings were funded by industry.|People think you were paid to say this.|Auditoriyadan biri tapıntılarınızın sənaye tərəfindən maliyyələşdirilib-maliyyələşdirilmədiyini soruşur.
+B|That's an important question. The study was funded entirely by a public grant.|That's an important question. The study was fund entirely by a public grant.|That's an insulting question.|Vacib sualdır. Tədqiqat tamamilə dövlət qrantı ilə maliyyələşdirilib.
+A|Another asks how your results compare with the Oslo study.|Another asks how your results compares with the Oslo study.|The Oslo study says you're wrong.|Başqa biri nəticələrinizin Oslo tədqiqatı ilə necə müqayisə olunduğunu soruşur.
+B|Our results are broadly consistent, although we found a smaller effect.|Our results are broad consistent, although we found a smaller effect.|The Oslo study was badly done.|Nəticələrimiz ümumən uyğundur, baxmayaraq ki, daha kiçik təsir aşkar etdik.
+A|And why might the effect have been smaller?|And why the effect might have been smaller?|Maybe your method was wrong.|Bəs təsir niyə daha kiçik ola bilərdi?
+B|Our participants were older, which may partly explain the difference.|Our participants were older, which may partly explains the difference.|I have no idea.|İştirakçılarımız daha yaşlı idi, bu da fərqi qismən izah edə bilər.
+@c1|diplomat5|🌐|Mədəniyyətlərarası iclas|Xarici tərəfdaş|🧑‍💼|Sən|🙂|Etibar qurulsun və ziddiyyət yumşaldılsın
+A|In our culture, we usually prefer to build trust before discussing business.|In our culture, we usually prefer building trust before to discuss business.|We don't do business with strangers.|Bizim mədəniyyətimizdə adətən işi müzakirə etməzdən əvvəl etimad qurmağı üstün tuturuq.
+B|That's something we value too. Perhaps we could have dinner this evening?|That's something we value too. Perhaps we could having dinner this evening?|We don't have time for that.|Bu, bizim üçün də dəyərlidir. Bəlkə bu axşam şam yeməyi edək?
+A|That would be lovely. We could discuss the details tomorrow.|That would be lovely. We could discuss about the details tomorrow.|OK, but you pay.|Çox gözəl olardı. Detalları sabah müzakirə edə bilərik.
+B|Wonderful. Is there any local cuisine you'd particularly recommend?|Wonderful. Is there any local cuisine you'd particular recommend?|Let's just get a pizza.|Əla. Xüsusilə tövsiyə edəcəyiniz yerli mətbəx varmı?
+A|You must try our national dishes. I know a perfect place.|You must try our national dish. I know a perfect place.|Anything is fine.|Milli yeməklərimizi mütləq dadmalısınız. Mükəmməl bir yer tanıyıram.
+B|I'm looking forward to it. Thank you for your hospitality.|I'm looking forward to it. Thank you for you hospitality.|Fine, if it's quick.|Səbirsizliklə gözləyirəm. Qonaqpərvərliyinizə görə təşəkkür edirəm.
+@c1|whistle5|🔍|Etik dilemma|Həmkar|🧑‍💼|Sən|🙂|Çətin vəziyyət məsuliyyətlə müzakirə olunsun
+A|I think our manager is falsifying the sales figures. What should I do?|I think our manager is falsifying the sales figure. What should I do?|Just ignore it. It's not your problem.|Məncə, menecerimiz satış rəqəmlərini saxtalaşdırır. Nə etməliyəm?
+B|That's serious. Do you have any evidence, or is it just a suspicion?|That's serious. Do you have any evidences, or is it just a suspicion?|Everyone does that.|Bu, ciddi məsələdir. Sübutun var, yoxsa sadəcə şübhədir?
+A|I've noticed the same numbers being changed in three reports.|I've noticed the same numbers be changed in three reports.|I just have a feeling.|Üç hesabatda eyni rəqəmlərin dəyişdirildiyini görmüşəm.
+B|Then you should document everything carefully before reporting it.|Then you should document everything careful before reporting it.|Post it on social media.|Onda bildirməzdən əvvəl hər şeyi diqqətlə sənədləşdirməlisən.
+A|Who should I report it to, though?|Who should I report it for, though?|Nobody will listen anyway.|Bəs kimə bildirməliyəm?
+B|The compliance department. Reports there are confidential.|The compliance department. Reports there is confidential.|Tell everyone in the office.|Uyğunluq şöbəsinə. Oraya edilən müraciətlər məxfidir.
+@c1|consult5|💼|Müştəriyə strategiya|Müştəri|👔|Məsləhətçi|🧑‍💼|Tövsiyə inandırıcı əsaslandırılsın
+A|Our sales have fallen for three quarters. What would you recommend?|Our sales have fell for three quarters. What would you recommend?|Tell me something I don't know.|Satışlarımız üç rübdür düşür. Nə tövsiyə edərdiniz?
+B|Our analysis suggests the problem lies in customer retention, not acquisition.|Our analysis suggests the problem lie in customer retention, not acquisition.|Hire better salespeople.|Təhlilimiz göstərir ki, problem yeni müştəri cəlbində deyil, mövcud müştəriləri saxlamaqdadır.
+A|That's surprising. We've always focused on attracting new customers.|That's surprising. We've always focus on attracting new customers.|That can't be right.|Təəccüblüdür. Biz həmişə yeni müştəri cəlb etməyə fokuslanmışıq.
+B|Precisely. Meanwhile, nearly half of your existing customers leave within a year.|Precisely. Meanwhile, nearly half of your existing customer leave within a year.|That's why you're failing.|Məhz. Bu arada, mövcud müştərilərinizin təxminən yarısı bir il ərzində gedir.
+A|So what concrete steps should we take first?|So what concrete steps we should take first?|Just tell me what to do.|Bəs ilk növbədə hansı konkret addımları atmalıyıq?
+B|I'd start with a loyalty programme and better after-sales support.|I'd start with a loyalty programme and more better after-sales support.|Cut prices.|Sadiqlik proqramı və daha yaxşı satışdan sonrakı dəstəklə başlayardım.
+@c1|climate5|🌍|Siyasət müzakirəsi|Nazir müavini|👩‍💼|Ekspert|🧑‍🔬|Təklif real və inandırıcı olsun
+A|A carbon tax would hurt low-income families. How do you respond?|A carbon tax would hurts low-income families. How do you respond?|Poor people will suffer. Admit it.|Karbon vergisi aztəminatlı ailələrə zərər verərdi. Necə cavab verirsiniz?
+B|That's a legitimate concern, which is why revenue should be returned to households.|That's a legitimate concern, which is why revenue should returned to households.|They'll have to adapt.|Bu, əsaslı narahatlıqdır, ona görə gəlir ailələrə qaytarılmalıdır.
+A|Wouldn't that cancel out the effect of the tax?|Wouldn't that cancels out the effect of the tax?|That makes no sense.|Bu, verginin təsirini sıfırlamazdımı?
+B|Not at all. People would still have an incentive to choose cleaner options.|Not at all. People would still have an incentive choosing cleaner options.|Who cares about the effect?|Qətiyyən. İnsanların daha təmiz seçimlər etməyə stimulu yenə də olardı.
+A|Is there evidence that this approach actually works?|Is there evidence that this approach actually work?|Sounds like theory.|Bu yanaşmanın həqiqətən işlədiyinə dair sübut varmı?
+B|Yes, Canada introduced a similar scheme, and emissions have fallen since.|Yes, Canada introduced a similar scheme, and emissions have fell since.|Just trust the experts.|Bəli, Kanada oxşar sxem tətbiq edib və o vaxtdan emissiyalar azalıb.
+@c1|promotion5|📈|Vəzifə artımı istəmək|İşçi|🧑‍💼|Rəhbər|👩‍💼|Artım tələbi əsaslı şəkildə qaldırılsın
+A|I'd like to discuss the possibility of a promotion.|I'd like to discuss about the possibility of a promotion.|I deserve a promotion. Now.|Vəzifə artımı imkanını müzakirə etmək istərdim.
+B|Of course. What makes you feel you're ready?|Of course. What makes you feel you ready?|Everyone wants a promotion.|Əlbəttə. Hazır olduğunuzu sizə nə hiss etdirir?
+A|Over the past year, I've led two projects that both exceeded their targets.|Over the past year, I've lead two projects that both exceeded their targets.|I work harder than anyone here.|Son il ərzində iki layihəyə rəhbərlik etmişəm və hər ikisi hədəflərini aşıb.
+B|That's true, though you'd need more experience managing people.|That's true, though you'd need more experience in manage people.|Projects aren't everything.|Doğrudur, amma insanları idarə etmək təcrübəniz daha çox olmalıdır.
+A|I'd welcome the chance to mentor junior staff to develop that.|I'd welcome the chance mentoring junior staff to develop that.|Then give me a team.|Bunu inkişaf etdirmək üçün gənc işçilərə mentorluq etmək imkanını məmnuniyyətlə qarşılayardım.
+B|Good. Let's set that up and review your progress in six months.|Good. Let's set up that and review your progress in six months.|Maybe next year.|Yaxşı. Gəlin bunu təşkil edək və altı aydan sonra irəliləyişinizə baxaq.
+@c1|editor5|📚|Kitab redaktoru ilə|Redaktor|👩‍💼|Yazıçı|✍️|Tənqid yaradıcılığı öldürmədən qəbul olunsun
+A|The opening chapters are beautifully written, but the pacing slows considerably in the middle.|The opening chapters are beautiful written, but the pacing slows considerably in the middle.|The middle is boring. Cut it.|Açılış fəsilləri gözəl yazılıb, amma ortada temp xeyli zəifləyir.
+B|I suspected that. Which sections would you suggest tightening?|I suspected that. Which sections would you suggest to tighten?|Readers who love literature won't mind.|Bundan şübhələnirdim. Hansı bölmələri yığcamlaşdırmağı təklif edərdiniz?
+A|Chapters seven to nine repeat information the reader already knows.|Chapters seven to nine repeats information the reader already knows.|Most of them.|Yeddinci-doqquzuncu fəsillər oxucunun artıq bildiyi məlumatı təkrarlayır.
+B|That's fair. I could merge them into a single, more focused chapter.|That's fair. I could merge them into a single, more focus chapter.|I'm not changing anything.|Haqlısınız. Onları daha məqsədyönlü vahid fəsildə birləşdirə bilərəm.
+A|That would work well. The ending, by contrast, is remarkably powerful.|That would work good. The ending, by contrast, is remarkably powerful.|At least the ending is OK.|Bu, yaxşı alınardı. Sonluq isə, əksinə, son dərəcə təsirlidir.
+B|I'm relieved to hear that. I'll send a revised draft next month.|I'm relieved hearing that. I'll send a revised draft next month.|Of course it is.|Bunu eşitdiyimə rahatladım. Gələn ay düzəldilmiş qaralamanı göndərəcəyəm.
+@c1|townhall5|🏙️|Şəhər planlaşdırma iclası|Sakin|🧑|Şəhər planlaşdırıcısı|👷|Narahatlıqlar ciddi qəbul olunsun
+A|The new tower will block sunlight to the whole street. Was that considered?|The new tower will block sunlight to the whole street. Was that consider?|You only care about developers' money.|Yeni qüllə bütün küçənin günəş işığını kəsəcək. Bu nəzərə alınıbmı?
+B|It was. Our study shows the shadow will affect the street for about two hours daily.|It was. Our study show the shadow will affect the street for about two hours daily.|A little shade never hurt anyone.|Alınıb. Araşdırmamız göstərir ki, kölgə küçəyə gündə təxminən iki saat təsir edəcək.
+A|Two hours is significant for elderly residents who sit outside.|Two hours are significant for elderly residents who sit outside.|Two hours is far too much.|Çöldə oturan yaşlı sakinlər üçün iki saat əhəmiyyətlidir.
+B|I take your point. We could reduce the height by three floors.|I take your point. We could reduce the height on three floors.|They can sit somewhere else.|Fikrinizi başa düşürəm. Hündürlüyü üç mərtəbə azalda bilərik.
+A|Would that be legally binding?|Would that being legally binding?|I don't believe you.|Bu, hüquqi baxımdan məcburi olardımı?
+B|Yes, it would be written into the final planning permission.|Yes, it would be write into the final planning permission.|We'll try our best.|Bəli, yekun tikinti icazəsinə daxil ediləcək.
+@c1|therapy5|🧠|Tükənmiş dost|Dost|😩|Sən|🙂|Dosta həssas və faydalı dəstək ol
+A|I've been working twelve hours a day, and I feel completely burnt out.|I've been working twelve hours a day, and I feel completely burn out.|Everyone is tired. Deal with it.|Gündə on iki saat işləyirəm və özümü tamamilə tükənmiş hiss edirəm.
+B|That sounds exhausting. How long has it been like this?|That sounds exhausting. How long it has been like this?|Then quit your job.|Çox yorucu səslənir. Nə vaxtdan belədir?
+A|Since the spring. I can't remember the last time I relaxed.|Since the spring. I can't remember the last time I relax.|Forever.|Yazdan bəri. Axırıncı dəfə nə vaxt dincəldiyimi xatırlamıram.
+B|Have you considered talking to your manager about your workload?|Have you considered to talk to your manager about your workload?|Managers don't care.|İş yükün barədə menecerinlə danışmağı düşünmüsən?
+A|I'm worried it would make me look weak.|I'm worried it would makes me look weak.|What's the point?|Narahatam ki, bu, məni zəif göstərər.
+B|Setting boundaries isn't weakness; it's what keeps you effective.|Setting boundaries isn't weakness; it's what keep you effective.|Maybe you are weak.|Sərhəd qoymaq zəiflik deyil, səni effektiv saxlayan budur.
+@c1|lecture5|🏫|Tələbələrə mühazirə|Tələbə|🙋|Müəllim|👨‍🏫|Çətin sual səbirlə izah olunsun
+A|Sorry, I still don't understand the difference between correlation and causation.|Sorry, I still don't understand the difference among correlation and causation.|Your explanation was confusing.|Bağışlayın, korrelyasiya ilə səbəbiyyət arasındakı fərqi hələ də başa düşmürəm.
+B|No need to apologise. Let's try a different example.|No need for apologise. Let's try a different example.|I explained it twice already.|Üzr istəməyə ehtiyac yoxdur. Gəlin başqa bir nümunəyə baxaq.
+A|Thank you. An everyday example would really help.|Thank you. An everyday example would really helps.|Make it simpler this time.|Təşəkkür edirəm. Gündəlik həyatdan nümunə həqiqətən kömək edərdi.
+B|Ice cream sales and drowning both rise in summer, but one doesn't cause the other.|Ice cream sales and drowning both rises in summer, but one doesn't cause the other.|It's obvious. Think harder.|Dondurma satışları da, boğulma halları da yayda artır, amma biri digərinə səbəb olmur.
+A|So the hot weather explains both of them?|So the hot weather explain both of them?|That's a weird example.|Yəni isti hava hər ikisini izah edir?
+B|Exactly. That's what we call a confounding variable.|Exactly. That's what we call an confounding variable.|Finally.|Məhz. Buna qarışdırıcı dəyişən deyirik.
