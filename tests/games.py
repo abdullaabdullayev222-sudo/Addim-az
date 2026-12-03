@@ -29,7 +29,9 @@ def answer_all(m, right=True):
             for j in order: m.click(f'#gQ .gtiles .gtile[data-i="{j}"]')
         elif k=='order':
             order=[]; used=set()
-            for w in q['a'].split():
+            import re
+            for w in [re.sub(r'[.,!?;:]+$','',x) for x in q['a'].split()]:
+                if not w: continue
                 j=next(j for j,t in enumerate(q['tiles']) if t==w and j not in used); used.add(j); order.append(j)
             if not right: order=order[::-1]
             for j in order: m.click(f'#gQ .gtiles .gtile[data-i="{j}"]')
