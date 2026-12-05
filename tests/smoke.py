@@ -311,7 +311,7 @@ with sync_playwright() as p:
     check('qadın səsi Thalia', ai()['lastModel'].endswith(':thalia'))
     get('/__test/ai?mp3=0&garble=1'); c0 = ai()['aiCalls']
     st6, _, _ = get('/api/tts?v=asteria&t=' + urllib.parse.quote("Don't give up. Missing one day hardly matters; missing two in a row is what breaks the habit."))
-    check('səhv eşidilən səs avtomatik yenidən yaradılır (3 cəhd)', st6 == 200 and ai()['aiCalls'] - c0 == 6, str(ai()['aiCalls'] - c0))
+    check('səhv eşidilən səs avtomatik yenidən yaradılır (2 cəhd — limitə qənaət)', st6 == 200 and ai()['aiCalls'] - c0 == 4, str(ai()['aiCalls'] - c0))
     get('/__test/ai?garble=0'); c0 = ai()['aiCalls']
     get('/api/tts?v=asteria&t=' + urllib.parse.quote('Fair enough. What can we realistically deliver by the end of the month?'))
     check('düzgün eşidilən səs bir cəhddə qəbul olunur', ai()['aiCalls'] - c0 == 2, str(ai()['aiCalls'] - c0))
@@ -327,7 +327,7 @@ with sync_playwright() as p:
     m2 = page('android_chrome'); m2.goto(BASE + '/'); m2.wait_for_timeout(500)
     if m2.locator('#ptA1').count(): m2.click('#ptA1'); m2.wait_for_timeout(900); close_overlays(m2)
     m2.evaluate("location.hash='listening'"); m2.wait_for_timeout(300); m2.click('#lsBox .lvl[data-l="b1"]'); m2.wait_for_timeout(200); m2.click('#lsBox .ep >> nth=2'); m2.wait_for_timeout(1800)
-    check('AI limiti bitəndə cihaz səsinə keçir (3 dəq. AI yoxlanılmır)', m2.evaluate('AI_DOWN_UNTIL>Date.now()'))
+    check('AI limiti bitəndə yeni cümlələr cihaz səsi ilə oxunur', m2.evaluate('AI_DOWN_UNTIL>Date.now()'))
     get('/__test/ai?fail=0')
     reqs = []
     m3 = page('android_chrome'); m3.on('request', lambda r: reqs.append(r.url) if '/api/tts' in r.url else None)

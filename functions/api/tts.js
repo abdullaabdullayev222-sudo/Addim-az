@@ -28,10 +28,10 @@ export async function onRequest({ request, env }) {
 
   if (!env.AI) return json({ error: 'ai_not_bound' }, 503);
   try {
-    // Yarat → Whisper ilə dinlə → səhv eşidilirsə yenidən yarat (ən çox 3 cəhd), ən yaxşısını saxla.
+    // Yarat → Whisper ilə dinlə → səhv eşidilirsə bir dəfə də yarat (ən çox 2 cəhd), ən yaxşısını saxla.
     // Model eyni cümləni hər dəfə bir az fərqli oxuyur; bəzən ilk söz «yeyilir» («Good» → «But»).
     let best = null;
-    for (let attempt = 0; attempt < 3; attempt++) {
+    for (let attempt = 0; attempt < 2; attempt++) {   // limitə qənaət: ən çox 2 cəhd
       const out = await env.AI.run('@cf/deepgram/aura-2-en', { text: say, speaker: AURA2[voice], encoding: 'mp3' }, { returnRawResponse: true });
       const res = out instanceof Response ? out : new Response(out);
       if (!res.ok) throw new Error('ai_status_' + res.status);

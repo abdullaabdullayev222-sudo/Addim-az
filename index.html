@@ -1219,12 +1219,13 @@ function lessonAudio(items){const out=[];for(const it of items){if(it.t==='learn
   else if(it.t==='listen'||it.t==='dict'||it.t==='speak')out.push({text:it.en});else if(it.t==='order')out.push({text:[].concat(it.en)[0]})}
   return out}
 async function speakAI(lines,rate,tok,onLine){for(let i=0;i<lines.length;i++){const l=lines[i];if(tok!==SPEAK_TOKEN)return;if(onLine)onLine(i);
-  try{await playOne(ttsUrl(l.text,l.voice),rate,tok)}catch(e){if(tok!==SPEAK_TOKEN)return;const m=e&&e.message;if(m==='down'||m==='blocked')throw e;
+  try{await playOne(ttsUrl(l.text,l.voice),rate,tok)}catch(e){if(tok!==SPEAK_TOKEN)return;const m=e&&e.message;if(m==='blocked')throw e;
+    if(m==='down')AI_DOWN_UNTIL=Date.now()+5*60e3;   // limit bitib: yeni cümlələr yaradılmır, amma hazır (keşdəki) səslər yenə təbii çalınır
     // yalnız bu cümlə: cihaz səsi (növbəti dəfə süni intellekt səsi artıq hazır olacaq)
     if(m==='slow'||m==='http'||m==='audio')aiLoad(ttsUrl(l.text,l.voice));if(window.speechSynthesis)await speakNative([l],rate)}}}
 async function speak(lines,rate=1,onLine){const tok=++SPEAK_TOKEN;
   if(TTS){try{await TTS.speak(lines.map(l=>({text:l.text,voice:l.voice||'buttery',language:'en',rate:rate*(S.rate||1)})));return}catch(e){if(e&&e.code==='busy')return}}
-  if(aiOn()&&Date.now()>AI_DOWN_UNTIL){let at=0;try{await speakAI(lines,rate,tok,i=>{at=i;onLine&&onLine(i)});return}catch(e){if(tok!==SPEAK_TOKEN)return;if(e&&e.message==='down')AI_DOWN_UNTIL=Date.now()+3*60e3;else if(e&&e.message==='blocked')return;
+  if(aiOn()){let at=0;try{await speakAI(lines,rate,tok,i=>{at=i;onLine&&onLine(i)});return}catch(e){if(tok!==SPEAK_TOKEN)return;if(e&&e.message==='down')AI_DOWN_UNTIL=Date.now()+3*60e3;else if(e&&e.message==='blocked')return;
     if(at>0){lines=lines.slice(at);const base=at,o=onLine;onLine=o&&(i=>o(base+i))}}}
   if(!window.speechSynthesis){toast('Bu brauzerdə səsləndirmə işləmir — mətni oxu.');return}
   await speakNative(lines,rate,onLine);
