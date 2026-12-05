@@ -137,9 +137,9 @@ with sync_playwright() as p:
     lc = m.evaluate("(()=>{const c=window.COURSE;return c.map(l=>l.units.reduce((a,u)=>a+u.lessons.length,0))})()")
     check('dərs sayları: hər səviyyə 136 (A1–C1)', lc == [136, 136, 136, 136, 136], str(lc))
     # Səhv cavab → «Səhvlərim»; bölmə təkrarı
-    m.evaluate("location.hash='course'"); m.wait_for_timeout(200); m.click('.lvl[data-l="a1"]'); m.wait_for_timeout(200)
+    m.wait_for_timeout(1200); close_overlays(m); m.evaluate("location.hash='course'"); m.wait_for_timeout(200); m.click('.lvl[data-l="a1"]'); m.wait_for_timeout(200)
     m.evaluate("COURSE[0].units[0].lessons.filter(l=>!l.review).forEach(l=>S.course[l.id]=90);save();renderCourse()")
-    m.click('#units .node[data-id="a1-u1-rev"]'); m.wait_for_timeout(300)
+    close_overlays(m); m.click('#units .node[data-id="a1-u1-rev"]'); m.wait_for_timeout(300)
     check('bölmə təkrarı açılır (qarışıq tapşırıqlar)', m.evaluate('LS&&LS.a.x.review===1&&LS.items.length>=8&&!LS.items.some(i=>i.t==="learn")'))
     wrong = m.evaluate("(()=>{const it=LS.items.find(i=>i.t==='mc');return it?it.src:null})()")
     m.evaluate("(()=>{const k=LS.items.findIndex(i=>i.t==='mc');LS.i=k;renderStep()})()"); m.wait_for_timeout(150)

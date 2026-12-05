@@ -1703,14 +1703,18 @@ function renderBoard(el){
   el.querySelectorAll('[data-pi]').forEach(r=>r.onclick=()=>{const p=top[+r.dataset.pi];if(p&&!p.me&&window.playerCard)playerCard(p)});
 }
 function renderBoards(){renderBoard($('boardD'));renderBoard($('boardM'));
-  const n=$('nudgeM');if(!S.me){n.innerHTML=`${IC.league}<span><b>Həftəlik liqaya qoşul</b> — digər öyrənənlərlə yarış</span>`}else if(BOARD&&BOARD.me){n.innerHTML=`${IC.league}<span>Liqada <b>${ord(BOARD.me.rank)} yerdəsən</b> · ${BOARD.me.xp} XP</span>`}else n.innerHTML=`${IC.league}<span>Həftəlik liqa</span>`}
+  const n=$('nudgeM');if(S.me&&S.me.auto&&BOARD&&BOARD.me){n.innerHTML=`${IC.league}<span>Liqada <b>${ord(BOARD.me.rank)} yerdəsən</b> · «${esc(S.me.name)}» — <a class="w" href="#profile">adını dəyiş</a></span>`}else if(!S.me){n.innerHTML=`${IC.league}<span><b>Həftəlik liqaya qoşul</b> — digər öyrənənlərlə yarış</span>`}else if(BOARD&&BOARD.me){n.innerHTML=`${IC.league}<span>Liqada <b>${ord(BOARD.me.rank)} yerdəsən</b> · ${BOARD.me.xp} XP</span>`}else n.innerHTML=`${IC.league}<span>Həftəlik liqa</span>`}
+// Hər kəs liqada görünsün: adı hələ yazmayanlara avtomatik ad veririk (Profildən dəyişmək olar)
+function autoMe(){if(S.me||!S.onboarded||!S.uid)return;let h=0;for(const c of S.uid)h=(h*31+c.charCodeAt(0))>>>0;
+  S.me={id:S.uid,name:'Öyrənən '+(1000+h%9000),color:h%COLORS.length,auto:1};save();drawHeader()}
 async function sync(){
-  if(!S.me)return renderBoards();
+  autoMe();if(!S.me)return renderBoards();
   try{const r=await fetch('/api/board',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:S.me.id,name:S.me.name,color:S.me.color,xp:weekXP(),look:S.look,streak:streak(),day:lastDay()})});
     if(!r.ok)throw 0;BOARD=await r.json();boardErr=false;if(BOARD.medals){S.medals=BOARD.medals;save()}if(BOARD.medal&&S.medalSeen!==BOARD.medal.week)setTimeout(()=>medalCeremony(BOARD.medal),900);else if(BOARD.move&&S.moveSeen!==BOARD.move.week&&!LS)setTimeout(()=>moveCeremony(BOARD.move),900);else rankCheck()}catch(e){boardErr=true}
   renderBoards();
 }
-function rankCheck(){if(!BOARD||!BOARD.me||!BOARD.me.xp)return;const key=BOARD.league+'|'+BOARD.week,prev=S.lastRank[key],now=BOARD.me.rank;S.lastRank={[key]:now};save();
+function rankCheck(){if(!BOARD||!BOARD.me||!BOARD.me.xp)return;if(/^#(lesson|quiz|game)/.test(location.hash))return;   // dərs/oyun bitəndən sonra göstəririk
+  const key=BOARD.league+'|'+BOARD.week,prev=S.lastRank[key],now=BOARD.me.rank;S.lastRank={[key]:now};save();
   if(prev==null)return;if(now<prev)celebrate(prev,now);else if(now>prev){play('down');toast('Kimsə səni ötdü! '+ord(now)+' yerdəsən — geri qaytarmaq üçün bir dərs keç.')}}
 const FUN={top:['Zirvədən baxmaq nə gözəldir! Aşağıdakılar buradan qarışqa kimi görünür.','Liqanın kralı / kraliçası sənsən! Tacı düz tut, düşməsin.','Zirvədəsən! Buradan hamı kiçik görünür… haha.'],
   pod:['Pyedestaldasan! Medal boynunda çox yaxşı görünür.','Top-3! Artıq səni hamı tanıyır.','Pyedestala çıxdın — zirvə bir addım uzaqdadır!'],

@@ -109,7 +109,7 @@ export async function onRequest({ request, env }) {
     `SELECT s.id, s.name, s.color, s.xp, s.updated, p.avatar, p.ncolor, p.nstyle, p.frame, COALESCE(pr.until, 0) AS until, pe.pid, pe.streak,
        (SELECT COUNT(*) FROM medals m WHERE m.id = s.id AND m.place = 1) AS g, (SELECT COUNT(*) FROM medals m WHERE m.id = s.id AND m.place = 2) AS sv, (SELECT COUNT(*) FROM medals m WHERE m.id = s.id AND m.place = 3) AS b
      FROM scores_v2 s LEFT JOIN profiles p ON p.id = s.id LEFT JOIN premium pr ON pr.id = s.id LEFT JOIN people pe ON pe.id = s.id
-     WHERE s.week = ?1 AND ${LGQ(2).replace(/league/g, 's.league')} AND s.xp > 0 ORDER BY s.xp DESC, s.updated ASC LIMIT ${TOP_N}`
+     WHERE s.week = ?1 AND ${LGQ(2).replace(/league/g, 's.league')} ORDER BY s.xp DESC, s.updated ASC LIMIT ${TOP_N}`
   ).bind(week, league).all()).results.map(r => {
     const prem = r.until > now;
     return { name: r.name, color: r.color, xp: r.xp, me: validId(id) && r.id === id, prem, medals: [r.g || 0, r.sv || 0, r.b || 0], pid: r.pid || null, streak: r.streak || 0, _u: r.updated,
