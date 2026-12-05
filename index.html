@@ -583,6 +583,11 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
 .vsg{text-align:center;font-weight:900;color:#7b56d6;margin-bottom:4px}.dquota{background:#fff7e0;border:2px dashed #f5b800;border-radius:12px;padding:6px 10px;font-weight:700;text-align:center}
 .dban{position:fixed;left:50%;top:10px;transform:translate(-50%,-140%);z-index:9999;display:flex;align-items:center;gap:10px;width:min(440px,calc(100vw - 20px));background:#1e1b3a;color:#fff;border-radius:18px;padding:10px 12px;box-shadow:0 12px 30px #0005;text-decoration:none;transition:transform .35s cubic-bezier(.2,1.3,.4,1)}
 .dban.on{transform:translate(-50%,0)}.dban .dbi{font-size:30px}.dban b{display:block;font-size:15px}.dban small{display:block;opacity:.85;font-weight:600}.dban>span:nth-child(2){flex:1}.dbx{background:none;border:0;color:#fff;font-size:24px;cursor:pointer;opacity:.7}
+
+/* Yeni il */
+#snow{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:29}
+.xhat .xpom{animation:xpom 2.4s ease-in-out infinite;transform-origin:104px 0;transform-box:view-box}@keyframes xpom{50%{transform:translateY(2px) scale(1.08)}}
+.avb[data-a="santa"]{position:relative}.avb[data-a="santa"]::after{content:'🎄';position:absolute;right:-4px;top:-6px;font-size:15px}
 </style>
 </head>
 <body>
@@ -661,7 +666,7 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
 <!-- PROFILE STUDIO -->
 <main class="view" id="v-profile"><section class="band studio" id="pBox"></section>
   <section class="band" style="padding-top:0"><div class="card frcard" id="frCard"></div></section>
-  <section class="band" style="padding-top:0"><div class="card" id="pInstallCard" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px"><span><b>Tətbiqi telefona yüklə</b><span class="lim">Ana ekrandan bir toxunuşla aç</span></span><button class="btn sun" id="pInstall" style="width:auto;margin:0">Yüklə</button></div><div class="card" id="notifCard" style="margin-bottom:12px"></div><div class="card" id="voiceCard" style="margin-bottom:12px"></div><div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span><b>Səs effektləri</b><span class="lim">Toxunuş, düzgün cavab, XP səsləri</span></span><button class="pill" id="sndBtn" aria-label="Səs effektləri"></button></div><div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px"><span><b>Təklif və şikayət</b><span class="lim">Səhv tapdın və ya fikrin var? Bizə yaz</span></span><button class="btn ghost" id="fbOpen" style="width:auto;margin:0">Yaz</button></div><div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px"><span><b>Gəzən şimşək</b><span class="lim">Şimşək arabir ekranda gəzsin, salam versin</span></span><button class="tgl" id="roamTgl" role="switch" aria-checked="true" aria-label="Gəzən şimşək"><i></i></button></div><p class="note">Tətbiqi yaxşılaşdırmaq üçün anonim istifadə statistikası toplanır: neçə dərs keçildiyi, hansı səviyyə seçildiyi. Adın, e-poçtun və ya şəxsi məlumatın toplanmır. <a class="w" href="/privacy.html" target="_blank" rel="noopener">Məxfilik siyasəti</a> · <a class="w" href="/terms.html" target="_blank" rel="noopener">İstifadə şərtləri</a></p></section>
+  <section class="band" style="padding-top:0"><div class="card" id="pInstallCard" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px"><span><b>Tətbiqi telefona yüklə</b><span class="lim">Ana ekrandan bir toxunuşla aç</span></span><button class="btn sun" id="pInstall" style="width:auto;margin:0">Yüklə</button></div><div class="card" id="notifCard" style="margin-bottom:12px"></div><div class="card" id="voiceCard" style="margin-bottom:12px"></div><div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span><b>Səs effektləri</b><span class="lim">Toxunuş, düzgün cavab, XP səsləri</span></span><button class="pill" id="sndBtn" aria-label="Səs effektləri"></button></div><div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px"><span><b>Təklif və şikayət</b><span class="lim">Səhv tapdın və ya fikrin var? Bizə yaz</span></span><button class="btn ghost" id="fbOpen" style="width:auto;margin:0">Yaz</button></div><div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px"><span><b>Gəzən şimşək</b><span class="lim">Şimşək arabir ekranda gəzsin, salam versin</span></span><button class="tgl" id="roamTgl" role="switch" aria-checked="true" aria-label="Gəzən şimşək"><i></i></button></div><div class="card" id="snowCard" style="display:none;justify-content:space-between;align-items:center;gap:12px;margin-top:12px"><span><b>❄️ Qar yağsın</b><span class="lim">Yeni il mövsümündə ekranda yüngül qar yağır</span></span><button class="tgl" id="snowTgl" role="switch" aria-checked="true" aria-label="Qar yağsın"><i></i></button></div><p class="note">Tətbiqi yaxşılaşdırmaq üçün anonim istifadə statistikası toplanır: neçə dərs keçildiyi, hansı səviyyə seçildiyi. Adın, e-poçtun və ya şəxsi məlumatın toplanmır. <a class="w" href="/privacy.html" target="_blank" rel="noopener">Məxfilik siyasəti</a> · <a class="w" href="/terms.html" target="_blank" rel="noopener">İstifadə şərtləri</a></p></section>
 </main>
 
 <!-- PREMIUM -->
@@ -976,6 +981,12 @@ const BOLT_TALK={
   rage:['Bəsdir! İndi lap əsəbiləşdim! ⚡⚡','GRRR! Get dərsini et!','Bir də toxunsan, səni elektrikləyəcəm! 😠'],
   ok:['Hi-hi! Qıdıqlanıram! 😆','Yaxşı başladın! Bir az da?','Vay, enerji gəlir! ⚡','Hədəfə az qalıb — gedək!','Sən mənim ən sevimli tələbəmsən 😉'],
   star:['Səni çox sevirəm! 💛','Bu gün əfsanəsən! 🏆','Enerjim 200%! ⚡⚡','Hi-hi-hi! Bir də et!','Mən səninlə fəxr edirəm! 😍','Yaşasın! Bu gün hədəf tamamdır! 🎉']};
+/* Yeni il mövsümü: şimşək bayram sözləri də deyir */
+const XMAS=!!(window.isXmas&&isXmas()),NY=new Date().getMonth()===11?new Date().getFullYear()+1:new Date().getFullYear();
+const XMAS_TALK={hi:['Happy New Year! 🎄✨',`${NY}-ci ildə ingiliscə danışırıq! 🥂`,'Yeni ildə də öyrənməyə davam! 🎁','Ho-ho-ho! Bu gün bir dərs də? 🎅','Merry Christmas and Happy New Year! 🎄','Qar yağır, biz isə öyrənirik ❄️','Ən yaxşı hədiyyə — yeni bilikdir 🎁'],
+  lazy:['Ho-ho-ho! Yeni il gəlir, dərs isə hələ yoxdur! 🎅','Yeni ilə şimşək kimi gir — bir dərs keç! ⚡🎄','Şaxta baba dərs keçənlərə hədiyyə gətirir 🎁😉']};
+if(XMAS){BOLT_TALK.ok.push(...XMAS_TALK.hi);BOLT_TALK.star.push('Happy New Year! Sən əfsanəsən! 🎄🏆',`${NY} sənin ilin olacaq! 🥂`);BOLT_TALK.lazy.push(...XMAS_TALK.lazy);
+  try{G_SAY.start.push('Happy New Year! Bayram oyununa başlayaq! 🎄','Ho-ho-ho! Hazırsan? 🎅')}catch(e){}}
 let BT={n:0,last:0,t:0};
 function boltSay(text,mad){const b=$('boltSay');b.textContent=text;b.classList.toggle('mad',!!mad);b.classList.add('on');clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('on'),2600)}
 function boltAnim(mood,anim,ms=1400){const el=$('bigBolt');clearTimeout(BT.t);el.setAttribute('class','bigsun bolt m-'+mood+' '+anim);BT.t=setTimeout(()=>renderHome(),ms)}
@@ -987,6 +998,7 @@ function boltTap(){const now=Date.now();BT.n=now-BT.last<4000?BT.n+1:1;BT.last=n
   if(xp<goalXP()){const m=pick(['wink','laugh']);play(m==='laugh'?'giggle':'boing');boltAnim(m,pick(['r-jump','r-wiggle']));boltSay(BT.n%3===2?'Hədəfə '+(goalXP()-xp)+' XP qalıb — bir dərs də! 💪':pick(BOLT_TALK.ok));if(m==='laugh')hearts(3,['⚡','✨']);return}
   const m=pick(['love','laugh','wink']);play(m==='love'?'kiss':'giggle');boltAnim(m,pick(['r-spin','r-jump','r-wiggle']),1600);boltSay(pick(BOLT_TALK.star));hearts(m==='love'?6:4,m==='love'?['💛','❤️','💖']:['⚡','✨','⭐'])}
 $('boltBtn').onclick=boltTap;
+if(XMAS)setTimeout(()=>{try{if(S.onboarded&&/^#?(home)?$/.test(location.hash)&&S.xmasHi!==today()){S.xmasHi=today();save();boltAnim('love','r-jump',1800);boltSay(pick(XMAS_TALK.hi));hearts(5,['❄️','🎄','✨','🎁'])}}catch(e){}},2200);
 $('goalSet').onclick=goalSheet;
 $('fbOpen').onclick=fbSheet;
 function goalSheet(){const g=goalXP();sheet('Günlük hədəf',`<p style="margin-top:0">Hər gün neçə XP toplamaq istəyirsən? Hədəfə çatanda şənlik olur, sonra da XP sayılmağa davam edir.</p><div class="gopts">${GOALS.map(([v,n,t])=>`<button class="gopt ${v===g?'on':''}" data-v="${v}" aria-pressed="${v===g}"><b>${n}</b><span>${v} XP</span><small>${t}</small></button>`).join('')}</div>`,'<button class="btn ghost" id="shClose">Bağla</button>');
@@ -998,6 +1010,7 @@ const WALK_TALK={lazy:['Bu gün hələ dərs yoxdur… 👀','Gəl bir dərs ed�
   ok:['Salam! Mən gəzintidəyəm ⚡','Əla gedirsən! 💪','Bir dərs də? Enerjim artır!','Hi-hi, məni tutmağa çalış! 😆','Sözləri təkrarlamağı unutma!'],
   tap:['Ay! Qıdıqlanıram! 😆','Tutdun məni! ⚡','Hop! 🦘','Bu gün də öyrənirik!','Sən əlasan! 💛','Bir dəqiqə dincəlim… 😮‍💨'],
   prem:['Mən VIP şimşəyəm 😎','Tac yaraşır, eləmi? 👑','Premium enerji! ⚡⚡','Qızıl əsa ilə gəzirəm 🪄']};
+if(XMAS){WALK_TALK.ok.push(...XMAS_TALK.hi);WALK_TALK.tap.push('Ho-ho-ho! 🎅','Papağım yaraşır? 🎄','Happy New Year! ✨','Qar yağır! ❄️');WALK_TALK.lazy.push(...XMAS_TALK.lazy);WALK_TALK.prem=['Happy New Year! 🎄','Şaxta baba papağı tacdan da gözəldir 🎅','Yeni ildə də VIP-əm 😎','Bayram enerjisi! ⚡🎁']}
 let WK={t:0,busy:false,anim:null};
 const roamOn=()=>typeof S!=='undefined'&&S&&S.roam!==false&&!matchMedia('(prefers-reduced-motion: reduce)').matches;
 function wSay(t,ms=2200){const b=$('wSay');b.textContent=t;b.style.setProperty('--dx','0px');const r=b.getBoundingClientRect(),dx=r.right>innerWidth-10?innerWidth-10-r.right:r.left<10?10-r.left:0;b.style.setProperty('--dx',dx+'px');b.classList.add('on');clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('on'),ms)}
@@ -1035,7 +1048,7 @@ $('walker').onclick=e=>{e.stopPropagation();const w=$('walker'),xp=S.days[today(
   if(WK.anim){WK.intr=dodge?'dodge':'stop';const p=wkNow();WK.anim.cancel();wkSet(p.x,p.y)}
   else WK.intr=dodge?'dodge':'stop'};
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&WK.anim){WK.anim.finish()}});
-function premLook(){const P=typeof isPrem==='function'&&isPrem();['boltBtn','walker'].forEach(id=>{const e=$(id);if(!e)return;e.classList.toggle('prem',P);const v=e.querySelector('svg.bolt');if(v)v.setAttribute('viewBox',P?'-10 -20 148 148':'0 0 128 128')})}
+function premLook(){const P=typeof isPrem==='function'&&isPrem();['boltBtn','walker'].forEach(id=>{const e=$(id);if(!e)return;e.classList.toggle('prem',P);const v=e.querySelector('svg.bolt');if(v)v.setAttribute('viewBox',window.xmasVB&&v.querySelector('.xhat')?xmasVB:P?'-10 -20 148 148':'0 0 128 128')})}
 window.walkGo=walkGo;setTimeout(()=>walkSoon(25000+Math.random()*15000),0);
 
 
@@ -1576,7 +1589,8 @@ function shareText(){const n=streak(),xp=Object.values(S.days||{}).reduce((a,b)=
   return n>1?`Mən Addım-da ${n} gündür ardıcıl ingilis dili öyrənirəm ⚡ (${lv} səviyyəsi, ${xp} XP). Azərbaycan dilində, pulsuz — sən də qoşul:`
    :xp?`Addım-da ingilis dili öyrənirəm ⚡ (${lv} səviyyəsi, ${xp} XP). Azərbaycan dilində, pulsuz — sən də qoşul:`
    :'Addım — Azərbaycan dilində pulsuz ingilis dili tətbiqi ⚡ Gündə 5 dəqiqə ilə A1-dən C1-ə qədər. Sən də qoşul:'}
-function drawRoam(){const t=$('roamTgl');if(!t)return;const on=S.roam!==false;t.classList.toggle('on',on);t.setAttribute('aria-checked',on);t.onclick=()=>{S.roam=!on;save();drawRoam();if(S.roam!==false){walkSoon(1500)}else{clearTimeout(WK.t)}}}
+function drawSnow(){const c=$('snowCard'),t=$('snowTgl');if(!c||!t)return;const X=window.isXmas&&isXmas();c.style.display=X?'flex':'none';if(!X)return;const on=S.snow!==false;t.classList.toggle('on',on);t.setAttribute('aria-checked',on);t.onclick=()=>{S.snow=!on;save();drawSnow();window.xmasSnow&&xmasSnow(S.snow)}}
+function drawRoam(){drawSnow();const t=$('roamTgl');if(!t)return;const on=S.roam!==false;t.classList.toggle('on',on);t.setAttribute('aria-checked',on);t.onclick=()=>{S.roam=!on;save();drawRoam();if(S.roam!==false){walkSoon(1500)}else{clearTimeout(WK.t)}}}
 function renderProfile(){setTimeout(()=>window.renderFriends&&renderFriends(),0);drawVoice();drawNotif();drawRoam();setTimeout(acctCard,0);const P=isPrem(),L=S.look,b=$('pBox'),nm=S.me?S.me.name:'',AV=window.AVATARS||[],FREE=window.FREE_AVATARS||6;
   b.innerHTML=`<h2>Profilim ${P?CROWN:''}</h2><div id="acctCard" class="card acct" hidden></div>
   <div class="preview">${avatar(nm||'?',S.me?S.me.color:0,L)}<div style="min-width:0;flex:1"><div class="nm">${nm?nameHTML(nm,L,P):'<span style="color:var(--mut)">Adın burada görünəcək</span>'}</div><span class="lim">Liqada belə görünəcəksən</span>${S.medals&&(S.medals[0]+S.medals[1]+S.medals[2])?`<div class="lim" style="margin-top:4px">Medallarım: ${medalsHTML(S.medals)}</div>`:''}</div></div>
@@ -1853,5 +1867,6 @@ if(window.claude&&claude.use){
 }
 }
 </script>
+<script src="xmas.js"></script>
 </body>
 </html>

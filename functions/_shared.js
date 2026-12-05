@@ -29,9 +29,9 @@ export async function premiumUntil(db, id) {
 }
 
 // Kosmetika kataloqu — tətbiqdəki ilə eyni olmalıdır.
-// Pulsuz: avatarların ilk 6-sı, rəng 0, şrift 0, çərçivə 0. Qalanları yalnız Premium üçün.
-export const AVATARS = ['cat', 'bear', 'frog', 'penguin', 'owl', 'fox', 'lion', 'panda', 'robot', 'unicorn', 'dragon', 'astronaut'];
-export const FREE_AVATARS = 6, N_COLORS = 7, N_STYLES = 4, N_FRAMES = 4;
+// Pulsuz: avatarların ilk 7-si (7-ci — Şaxta baba), rəng 0, şrift 0, çərçivə 0. Qalanları yalnız Premium üçün.
+export const AVATARS = ['cat', 'bear', 'frog', 'penguin', 'owl', 'fox', 'santa', 'lion', 'panda', 'robot', 'unicorn', 'dragon', 'astronaut'];
+export const FREE_AVATARS = 7, N_COLORS = 7, N_STYLES = 4, N_FRAMES = 4;
 
 export function cleanCosmetics(c, isPremium) {
   c = c || {};

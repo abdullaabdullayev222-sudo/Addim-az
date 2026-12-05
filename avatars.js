@@ -11,7 +11,7 @@
     ${r('avOwl', '#c08a5a', '#86562f')}${r('avFox', '#ff9a52', '#d9581f')}${r('avLionM', '#d9822b', '#9a4f12')}${r('avLion', '#ffd27a', '#f0a640')}
     ${r('avPanda', '#ffffff', '#e6e9ee')}${g('avBot', '#eef2f8', '#b8c3d4')}${g('avScr', '#1d2b4a', '#0f1730')}${r('avUni', '#ffffff', '#efe6ff')}
     ${g('avMane', '#ff9ac7', '#a78bfa', '#60c3ff')}${g('avHorn', '#fff3b0', '#f5c400', '#d89b00')}${r('avDrg', '#7be0b8', '#1f9a74')}${g('avVis', '#2a3f7a', '#0d1633')}
-    ${r('avSkin', '#ffe0c7', '#f3b98f')}${g('avShade', '#2b2b33', '#050507')}${r('avGlass', '#ffffff', '#cfd8e6')}
+    ${r('avSkin', '#ffe0c7', '#f3b98f')}${g('avSanta', '#ff5a5f', '#c81e28')}${r('avBeard', '#ffffff', '#e8edf3')}${g('avShade', '#2b2b33', '#050507')}${r('avGlass', '#ffffff', '#cfd8e6')}
   </defs></svg>`;
   const inj = () => { if (!document.getElementById('avDefs')) document.body.insertAdjacentHTML('afterbegin', DEFS.replace('<svg ', '<svg id="avDefs" ')); };
   if (document.body) inj(); else document.addEventListener('DOMContentLoaded', inj);
@@ -71,6 +71,17 @@ ${eyes(25.5, 38.5, 33.5, 3.4, '#22324d')}${blush(21, 43, 40.5, '#ff9fb0')}
       <path d="M9 30q23-14 46 0q-2 18-23 28Q11 48 9 30z" fill="url(#avFox)"/><path d="M14 34q12 2 18 22q6-20 18-22q-3 12-18 22Q17 46 14 34z" fill="#fff8f0"/>
       ${eyes(23.5, 40.5, 33.5, 3.8, '#c77c18')}${blush(19.5, 44.5, 41)}<ellipse cx="32" cy="45.5" rx="3.2" ry="2.4" fill="#2a1a14"/><ellipse cx="31.1" cy="44.9" rx="1" ry=".6" fill="#fff" opacity=".7"/>
       ${mouth(32, 49, '#6b3a1f', 3.5)}${shades(33.5)}${paw('#e8743b', '#ffd2b5')}`)],
+    ['santa', 'Şaxta baba', wrap('#ffe4e4', `
+      <circle cx="9" cy="10" r="1.6" fill="#fff"/><circle cx="57" cy="34" r="1.3" fill="#fff"/><circle cx="6" cy="44" r="1.1" fill="#fff"/>
+      <path d="M11 27Q13 4 35 5q15 1 21 13l-6 3Q45 13 39 13q5 6 8 14z" fill="url(#avSanta)"/><circle cx="54" cy="21" r="5" fill="#fff"/><circle cx="52.6" cy="19.6" r="1.6" fill="#e8edf3"/>
+      <ellipse cx="32" cy="38" rx="15" ry="14" fill="url(#avSkin)"/>
+      <path d="M14.5 38q-1 25 17.5 25t17.5-25q-3.5 5-8.5 4.2q-3 5-9 5t-9-5q-5 .8-8.5-4.2z" fill="url(#avBeard)"/><path d="M20 47q3 6 6 7M44 47q-3 6-6 7M32 52v8" stroke="#dfe5ee" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      <rect x="9" y="23" width="46" height="9" rx="4.5" fill="#fff"/><path d="M13 28q4 2 8 0t8 0 8 0 8 0 8 0" stroke="#e8edf3" stroke-width="1.4" fill="none"/>
+      <path d="M22.5 33q4-2.6 8 0M33.5 33q4-2.6 8 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      ${eyes(26.5, 37.5, 37, 2.6, '#2b3a55')}${blush(21.5, 42.5, 42, '#ff6b7d')}
+      <ellipse cx="32" cy="42" rx="3" ry="2.5" fill="#f28b82"/><ellipse cx="31" cy="41.2" rx="1" ry=".6" fill="#fff" opacity=".7"/>
+      ${mouth(32, 48.6, '#a12a32', 3.2)}<path d="M22.5 46q4.5-4.2 9.5-.8q5-3.4 9.5.8q-4.5 2.6-9.5.4q-5 2.2-9.5-.4z" fill="#fff" stroke="#e3e8ef" stroke-width=".8"/>
+      ${shades(37, 32, .66)}${paw('#d42a33', '#fff', 1)}`)],
     ['lion', 'Şir', wrap('#fff1d6', `
       ${[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map(a => `<ellipse cx="32" cy="12" rx="7.5" ry="11" fill="url(#avLionM)" transform="rotate(${a} 32 36)"/>`).join('')}
       <circle cx="14" cy="20" r="5" fill="#f0a640"/><circle cx="50" cy="20" r="5" fill="#f0a640"/><circle cx="14" cy="20" r="2.5" fill="#d9822b"/><circle cx="50" cy="20" r="2.5" fill="#d9822b"/>
@@ -113,7 +124,9 @@ ${eyes(25.5, 38.5, 33.5, 3.4, '#22324d')}${blush(21, 43, 40.5, '#ff9fb0')}
       <rect x="20" y="57" width="24" height="9" rx="3" fill="#f1f4fa"/><circle cx="32" cy="61" r="2" fill="#ff5d6c"/>${shades(36, 32, .62)}${paw('#f1f4fa', '#cfd8e6', 1)}`)]
   ];
 })();
-window.FREE_AVATARS = 6;
+window.FREE_AVATARS = 7; // ilk 7-si pulsuz (7-ci — mövsümi Şaxta baba)
+// Yeni il mövsümü: 1 dekabr – 15 yanvar (qar, şimşəyin papağı, bayram sözləri)
+window.isXmas = () => { const d = new Date(), m = d.getMonth(), day = d.getDate(); return (m === 11) || (m === 0 && day <= 15); };
 // Adın rəngi (0 = adi). 1+ Premium.
 window.NAME_COLORS = [
  ['Adi','#1f2a37'],
