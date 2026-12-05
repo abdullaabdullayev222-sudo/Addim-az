@@ -818,7 +818,8 @@ const COLORS=['#2f7de1','#7b56d6','#e0662f','#16956a','#d6336c','#0e9aa7'];
 const GOALS=[[20,'Həvəskar','~5 dəq · 1 dərs'],[40,'Orta','~12 dəq · 2–3 dərs'],[60,'Ciddi','~20 dəq · 3–4 dərs'],[100,'Pro','~35 dəq · 6 dərs']];let S;
 const goalXP=()=>{if(!S)return 40;if(S.goal&&!S.goalV2){S.goal={20:20,50:40,100:60,150:100}[S.goal]||40;S.goalV2=1}return S.goal||40};
 const blank=()=>({days:{},freeze:0,frozen:{},skills:{reading:0,listening:0,speaking:0,writing:0},quiz:{},goalDone:{},me:null,course:{},lvl:'a1',onboarded:0,placed:null,sound:1,lastRank:{},uid:'',look:{avatar:'',ncolor:0,nstyle:0,frame:0},prem:{until:0},lday:{},prac:{},mist:[],notif:1,nHour:20});
-const load=()=>{try{S=JSON.parse(localStorage.getItem('addim2')||'null')}catch(e){S=null}if(!S)S=blank();for(const k in blank())if(S[k]===undefined)S[k]=blank()[k]};
+const load=()=>{try{S=JSON.parse(localStorage.getItem('addim2')||'null')}catch(e){S=null}if(!S)S=blank();for(const k in blank())if(S[k]===undefined)S[k]=blank()[k];
+  if(!S.voiceV3){S.voiceV3=1;if(S.voiceSrc==='device')delete S.voiceSrc}};   // hamıda süni intellekt səsi standart olsun (əvvəl cihaz səsini seçənlər də daxil)
 const save=()=>{try{localStorage.setItem('addim2',JSON.stringify(S))}catch(e){}if(typeof acctSoon==='function')acctSoon()};window.save=save;
 const newId=()=>crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12);
 const CFG=window.ADDIM_CONFIG||{};
@@ -1189,26 +1190,41 @@ const VOICE_TEST="Hi! I'm your English voice. How does this sound?";
 let AEL=null,SPEAK_TOKEN=0,AI_DOWN_UNTIL=0;
 Object.defineProperty(window,'S',{get:()=>S,configurable:true});window.today=today;Object.defineProperty(window,'STRIKE',{get:()=>STRIKE,configurable:true});Object.defineProperty(window,'LS',{get:()=>LS,set:v=>{LS=v},configurable:true});Object.defineProperty(window,'AEL',{get:()=>AEL||{paused:true},configurable:true});Object.defineProperty(window,'AI_DOWN_UNTIL',{get:()=>AI_DOWN_UNTIL,configurable:true});
 const aiOn=()=>S.voiceSrc!=='device'&&location.protocol==='https:'||S.voiceSrc!=='device'&&/^(localhost|127\.)/.test(location.hostname);
-function playOne(url,rate,tok){return new Promise((res,rej)=>{if(!AEL){AEL=new Audio();AEL.preload='auto'}const a=AEL;let started=false;
-  const done=()=>{clearTimeout(t);a.onended=a.onerror=a.onplaying=null;a._stop=null};
-  const t=setTimeout(()=>{if(!started){done();try{a.pause();a.removeAttribute('src');a.load()}catch(e){}rej(new Error('slow'))}},2500);
-  a._stop=()=>{done();res()};a.onplaying=()=>{started=true};a.onended=()=>{done();res()};a.onerror=()=>{done();rej(new Error('audio'))};
-  a.src=url;try{a.playbackRate=Math.max(.5,Math.min(1.5,rate*(S.rate||1)));a.preservesPitch=true}catch(e){}
-  const p=a.play();if(p&&p.catch)p.catch(e=>{done();rej(e)})})}
+/* Süni intellekt səsi: faylı əvvəlcə yükləyirik (yeni cümlə serverdə 2–6 san. yaradılır), sonra çalırıq.
+   403 (siyahıda olmayan cümlə) və ya gecikmə — yalnız HƏMİN cümlə cihaz səsi ilə oxunur, qalanları yenə süni intellektlə.
+   Yalnız server «limit bitdi» (503) deyəndə bir neçə dəqiqəlik cihaz səsinə keçirik. */
+const ABLOB=new Map(),ALOAD=new Map();
+function aiLoad(url){if(ABLOB.has(url))return Promise.resolve(ABLOB.get(url));if(ALOAD.has(url))return ALOAD.get(url);
+  const p=fetch(url).then(async r=>{if(!r.ok){const e=new Error(r.status===403||r.status===400?'notallowed':r.status===503?'down':'http');e.status=r.status;throw e}
+    const b=await r.blob();if(b.size<300)throw new Error('http');const u=URL.createObjectURL(b);ABLOB.set(url,u);
+    if(ABLOB.size>400){const k=ABLOB.keys().next().value;URL.revokeObjectURL(ABLOB.get(k));ABLOB.delete(k)}return u}).finally(()=>ALOAD.delete(url));
+  ALOAD.set(url,p);p.catch(()=>{});return p}
+function playOne(url,rate,tok){return new Promise((res,rej)=>{let gone=false;
+  const wait=setTimeout(()=>{gone=true;rej(new Error('slow'))},6000);   // yükləmə arxada davam edir — növbəti dəfə dərhal çalınacaq
+  aiLoad(url).then(src=>{if(gone)return;clearTimeout(wait);if(tok!==SPEAK_TOKEN)return res();
+    if(!AEL){AEL=new Audio();AEL.preload='auto'}const a=AEL;let started=false;
+    const done=()=>{clearTimeout(t);a.onended=a.onerror=a.onplaying=null;a._stop=null};
+    const t=setTimeout(()=>{if(!started){done();try{a.pause()}catch(e){}rej(new Error('audio'))}},3000);
+    a._stop=()=>{done();res()};a.onplaying=()=>{started=true};a.onended=()=>{done();res()};a.onerror=()=>{done();rej(new Error('audio'))};
+    a.src=src;a._url=url;try{a.playbackRate=Math.max(.5,Math.min(1.5,rate*(S.rate||1)));a.preservesPitch=true}catch(e){}
+    const p=a.play();if(p&&p.catch)p.catch(e=>{done();const er=new Error(e&&e.name==='NotAllowedError'?'blocked':'audio');rej(er)})
+  }).catch(e=>{if(gone)return;clearTimeout(wait);rej(e)})})}
 window.__speak=(l,r)=>speak(l,r);const ttsUrl=(text,voice)=>'/api/tts?m=3&v='+(voice==='rounded'?'orion':'asteria')+'&t='+encodeURIComponent(text);
 // Səsləri əvvəlcədən yüklə: dərs açılan kimi bütün cümlələr arxa planda gətirilir və telefonda saxlanılır — düyməyə toxunanda dərhal səslənir
 let PF_TOK=0;const PF_DONE=new Set();
 function prefetchAudio(list){if(!aiOn()||Date.now()<AI_DOWN_UNTIL)return;const tok=++PF_TOK,q=list.filter(l=>l&&l.text&&!PF_DONE.has(ttsUrl(l.text,l.voice)));
-  const worker=async()=>{while(q.length&&tok===PF_TOK){const l=q.shift(),u=ttsUrl(l.text,l.voice);if(PF_DONE.has(u))continue;PF_DONE.add(u);try{const r=await fetch(u);if(r.status===503){AI_DOWN_UNTIL=Date.now()+10*60e3;return}await r.arrayBuffer()}catch(e){}}};
+  const worker=async()=>{while(q.length&&tok===PF_TOK){const l=q.shift(),u=ttsUrl(l.text,l.voice);if(PF_DONE.has(u))continue;PF_DONE.add(u);try{await aiLoad(u)}catch(e){if(e&&e.message==='down'){AI_DOWN_UNTIL=Date.now()+3*60e3;return}}}};
   worker();worker()}
 function lessonAudio(items){const out=[];for(const it of items){if(it.t==='learn')it.ex.forEach(r=>out.push({text:r[0].replace(/ \/ /g,', ')}));
   else if(it.t==='listen'||it.t==='dict'||it.t==='speak')out.push({text:it.en});else if(it.t==='order')out.push({text:[].concat(it.en)[0]})}
   return out}
 async function speakAI(lines,rate,tok,onLine){for(let i=0;i<lines.length;i++){const l=lines[i];if(tok!==SPEAK_TOKEN)return;if(onLine)onLine(i);
-  await playOne(ttsUrl(l.text,l.voice),rate,tok)}}
+  try{await playOne(ttsUrl(l.text,l.voice),rate,tok)}catch(e){if(tok!==SPEAK_TOKEN)return;const m=e&&e.message;if(m==='down'||m==='blocked')throw e;
+    // yalnız bu cümlə: cihaz səsi (növbəti dəfə süni intellekt səsi artıq hazır olacaq)
+    if(m==='slow'||m==='http'||m==='audio')aiLoad(ttsUrl(l.text,l.voice));if(window.speechSynthesis)await speakNative([l],rate)}}}
 async function speak(lines,rate=1,onLine){const tok=++SPEAK_TOKEN;
   if(TTS){try{await TTS.speak(lines.map(l=>({text:l.text,voice:l.voice||'buttery',language:'en',rate:rate*(S.rate||1)})));return}catch(e){if(e&&e.code==='busy')return}}
-  if(aiOn()&&Date.now()>AI_DOWN_UNTIL){let at=0;try{await speakAI(lines,rate,tok,i=>{at=i;onLine&&onLine(i)});return}catch(e){if(tok!==SPEAK_TOKEN)return;if(!(e&&e.message==='slow'))AI_DOWN_UNTIL=Date.now()+10*60e3;else prefetchAudio(lines.slice(at));
+  if(aiOn()&&Date.now()>AI_DOWN_UNTIL){let at=0;try{await speakAI(lines,rate,tok,i=>{at=i;onLine&&onLine(i)});return}catch(e){if(tok!==SPEAK_TOKEN)return;if(e&&e.message==='down')AI_DOWN_UNTIL=Date.now()+3*60e3;else if(e&&e.message==='blocked')return;
     if(at>0){lines=lines.slice(at);const base=at,o=onLine;onLine=o&&(i=>o(base+i))}}}
   if(!window.speechSynthesis){toast('Bu brauzerdə səsləndirmə işləmir — mətni oxu.');return}
   await speakNative(lines,rate,onLine);

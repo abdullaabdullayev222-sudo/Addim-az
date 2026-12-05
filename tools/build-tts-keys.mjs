@@ -25,6 +25,9 @@ for (const name of ['SP']) {
   const arr = vm.runInNewContext(m[1]);
   arr.forEach(r => texts.add(r[0]));
 }
+// Oyunlar və «Söhbət Ustası» (tools/dump-tts-extra.py ilə toplanır)
+const extra = path.join(root, 'content-src/tts-extra.json');
+if (fs.existsSync(extra)) JSON.parse(fs.readFileSync(extra, 'utf8')).forEach(t => texts.add(t));
 const VT = html.match(/VOICE_TEST="([^"]+)"/); if (!VT) throw new Error('VOICE_TEST tapılmadı'); texts.add(VT[1]);
 const keys = [...texts].map(t => crypto.createHash('sha256').update(t).digest('hex').slice(0, 16)).sort();
 fs.writeFileSync(path.join(root, 'functions/_tts_keys.js'),
