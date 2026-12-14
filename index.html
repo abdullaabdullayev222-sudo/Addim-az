@@ -591,6 +591,20 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
 .xhat .xpom{animation:xpom 2.4s ease-in-out infinite;transform-origin:104px 0;transform-box:view-box}@keyframes xpom{50%{transform:translateY(2px) scale(1.08)}}
 .avb[data-a="santa"]{position:relative}.avb[data-a="santa"]::after{content:'🎄';position:absolute;right:-4px;top:-6px;font-size:15px}
 .enres{margin:-6px 0 14px}.engift{display:flex;align-items:center;gap:12px;text-align:left;background:linear-gradient(135deg,#fff7d6,#ffe7a3);border:2px solid #ffd84d;border-radius:18px;padding:10px 14px;margin:0 auto;max-width:340px;animation:egIn .6s cubic-bezier(.3,1.6,.5,1) .3s both}.engift b{display:block;color:#7a4b00;font-size:16px}.engift small{color:#8a6a1e;font-weight:700}.egb{font-size:30px;animation:egShake 1s .9s}@keyframes egIn{from{transform:scale(.6);opacity:0}}@keyframes egShake{20%,60%{transform:rotate(-14deg)}40%,80%{transform:rotate(14deg)}}
+.pro2{position:relative;overflow:hidden;background:linear-gradient(120deg,#fff1c1,#ffd9a8,#ffe9c7,#fff1c1);background-size:300% 100%;animation:proBg 6s ease-in-out infinite;border:2px solid #ffcf6b;box-shadow:0 5px 0 #f0b54a;padding:14px 12px;margin:12px 0 14px}
+@keyframes proBg{50%{background-position:100% 0}}
+.pro2:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,#ffffffb0,transparent);transform:skewX(-20deg);animation:proShine 3.5s ease-in-out infinite}
+@keyframes proShine{0%,60%{left:-60%}100%{left:130%}}
+.pro2 .pbolt{position:relative;width:58px;height:58px;flex:0 0 auto;animation:proBob 2.2s ease-in-out infinite}.pro2 .pbolt>svg:first-child{width:58px;height:58px}
+.pro2 .pcrown{position:absolute;width:26px!important;height:26px!important;left:17px;top:-12px;transform:rotate(-8deg);animation:proCrown 2.2s ease-in-out infinite}
+@keyframes proBob{50%{transform:translateY(-5px) rotate(-4deg)}}@keyframes proCrown{50%{transform:translateY(-4px) rotate(8deg)}}
+.pro2 .pmain{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}.pro2 .pmain>b{font-size:18px;color:#a8460a}
+.pro2 .psay{align-self:flex-start;background:#fff;border-radius:12px 12px 12px 3px;padding:4px 9px;font-weight:800;font-size:12.5px;color:#5a3bb5;box-shadow:0 2px 0 #0000000f}.pro2 .psay.in{animation:proSay .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes proSay{from{transform:scale(.7);opacity:0}}
+.pro2 .pchips{display:flex;flex-wrap:wrap;gap:4px}.pro2 .pchips i{font-style:normal;font-size:11.5px;font-weight:800;background:#ffffffb8;border-radius:999px;padding:2px 7px;color:#7a4b00}
+.pro2.pulse{animation:proBg 6s ease-in-out infinite,proPulse .8s ease-in-out 3}@keyframes proPulse{50%{transform:scale(1.03)}}
+.pro2 .pgo{font-size:28px;font-weight:900;color:#c26a00;animation:proGo 1.2s ease-in-out infinite}@keyframes proGo{50%{transform:translateX(4px)}}
+@media (prefers-reduced-motion:reduce){.pro2,.pro2:after,.pro2 .pbolt,.pro2 .pcrown,.pro2 .pgo{animation:none}}
 </style>
 </head>
 <body>
@@ -654,11 +668,11 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
   </div>
   <section class="band">
     <a class="next" href="#course" id="nextCard"></a>
+    <a class="promo pro2" href="#premium" id="promo" hidden></a>
     <button class="daily" id="startQuiz"><svg width="46" height="46" viewBox="0 0 24 24"><use href="#starI"/></svg>
       <span><strong>Günün quizi</strong><span id="quizState">8 sual · hər düzgün cavab +2 XP</span></span><span class="go">›</span></button>
     <a class="daily gamesc" href="#games" id="gamesCard"><span class="gico2">🎮</span><span><strong>Oyunlar</strong><span>4 oyun · Söhbət Ustası 💬 · dostunu duelə çağır ⚔️</span></span><span class="go">›</span></a>
     <a class="nudge tab-league" href="#league" id="nudgeM"></a>
-    <a class="promo" href="#premium" id="promo" hidden></a>
     <div id="vidHome"></div>
   </section>
   <section class="band" style="padding-top:0">
@@ -1006,8 +1020,11 @@ function boltTap(){const now=Date.now();BT.n=now-BT.last<4000?BT.n+1:1;BT.last=n
     if(BT.n>=3){play('grumble');boltAnim('angry','r-shake');boltSay(pick(BOLT_TALK.rage),true);return}
     play('boing');boltAnim('grr','r-squish');boltSay(pick(BOLT_TALK.lazy),true);return}
   if(xp<goalXP()){const m=pick(['wink','laugh']);play(m==='laugh'?'giggle':'boing');boltAnim(m,pick(['r-jump','r-wiggle']));boltSay(BT.n%3===2?'Hədəfə '+(goalXP()-xp)+' XP qalıb — bir dərs də! 💪':pick(BOLT_TALK.ok));if(m==='laugh')hearts(3,['⚡','✨']);return}
-  const m=pick(['love','laugh','wink']);play(m==='love'?'kiss':'giggle');boltAnim(m,pick(['r-spin','r-jump','r-wiggle']),1600);boltSay(pick(BOLT_TALK.star));hearts(m==='love'?6:4,m==='love'?['💛','❤️','💖']:['⚡','✨','⭐'])}
+  const m=pick(['love','laugh','wink']);play(m==='love'?'kiss':'giggle');boltAnim(m,pick(['r-spin','r-jump','r-wiggle']),1600);boltSay(!isPrem()&&Math.random()<.35?pick(PREM_TALK):pick(BOLT_TALK.star));hearts(m==='love'?6:4,m==='love'?['💛','❤️','💖']:['⚡','✨','⭐'])}
 $('boltBtn').onclick=boltTap;
+const PREM_TALK=['Hey! Premium-a keç — tac mənə çox yaraşır 👑','Premium-da hər dərsdən əvvəl ətraflı qrammatika var 📘','Premium ilə şimşəkcik bitmir — istədiyin qədər dərs! ⚡','Söhbət Ustası oyununu sınamısan? Premium-da 💬'];
+/* gündə bir dəfə: şimşək Premium təklif edir (Premium olmayanlara) */
+setTimeout(()=>{try{if(isPrem()||!S.onboarded||!/^#?(home)?$/.test(location.hash)||S.premHi===today())return;if(['sheet','cel','strike'].some(i=>$(i)&&$(i).classList.contains('on')))return;S.premHi=today();save();boltAnim('wink','r-jump',2200);boltSay(pick(PREM_TALK));const p=$('promo');if(p){p.classList.remove('pulse');void p.offsetWidth;p.classList.add('pulse')}}catch(e){}},XMAS?7000:3500);
 if(XMAS)setTimeout(()=>{try{if(S.onboarded&&/^#?(home)?$/.test(location.hash)&&S.xmasHi!==today()){S.xmasHi=today();save();boltAnim('love','r-jump',1800);boltSay(pick(XMAS_TALK.hi));hearts(5,['❄️','🎄','✨','🎁'])}}catch(e){}},2200);
 $('goalSet').onclick=goalSheet;
 $('fbOpen').onclick=fbSheet;
@@ -1536,7 +1553,7 @@ $('lQuit').onclick=()=>sheet('Dərsdən çıxırsan?','<p>Bu dərsdəki proqresi
 /* ---------- Premium reklamı: hər 3 dərsdən bir, qısa izah ---------- */
 function premAd(n){if(isPrem())return;if(LS){S.adDue=1;save();return}const v=location.hash.slice(1);if(!['lesson','home','course'].includes(v))return;S.adDue=0;save();
   if(['sheet','cel','strike'].some(i=>$(i)&&$(i).classList.contains('on'))){if(n<15)setTimeout(()=>premAd(n+1),1000);return}
-  track('ad','show');const L=[['∞','Limitsiz şimşəkcik','Gözləmədən istədiyin qədər dərs keç'],['+50%','Daha çox XP','Gündə ilk 4 dərsdə +50% XP'],['👑','VIP görünüş','Tac, rəngli ad, xüsusi avatarlar'],['😎','VIP şimşək','Tac, qara eynək və qızıl əsa']];
+  track('ad','show');const L=[['📘','Ətraflı qrammatika','Hər dərsdən əvvəl geniş izah və hər cavabdan sonra qrammatik şərh'],['∞','Limitsiz şimşəkcik','Gözləmədən istədiyin qədər dərs keç'],['+50%','Daha çox XP','Gündə ilk 4 dərsdə +50% XP'],['👑','VIP görünüş','Tac, rəngli ad, xüsusi avatarlar'],['😎','VIP şimşək','Tac, qara eynək və qızıl əsa']];
   sheet('Addım Premium',`<div class="adtag">Reklam</div><div class="adl">${L.map(x=>`<div><i>${x[0]}</i><span><b>${esc(x[1])}</b><small>${esc(x[2])}</small></span></div>`).join('')}</div><p class="adp"><b>${esc(CFG.price||'5,9 AZN')}</b>/${esc(CFG.period||'ay')} və ya <b>${esc(CFG.priceYear||'49,9 AZN')}</b>/il</p>`,
    '<a class="btn sun" href="#premium" id="adGo">Premium-a bax 👑</a><button class="btn ghost" id="adNo">Sonra</button>');
   $('adGo').onclick=()=>{track('ad','click');closeSheet()};$('adNo').onclick=closeSheet}
@@ -1595,7 +1612,10 @@ async function loginNudge(n=0){if(AUTH||S.nudgeDay===today()||!(await gid()))ret
   sheet('İrəliləyişini itirmə! 🔒',`<p style="margin-top:0">Hazırda qonaq kimi oxuyursan — keçdiyin dərslər yalnız bu cihazdadır. Google ilə bir toxunuşla qeydiyyatdan keç, hər şey hesabında saxlansın.</p><div id="gBtn2" class="gbtn"></div>`,'<button class="btn ghost" id="shClose">Sonra</button>');$('shClose').onclick=closeSheet;gisButton($('gBtn2'))}
 /* ---------- header, profile studio, premium ---------- */
 function drawHeader(){premLook();drawEnergy();$('hdAv').innerHTML=avatar(S.me?S.me.name:'?',S.me?S.me.color:0,S.look.avatar||S.look.frame?S.look:{avatar:'cat',frame:S.look.frame})+(isPrem()?'<svg class="cr" viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z" fill="#f5b800" stroke="#c98a00" stroke-width="1.2" stroke-linejoin="round"/></svg>':'');
-  const pr=$('promo');pr.hidden=isPrem();if(!isPrem())pr.innerHTML=`<svg viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z" fill="#f5b800" stroke="#c98a00" stroke-width="1.2" stroke-linejoin="round"/></svg><span><b>Addım Premium</b> — limitsiz dərs, +50% XP, xüsusi avatarlar və liqada parlayan adın</span>`}
+  const pr=$('promo');pr.hidden=isPrem();if(!isPrem()){const SAYS=['Hey! Premium-a keç 👑','Ətraflı qrammatika Premium-da 📘','Limitsiz dərs — gözləmək yoxdur ⚡','Söhbət Ustası səni gözləyir 💬','Mənə tac yaraşmaz? 😎'];
+    pr.innerHTML=`<span class="pbolt"><svg viewBox="0 0 64 64"><use href="#boltI"/></svg><svg class="pcrown" viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z" fill="#f5b800" stroke="#c98a00" stroke-width="1.2" stroke-linejoin="round"/></svg></span>
+     <span class="pmain"><span class="psay" id="pSay">${SAYS[0]}</span><b>Addım Premium</b><span class="pchips"><i>∞ limitsiz dərs</i><i>📘 ətraflı qrammatika</i><i>💬 Söhbət Ustası</i><i>+50% XP</i></span></span><span class="pgo">›</span>`;
+    let k=0;clearInterval(window.__pSayT);window.__pSayT=setInterval(()=>{const e=$('pSay');if(!e||!e.isConnected||isPrem()){clearInterval(window.__pSayT);return}k=(k+1)%SAYS.length;e.classList.remove('in');void e.offsetWidth;e.textContent=SAYS[k];e.classList.add('in');if(window.I18N)I18N.refresh()},4500)}}
 function lockedTap(){play('down');location.hash='premium'}
 const RATES=[['Yavaş',0.8],['Normal',1],['Sürətli',1.15]];
 function drawVoice(){const c=$('voiceCard');if(!c)return;
@@ -1642,7 +1662,7 @@ function renderProfile(){setTimeout(()=>window.renderFriends&&renderFriends(),0)
     S.me={id:S.uid,name:v,color:S.me?S.me.color:Math.floor(Math.random()*COLORS.length)};play('ok');toast('Yadda saxlanıldı');BOARD=null;apply();sync()};
 }
 async function fetchPrem(){try{const r=await fetch('/api/premium?id='+encodeURIComponent(S.uid));if(!r.ok)return;const d=await r.json();S.prem={until:d.until||0};save();drawHeader();renderNext()}catch(e){}}
-const BEN=[['Limitsiz şimşəkcik ∞',`Pulsuzda ${CFG.energyRefillHours||12} saatda ${CFG.energyMax||20} şimşəkcik (təxminən 3–4 dərs), Premium-da istədiyin qədər dərs keç, səhv etməkdən qorxma`,'#16956a'],['+50% XP',`Gündə ilk ${CFG.premiumXpLessons||4} dərsdə +50% XP — liqada daha sürətli qalx`,'#f5b800'],['«Söhbət Ustası» və limitsiz duel','Rol dialoq oyunu: ofisiant, satıcı, həkim, müəllim… Pulsuzda gündə 3 duel, Premium-da istədiyin qədər','#0e7490'],['6 xüsusi avatar','Şir, panda, robot, təkbuynuz, əjdaha, astronavt','#7b56d6'],['Adın fərqlənsin','Rəngli ad (qızıl, göy qurşağı…), kursiv, BÖYÜK, neon forma','#2f7de1'],['Liqada parlayan çərçivə və tac','Qızıl parıltı, göy qurşağı və alov çərçivələri','#ef5d5d'],['VIP şimşək','Şimşəyin başında tac, gözündə qara eynək, əlində qızıl əsa','#c2366f']];
+const BEN=[['📘 Ətraflı qrammatika izahları','Hər dərsdən əvvəl geniş qrammatika dərsi — forma cədvəlləri, səsli nümunələr, Azərbaycan dilindən fərqlər, tipik səhvlər. Hər cavabdan sonra (düz olsa da) qrammatik izah. Pulsuzda yalnız qısa versiya.','#5a3bb5'],['Limitsiz şimşəkcik ∞',`Pulsuzda ${CFG.energyRefillHours||12} saatda ${CFG.energyMax||20} şimşəkcik (təxminən 3–4 dərs), Premium-da istədiyin qədər dərs keç, səhv etməkdən qorxma`,'#16956a'],['+50% XP',`Gündə ilk ${CFG.premiumXpLessons||4} dərsdə +50% XP — liqada daha sürətli qalx`,'#f5b800'],['«Söhbət Ustası» və limitsiz duel','Rol dialoq oyunu: ofisiant, satıcı, həkim, müəllim… Pulsuzda gündə 3 duel, Premium-da istədiyin qədər','#0e7490'],['6 xüsusi avatar','Şir, panda, robot, təkbuynuz, əjdaha, astronavt','#7b56d6'],['Adın fərqlənsin','Rəngli ad (qızıl, göy qurşağı…), kursiv, BÖYÜK, neon forma','#2f7de1'],['Liqada parlayan çərçivə və tac','Qızıl parıltı, göy qurşağı və alov çərçivələri','#ef5d5d'],['VIP şimşək','Şimşəyin başında tac, gözündə qara eynək, əlində qızıl əsa','#c2366f']];
 let PLAN='y';
 const azn=v=>String(v).replace(/[^\d,.]/g,'').replace(',','.')*1,fmtAzn=n=>(Math.round(n*100)/100).toFixed(2).replace(/\.?0+$/,'').replace('.',',');
 function PLANS(){const m=CFG.price||'5,9 AZN',y=CFG.priceYear||'49,9 AZN',mv=azn(m),yv=azn(y),save=mv&&yv?Math.round((1-yv/(mv*12))*100):0;
