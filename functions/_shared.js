@@ -20,7 +20,21 @@ const SCHEMAS = [
 
 // Bakı vaxtı ilə bugünkü tarix (YYYY-MM-DD)
 export const bakuDay = (ms = Date.now()) => new Date(ms + 4 * 3600e3).toISOString().slice(0, 10);
-export async function ensureSchema(db) { for (const s of SCHEMAS) await db.prepare(s).run(); }
+export async function ensureSchema(db) { for (const s of SCHEMAS) await db.prepare(s).run(); await migrate(db); }
+
+// Bir dəfəlik dəyişikliklər. 2026-12-14: bütün istifadəçilərin Premium statusu ləğv edildi
+// (köhnə dəyərlər premium_backup_20261214 cədvəlində saxlanılır — lazım olsa bərpa etmək olar).
+let MIGRATED = false;
+async function migrate(db) {
+  if (MIGRATED) return;
+  await db.prepare('CREATE TABLE IF NOT EXISTS migrations (id TEXT PRIMARY KEY, ts INTEGER NOT NULL)').run();
+  const r = await db.prepare("INSERT OR IGNORE INTO migrations (id, ts) VALUES ('revoke_premium_20261214', ?1)").bind(Date.now()).run();
+  if (r.meta && r.meta.changes === 1) {
+    await db.prepare('CREATE TABLE IF NOT EXISTS premium_backup_20261214 AS SELECT * FROM premium').run();
+    await db.prepare('UPDATE premium SET until = 0 WHERE until > 0').run();
+  }
+  MIGRATED = true;
+}
 
 export async function premiumUntil(db, id) {
   if (!validId(id)) return 0;
