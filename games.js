@@ -250,7 +250,7 @@ async function renderGames(){const g=GM(),P=isPrem(),b=$('gsBox'),t=today(),play
   const tile=(id,cls,art,title,sub,best,prem)=>`<button class="ghtile ${cls}" id="${id}"><span class="tbg"></span><span class="ttag ${prem?'pt':''}">${prem?(P?'👑 Premium':'🔒 Premium'):'Hamı üçün'}</span><span class="tart">${art}</span><b>${title}</b><small>${sub}</small>${best!=null?`<span class="tbest">🏆 ${best}</span>`:''}</button>`;
   b.innerHTML=`<div class="ghero"><div><h2>Oyun zalı 🎮</h2><p>Oyna, gül, öyrən — oyunlar şimşəkcik xərcləmir.</p></div>
     <div class="gstats"><span>🎯 Bu gün <b>${played}/${G_XP_GAMES}</b> XP-li oyun</span><span>🏆 Rekord <b>${g.best||0}</b></span><span>⚔️ Duel qələbəsi <b>${g.wins||0}</b></span></div></div>
-  <div class="gwrap"><div class="ggrid">${tile('gsPlay','t-bolt',gBolt().replace('gbolt bolt m-happy','gbolt bolt m-happy tchr'),'Şimşək Qarışığı','10 qarışıq sual · kombo 🔥',g.best||0,false)}
+  <div class="gwrap"><div class="ggrid">${window.__tree&&window.isXmas&&isXmas()?tile('gsTree','t-tree',__tree.tileArt(),'🆕 Yolkanı bəzə','Hər sözə bir bəzək 🎄',g.best_x||0,false):''}${tile('gsPlay','t-bolt',gBolt().replace('gbolt bolt m-happy','gbolt bolt m-happy tchr'),'Şimşək Qarışığı','10 qarışıq sual · kombo 🔥',g.best||0,false)}
     ${tile('gsTalk','t-talk',window.__talk?__talk.ART:'💬','Söhbət Ustası','Rolu oyna, qarşı tərəfi razı sal 💬',g.best_t||0,true)}
     ${tile('gsWord','t-owl',OWL,'Söz Ovu','Gizli sözləri tap 🔍',g.best_w||0,false)}
     ${tile('gsDet','t-cat',CAT,'Səs Detektivi','Yalan deyən sözü tut 🎧',g.best_d||0,false)}
@@ -258,7 +258,7 @@ async function renderGames(){const g=GM(),P=isPrem(),b=$('gsBox'),t=today(),play
   <div class="arena"><div class="arh"><h3>⚔️ Duel arenası</h3><button class="btn sm duelb" id="gsNew">+ Duel yarat</button></div>
     <p class="note" style="margin-top:8px" id="gsQuota">Pulsuz oyunlarda gündə ${FREE_DUELS} duel pulsuzdur, «Söhbət Ustası» dueli — Premium. Çağırışları və açıq duelləri isə hamı pulsuz qəbul edə bilər.</p>
     <div id="gsInv"></div><h4>🌍 Açıq duellər</h4><div id="gsOpen"><p class="note">Yüklənir…</p></div><h4>📜 Duellərim</h4><div id="gsList"><p class="note">Yüklənir…</p></div></div>`;
-  $('gsPlay').onclick=soloGame;$('gsDuel').onclick=()=>createDuel();$('gsNew').onclick=()=>createDuel();$('gsWord').onclick=()=>__pg.wordHunt();$('gsDet').onclick=()=>__pg.detective();$('gsTalk').onclick=()=>window.__talk&&__talk.start();
+  $('gsPlay').onclick=soloGame;$('gsDuel').onclick=()=>createDuel();$('gsNew').onclick=()=>createDuel();$('gsWord').onclick=()=>__pg.wordHunt();$('gsDet').onclick=()=>__pg.detective();$('gsTalk').onclick=()=>window.__talk&&__talk.start();if($('gsTree'))$('gsTree').onclick=()=>__tree.start();
   const U=encodeURIComponent(S.uid),J=u=>fetch(u).then(r=>r.json()).catch(()=>null);
   const [mine,open,inv,qt]=await Promise.all([J('/api/duel?mine=1&uid='+U),J('/api/duel?open=1&uid='+U),J('/api/duel?invites=1&uid='+U),P?null:J('/api/duel?quota=1&uid='+U)]);
   if(!$('gsList'))return;const items=(mine&&mine.items)||[],oi=(open&&open.items)||[],ii=(inv&&inv.items)||[];

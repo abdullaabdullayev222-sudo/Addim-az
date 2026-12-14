@@ -791,6 +791,7 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
 <script src="pgames.js"></script>
 <script src="talk.js"></script>
 <script src="talkgame.js"></script>
+<script src="tree.js"></script>
 <script>
 {
 /* games.js üçün körpü: bu blokdakı const-lar qlobal deyil */
@@ -1750,7 +1751,7 @@ let LAST_V='';
 function route(){let v=location.hash.slice(1);if(v==='lesson'&&LAST_V==='lesson'&&LS)return;if(v==='game'&&LAST_V==='game')return;LAST_V=v;stopSpeech();if(v.startsWith('duel/')){openDuel(v.slice(5));history.replaceState(null,'','#game');v=LAST_V='game'}
   if(v.startsWith('friend/')){const fp=v.slice(7);history.replaceState(null,'','#profile');v=LAST_V='profile';setTimeout(()=>openFriendLink(fp),400)}
   setTimeout(()=>window.giftShow&&giftShow(),700);
-  if(v!=='game'&&__games.G&&!__games.G.done){const g=__games.G;if(g.mode==='duel'){g.i=g.qs.length;gEnd()}else{clearTimeout(g.tm);G=null}}if(v!=='game'){GACT=false;if(__games.DLIVE)__games.duelSilent();if(window.__talk)__talk.stop();if(window.__pg){const w=__pg.WH,d=__pg.DT;if(w&&!w.done){w.done=true;clearTimeout(w.tm)}if(d&&!d.done){d.done=true;clearTimeout(d.tm)}}}if(v==='game'&&!GACT)v='games';
+  if(v!=='game'&&__games.G&&!__games.G.done){const g=__games.G;if(g.mode==='duel'){g.i=g.qs.length;gEnd()}else{clearTimeout(g.tm);G=null}}if(v!=='game'){GACT=false;if(__games.DLIVE)__games.duelSilent();if(window.__talk)__talk.stop();if(window.__tree)__tree.stop();if(window.__pg){const w=__pg.WH,d=__pg.DT;if(w&&!w.done){w.done=true;clearTimeout(w.tm)}if(d&&!d.done){d.done=true;clearTimeout(d.tm)}}}if(v==='game'&&!GACT)v='games';
   if(STRIKE&&v!=='lesson'&&v!=='quiz'&&v!=='game')setTimeout(showStrike,400);if(!VIEWS.includes(v))v='home';if(v==='quiz'&&!QZ.length){startQuiz();return}
   if(v==='lesson'&&!LS){location.hash='course';return}
   if(v==='course'){renderCourse();setTimeout(lvScroll,30)}

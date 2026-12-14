@@ -45,7 +45,7 @@ function pgEnd(kind,score,correct,total,extra,host){const g=GM(),t=today(),k='be
     ${xp?`<p class="gxp" id="gXp">+${xp} XP</p>`:`<p class="lim">Bugünkü oyun XP-si ${G_XP_GAMES} oyunla məhdudlaşır.</p>`}
     <button class="btn" id="pgAgain">🔁 Yenə oyna</button><button class="btn duelb" id="pgDuel">⚔️ Dostunu duelə çağır</button><a class="btn ghost" href="#games">Oyunlar</a></div>`;
   if(correct>=total*.8){confettiOnly();if(rec)fireworks(2500)}if(xp)setTimeout(()=>addXP(xp,null,$('gXp')),400);
-  $('pgAgain').onclick=()=>kind==='w'?wordHunt():kind==='t'?__talk.start():detective();$('pgDuel').onclick=()=>__games.createDuel(kind==='w'?'word':kind==='t'?'talk':'det');return c}
+  $('pgAgain').onclick=()=>kind==='w'?wordHunt():kind==='t'?__talk.start():kind==='x'?__tree.start():detective();$('pgDuel').onclick=()=>__games.createDuel(kind==='w'?'word':kind==='t'?'talk':'det');return c}
 
 /* ================= SÖZ OVU ================= */
 let WH=null;
