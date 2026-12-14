@@ -1,0 +1,258 @@
+# forsince | Present Perfect · for / since · Present Perfect Continuous
+- A situation that started in the past and is still true: I have lived here for five years.
+- for — a period (for two hours, for a year); since — a starting point (since 2020, since Monday).
+- For an ongoing activity use the Present Perfect Continuous: I've been studying since 9 am.
+## When do we use it?
+In Azerbaijani we say «Beş ildir burada yaşayıram» — in the present tense. In English this idea needs the Present Perfect, because the action started in the past and continues up to now. «I live here for five years» is wrong!
+## Form
+| Tense | Structure | Example
+| Present Perfect | have / has + V3 | I've known her for ten years.
+| Present Perfect Continuous | have / has + been + V-ing | She's been working here since May.
+## for and since
+| for + period | since + starting point
+| for three days | since Monday
+| for a long time | since 2019
+| for ages | since I was a child
+## Simple or Continuous?
+| Present Perfect Simple | Present Perfect Continuous
+| result, number: I've written three emails. | process, duration: I've been writing emails all morning.
+| state verbs: I've known him for years. | activities: I've been waiting for an hour.
+## Examples
+> How long have you been learning English? || Neçə vaxtdır ingiliscə öyrənirsən?
+> I've worked as a teacher since 2018. || 2018-dən müəllim işləyirəm.
+> You look tired. — Yes, I've been running. || Yorğun görünürsən. — Bəli, qaçırdım.
+## Typical mistakes
+x I live here since 2015. || I've lived here since 2015. || Continuing up to now → Present Perfect.
+x I've been knowing him for years. || I've known him for years. || know isn't used in the continuous.
+x for 2020 / since two years || since 2020 / for two years || A point → since, a period → for.
+
+# willgoing | will and going to · when / as soon as
+- will — instant decisions, predictions (opinions), promises: I'll call you. It will probably rain.
+- going to — decisions made earlier and clear evidence: I'm going to apply. Look — it's going to rain.
+- After future time words — when, as soon as, before, after, until — use the PRESENT tense: I'll call you when I arrive.
+## Comparison
+| will | be going to
+| Instant decision: The phone is ringing. — I'll get it. | Plan: I'm going to buy a laptop next month.
+| Opinion, prediction: I think she'll win. | Evidence: The sky is dark — it's going to rain.
+| Promise, offer: I'll help you. | Intention: We're going to get married.
+## Time clauses
+| Wrong | Correct
+| When I will finish, I'll call you. | When I finish, I'll call you.
+| As soon as she will arrive… | As soon as she arrives…
+## Examples
+> I'll send you the file as soon as I get home. || Evə çatan kimi faylı sənə göndərərəm.
+> She's going to study abroad next year. || O, gələn il xaricdə oxuyacaq.
+> Don't worry, I won't forget. || Narahat olma, unutmaram.
+## Typical mistakes
+x I call you tomorrow. (as a promise) || I'll call you tomorrow. || Promises and instant decisions → will.
+x before you will leave || before you leave || No will after a time conjunction.
+
+# cond12 | First and Second Conditional
+- First Conditional — a real possibility: If it rains, we will stay home.
+- Second Conditional — an imaginary, unreal present / future situation: If I had money, I would travel.
+- Never use will / would in the if-clause!
+## Form
+| Type | If-clause | Result | Meaning
+| Zero | Present Simple | Present Simple | general truth: If you heat ice, it melts.
+| First | Present Simple | will + verb | real possibility: If you study, you'll pass.
+| Second | Past Simple | would + verb | imaginary: If I were rich, I'd buy a house.
+## «were» in the Second Conditional
+In formal, correct English «were» is used with every person: If I were you, I would accept the offer. In speech you also hear «If I was».
+## unless
+unless = if … not: You won't pass unless you study.
+## Examples
+> If you leave now, you'll catch the bus. || İndi çıxsan, avtobusa çatarsan.
+> If I spoke French, I would move to Paris. || Fransızca danışsaydım, Parisə köçərdim.
+> What would you do if you lost your job? || İşini itirsəydin nə edərdin?
+## Typical mistakes
+x If it will rain, we'll stay. || If it rains, we'll stay. || No will in the if-clause.
+x If I would have time, I would help. || If I had time, I would help. || No would in the if-clause.
+x If I am you… || If I were you… || Imaginary advice → Second.
+
+# passive | The passive (present and past)
+- Use the passive when the action matters more than who did it: The bridge was built in 1990.
+- Form: be + V3. Present: is / are made. Past: was / were made.
+- The doer can be shown with «by»: The book was written by Nizami.
+## When do we use it?
+In news, scientific and formal texts, and when the doer is unknown or unimportant: My phone was stolen. It matches the Azerbaijani passive «-ıl, -il, -ın, -in» (tikildi, yazılır).
+## Form
+| Tense | Active | Passive
+| Present Simple | They make cars here. | Cars are made here.
+| Past Simple | Someone stole my bike. | My bike was stolen.
+| Present Perfect | They have opened a new mall. | A new mall has been opened.
+| will | They will announce the results. | The results will be announced.
+| can | You can download it. | It can be downloaded.
+## Examples
+> English is spoken all over the world. || İngilis dilində bütün dünyada danışılır.
+> The match was cancelled because of the rain. || Oyun yağışa görə ləğv edildi.
+> Three people were injured in the accident. || Qəzada üç nəfər yaralandı.
+> The winners will be announced tomorrow. || Qaliblər sabah elan olunacaq.
+## Typical mistakes
+x The house built in 1950. || The house was built in 1950. || Don't drop «be».
+x The letter was wrote. || The letter was written. || You need the V3 form.
+x It was happened. || It happened. || Verbs like happen, arrive, die have no passive.
+
+# gerinf | Gerunds and infinitives
+- Some verbs are followed by -ing: enjoy, finish, avoid, mind, suggest — I enjoy reading.
+- Others by to + verb: want, decide, hope, plan, agree, need — I decided to apply.
+- After a preposition always use -ing: I'm interested in working here.
+## Lists
+| with -ing | with to + verb
+| enjoy, finish, avoid, mind, suggest, consider, keep, practise, miss, can't stand | want, need, decide, hope, plan, agree, promise, refuse, manage, would like, afford
+| after prepositions: good at, interested in, look forward to, before, after | after adjectives: happy to, easy to, ready to
+## Examples
+> I'm looking forward to hearing from you. || Cavabınızı səbirsizliklə gözləyirəm.
+> I'd like to apply for the position of marketing assistant. || Marketinq assistenti vəzifəsinə müraciət etmək istərdim.
+> She avoided answering the question. || O, suala cavab verməkdən yayındı.
+> I'm good at working in a team. || Komandada işləməyi bacarıram.
+## Typical mistakes
+x I enjoy to read. || I enjoy reading. || enjoy + -ing.
+x I look forward to hear from you. || I look forward to hearing from you. || Here «to» is a preposition → -ing.
+x I decided applying. || I decided to apply. || decide + to.
+## Cover letter
+I am writing to apply for… · I have experience in… · I am particularly interested in… · I would welcome the opportunity to… · I look forward to hearing from you.
+
+# reported | Reported speech
+- When reporting someone's words, the tense moves one step back: «I'm tired» → She said she was tired.
+- say — doesn't name the listener; tell — must name the listener: He told me that…
+- Questions: He asked if / whether I was ready. She asked where I lived. (normal word order)
+## Tense changes
+| Direct speech | Reported speech
+| Present Simple: «I work here.» | Past Simple: he said he worked there.
+| Present Continuous: «I'm leaving.» | Past Continuous: she said she was leaving.
+| Past Simple / Present Perfect: «I saw it.» | Past Perfect: he said he had seen it.
+| will: «I'll help.» | would: she said she would help.
+| can: «I can come.» | could: he said he could come.
+## Word changes
+now → then · today → that day · tomorrow → the next day · yesterday → the day before · here → there · this → that
+## Examples
+> «I'm busy,» Anar said. → Anar said (that) he was busy. || Anar məşğul olduğunu dedi.
+> She told me she would call later. || O, mənə sonra zəng edəcəyini dedi.
+> He asked me where I worked. || O, harada işlədiyimi soruşdu.
+> They asked if we had finished. || Bitirib-bitirmədiyimizi soruşdular.
+## Typical mistakes
+x He said me that… || He told me that… / He said that… || say + person isn't used.
+x She asked where did I live. || She asked where I lived. || Reported questions use statement word order.
+## Remember
+If the fact is still true, the tense may stay the same: She said Baku is the capital.
+
+# relative | Relative clauses: who / which / that / where / whose
+- who — for people: the woman who lives next door.
+- which — for things and animals: the phone which I bought. that — for both (in speech).
+- where — place, whose — possession, when — time: the city where I was born, the man whose car…
+## When do we use it?
+A relative clause is a clause that describes a noun. In Azerbaijani this is done with participles like «-an, -ən, -dığı» placed BEFORE the noun (yanımda yaşayan qadın). In English the description comes AFTER the noun: the woman who lives next to me.
+## Form
+| Word | For | Example
+| who | people | The man who called you is my boss.
+| which | things, animals | The book which you gave me is great.
+| that | people / things (informal) | The film that we watched was long.
+| where | places | This is the café where we met.
+| whose | possession | She's the girl whose brother is a pilot.
+| when | time | I remember the day when we met.
+## Defining and non-defining
+| Defining (no commas) | Non-defining (with commas)
+| Students who study hard pass. (only those who study hard) | My mother, who is a nurse, works nights. (extra information)
+| that is possible | that isn't possible — use who / which
+## Examples
+> A friend is someone who supports you. || Dost səni dəstəkləyən adamdır.
+> That's the house where I grew up. || Bu, böyüdüyüm evdir.
+> I have a friend whose father is a famous writer. || Atası məşhur yazıçı olan bir dostum var.
+## Typical mistakes
+x The man which called… || The man who called… || People → who.
+x The book that I read it… || The book that I read… || Don't repeat the object.
+x Baku, that is the capital, … || Baku, which is the capital, … || No that with commas.
+
+# usedto | used to / be used to / would
+- used to + verb — a past habit or state that is no longer true: I used to smoke.
+- be / get used to + -ing — to be / become accustomed: I'm used to getting up early.
+- would + verb — repeated past actions (nostalgic): Every summer we would go to the village.
+## Form
+| Structure | Meaning | Example
+| used to + verb | did in the past | I used to live in Shusha.
+| didn't use to | didn't do in the past | She didn't use to like coffee.
+| Did you use to…? | did you in the past? | Did you use to play football?
+| be used to + -ing | be accustomed to | I'm used to working at night.
+| get used to + -ing | become accustomed (process) | You'll get used to living here.
+| would + verb | repeated past action | Grandma would tell us stories.
+## Examples
+> We used to have a dog when I was little. || Mən kiçik olanda itimiz var idi.
+> I'm not used to driving on the left. || Solda maşın sürməyə öyrəşməmişəm.
+> It took me a year to get used to the climate. || İqlimə öyrəşməyim bir il çəkdi.
+## Typical mistakes
+x I am used to get up early. || I'm used to getting up early. || be used to + -ing.
+x I use to live there. || I used to live there. || Past → used.
+x We would live in Baku. (a state) || We used to live in Baku. || would is only for actions, not states.
+
+# ought | should / ought to · giving advice
+- should and ought to — advice, the right thing to do: You ought to see a doctor.
+- had better — a warning, strong advice: You'd better hurry, or you'll miss the train.
+- Regret about the past: should have + V3 — I should have slept more.
+## Form
+| Structure | Strength | Example
+| should | recommendation | You should take a break.
+| ought to | recommendation (a bit formal) | We ought to protect our mental health.
+| had better | warning | You'd better not be late.
+| should have + V3 | regret about the past | I should have asked for help.
+## Examples
+> If you feel stressed, you should talk to someone you trust. || Stress hiss edirsənsə, etibar etdiyin biri ilə danışmalısan.
+> You'd better save that file. || O faylı yaddaşda saxlasan yaxşıdır.
+## Typical mistakes
+x You ought study. || You ought to study. || ought + to.
+x You had better to go. || You'd better go. || had better + base verb.
+
+# pastperf | Past Perfect
+- had + V3 — an event that happened BEFORE another past event.
+- When I arrived at the airport, the plane had already left.
+- It makes the order of events clear in a story.
+## Form
+| | Positive | Negative | Question
+| All persons | I had (I'd) finished | I hadn't finished | Had you finished?
+## Timeline
+First event (Past Perfect) → second event (Past Simple): The film had started when we got to the cinema. If events are listed in order, the Past Simple is enough: I woke up, had breakfast and left.
+## Complaint language
+I'm afraid there's a problem with… · I'd like to make a complaint about… · I was told that… · Could you look into it? · I'd like a refund.
+## Examples
+> By the time we arrived, the shop had closed. || Biz çatanda mağaza artıq bağlanmışdı.
+> I realised I had left my passport at home. || Pasportumu evdə qoyduğumu başa düşdüm.
+> They had never flown before that trip. || O səfərdən əvvəl heç vaxt təyyarə ilə uçmamışdılar.
+## Typical mistakes
+x When I came, she already left. || When I came, she had already left. || The earlier event → Past Perfect.
+x I had went. || I had gone. || V3 form.
+
+# opinion | Giving and supporting opinions
+- Start an opinion: In my opinion… · I believe… · From my point of view…
+- Support it: because… · The main reason is that… · For example… · This means that…
+- Conclude: Overall… · That's why I think…
+## Useful phrases
+| Purpose | Phrases
+| Opinion | I think / I believe / In my view / Personally, I feel that…
+| Reason | because / since / as / The reason is that…
+| Example | for example / for instance / such as
+| Addition | also / moreover / what's more / in addition
+| Contrast | but / however / on the other hand / although
+| Result | so / therefore / as a result / that's why
+## Examples
+> In my opinion, young people should learn digital skills because most jobs require them. || Məncə, gənclər rəqəmsal bacarıqlar öyrənməlidir, çünki işlərin çoxu bunu tələb edir.
+> On the other hand, social media can be harmful. || Digər tərəfdən, sosial media zərərli ola bilər.
+## Typical mistakes
+x According to me… || In my opinion… || «According to» is for someone else's opinion.
+x I am agree. || I agree. || agree is a verb — no «am».
+
+# rev3 | B1 review
+- Present Perfect (for / since) — experience continuing up to now.
+- Conditionals: First (real), Second (imaginary). Passive: be + V3.
+- Reported speech: the tense moves one step back.
+## Introduce yourself at an interview
+> I've been working in sales for three years. || Üç ildir satış sahəsində işləyirəm.
+> I was promoted to team leader last year. || Keçən il komanda rəhbəri vəzifəsinə yüksəldim.
+> If I got this job, I would focus on… || Bu işi alsaydım, … üzərində cəmləşərdim.
+> My manager told me I had excellent communication skills. || Rəhbərim mənə əla ünsiyyət bacarıqlarım olduğunu dedi.
+## Map
+| Structure | Example
+| Present Perfect + for / since | I've lived here since 2019.
+| First Conditional | If you apply early, you'll have more chances.
+| Second Conditional | If I were the manager, I'd change the schedule.
+| Passive | The project was completed on time.
+| Reported speech | She said she was interested.
+| Relative clause | The company that hired me is international.

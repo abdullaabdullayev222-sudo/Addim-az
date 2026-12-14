@@ -795,6 +795,7 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
 <script src="tree.js"></script>
 <script src="grammar.js"></script>
 <script src="gramui.js"></script>
+<script src="i18n.js"></script>
 <script>
 {
 /* games.js üçün körpü: bu blokdakı const-lar qlobal deyil */
@@ -1061,7 +1062,7 @@ window.walkGo=walkGo;setTimeout(()=>walkSoon(25000+Math.random()*15000),0);
 
 /* ---------- home ---------- */
 const SK=[['reading','Reading','Oxu və anla','--rd','--rdb'],['listening','Listening','Dinlə və anla','--ls','--lsb'],['speaking','Speaking','Danış, tələffüzü yoxla','--sp','--spb'],['writing','Writing','Yaz, rəy al','--wr','--wrb']];
-const WD=['B','B.e','Ç.a','Ç','C.a','C','Ş'];
+const WD_AZ=['B','B.e','Ç.a','Ç','C.a','C','Ş'],WD_EN=['Su','Mo','Tu','We','Th','Fr','Sa'],WD=new Proxy(WD_AZ,{get:(t,k)=>(window.I18N&&I18N.lang==='en'?WD_EN:WD_AZ)[k]});
 function renderHome(){
   const t=today(),xp=S.days[t]||0,st=streak();
   $('streak').textContent=st;$('stPill').textContent=st;
@@ -1458,7 +1459,7 @@ function startLesson(id,part){const a=ALL.find(z=>z.x.id===id);if(!a)return;
   const items=circ?circleItems(a.x,part):a.x.review?reviewItems(a):itemsOf(a.x);if(a.x.review)track('review',a.x.id);
   if(!circ&&!a.x.review&&!items.some(i=>i.t==='speak')){const o=items.find(i=>i.t==='order');if(o)items.splice(items.length-1,0,{t:'speak',en:[].concat(o.en)[0],az:o.az})}
   LS={a,items,i:0,ok:0,scored:0,run:0,best:0,intro:fresh&&!a.x.review&&!a.mist&&(!circ||part===0),xp:0,xpf:0,xpg:0,part:circ?part:null,fresh,costly,plan:xpPlan(items,circ?fresh:!a.x.review&&!isDone(id))};prefetchAudio(lessonAudio(items));location.hash='lesson';if(location.hash==='#lesson')route();renderStep()}
-function fbBox(ok,title,body){return `<div class="fb ${ok?'ok':'no'}">${ok?'':'<button class="why" id="lWhy" aria-label="Niyə səhvdir? İzah və təklif">?</button>'}<b>${esc(title)}</b>${body?'<div>'+esc(body)+'</div>':''}<button class="btn ${ok?'':'sun'}" id="lNext">Davam et</button></div>`}
+function fbBox(ok,title,body){return `<div class="fb ${ok?'ok':'no'}">${ok?'':'<button class="why" id="lWhy" aria-label="Niyə səhvdir? İzah və təklif">?</button>'}<b>${esc(title)}</b>${body?'<div>'+(window.I18N?I18N.dual(body):esc(body))+'</div>':''}<button class="btn ${ok?'':'sun'}" id="lNext">Davam et</button></div>`}
 /* XP: hər dərs cəmi 15–20 XP (tapşırıqların çətinliyinə görə); 80%-i düzgün cavablara çəkiyə görə, 20%-i dərsi bitirməyə.
    Təkrar cəhd XP vermir; keçilmiş dərsin təkrarı yarı XP verir. */
 const XPW={mc:1,listen:1.2,order:1.5,dict:1.8,speak:2};
@@ -1478,7 +1479,7 @@ function renderStep(){
   if(LS.i>=n)return finishLesson();
   const it=LS.items[LS.i],box=$('lBox');window.scrollTo(0,0);
   if(it.t==='learn'){
-    box.innerHTML=`<div class="card learn"><div class="note" style="margin:0 0 4px">Yeni mövzu</div><h3>${esc(it.title)}</h3><p style="margin:0">${esc(it.body)}</p><div class="extab">${it.ex.map((r,i)=>`<div class="exr"><button class="spk" data-i="${i}" aria-label="Dinlə">${IC.spk}</button><div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div></div>`).join('')}</div></div><button class="btn" id="lNext">Başa düşdüm</button>`;
+    box.innerHTML=`<div class="card learn"><div class="note" style="margin:0 0 4px">Yeni mövzu</div><h3>${window.I18N?I18N.dual(it.title):esc(it.title)}</h3><div style="margin:0">${window.I18N?I18N.dual(it.body):esc(it.body)}</div><div class="extab">${it.ex.map((r,i)=>`<div class="exr"><button class="spk" data-i="${i}" aria-label="Dinlə">${IC.spk}</button><div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div></div>`).join('')}</div></div><button class="btn" id="lNext">Başa düşdüm</button>`;
     box.querySelectorAll('.spk').forEach(b=>b.onclick=()=>playBtn(b,[{text:it.ex[+b.dataset.i][0].replace(/ \/ /g,', ')}],0.9));
     $('lNext').onclick=()=>{LS.i++;renderStep()};return}
   if(it.t==='mc'||it.t==='listen'){
@@ -1861,7 +1862,7 @@ function whySheet(o){const tip=o.e||WHY_T[o.type]||'';track('why',o.type||'x');
   sheet(o.kind==='speech'?'Niyə tanınmadı?':'Niyə səhvdir?',`${o.q?`<p class="lim" style="margin-top:0">${esc(o.q)}</p>`:''}
    ${o.mine!=null&&o.mine!==''?`<div class="whyr no"><small>${o.kind==='speech'?'Proqram eşitdi':'Sənin cavabın'}</small><b>${esc(o.mine)}</b></div>`:o.kind==='speech'?'<div class="whyr no"><small>Proqram eşitdi</small><b>— heç nə</b></div>':''}
    <div class="whyr ok"><small>Düzgün cavab</small><b>${esc(o.right)}</b></div>
-   ${tip?`<p>${esc(tip)}</p>`:''}
+   ${tip?`<div>${o.e&&window.I18N?I18N.dual(tip):esc(tip)}</div>`:''}
    <details class="whyf"><summary>Razı deyiləm / təklifim var</summary><p class="lim">Səhv tapşırıq, yanlış tərcümə, səsin tanınmaması — nə olubsa yaz. Admin oxuyub düzəldəcək.</p>
    <textarea id="whyTx" maxlength="1000" rows="3" placeholder="Məs: «Bu cavab da düzgündür, çünki…»"></textarea><button class="btn" id="whySend">Göndər</button></details>`,'<button class="btn ghost" id="shClose">Bağla</button>');
   $('shClose').onclick=closeSheet;$('whySend').onclick=()=>sendFb({kind:o.kind,ref:o.ref,q:o.q,mine:o.mine,right:o.right,text:$('whyTx').value},$('whySend'))}
@@ -1895,6 +1896,7 @@ if(window.claude&&claude.use){
 }
 }
 </script>
+<script>window.addEventListener('langchange',()=>{const h=location.hash;if(h!=='#lesson'&&h!=='#game'&&h!=='#quiz'){try{typeof renderHome==='function'&&renderHome()}catch(e){}try{typeof route==='function'&&route()}catch(e){}}})</script>
 <script src="xmas.js"></script>
 </body>
 </html>

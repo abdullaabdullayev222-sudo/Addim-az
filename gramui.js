@@ -30,8 +30,11 @@ if(!$('grCss')){const st=document.createElement('style');st.id='grCss';st.textCo
 .grfb{margin:10px 0 2px;padding:10px 12px;border-radius:14px;background:#ffffffd9;border:1.5px solid #e6e1fa;text-align:left;color:#1e1b3a;font-weight:600}
 .grfb>small{display:flex;align-items:center;gap:6px;font-weight:900;color:#5a3bb5;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
 .grfb p{margin:5px 0;font-size:14.5px;line-height:1.5}.grfb p b{color:#3f2690}.grfb .gm{color:#7b56d6;font-weight:900}
-.fb .grfb b,.fb .grfb span{display:inline;font-size:inherit;margin:0}.fb .grfb p{display:block}.fb .grfb>small{font-size:12.5px}
+.fb .grfb p b,.fb .grfb p span{display:inline;font-size:inherit;margin:0}.fb .grfb .grlang span{font-size:inherit}.fb .grfb p{display:block}.fb .grfb>small{font-size:12.5px}
 .grfb button{margin-top:6px;border:0;background:#f3effe;color:#5a3bb5;border-radius:10px;padding:6px 10px;font:800 13px inherit;cursor:pointer}
+.grbi .gvaz{display:none}.grbi.az .gvaz{display:block}.grbi.az .gven{display:none}
+.grbi h3 .gven,.grbi small .gven{display:inline}.grbi.az h3 .gvaz,.grbi.az small .gvaz{display:inline}.grbi.az h3 .gven,.grbi.az small .gven{display:none}
+.grt.grbi h3{flex-wrap:wrap}.grlang{margin-left:auto;border:0;background:#f3effe;color:#5a3bb5;border-radius:999px;padding:4px 10px;font:800 12px inherit;cursor:pointer;flex:0 0 auto;text-transform:none;letter-spacing:0}
 .lbar .gbk{flex:0 0 auto;border:0;background:#f3effe;border-radius:12px;height:36px;padding:0 10px;font-size:18px;cursor:pointer;margin-left:8px}
 `;document.head.appendChild(st)}
 
@@ -43,10 +46,14 @@ function block(b){if(b[0]==='p')return `<p>${fmt(b[1])}</p>`;
   if(b[0]==='ex')return `<div class="grex">${b[1].map(([en,az])=>`<div><button data-say="${E(en)}" aria-label="Dinlə">🔊</button><span lang="en"><b>${fmt(en)}</b><small lang="az">${fmt(az)}</small></span></div>`).join('')}</div>`;
   if(b[0]==='bad')return `<div class="grbad">${b[1].map(([x,y,why])=>`<div>❌ <s lang="en">${fmt(x)}</s><br>✅ <b lang="en">${fmt(y)}</b><small>${fmt(why)}</small></div>`).join('')}</div>`;return ''}
 function firstEx(t,n){const out=[];for(const s of t.f)for(const b of s.b)if(b[0]==='ex')for(const e of b[1]){if(out.length<n)out.push(e)}return out}
+const EN=()=>!!(window.I18N&&I18N.lang==='en');
+function topicBody(t,full){
+  if(full)return `<ul class="grk">${t.s.map(x=>`<li>${fmt(x)}</li>`).join('')}</ul>${t.f.map(s=>`<h4>${E(s.h)}</h4>${s.b.map(block).join('')}`).join('')}`;
+  return `<ul class="grk">${t.s.map(x=>`<li>${fmt(x)}</li>`).join('')}</ul>${block(['ex',firstEx(t,2)])}`}
 function topicHTML(t,full){
-  if(full)return `<div class="grt"><h3>📘 ${E(t.t)}</h3><ul class="grk">${t.s.map(x=>`<li>${fmt(x)}</li>`).join('')}</ul>${t.f.map(s=>`<h4>${E(s.h)}</h4>${s.b.map(block).join('')}`).join('')}</div>`;
-  return `<div class="grt"><h3>📘 ${E(t.t)}</h3><ul class="grk">${t.s.map(x=>`<li>${fmt(x)}</li>`).join('')}</ul>${block(['ex',firstEx(t,2)])}</div>`}
-function lockHTML(ts){const secs=[...new Set(ts.flatMap(t=>t.f.map(s=>s.h)))].slice(0,6);
+  if(EN()&&t.en)return `<div class="grt grbi"><h3>📘 <span class="gven">${E(t.en.t)}</span><span class="gvaz">${E(t.t)}</span><button type="button" class="grlang" onclick="this.closest('.grbi').classList.toggle('az')"><span class="gven">🇦🇿 Azərbaycanca</span><span class="gvaz">🇬🇧 English</span></button></h3><div class="gven" lang="en">${topicBody(t.en,full)}</div><div class="gvaz" lang="az">${topicBody(t,full)}</div></div>`;
+  return `<div class="grt"><h3>📘 ${E(t.t)}</h3>${topicBody(t,full)}</div>`}
+function lockHTML(ts){const en=EN(),secs=[...new Set(ts.flatMap(t=>((en&&t.en?t.en:t).f).map(s=>s.h)))].slice(0,6);
   return `<div class="grlock"><b>👑 Premium-da ətraflı dərs</b><p>Forma cədvəlləri, daha çox nümunə, Azərbaycan dilindən fərqlər, tipik səhvlər — və hər cavabdan sonra qrammatik izah.</p><div class="chips">${secs.map(s=>`<span>🔒 ${E(s)}</span>`).join('')}</div><a class="btn sun sm" href="#premium" id="grPrem">Premium-a bax</a></div>`}
 function wire(root){root.querySelectorAll('[data-say]').forEach(b=>b.onclick=e=>{e.stopPropagation();try{A().speak([{text:b.dataset.say}])}catch(x){}});const p=root.querySelector('#grPrem');if(p)p.onclick=()=>{try{A().closeSheet()}catch(e){}}}
 
@@ -128,25 +135,82 @@ const relNote=(m,s)=>{const w=m.trim().toLowerCase();
   if(w==='that'){const pre=(s.split(/\bthat\b/i)[0]||'').trim().split(/\s+/),last=(pre[pre.length-1]||'').toLowerCase();if(!pre.length||new RegExp('^(?:'+VB+')$').test(last)||/ed$/.test(last)||!/\b(?:the|a|an|this|someone|something|anything|everything|all|one|people|person|thing|place)\b/i.test(pre.join(' ')))return null}
   if(/^(who|which|whose|where)$/.test(w)&&new RegExp('^\\s*'+w+'\\b','i').test(s))return null;
   return `«${w}» — relative clause: ismi təsvir edən budaq cümlə (who — insan, which — əşya, where — yer, whose — kimin). Azərbaycan dilindəki «-an, -dığı» quruluşuna uyğundur.`};
+
+/* ingiliscə izahlar — RULES ilə eyni sırada */
+const RULES_EN=[
+ m=>`«${m}» — would have + V3: an imaginary result in the past that didn't happen (Third Conditional).`,
+ m=>`«if … had + V3» — an imaginary condition about the past: it didn't happen.`,
+ m=>`«${m}» — modal + have + V3: a guess or a regret about the past (must have — almost certainly did; should have — it was the right thing, but it didn't happen).`,
+ m=>`«${m}» — Future Perfect: an action that will be finished before a certain time in the future.`,
+ m=>`«${m}» — Future Continuous: an action that will be in progress at a certain moment in the future.`,
+ m=>`«${m}» — Past Perfect Continuous: an action that had been going on up to a moment in the past.`,
+ m=>`«${m}» — Present Perfect Continuous: have / has + been + -ing — an activity that started in the past and is still going on.`,
+ m=>`«${m}» — causative: have / get + object + V3 — someone else does the job for you.`,
+ m=>`«${m}» — perfect infinitive: to have + V3 — something that happened BEFORE the main verb (e.g. is said to have left).`,
+ m=>`«${m}» — Present Perfect question: Have / Has + subject + V3? No time is given — it asks about life experience.`,
+ m=>`«${m}» — Past Perfect: had + V3 — an action that happened BEFORE another past event.`,
+ m=>`«${m}» — Passive: be + V3. What matters is the action, not who did it.`,
+ m=>`«${m}» — Present Perfect: have / has + V3 — experience without an exact time, or a past action whose result matters now.`,
+ m=>`«${m}» — be going to + verb: a plan decided in advance, or a prediction based on visible evidence.`,
+ m=>/\b(?:am|is|are|was|were|be|get|got|getting)(?: not)? used to\b/i.test(m.input||'')?`«${m}» — be / get used to + -ing: to be (or become) accustomed to something.`:`«${m}» — used to + verb: a past habit or state that is no longer true.`,
+ m=>`«${m}» — Present Continuous: am / is / are + -ing — happening now or around now (sometimes a fixed plan).`,
+ m=>`«${m}» — Past Continuous: was / were + -ing — an action in progress at a moment in the past (background).`,
+ m=>`«if … would» — Second Conditional: if + Past Simple, would + verb — an imaginary present / future situation.`,
+ m=>`«if … will» — First Conditional: if + Present Simple, will + verb — a real possibility. No will in the if-clause!`,
+ m=>`«${m}…» — wish + one step back in time: unhappiness with the present or regret about the past.`,
+ m=>`«${m}» — will + verb: a prediction, an instant decision or a promise about the future.`,
+ m=>`«${m}» — would like (to): a polite way to say want. With a verb: would like to + verb; with a noun: I'd like a coffee.`,
+ m=>`«${m}…» — a question with would: a polite request or offer (Would you…? Would it be possible…?).`,
+ m=>`«${m}» — Let's + base verb: a suggestion for us both.`,
+ m=>`«${m}» — It is + adjective + to + verb: «doing something is …» (It's important to learn).`,
+ m=>`«${m.split(' ')[0]}» — an -ing form used as the subject of the sentence (like a noun).`,
+ m=>`«${m}» — must: obligation or a rule (mustn't — FORBIDDEN).`,
+ m=>`«${m}» — have to: obligation from outside. don't have to — NOT NECESSARY.`,
+ m=>`«${m}» — should / ought to + verb: advice («it's a good idea to…»).`,
+ m=>`«${m}» — can + base verb: ability, possibility, permission or a request. No «to» and no «-s» after can.`,
+ m=>`«${m}» — could: past ability, a polite request or a possibility.`,
+ m=>`«${m}» — might / may: possibility, «perhaps…».`,
+ m=>`«${m}» — Past Simple question / negative: did / didn't + the BASE form of the verb.`,
+ m=>`«${m}» — Present Simple question / negative: do / does + base verb (he / she / it → does).`,
+ m=>`«${m}» — existence: «there is / there are». Singular — is / was, plural — are / were.`,
+ m=>`«${m}» — comparison: short adjective + -er, long adjective — more … + than.`,
+ m=>`«${m}» — superlative: «the most …». the + -est / the most.`,
+ m=>null,
+ m=>`«${m}» — contrast linker: although + clause, despite + noun / -ing, however — at the start of a new sentence.`,
+ m=>`«${m}» — this verb is followed by the -ing form (enjoy, finish, avoid, suggest…).`,
+ m=>`«${m}» — this verb is followed by to + verb (want, decide, hope, plan…).`,
+ m=>`«${m}…» — reported speech: the tense moves one step back; reported questions use statement word order.`,
+ m=>`«${m}» — the past of be: I / he / she / it → was, you / we / they → were.`,
+ m=>`«${m}» — the past form of an irregular verb (Past Simple). Learn it by heart.`,
+ m=>`«${m}» — to be (am / is / are): links the subject to a description. I am, he / she / it is, you / we / they are.`,
+ m=>`«${m}» — Present Simple: with he / she / it (and singular nouns) the verb takes -s / -es.`,
+ m=>/(?:ed|ing)$/.test(m.split(' ').pop())?null:`«${m}» — Present Simple: habits, general facts, likes. With I / you / we / they the verb stays in the base form.`,
+ m=>`«${m}» — Past Simple (regular verb): verb + -ed — a finished action in the past.`];
+const REL_EN=w=>`«${w}» — relative clause: a clause that describes a noun (who — people, which — things, where — places, whose — possession).`;
 const TENSE=new Set(['be','there','cond3','deduction','futureadv','pastperf','forsince','pp','passive','passiveadv','want','usedto','pc','pastcont','cond12','will','must','should','can','could','pastreg','ps','was','pastirr','imp','gerinf']);
 function notes(sent,max){const s=String(sent||'').replace(/[’]/g,"'");if(!/[a-z]/i.test(s)||/[əğışçöü]/i.test(s))return [];const out=[],seen=new Set(),spans=[];let tense=false;
-  for(const [re,k,f,fb] of RULES){if(out.length>=max)break;if(seen.has(k))continue;if(fb&&tense)continue;const m=s.match(re);if(!m)continue;
+  for(const [re,k,f,fb] of RULES){if(out.length>=max)break;if(seen.has(k))continue;if(fb&&tense)continue;if((k==='pastperf'||k==='cond12')&&seen.has('cond3'))continue;const m=s.match(re);if(!m)continue;
     const a=m.index,b=a+m[0].length;if(spans.some(([x,y])=>a>=x&&b<=y))continue;
-    let t=k==='relative'?relNote(m[0],s):f(Object.assign(String(m[0]).trim(),{input:s}));if(!t)continue;
+    const mm=Object.assign(String(m[0]).trim(),{input:s}),ri=RULES.findIndex(r=>r[0]===re);
+    let t=k==='relative'?relNote(m[0],s):f(mm);if(!t)continue;
     if(k==='be'&&out.length)continue;
-    seen.add(k);spans.push([a,b]);if(TENSE.has(k))tense=true;out.push({k,t})}
+    const en=k==='relative'?REL_EN(m[0].trim().toLowerCase()):(RULES_EN[ri]?RULES_EN[ri](mm):null);
+    seen.add(k);spans.push([a,b]);if(TENSE.has(k))tense=true;out.push({k,t,en:en||t})}
   return out}
 function sentOf(it,right){if(!it)return '';if(it.t==='mc'){const r=String(right||'');return /[əğışçöü]/i.test(r)?'':r}
   return [].concat(it.en||right||'')[0]}
 /* fbBox-a qrammatika əlavə et */
 function gramFb(it,ok,right,fb){if(!fb||!it||it.t==='learn')return;const full=P();if(!full&&ok)return;
-  const s=sentOf(it,right),ns=notes(s,full?3:1),L=A().LS,ts=L&&L.a?topicsFor(L.a.x.id):[];
-  let body='';
-  if(full&&ok&&it.e)body+=`<p>${fmt(it.e)}</p>`;
-  body+=ns.map(n=>`<p><span class="gm">•</span> ${fmt(n.t).replace(/«(.+?)»/,'<b lang="en">«$1»</b>')}</p>`).join('');
-  if(!body&&full&&ts.length)body=`<p><span class="gm">•</span> Bu bölmənin mövzusu: <b>${E(ts[0].t)}</b>. ${fmt(ts[0].s[0])}</p>`;
-  if(!body)return;
-  const el=document.createElement('div');el.className='grfb';el.innerHTML=`<small>📘 Qrammatika${full?'':' · qısa'}</small>${body}${full&&ts.length?'<button type="button" class="grOpen">Mövzunu ətraflı aç</button>':''}`;
+  const en=EN(),s=sentOf(it,right),ns=notes(s,full?3:1),L=A().LS,ts=L&&L.a?topicsFor(L.a.x.id):[];
+  const line=t=>`<p><span class="gm">•</span> ${fmt(t).replace(/«(.+?)»/,'<b lang="en">«$1»</b>')}</p>`;
+  let az='',eng='';
+  if(full&&ok&&it.e){az+=`<p>${fmt(it.e)}</p>`;const x=window.I18N&&I18N.ex(it.e);eng+=`<p>${fmt(x||it.e)}</p>`}
+  az+=ns.map(n=>line(n.t)).join('');eng+=ns.map(n=>line(n.en)).join('');
+  if(!ns.length&&full&&ts.length){az+=`<p><span class="gm">•</span> Bu bölmənin mövzusu: <b>${E(ts[0].t)}</b>. ${fmt(ts[0].s[0])}</p>`;const te=ts[0].en||ts[0];eng+=`<p><span class="gm">•</span> This unit's topic: <b>${E(te.t)}</b>. ${fmt(te.s[0])}</p>`}
+  if(!az)return;
+  const el=document.createElement('div');el.className='grfb'+(en?' grbi':'');
+  const head=en?`<small>📘 Grammar${full?'':' · short'}<button type="button" class="grlang" onclick="this.closest('.grbi').classList.toggle('az')"><span class="gven">🇦🇿 Azərbaycanca</span><span class="gvaz">🇬🇧 English</span></button></small>`:`<small>📘 Qrammatika${full?'':' · qısa'}</small>`;
+  el.innerHTML=head+(en?`<div class="gven" lang="en">${eng}</div><div class="gvaz" lang="az">${az}</div>`:az)+(full&&ts.length?`<button type="button" class="grOpen">${en?'Open the full topic':'Mövzunu ətraflı aç'}</button>`:'');
   const btn=fb.querySelector('#lNext');fb.insertBefore(el,btn||null);const o=el.querySelector('.grOpen');if(o)o.onclick=()=>gramSheet(L.a.x.id)}
 window.GRAMUI={topicsFor,notes,gramIntro,gramSheet,gramFb,lessonBtn,topicHTML};
 window.gramIntro=gramIntro;window.gramFb=gramFb;window.gramSheet=gramSheet;

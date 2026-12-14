@@ -1,0 +1,349 @@
+# be | to be: am / is / are
+- «am / is / are» does the job of Azerbaijani endings like «-am, -dır, -dırlar»: I am a student — Mən tələbəyəm.
+- I → am, he / she / it → is, you / we / they → are.
+- Negative: add not (I am not, she isn't). Question: put the verb first (Are you ready?).
+## When do we use it?
+The verb «to be» tells us who someone is, what they are like, where they are and how old they are. Azerbaijani expresses this with an ending (həkim**əm**, yorğun**uq**), but English needs a separate verb. If a sentence has no other verb, it almost always needs am / is / are.
+## Form
+| Person | Positive | Negative | Question
+| I | I am (I'm) | I am not (I'm not) | Am I…?
+| he / she / it | she is (she's) | she is not (isn't) | Is she…?
+| you / we / they | they are (they're) | they are not (aren't) | Are they…?
+## Examples
+> I'm 20 years old. || 20 yaşım var. (hərfən: 20 yaşdayam)
+> She is a doctor. || O, həkimdir.
+> We aren't at home. || Biz evdə deyilik.
+> Are you tired? — Yes, I am. || Yorğunsan? — Bəli.
+> It's cold today. || Bu gün soyuqdur.
+## Typical mistakes
+x I student. || I am a student. || Don't drop the verb — «am» is required.
+x I have 20 years. || I am 20 (years old). || Age uses «be», not «have».
+x She are my friend. || She is my friend. || he / she / it → is.
+x Yes, I'm. || Yes, I am. || Short answers don't end in a contraction.
+## Remember
+Short answers: Yes, I am. / No, I'm not. · Yes, she is. / No, she isn't. In speech, contractions (I'm, he's, they're) sound more natural.
+
+# poss | my / your / his / her · have / has
+- Possessive words come before the noun: my book (mənim kitabım), her phone (onun telefonu).
+- his — for a man, her — for a woman, its — for things and animals. In Azerbaijani they are all «onun»!
+- have / has means «to have»: I have a sister. He has a car. (he / she / it → has)
+## When do we use it?
+Possessives show who something belongs to. Azerbaijani adds an ending to the word (kitabım); English puts a separate word BEFORE it: my book. «have / has» says that we own something — like the Azerbaijani «məndə … var», «mənim … var».
+## Form
+| Person | Possessive | have / has
+| I | my | I have
+| you | your | you have
+| he | his | he has
+| she | her | she has
+| it | its | it has
+| we | our | we have
+| they | their | they have
+## Examples
+> My brother is a student. || Qardaşım tələbədir.
+> Her name is Leyla. || Onun (qızın) adı Leyladır.
+> His car is new. || Onun (oğlanın) maşını yenidir.
+> We have two children. || Bizim iki uşağımız var.
+> She has a big family. || Onun böyük ailəsi var.
+## Typical mistakes
+x Leyla is his sister. (meaning a woman's sister) || Leyla is her sister. || If the owner is a woman — her.
+x He have a car. || He has a car. || he / she / it → has.
+x the my book || my book || Possessives aren't used with «the».
+x Its a cat. (meaning its cat) || It's a cat. / its tail || it's = it is; its = belonging to it.
+## Remember
+Questions and negatives use «do / does»: Do you have a pen? — Yes, I do. She doesn't have a car. (after doesn't, use have, not has!)
+
+# ps | Present Simple
+- For things that happen every day, always or usually, and for general facts: I work every day.
+- With he / she / it the verb takes -s: she works, he goes, it watches.
+- Negatives and questions: do / does + the base verb: I don't know. Does she work?
+## When do we use it?
+The Present Simple describes habits, daily routines, general truths and timetables: «I drink coffee every morning», «Water boils at 100 degrees», «The train leaves at 7». The Azerbaijani «-ır, -ir, -ur, -ür» (işləyirəm, oxuyur) can match this tense or the Present Continuous — the difference: if the action happens USUALLY, use the Present Simple.
+## Form
+| | Positive | Negative | Question
+| I / you / we / they | I work | I don't work | Do you work?
+| he / she / it | she works | she doesn't work | Does she work?
+## Spelling of -s
+| Rule | Example
+| Usually: +s | work → works, play → plays
+| Ending in -s, -sh, -ch, -x, -o: +es | watch → watches, go → goes, do → does
+| Consonant + y: y → ies | study → studies, fly → flies
+| Irregular | have → has
+## Frequency adverbs
+always · usually · often · sometimes · rarely · never. They go BEFORE an ordinary verb but AFTER «be»: I usually walk. — She is always late.
+## Examples
+> I get up at 7 every day. || Hər gün 7-də qalxıram.
+> She doesn't drink coffee. || O, qəhvə içmir.
+> Does your brother live in Baku? || Qardaşın Bakıda yaşayır?
+> Water boils at 100 degrees. || Su 100 dərəcədə qaynayır.
+> We never watch TV in the morning. || Səhərlər heç vaxt televizora baxmırıq.
+## Typical mistakes
+x She work in a bank. || She works in a bank. || Don't forget -s with he / she / it.
+x Does she works? || Does she work? || «does» already carries the -s — the verb stays in the base form.
+x I am work every day. || I work every day. || The Present Simple doesn't use «am / is / are».
+x I go always to school. || I always go to school. || The frequency adverb goes BEFORE the verb.
+## Remember
+Question formula: (Question word) + do / does + subject + verb? — Where do you live? What does she do?
+
+# art | a / an · the
+- a / an — «one», before a singular countable noun: a book, an apple.
+- an — before a word starting with a vowel SOUND: an egg, an hour (silent h), but a university (/ju/ sound).
+- the — something already known, a specific thing: the book on the table.
+## When do we use it?
+Azerbaijani has no articles, so this is one of the most common mistakes. «a / an» is used when we mention something for the first time or mean «any one». «the» is used when both speaker and listener know which thing we mean. «a / an» is not used before plurals or uncountable nouns (water, money).
+## Examples
+> I have a cat. The cat is black. || Pişiyim var. (O) pişik qaradır.
+> She is an engineer. || O, mühəndisdir.
+> Can you close the door? || Qapını bağlaya bilərsən? (bu otaqdakı qapı)
+> I need water. || Mənə su lazımdır. (artiklsiz)
+## Typical mistakes
+x She is doctor. || She is a doctor. || Jobs need «a / an».
+x an university || a university || Look at the SOUND, not the letter: /ju/ is a consonant sound.
+x a water || some water / water || Uncountable nouns don't take «a».
+## Remember
+Unique things take «the»: the sun, the moon, the internet. Languages, sports and meals usually have no article: I speak English. I play football. I have breakfast at 8.
+
+# some | some / any · much / many
+- some — in positive sentences, «a few / a little»: I have some apples.
+- any — in negatives and questions: I don't have any money. Do you have any questions?
+- many — with countable nouns (many books), much — with uncountable (much water). In positive sentences a lot of is more common.
+## Countable and uncountable nouns
+Countable nouns have plurals: an apple → two apples. Uncountable nouns (water, milk, rice, money, information, advice, bread) have no plural, don't take «a / an» and use a singular verb: The water is cold. Careful: some words that are countable in Azerbaijani are uncountable in English: advice, news, furniture, homework.
+## Form
+| | Countable (books) | Uncountable (water)
+| Positive | some / a lot of books | some / a lot of water
+| Negative | not any / not many books | not any / not much water
+| Question | any? How many books? | any? How much water?
+## Examples
+> There are some eggs in the fridge. || Soyuducuda bir neçə yumurta var.
+> We don't have any milk. || Bizim heç südümüz yoxdur.
+> How many brothers do you have? || Neçə qardaşın var?
+> How much does it cost? || Bu neçəyədir?
+> Would you like some tea? || Çay istərdinizmi? (təklifdə «some»)
+## Typical mistakes
+x I have any friends. || I have some friends. || Positive sentences use «some».
+x many money || much money / a lot of money || money is uncountable.
+x an advice / advices || some advice / a piece of advice || advice is uncountable.
+## Remember
+In offers and requests, questions also use «some», because we expect «yes»: Can I have some water?
+
+# there | there is / there are
+- there is — «there is» for singular and uncountable things: There is a park near my house.
+- there are — for plurals: There are three rooms in my flat.
+- Negative: there isn't / there aren't any… · Question: Is there…? Are there…?
+## When do we use it?
+To say that something exists in a place. The Azerbaijani «Otaqda masa var» becomes «There is a table in the room» — «there is» comes first and the place comes at the end.
+## Form
+| | Singular / uncountable | Plural
+| Positive | There is (there's) a bank. | There are two banks.
+| Negative | There isn't a bank. | There aren't any banks.
+| Question | Is there a bank? — Yes, there is. | Are there any banks? — No, there aren't.
+## Words for place
+in · on · under · next to · between · behind · in front of · opposite · near
+## Examples
+> There is a cat under the table. || Masanın altında pişik var.
+> There are some books on the shelf. || Rəfdə bir neçə kitab var.
+> Is there a pharmacy near here? || Buralarda aptek var?
+> There isn't any milk in the fridge. || Soyuducuda süd yoxdur.
+## Typical mistakes
+x In my room have a bed. || There is a bed in my room. || «var» is expressed with «there is», not «have».
+x There is two chairs. || There are two chairs. || Plural → «are».
+x It is a park near here. || There is a park near here. || Existence → there is.
+
+# time | Time: telling the time · in / on / at
+- at — exact times and moments: at 7 o'clock, at night, at the weekend.
+- on — days and dates: on Monday, on 5 May, on my birthday.
+- in — months, years, seasons, parts of the day: in June, in 2025, in winter, in the morning.
+## Telling the time
+It's seven o'clock (7:00) · It's half past seven (7:30) · It's quarter past seven (7:15) · It's quarter to eight (7:45) · It's ten past seven (7:10) · It's twenty to eight (7:40). You can also use numbers: It's seven thirty.
+## Form
+| Preposition | With | Example
+| at | times, night, holiday moments | at 5 pm, at night, at noon, at New Year
+| on | days, dates | on Friday, on 20 January, on Friday morning
+| in | months, years, seasons, parts of the day | in May, in 1990, in summer, in the evening
+## Examples
+> The lesson starts at nine. || Dərs doqquzda başlayır.
+> My birthday is on 14 March. || Ad günüm 14 martdadır.
+> We go to the sea in summer. || Yayda dənizə gedirik.
+> I work in the morning and study at night. || Səhər işləyirəm, gecə oxuyuram.
+## Typical mistakes
+x in Monday || on Monday || Days → on.
+x at the morning || in the morning || but: at night!
+x on 2024 || in 2024 || Years → in.
+## Remember
+No preposition before next, last, this, every: next Monday, last year, every day (on next Monday is wrong).
+
+# can | can / can't
+- can — ability, possibility, permission and requests: I can swim. Can I come in? Can you help me?
+- After can the verb is always in the base form and never takes -s: She can drive.
+- Negative: can't (cannot). Question: Can you…?
+## When do we use it?
+«can» is a modal verb: it expresses ability (I can swim), possibility (You can see the sea from here), permission (Can I go out?) and polite requests (Can you help?). For more polite requests use «could»: Could you open the window?
+## Form
+| | Positive | Negative | Question
+| All persons | She can swim. | She can't swim. | Can she swim?
+## Examples
+> I can speak three languages. || Üç dildə danışa bilirəm.
+> He can't come today. || O, bu gün gələ bilməz.
+> Can I use your phone? || Telefonundan istifadə edə bilərəm?
+> Could you repeat that, please? || Zəhmət olmasa, təkrar edə bilərsiniz?
+## Typical mistakes
+x She cans swim. || She can swim. || Modal verbs don't take -s.
+x I can to swim. || I can swim. || No «to» after can.
+x Do you can help me? || Can you help me? || In questions «can» goes first, not «do».
+## Remember
+Past ability: could — When I was five, I could read. Future: will be able to — I'll be able to drive next year.
+
+# pc | Present Continuous
+- Something happening now, at this moment: I am reading now.
+- Form: am / is / are + verb-ing: she is working, they are playing.
+- Also for temporary situations: I'm living with my aunt this month.
+## When do we use it?
+For actions in progress as we speak (Look! It's raining.), temporary situations around now (I'm learning English this year) and changing situations (Prices are going up). Some verbs — like, love, know, want, need, understand, believe — are usually not used in this tense: I know (not I am knowing).
+## Form
+| | Positive | Negative | Question
+| I | I am working | I'm not working | Am I working?
+| he / she / it | he is working | he isn't working | Is he working?
+| you / we / they | they are working | they aren't working | Are they working?
+## Spelling of -ing
+| Rule | Example
+| Usually: +ing | read → reading, go → going
+| Final -e: drop the e | write → writing, make → making
+| Short word: vowel + consonant → double the consonant | run → running, swim → swimming, sit → sitting
+| -ie → -ying | lie → lying, die → dying
+## Present Simple vs Present Continuous
+| Present Simple | Present Continuous
+| I work in a bank. (always) | I'm working from home today. (today)
+| She usually drinks tea. | She's drinking coffee now.
+## Examples
+> What are you doing? — I'm cooking dinner. || Nə edirsən? — Şam yeməyi bişirirəm.
+> She isn't sleeping, she's watching TV. || O yatmır, televizora baxır.
+> Listen! Someone is knocking. || Qulaq as! Kimsə qapını döyür.
+## Typical mistakes
+x I working now. || I am working now. || Don't drop «am / is / are».
+x I am knowing him. || I know him. || «know» isn't used in the continuous.
+x He is writeing. || He is writing. || The final -e is dropped.
+
+# this | this / that / these / those
+- this — one thing near you, these — several things near you.
+- that — one thing far away, those — several things far away.
+- They can come before a noun or stand alone: this shirt / This is my shirt.
+## Form
+| | Near | Far
+| Singular | this book | that book
+| Plural | these books | those books
+## Examples
+> This dress is beautiful. || Bu paltar gözəldir.
+> Are these your shoes? || Bunlar sənin ayaqqabılarındır?
+> Who is that man? || O kişi kimdir?
+> I like those red shoes. || O qırmızı ayaqqabıları bəyənirəm.
+> This is my friend, Aysel. || Bu, dostum Ayseldir. (tanış edəndə)
+## Typical mistakes
+x this shoes || these shoes || Plural nouns take these / those.
+x These is my bag. || This is my bag. || Singular → this is.
+## Remember
+On the phone: Hello, this is Kamran. Some clothes are always plural: trousers, jeans, glasses → these jeans.
+
+# imp | Imperatives · have got
+- Imperative: start with the base verb: Open the door. Turn left.
+- Negative imperative: Don't + verb: Don't touch it! Add please to be polite.
+- have got = have (British English): I've got a headache. Has she got a car?
+## Imperatives
+Used for instructions, advice, warnings and directions. We don't say the subject (you). «Let's» is a suggestion for us both: Let's go!
+## have got
+| | Positive | Negative | Question
+| I / you / we / they | I've got | I haven't got | Have you got…?
+| he / she / it | she's got | she hasn't got | Has she got…?
+## Examples
+> Take this medicine twice a day. || Bu dərmanı gündə iki dəfə iç.
+> Don't be late! || Gecikmə!
+> Go straight on and turn right. || Düz get və sağa dön.
+> I've got a sore throat. || Boğazım ağrıyır.
+> Has he got any brothers? || Onun qardaşı var?
+## Typical mistakes
+x Not open the window. || Don't open the window. || Negative imperative → Don't.
+x Do you have got a pen? || Have you got a pen? / Do you have a pen? || Don't mix the two forms.
+## Illness phrases
+I've got a headache / a stomachache / a cold / a fever.
+
+# was | was / were · there was / there were
+- The past of «be»: I / he / she / it → was; you / we / they → were.
+- Negative: wasn't / weren't. Question: Was she…? Were you…?
+- Existence in the past: there was (singular), there were (plural).
+## Form
+| | Positive | Negative | Question
+| I / he / she / it | I was tired | I wasn't tired | Was I…?
+| you / we / they | we were happy | we weren't happy | Were you…?
+## Examples
+> I was at home yesterday. || Dünən evdə idim.
+> Where were you last night? || Dünən gecə harada idin?
+> The film wasn't interesting. || Film maraqlı deyildi.
+> There were a lot of people at the party. || Ziyafətdə çox adam var idi.
+> When I was a child, I was very shy. || Uşaq olanda çox utancaq idim.
+## Typical mistakes
+x They was late. || They were late. || they → were.
+x I am born in 2005. || I was born in 2005. || Being born is always in the past: was born.
+x Did you were at home? || Were you at home? || Don't use «did» with was / were.
+
+# want | want to · would like to · be going to
+- want to + verb — to want: I want to learn English.
+- would like to (I'd like to) — more polite: I'd like to order a coffee.
+- be going to + verb — future plans and intentions: I'm going to visit my grandma.
+## Form
+| Structure | Positive | Negative | Question
+| want to | She wants to go. | She doesn't want to go. | Does she want to go?
+| would like to | I'd like to go. | I wouldn't like to go. | Would you like to go?
+| be going to | We're going to travel. | We aren't going to travel. | Are you going to travel?
+## Examples
+> I want to be a doctor. || Həkim olmaq istəyirəm.
+> Would you like something to drink? || Bir şey içmək istərdinizmi?
+> We're going to buy a new car next year. || Gələn il yeni maşın alacağıq.
+> Look at the clouds! It's going to rain. || Buludlara bax! Yağış yağacaq. (görünən əlamət)
+## Typical mistakes
+x I want go. || I want to go. || «to» after want.
+x I would like go. || I would like to go. || would like to + verb.
+x I going to study. || I'm going to study. || Don't forget «am / is / are».
+## Remember
+«Would you like…?» is an offer; «Do you like…?» asks about taste: Do you like coffee? — Would you like a coffee?
+
+# obj | me, him, her · mine, yours · whose
+- Object pronouns come after verbs and prepositions: Call me. I like her. with them.
+- Possessive pronouns stand without a noun: This book is mine.
+- whose — «whose?»: Whose bag is this?
+## Form
+| Subject | Object | Possessive adjective | Possessive pronoun
+| I | me | my | mine
+| you | you | your | yours
+| he | him | his | his
+| she | her | her | hers
+| it | it | its | —
+| we | us | our | ours
+| they | them | their | theirs
+## Examples
+> Can you help me? || Mənə kömək edə bilərsən?
+> I see him every day. || Onu hər gün görürəm.
+> Is this pen yours? — No, it's hers. || Bu qələm səninkidir? — Xeyr, onunkudur.
+> Whose phone is ringing? || Kimin telefonu zəng çalır?
+## Typical mistakes
+x Give it to I. || Give it to me. || Object form after a preposition.
+x This is my. || This is mine. || No noun → mine.
+x Who's bag is this? || Whose bag is this? || who's = who is; whose = belonging to whom.
+
+# rev1 | A1 review
+- Introduce yourself: I'm…, I'm from…, I live in…, I work / study…
+- Daily routine — Present Simple; happening now — Present Continuous.
+- Past — was / were; future plans — be going to.
+## Key structures
+| Purpose | Structure | Example
+| Saying who you are | be | I'm a student from Ganja.
+| Habit | Present Simple | I usually get up at 7.
+| Now | Present Continuous | Right now I'm learning English.
+| There is / isn't | there is / are | There's a nice park near my house.
+| Ability | can | I can play the guitar.
+| Past | was / were | Last summer I was in Shaki.
+| Plan | be going to | Next year I'm going to study in Turkey.
+## Sample text
+> Hi! My name is Aysel. I'm 19 and I'm from Baku. || Salam! Adım Ayseldir. 19 yaşım var, bakılıyam.
+> I study economics. I can speak English and Russian. || İqtisadiyyat oxuyuram. İngilis və rus dillərində danışa bilirəm.
+> This summer I'm going to visit London. || Bu yay Londona gedəcəyəm.
+## Remember
+When writing, join sentences with and, but, because, so: I like Baku because it's by the sea.

@@ -1,0 +1,328 @@
+# inversion | Inversion · cleft sentences
+- Inversion: a negative or limiting adverbial goes first, then auxiliary + subject: Never have I seen…, Only then did I realise…
+- Cleft sentence — splitting a sentence for emphasis: It was Anar who solved it. What I need is time.
+- Both structures give emphasis typical of formal, written and rhetorical language.
+## Inversion list
+| Fronted word | Example
+| Never / Rarely / Seldom | Rarely do we see such dedication.
+| Hardly / Scarcely … when | Hardly had I arrived when the phone rang.
+| No sooner … than | No sooner had we started than it began to rain.
+| Not only … but also | Not only is it cheap, but it is also reliable.
+| Only then / Only after / Only when | Only after reading the report did I understand.
+| Not until | Not until midnight did they finish.
+| Under no circumstances | Under no circumstances should you share your password.
+| Little | Little did she know that…
+## Cleft sentences
+| Type | Structure | Example
+| It-cleft | It is / was + focus + who / that… | It was the price that surprised me.
+| Wh-cleft | What + clause + is / was… | What surprised me was the price.
+| All-cleft | All (that) + clause + is… | All I want is a quiet evening.
+| The reason why | The reason why… is that… | The reason why I left is that I needed a change.
+## Examples
+> Not until I moved abroad did I appreciate my family. || Xaricə köçənə qədər ailəmin qədrini bilmirdim.
+> What we need now is a clear strategy. || İndi bizə lazım olan aydın strategiyadır.
+> It was in Baku that they first met. || Onlar ilk dəfə məhz Bakıda tanış oldular.
+## Typical mistakes
+x Never I have seen… || Never have I seen… || The auxiliary comes BEFORE the subject.
+x Only then I realised… || Only then did I realise… || The auxiliary (did) comes first; the main verb stays in the base form.
+x What I need it is time. || What I need is time. || No extra «it».
+
+# stance | Hedging · stance adverbs · softened claims
+- Stance adverbs show the writer's position: arguably, undoubtedly, admittedly, presumably, notably.
+- Control the strength of a claim: This clearly shows… (strong) ↔ This may partly explain… (weak).
+- Boosters: clearly, certainly, undeniably. Hedges: somewhat, to some extent, possibly, in most cases.
+## Stance adverbs
+| Adverb | Stance | Example
+| arguably | debatable but defensible | It is arguably the best solution.
+| admittedly | conceding a weakness | Admittedly, the sample was small.
+| undoubtedly | full certainty | This is undoubtedly a major step.
+| presumably | assumption | Presumably, the data were checked.
+| notably | in particular | Several countries, notably Japan, …
+| surprisingly | surprise | Surprisingly, prices fell.
+## Claim scale
+| Strength | Example
+| Strong | This demonstrates that… · There is clear evidence that…
+| Medium | This indicates that… · It is likely that…
+| Weak | This might suggest… · It could be argued that…
+## Examples
+> Admittedly, the policy has some drawbacks, but its benefits are considerable. || Etiraf etmək lazımdır ki, siyasətin çatışmazlıqları var, amma faydaları böyükdür.
+> This is, arguably, the most important reform of the decade. || Bu, ehtimal ki, onilliyin ən vacib islahatıdır.
+## Typical mistakes
+x This proves always… || This strongly suggests… || Avoid absolute claims in academic language.
+
+# citation | Academic citation · reporting verbs
+- Citing a source: According to Smith (2020)… · As Smith (2020) points out…
+- Neutral verbs: state, report, note, describe. Evaluative verbs: argue, claim, emphasise, challenge, acknowledge.
+- Literature review: compare previous studies and show the gap.
+## Reporting verbs
+| Verb | Stance | Example
+| state / report / note | neutral | Ahmadov (2021) notes that…
+| argue / contend | strong claim | Lee argues that the model is flawed.
+| suggest / propose | cautious proposal | The authors suggest that…
+| emphasise / highlight | emphasis | The report highlights the risks.
+| challenge / question | disagreement | Recent studies challenge this view.
+| acknowledge / concede | admission | She acknowledges the limitations.
+## Literature review phrases
+Previous research has shown… · Several studies have examined… · However, little attention has been paid to… · This study aims to address this gap.
+## Examples
+> While earlier studies focused on urban areas, little is known about rural regions. || Əvvəlki tədqiqatlar şəhər ərazilərinə yönəlsə də, kənd regionları haqqında az məlumat var.
+> As Hasanova (2019) argues, digital skills are essential for employability. || Həsənovanın (2019) qeyd etdiyi kimi, rəqəmsal bacarıqlar işə düzəlmək üçün vacibdir.
+## Typical mistakes
+x Smith says in his article… (in academic writing) || Smith (2020) argues that… || Use the formal citation form.
+x According to me… || I would argue that… || To show your own position.
+
+# formal | Formal correspondence · diplomatic language
+- Formal email: Dear Mr / Ms…, I am writing regarding… · Please find attached… · Kind regards.
+- Diplomatic refusal: Unfortunately, we are unable to… · I'm afraid that won't be possible.
+- Softening: would, could, might, «a little», «slightly», the passive: Mistakes were made.
+## Informal → formal
+| Informal | Formal
+| I want to know… | I would be grateful if you could tell me…
+| Sorry for… | Please accept our apologies for…
+| Can you send…? | Could you kindly send…?
+| We can't do that. | Unfortunately, we are unable to accommodate this request.
+| Your report is late. | It appears the report has not yet been received.
+| See you soon. | I look forward to hearing from you.
+## Examples
+> I am writing to follow up on our meeting last Tuesday. || Keçən çərşənbə axşamı keçirdiyimiz görüşlə bağlı yazıram.
+> Thank you for your proposal. Unfortunately, it does not quite fit our current priorities. || Təklifiniz üçün təşəkkür edirik. Təəssüf ki, hazırkı prioritetlərimizə tam uyğun gəlmir.
+## Typical mistakes
+x Hi Mr Aliyev, … || Dear Mr Aliyev, … || Formal greeting.
+x I wait your answer. || I look forward to hearing from you. || The standard formal closing.
+
+# collocations | Idioms · collocations · register
+- Collocation — words that naturally go together: make a decision (not do a decision), heavy rain, strong coffee.
+- Idiom — figurative expression: get the ball rolling (start), on cloud nine (very happy).
+- Register — level of formality: formal (commence), neutral (start), informal (kick off).
+## Key collocations
+| Verb | Combinations
+| make | a decision, a mistake, progress, an effort, a difference
+| do | research, business, your best, a favour, damage
+| take | a risk, responsibility, action, advantage of
+| pay | attention, a visit, a compliment
+| reach | an agreement, a conclusion, a target
+## Idioms
+| Idiom | Meaning
+| get the ball rolling | get started
+| think outside the box | think creatively
+| over the moon / on cloud nine | very happy
+| down in the dumps | sad
+| keep your head above water | just about cope
+| a blessing in disguise | something good that first seemed bad
+## Typical mistakes
+x do a mistake || make a mistake || Fixed combination.
+x make research || do research || Fixed combination.
+x strong rain || heavy rain || Natural collocation.
+## Examples
+> We need to make a decision by Friday. || Cümə gününədək qərar verməliyik.
+> She did some research before the interview. || O, müsahibədən əvvəl araşdırma apardı.
+> Losing that job was a blessing in disguise. || O işi itirmək əslində xeyirli oldu.
+
+# argument | Argument: concession · rebuttal · rhetoric
+- Concession: accept the opposing view — While it is true that…, Admittedly…
+- Rebuttal: then weaken it — …nevertheless…, This argument overlooks…
+- Rhetorical devices: the rule of three, rhetorical questions, contrast, repetition.
+## Structure of an argument
+| Step | Phrases
+| Claim | I would argue that… · The central claim is…
+| Evidence | Evidence suggests… · Data from … indicate…
+| Concession | Admittedly… · It must be acknowledged that… · Granted, …
+| Rebuttal | Nevertheless… · However, this view fails to consider… · This overlooks the fact that…
+| Conclusion | It follows that… · Ultimately…
+## Logical fallacies
+| Fallacy | Example
+| Ad hominem (attacking the person) | He's not an expert, so his idea is wrong.
+| Straw man (distorting the view) | So you want no rules at all?
+| False dilemma (only two options) | Either we ban cars or the city dies.
+| Slippery slope | If we allow this, soon everything will collapse.
+## Examples
+> Granted, remote work reduces costs. Nevertheless, it may weaken team culture. || Razıyam, uzaqdan iş xərcləri azaldır. Buna baxmayaraq, komanda mədəniyyətini zəiflədə bilər.
+## Typical mistakes
+x Everybody knows that… || Research consistently shows that… || Base it on evidence.
+
+# participle | Participle clauses · nominalisation
+- A participle clause shortens a sentence: Having finished the report, she left.
+- -ing (active, same time), V3 (passive), Having + V3 (earlier).
+- Nominalisation — verb / adjective → noun: decide → decision, analyse → analysis. It creates a formal, concise style.
+## Participle clauses
+| Type | Example | Expanded
+| -ing | Working late, he missed dinner. | Because he was working late…
+| V3 | Built in 1900, the house needs repair. | Because it was built in 1900…
+| Having + V3 | Having analysed the data, we drew conclusions. | After we had analysed…
+| Not + -ing | Not knowing the answer, she stayed silent. | Because she didn't know…
+## Nominalisation
+| Verbal style | Nominal style
+| We analysed the market carefully. | A careful analysis of the market was carried out.
+| Prices increased rapidly. | There was a rapid increase in prices.
+| The company decided to expand. | The company's decision to expand…
+## Typical mistakes
+x Walking to work, the rain started. || Walking to work, I got caught in the rain. || The participle's subject must be the same as the main clause subject.
+## Examples
+> Having considered all the options, the board approved the merger. || Bütün variantları nəzərdən keçirdikdən sonra idarə heyəti birləşməni təsdiqlədi.
+> Founded in 2010, the company now employs 500 people. || 2010-da yaradılan şirkətdə indi 500 nəfər çalışır.
+> The implementation of the new strategy took two years. || Yeni strategiyanın həyata keçirilməsi iki il çəkdi.
+
+# nominal | Nominalisation · passive reporting · opinion writing
+- An opinion piece (op-ed): a strong opening, a clear position, evidence, a reply to the counter-argument, a call to action.
+- Passive reporting: It has been suggested that… · X is widely regarded as…
+- Nominalisation: The rise in unemployment… (Unemployment rose…)
+## Structure of an op-ed
+| Part | Purpose | Phrases
+| Hook | grab attention | Imagine a city where…
+| Position | a clear view | It is time we recognised that…
+| Evidence | support it | Figures released last month show…
+| Counter-view | respond | Critics argue that… Yet…
+| Conclusion | call to action | Policymakers must now…
+## Passive reporting
+| Structure | Example
+| It is widely believed that… | It is widely believed that the policy failed.
+| X is considered to be… | The film is considered to be a masterpiece.
+| X has been criticised for… | The decision has been criticised for its lack of transparency.
+## Typical mistakes
+x It is time we recognise… || It is time we recognised… || «It's time» + Past Simple.
+## Examples
+> It is widely believed that social media has changed politics. || Geniş yayılmış fikrə görə, sosial media siyasəti dəyişib.
+> The closure of local libraries has been criticised by parents. || Yerli kitabxanaların bağlanması valideynlər tərəfindən tənqid olunub.
+
+# modalperf | Modal perfects · speculation · hypothetical language
+- Speculating about the past: must / might / could / can't have + V3.
+- Criticism and regret: should have / ought to have / needn't have + V3.
+- Hypothetical language: Suppose…, What if…?, Were we to…, Had they known…
+## Form
+| Structure | Meaning | Example
+| must have + V3 | almost certainly happened | The data must have been leaked.
+| could have + V3 | was possible (but didn't happen) | AI could have prevented the error.
+| should have + V3 | was the right thing to do | The company should have informed users.
+| needn't have + V3 | wasn't necessary, but was done | You needn't have worried.
+| Were we to… | formal condition | Were we to ban this technology, innovation would slow.
+| Had they known… | formal Third Conditional | Had they known the risks, they would have acted.
+## Examples
+> The algorithm might have been trained on biased data. || Alqoritm qərəzli məlumatla öyrədilmiş ola bilər.
+> What if machines were to make all hiring decisions? || Bəs bütün işə qəbul qərarlarını maşınlar versəydi?
+## Typical mistakes
+x must have leak || must have leaked || have + V3.
+x If they would have known… || Had they known… / If they had known… || No would in the condition.
+
+# datadesc | Conditionals · describing data
+- Trend verbs: rise, increase, grow / fall, decline, drop / remain stable, fluctuate, peak.
+- Degree: slightly, gradually, steadily, sharply, significantly, dramatically.
+- Noun forms: a sharp rise in…, a gradual decline in…
+## Trend language
+| Verb | Noun | Example
+| rise / increase | a rise / an increase | Inflation rose sharply in 2022.
+| fall / decline | a fall / a decline | There was a gradual decline in sales.
+| peak | a peak | Unemployment peaked at 9%.
+| fluctuate | a fluctuation | Prices fluctuated throughout the year.
+| remain stable | stability | Interest rates remained stable.
+## Prepositions
+rise **to** 5% (end point) · rise **by** 2% (difference) · **from** 3% **to** 5% · stand **at** 4% (level)
+## Examples
+> GDP grew by 3% in the first quarter. || ÜDM birinci rübdə 3% artdı.
+> Should interest rates rise, borrowing will become more expensive. || Faiz dərəcələri qalxarsa, borc almaq bahalaşacaq.
+## Typical mistakes
+x increased with 5% || increased by 5% || The difference → by.
+
+# legal | Legal language: passive · formal style · conditions
+- Legal texts use passives and modals: shall, must, may: The tenant shall pay rent monthly.
+- Condition phrases: in the event of, subject to, provided that, notwithstanding.
+- Formal vocabulary: terminate (end), comply with (follow), liable (legally responsible).
+## Modals in legal texts
+| Modal | Meaning | Example
+| shall | obligation | The employer shall provide a written contract.
+| must | requirement | Employees must comply with safety rules.
+| may | permission | Either party may terminate the agreement.
+| shall not | prohibition | The tenant shall not sublet the property.
+## Condition phrases
+| Phrase | Meaning
+| in the event of | if … happens
+| subject to | depending on, under
+| provided that | on condition that
+| notwithstanding | despite
+| unless otherwise agreed | unless agreed differently
+## Examples
+> In the event of dismissal, the employee is entitled to compensation. || İşdən çıxarılma halında işçinin kompensasiya hüququ var.
+> The contract may be terminated by either party with 30 days' notice. || Müqavilə tərəflərdən biri tərəfindən 30 gün əvvəlcədən xəbərdarlıqla ləğv edilə bilər.
+
+# science | Hedging · interpreting results · science news
+- Scientific results are interpreted cautiously: The results indicate a possible link between…
+- Correlation ≠ causation: say «is associated with», not «causes».
+- State the limitations: The study has several limitations…
+## Interpretation phrases
+| Purpose | Phrases
+| Finding | The findings indicate / reveal / demonstrate…
+| Link | X was associated with Y · X correlated with Y
+| Caution | These results should be interpreted with caution.
+| Limitation | The sample size was relatively small.
+| Future research | Further research is needed to…
+## Examples
+> Regular exercise was associated with a lower risk of depression. || Müntəzəm idman depressiya riskinin aşağı olması ilə əlaqəli idi.
+> The trial was not designed to establish causation. || Sınaq səbəb-nəticə əlaqəsini müəyyən etmək üçün qurulmamışdı.
+## Typical mistakes
+x Coffee causes long life. (an observational study) || Coffee consumption was associated with longer life. || Correlation isn't causation.
+
+# policy | Forecasts · proposal language
+- Forecasts: is expected to, is likely to, is set to, is projected to.
+- Proposals: It is recommended that…, should be prioritised, Governments need to…
+- Subjunctive: It is essential that every country reduce emissions. (not reduces)
+## Form
+| Structure | Example
+| be expected to | Emissions are expected to fall by 2030.
+| be likely / unlikely to | The target is unlikely to be met.
+| be set to | The policy is set to take effect next year.
+| It is essential / vital that + base verb | It is vital that the plan be implemented.
+| recommend / propose that + base verb | Experts recommend that subsidies be removed.
+## Examples
+> Renewable energy is projected to supply half of demand by 2040. || Bərpa olunan enerjinin 2040-a qədər tələbatın yarısını ödəyəcəyi proqnozlaşdırılır.
+> We propose that a carbon tax be introduced gradually. || Karbon vergisinin tədricən tətbiq edilməsini təklif edirik.
+## Typical mistakes
+x It is important that he goes. (formal writing) || It is important that he go. || Formal subjunctive.
+
+# narrative | Narrative tenses · descriptive language
+- Past Simple — main events; Past Continuous — background; Past Perfect — earlier events; Past Perfect Continuous — earlier duration.
+- Descriptive language: strong verbs (stumbled, whispered), figures of speech (simile: as cold as ice), sensory detail.
+- Rhythm: short sentences build tension.
+## Narrative tenses
+| Tense | Role | Example
+| Past Simple | main event | She opened the door.
+| Past Continuous | background, atmosphere | Rain was falling softly.
+| Past Perfect | earlier | Someone had been there before her.
+| Past Perfect Continuous | earlier duration | She had been waiting for hours.
+## Descriptive language
+| Device | Example
+| Strong verb | walked → strolled, crept, marched
+| Simile | as quiet as a whisper · like a shadow
+| Metaphor | The city was a sleeping giant.
+| Personification | The wind howled.
+## Examples
+> The house was silent. Someone had left the window open, and the curtains were dancing in the wind. || Ev səssiz idi. Kimsə pəncərəni açıq qoymuşdu, pərdələr küləkdə rəqs edirdi.
+
+# career | Career transitions: mixed conditionals · formal applications
+- Explain a career change: Having worked in X for five years, I am now seeking…
+- Mixed conditional: If I hadn't changed careers, I wouldn't be as fulfilled as I am today.
+- Highlight transferable skills: communication, project management, analysis.
+## Phrases
+| Purpose | Phrase
+| Explaining the move | I am keen to transition into… · My background in… has equipped me with…
+| Motivation | What draws me to this field is…
+| Skills | I have developed strong… which I believe are directly transferable.
+| Value | I am confident I could contribute to…
+## Examples
+> Having spent six years in teaching, I developed strong communication and training skills. || Altı il müəllimlik etdikdən sonra güclü ünsiyyət və təlim bacarıqları qazandım.
+> Had I not taken that course, I would never have discovered data analysis. || O kursu keçməsəydim, data analitikasını heç vaxt kəşf etməzdim.
+
+# rev5 | C1 review
+- Inversion and cleft sentences — emphasis. Participle clauses and nominalisation — a concise, formal style.
+- Hedging and stance — precise control of your position.
+- Modal perfects and hypothetical language — past and imaginary situations.
+## Map
+| Structure | Example
+| Inversion | Seldom have we faced such a challenge.
+| Cleft | What matters most is consistency.
+| Participle clause | Having reviewed the evidence, the committee decided…
+| Nominalisation | The implementation of the policy…
+| Hedging | This may partly explain the decline.
+| Modal perfect | They should have consulted the public.
+| Formal conditional | Were the plan to fail, costs would rise.
+## Examples
+> Not only does the policy reduce costs, but it also improves quality. || Siyasət nəinki xərcləri azaldır, həm də keyfiyyəti artırır.
+> Having analysed the results, we propose three changes. || Nəticələri təhlil etdikdən sonra üç dəyişiklik təklif edirik.

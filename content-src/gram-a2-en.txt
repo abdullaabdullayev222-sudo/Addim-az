@@ -1,0 +1,323 @@
+# pastreg | Past Simple: regular verbs · did
+- A finished action in the past: I worked yesterday. Regular verbs add -ed.
+- Negative: didn't + base verb: I didn't work.
+- Question: Did + subject + verb? Did you watch the match?
+## When do we use it?
+For actions that started and finished at a definite time in the past: yesterday, last week, two days ago, in 2020. The Azerbaijani «-dı, -di» (işlədim, baxdı) usually matches this tense.
+## Form
+| | Positive | Negative | Question
+| All persons | She worked. | She didn't work. | Did she work?
+## Spelling and pronunciation of -ed
+| Rule | Example
+| Usually: +ed | work → worked, play → played
+| Final -e: +d | like → liked, dance → danced
+| Consonant + y: y → ied | study → studied, try → tried
+| Short word: double the consonant | stop → stopped, plan → planned
+| Pronounced /t/ | worked, watched, stopped
+| Pronounced /d/ | played, lived, opened
+| Pronounced /ɪd/ (after t, d) | wanted, needed, visited
+## Examples
+> I visited my grandparents last weekend. || Keçən həftəsonu nənəmgilə baş çəkdim.
+> We didn't watch TV yesterday. || Dünən televizora baxmadıq.
+> Did you call her? — Yes, I did. || Ona zəng etdin? — Bəli.
+> She studied for three hours. || O, üç saat dərs oxudu.
+## Typical mistakes
+x I didn't worked. || I didn't work. || After «didn't» the verb stays in the base form.
+x Did you watched…? || Did you watch…? || The past is already in «did».
+x I watch a film yesterday. || I watched a film yesterday. || Don't forget -ed.
+
+# pastirr | Past Simple: irregular verbs
+- Many common verbs have a special past form instead of -ed: go → went, see → saw.
+- Negatives and questions still use did / didn't + base form: I didn't go. Did you see it?
+- It's worth learning the 30–40 most important irregular verbs by heart.
+## Most common irregular verbs
+| Verb | Past | Meaning
+| go | went | getmək
+| come | came | gəlmək
+| see | saw | görmək
+| eat | ate | yemək
+| drink | drank | içmək
+| buy | bought | almaq
+| take | took | götürmək
+| make | made | düzəltmək
+| get | got | almaq, olmaq
+| have | had | malik olmaq
+| do | did | etmək
+| say | said | demək
+| tell | told | danışmaq
+| write | wrote | yazmaq
+| fly | flew | uçmaq
+| leave | left | tərk etmək
+| find | found | tapmaq
+| think | thought | düşünmək
+## Examples
+> Last summer we went to Gabala. || Keçən yay Qəbələyə getdik.
+> I saw a great film on Saturday. || Şənbə günü əla bir film gördüm.
+> She bought a new dress. || O, yeni paltar aldı.
+> We didn't take any photos. || Heç şəkil çəkmədik.
+## Typical mistakes
+x I goed to the market. || I went to the market. || go is irregular.
+x Did you went…? || Did you go…? || Base form in questions.
+x I didn't saw him. || I didn't see him. || didn't + base form.
+
+# comp | Comparison: -er / the -est
+- Short adjectives: -er (comparative), the -est (superlative): cheap → cheaper → the cheapest.
+- Long adjectives: more / the most: expensive → more expensive → the most expensive.
+- Comparisons use «than»: This phone is cheaper than that one.
+## Form
+| Adjective | Comparative | Superlative
+| cheap (1 syllable) | cheaper | the cheapest
+| big (vowel+consonant) | bigger | the biggest
+| happy (-y) | happier | the happiest
+| modern (2+ syllables) | more modern | the most modern
+| good | better | the best
+| bad | worse | the worst
+| far | further | the furthest
+## Equality
+as … as — the same: She is as tall as her brother. · not as … as — less: This bag isn't as expensive as that one.
+## Examples
+> Baku is bigger than Ganja. || Bakı Gəncədən böyükdür.
+> This is the best restaurant in the city. || Bu, şəhərin ən yaxşı restoranıdır.
+> Online shopping is more convenient. || Onlayn alış-veriş daha rahatdır.
+> It's the most expensive car in the shop. || Bu, mağazadakı ən bahalı maşındır.
+## Typical mistakes
+x more cheaper || cheaper || Don't combine both forms.
+x She is taller that me. || She is taller than me. || than = «-dan, -dən».
+x the most good || the best || good is irregular.
+
+# future | Future: be going to · Present Continuous
+- be going to — a decided plan or intention: I'm going to learn to drive.
+- Present Continuous — an arrangement with a fixed time and place: I'm meeting Anar at 6.
+- be going to — a prediction based on visible evidence: Look, it's going to rain.
+## The difference
+| Structure | When | Example
+| be going to | decided, but maybe not arranged | I'm going to save money.
+| Present Continuous | fixed time, place, ticket | We're flying to Istanbul on Friday.
+| will | decision at the moment of speaking, general prediction | I'll help you.
+## Examples
+> What are you doing this weekend? || Bu həftəsonu nə edirsən?
+> I'm going to start a new course. || Yeni kursa başlayacağam.
+> She's having a party on Saturday. || Şənbə günü ziyafət verir.
+> Be careful! You're going to fall! || Ehtiyatlı ol! Yıxılacaqsan!
+## Typical mistakes
+x I go to meet her tomorrow. || I'm meeting her tomorrow. || Don't use the Present Simple for plans.
+x I'm going to going. || I'm going to go. || going to + base verb.
+
+# should | should / shouldn't
+- should — advice: You should drink more water.
+- shouldn't — advice not to do something: You shouldn't eat late at night.
+- Question: Should I…? — What should I do?
+## When do we use it?
+«should» means «you'd better / it's a good idea» — a recommendation, not an obligation. For stronger, more formal advice use «ought to» (B1); for obligation use «must / have to».
+## Form
+| | Positive | Negative | Question
+| All persons | You should rest. | You shouldn't worry. | Should I call a doctor?
+## Examples
+> You look tired. You should go to bed early. || Yorğun görünürsən. Tez yatmalısan.
+> You shouldn't take antibiotics without a prescription. || Reseptsiz antibiotik qəbul etməməlisən.
+> Should I see a doctor? || Həkimə getməliyəm?
+> I think you should talk to her. || Məncə, onunla danışmalısan.
+## Typical mistakes
+x You should to rest. || You should rest. || No «to» after a modal verb.
+x She shoulds… || She should… || Modal verbs don't take -s.
+## Softer advice
+Why don't you…? · If I were you, I'd… · It's a good idea to… — Why don't you take a break?
+
+# pp | Present Perfect: ever / never / just / yet
+- have / has + V3 (past participle): I have visited London. She has finished.
+- Life experience (without saying when): Have you ever been to Paris?
+- Recent past whose result matters now: I've just eaten. Have you done it yet?
+## When do we use it?
+The Present Perfect links the past to now. We don't say exactly when — what matters is the result or the experience. The Azerbaijani «-mışam» (görmüşəm, olmuşam) is close to this meaning. If we give an exact past time (yesterday, in 2019, last week) — use the Past Simple!
+## Form
+| | Positive | Negative | Question
+| I / you / we / they | I have (I've) seen | I haven't seen | Have you seen?
+| he / she / it | she has (she's) seen | she hasn't seen | Has she seen?
+## Signal words
+| Word | Meaning | Position
+| ever | at any time (questions) | Have you ever…?
+| never | at no time | I've never…
+| just | a moment ago | I've just finished.
+| already | sooner than expected | She's already left.
+| yet | until now (negatives, questions) | at the end: I haven't eaten yet.
+## Present Perfect or Past Simple?
+| Present Perfect | Past Simple
+| I've been to Paris. (when — not important) | I went to Paris in 2022. (exact time)
+| She has lost her keys. (she doesn't have them now) | She lost her keys yesterday.
+## Examples
+> Have you ever eaten sushi? — No, I've never tried it. || Heç suşi yemisən? — Xeyr, heç vaxt dadmamışam.
+> I've just finished my homework. || Ev tapşırığımı indicə bitirdim.
+> He hasn't called me yet. || O, hələ mənə zəng etməyib.
+## Typical mistakes
+x I have seen him yesterday. || I saw him yesterday. || Exact past time → Past Simple.
+x Did you ever be in London? || Have you ever been to London? || Experience → Present Perfect; «been to».
+x She have finished. || She has finished. || he / she / it → has.
+
+# must | must / have to
+- must — important in the speaker's opinion, or a rule: I must study harder. You must wear a seatbelt.
+- have to — obligation from outside: I have to work on Saturdays.
+- mustn't — it's forbidden! don't have to — it's not necessary.
+## The key difference
+| Form | Meaning | Example
+| mustn't | FORBIDDEN | You mustn't smoke here.
+| don't have to | NOT NECESSARY | You don't have to come.
+## Form
+| | Positive | Negative | Question
+| must | I must go. | I mustn't go. | Must I go?
+| have to | She has to go. | She doesn't have to go. | Does she have to go?
+| past | I had to go. | I didn't have to go. | Did you have to go?
+## Examples
+> Students must arrive on time. || Tələbələr vaxtında gəlməlidir.
+> I have to get up early tomorrow. || Sabah tez durmalıyam.
+> You mustn't use your phone during the exam. || İmtahanda telefondan istifadə etmək olmaz.
+> We don't have to wear a uniform. || Forma geyinmək məcburi deyil.
+## Typical mistakes
+x I musted… || I had to… || must has no past form — use had to.
+x She must to go. || She must go. || must + base verb.
+x You mustn't come. (meaning «you needn't») || You don't have to come. || mustn't = forbidden.
+
+# pastcont | Past Continuous · when / while
+- was / were + verb-ing — an action in progress at a moment in the past: At 8 pm I was watching TV.
+- Long action + short action: I was cooking when the phone rang.
+- while — two long actions at the same time: While I was reading, she was sleeping.
+## Form
+| | Positive | Negative | Question
+| I / he / she / it | I was working | I wasn't working | Was he working?
+| you / we / they | they were working | they weren't working | Were they working?
+## when and while
+| Word | Usually followed by | Example
+| when | a short action (Past Simple) | I was walking when I saw him.
+| while | a long action (Past Continuous) | While I was walking, I saw him.
+## Examples
+> What were you doing at 10 last night? || Dünən gecə saat 10-da nə edirdin?
+> It was raining when we left the house. || Evdən çıxanda yağış yağırdı.
+> While she was studying, her brother was playing games. || O dərs oxuyarkən qardaşı oyun oynayırdı.
+## Typical mistakes
+x When I watched TV, the light went off. (an action in progress) || When I was watching TV, the light went off. || The long background action → Past Continuous.
+x I was know the answer. || I knew the answer. || «know» isn't used in the continuous.
+
+# psvspc | Present Simple and Present Continuous
+- Present Simple — permanent things and habits: I work in a bank.
+- Present Continuous — now or temporary: I'm working on a big project this month.
+- State verbs (know, like, need, want) usually stay in the Simple.
+## Comparison
+| Present Simple | Present Continuous
+| She teaches English. (her job) | She's teaching a class now.
+| I live in Baku. (permanent) | I'm living with friends this summer.
+| What do you do? (what's your job?) | What are you doing? (right now)
+## Examples
+> He usually works from the office, but today he's working from home. || Adətən ofisdən işləyir, amma bu gün evdən işləyir.
+> What do you do? — I'm a nurse. || Nə işləyirsən? — Tibb bacısıyam.
+## Typical mistakes
+x I am working in a bank for five years. || I have worked / I work in a bank. || Permanent job → Simple (or Present Perfect).
+x What do you do now? (meaning right now) || What are you doing now? || The present moment → Continuous.
+
+# could | could / couldn't
+- Past ability: When I was young, I could run fast.
+- Polite request: Could you help me, please?
+- Possibility: It could be true.
+## Form
+| | Positive | Negative | Question
+| All persons | I could swim. | I couldn't swim. | Could you swim?
+## Examples
+> I couldn't open the file. || Faylı aça bilmədim.
+> Could you send me the link? || Linki mənə göndərə bilərsiniz?
+> We could meet online tomorrow. || Sabah onlayn görüşə bilərik. (təklif)
+## Typical mistakes
+x I could to go. || I could go. || could + base verb.
+x Could you to help me? || Could you help me? || No «to».
+## Remember
+For one specific success in the past, «was able to / managed to» is better: The fire was big, but everyone was able to escape.
+
+# few | a few / a little · a lot of
+- a few — with countable nouns, «some»: a few eggs. a little — with uncountable, «some»: a little sugar.
+- a lot of / lots of — with both, «many / much»: a lot of tomatoes, a lot of oil.
+- few / little (without a) — negative meaning: «hardly any».
+## Form
+| | Countable | Uncountable
+| lots | many, a lot of | much, a lot of
+| some | a few | a little
+| hardly any | few | little
+## Examples
+> Add a little salt and a few onions. || Bir az duz və bir neçə soğan əlavə et.
+> I have a lot of work today. || Bu gün çoxlu işim var.
+> Few people came to the meeting. || İclasa çox az adam gəldi.
+> There's little time left. || Az vaxt qalıb.
+## Typical mistakes
+x a few water || a little water || water is uncountable.
+x a little apples || a few apples || apples are countable.
+## Recipe language
+Recipes use imperatives: Chop the onions. Add the rice. Cook for 20 minutes. Serve hot.
+
+# adv | Adverbs: quickly, carefully
+- An adverb describes a verb (how?): She speaks slowly. An adjective describes a noun: She is a slow speaker.
+- Most adverbs are adjective + -ly: quick → quickly, careful → carefully, happy → happily.
+- Irregular: good → well, fast → fast, hard → hard, late → late.
+## Form
+| Adjective | Adverb
+| quick | quickly
+| careful | carefully
+| easy | easily
+| good | well
+| fast | fast
+| hard | hard (hardly = «almost not»)
+## Examples
+> Please drive carefully. || Zəhmət olmasa, ehtiyatla sür.
+> He speaks English very well. || O, ingiliscə çox yaxşı danışır.
+> She works hard. || O, çox çalışır.
+> I'm sorry, I didn't mean to hurt you. || Bağışla, səni incitmək istəmədim.
+## Typical mistakes
+x He speaks English very good. || He speaks English very well. || Verb → adverb (well).
+x I feel badly. || I feel bad. || After feel, look, seem, be use an adjective.
+## Apologising
+I'm sorry for being late. · I apologise. · It was my fault. · It won't happen again. — Reply: That's OK. / Don't worry about it.
+
+# ppps | Present Perfect and Past Simple
+- Present Perfect — experience and results without a time: I've seen this film twice.
+- Past Simple — a definite time or finished period: I saw it last week.
+- Conversations often start in the Present Perfect and continue with details in the Past Simple.
+## Comparison
+| Present Perfect | Past Simple
+| Have you seen the new Marvel film? | When did you see it? Did you like it?
+| I've read this book. | I read it in summer.
+| She has written three songs. (her career continues) | Mozart wrote 600 pieces. (his life is over)
+## Giving opinions
+I think it's… · In my opinion… · I really liked… because… · It wasn't my cup of tea. · I'd recommend it.
+## Examples
+> Have you heard their new song? — Yes, I heard it yesterday. || Onların yeni mahnısını eşitmisən? — Bəli, dünən eşitdim.
+> I've never been to a concert. || Heç vaxt konsertdə olmamışam.
+## Typical mistakes
+x I've watched it last night. || I watched it last night. || last night is an exact time.
+
+# will | will (predictions, decisions, promises)
+- will + verb — a prediction (opinion): I think it will be hot tomorrow.
+- A decision made at the moment of speaking: I'm cold. — I'll close the window.
+- Promises and offers: I'll help you. I won't tell anyone.
+## Form
+| | Positive | Negative | Question
+| All persons | It will (it'll) rain. | It won't rain. | Will it rain?
+## Examples
+> Scientists say temperatures will rise. || Alimlər deyir ki, temperatur artacaq.
+> I think plastic bags will disappear. || Məncə, plastik paketlər yox olacaq.
+> Don't worry, I'll call you later. || Narahat olma, sonra zəng edəcəyəm.
+## Typical mistakes
+x I will to go. || I will go. || will + base verb.
+x It will raining. || It will rain. || Base form.
+x I won't probably come. || I probably won't come. || probably goes after will (I'll probably come) but before won't.
+
+# rev2 | A2 review
+- Past: Past Simple (finished), Past Continuous (background), Present Perfect (experience).
+- Future: be going to (plans), Present Continuous (arrangements), will (predictions, instant decisions).
+- Comparison: -er / more, the -est / the most.
+## Tense map
+| Purpose | Tense | Example
+| Habit | Present Simple | I usually cycle to work.
+| Now | Present Continuous | I'm writing an email.
+| Finished past | Past Simple | I moved to Baku in 2021.
+| Past background | Past Continuous | I was living in Sumgait then.
+| Experience | Present Perfect | I've visited five countries.
+| Plan | be going to | I'm going to apply for a master's.
+| Prediction | will | It'll be a great year.
+## Examples
+> The most memorable trip was to Sheki. We went there in 2023. || Ən yaddaqalan səfər Şəkiyə idi. Ora 2023-də getdik.
+> While we were walking in the old town, it started to rain. || Köhnə şəhərdə gəzərkən yağış başladı.

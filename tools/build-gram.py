@@ -19,37 +19,48 @@ UNITS = {
  'c1': ['inversion','stance','citation','formal','collocations','argument','participle','nominal','modalperf','datadesc','legal','science','policy','narrative','career','rev5'],
 }
 T = {}; errs = []
-for lv in UNITS:
+def parse(fn, lv, into):
     cur = None; sec = None
-    for n, raw in enumerate((root / f'content-src/gram-{lv}.txt').read_text(encoding='utf8').splitlines(), 1):
+    for n, raw in enumerate((root / f'content-src/{fn}').read_text(encoding='utf8').splitlines(), 1):
         line = raw.rstrip()
         if not line.strip(): continue
         if line.startswith('# '):
             k, t = [x.strip() for x in line[2:].split('|', 1)]
-            if k in T: errs.append(f'{lv}:{n} təkrar açar {k}')
-            cur = T[k] = {'t': t, 'lv': lv, 's': [], 'f': []}; sec = None; continue
-        if cur is None: errs.append(f'{lv}:{n} mövzudan kənar sətir'); continue
+            if k in into: errs.append(f'{fn}:{n} təkrar açar {k}')
+            cur = into[k] = {'t': t, 'lv': lv, 's': [], 'f': []}; sec = None; continue
+        if cur is None: errs.append(f'{fn}:{n} mövzudan kənar sətir'); continue
         if line.startswith('## '):
             sec = {'h': line[3:].strip(), 'b': []}; cur['f'].append(sec); continue
         if line.startswith('- ') and sec is None:
             cur['s'].append(line[2:].strip()); continue
-        if sec is None: errs.append(f'{lv}:{n} bölməsiz sətir: {line[:40]}'); continue
+        if sec is None: errs.append(f'{fn}:{n} bölməsiz sətir: {line[:40]}'); continue
         if line.startswith('|'):
             cells = [c.strip() for c in line.strip('|').split('|')]
             if sec['b'] and sec['b'][-1][0] == 'tb': sec['b'][-1][1].append(cells)
             else: sec['b'].append(['tb', [cells]])
         elif line.startswith('> '):
             p = [x.strip() for x in line[2:].split('||')]
-            if len(p) != 2: errs.append(f'{lv}:{n} nümunə formatı'); continue
+            if len(p) != 2: errs.append(f'{fn}:{n} nümunə formatı'); continue
             if sec['b'] and sec['b'][-1][0] == 'ex': sec['b'][-1][1].append(p)
             else: sec['b'].append(['ex', [p]])
         elif line.startswith('x '):
             p = [x.strip() for x in line[2:].split('||')]
-            if len(p) != 3: errs.append(f'{lv}:{n} səhv formatı'); continue
+            if len(p) != 3: errs.append(f'{fn}:{n} səhv formatı'); continue
             if sec['b'] and sec['b'][-1][0] == 'bad': sec['b'][-1][1].append(p)
             else: sec['b'].append(['bad', [p]])
         else:
             sec['b'].append(['p', line.strip()])
+EN = {}
+for lv in UNITS:
+    parse(f'gram-{lv}.txt', lv, T)
+    if (root / f'content-src/gram-{lv}-en.txt').exists(): parse(f'gram-{lv}-en.txt', lv, EN)
+for k in T:
+    if k not in EN: errs.append(f'EN versiya yoxdur: {k}')
+    else:
+        e = EN[k]; e.pop('lv', None); T[k]['en'] = e
+        if len(e['s']) != len(T[k]['s']): errs.append(f'{k}: EN qısa qayda sayı fərqlidir')
+for k in EN:
+    if k not in T: errs.append(f'EN-də artıq mövzu: {k}')
 U = {}
 for lv, arr in UNITS.items():
     for i, ks in enumerate(arr, 1):

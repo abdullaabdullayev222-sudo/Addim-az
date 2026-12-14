@@ -1,0 +1,329 @@
+# cond3 | Third Conditional · I wish / If only · mixed conditionals
+- Third Conditional — an imaginary past that didn't happen: If I had studied, I would have passed.
+- I wish + Past Simple — a present wish: I wish I had more time. I wish + Past Perfect — regret about the past: I wish I had listened.
+- Mixed conditional: past cause → present result: If I had taken the job, I would be rich now.
+## Form
+| Type | If-clause | Result | Meaning
+| Third | had + V3 | would have + V3 | didn't happen in the past: If she had left earlier, she wouldn't have missed the flight.
+| Mixed (past → now) | had + V3 | would + verb | If I had saved money, I would have a car now.
+| Mixed (now → past) | Past Simple | would have + V3 | If I were braver, I would have told her.
+## wish and if only
+| Structure | Meaning | Example
+| wish + Past Simple | unhappy with the present | I wish I lived closer to work.
+| wish + Past Perfect | regret about the past | I wish I hadn't said that.
+| wish + would | annoyed by someone's behaviour | I wish you would stop interrupting.
+| If only… | stronger emotion | If only I had known!
+## Examples
+> If you had told me, I would have helped you. || Mənə desəydin, kömək edərdim.
+> I wish I had studied medicine. || Kaş tibb oxuyaydım.
+> If she hadn't missed the bus, she would be here now. || Avtobusu qaçırmasaydı, indi burada olardı.
+## Typical mistakes
+x If I would have known… || If I had known… || No would in the if-clause.
+x I wish I have a car. || I wish I had a car. || After wish, go one step back in time.
+x If I had studied, I would pass. (a past exam) || …I would have passed. || Past result → would have + V3.
+
+# deduction | must / might / can't (have done)
+- Degrees of certainty: must (I'm sure it's true) · might / may / could (perhaps) · can't (I'm sure it isn't).
+- About now: She must be tired. He can't be at home.
+- About the past: modal + have + V3: She must have forgotten. They can't have seen us.
+## Certainty scale
+| Degree | Now | Past
+| ~100% yes | must be | must have been
+| ~50% | might / may / could be | might / may / could have been
+| ~100% no | can't / couldn't be | can't / couldn't have been
+## Examples
+> The lights are on. They must be at home. || İşıqlar yanır. Yəqin ki, evdədirlər.
+> He might be stuck in traffic. || Ola bilər ki, tıxacda qalıb.
+> She can't have finished already — she only started an hour ago. || Ola bilməz ki, artıq bitirsin — cəmi bir saat əvvəl başladı.
+> I must have left my keys in the car. || Yəqin açarlarımı maşında qoymuşam.
+## Typical mistakes
+x He mustn't be at home. (meaning «I'm sure he isn't») || He can't be at home. || Negative deduction → can't.
+x She must have forget. || She must have forgotten. || have + V3.
+
+# linkers | Linking words: contrast, cause, result, addition
+- Contrast: although / though + clause · despite / in spite of + noun / -ing · however (new sentence) · whereas (comparison).
+- Result: therefore, as a result, consequently. Addition: moreover, furthermore, in addition.
+- Cause: because + clause, because of / due to + noun.
+## Form
+| Linker | Followed by | Example
+| although | a full clause | Although it was late, we kept working.
+| despite / in spite of | noun or -ing | Despite the rain, the event continued. / Despite being tired, she finished.
+| however | a new sentence, comma | The plan is good. However, it is expensive.
+| whereas / while | comparison | City life is fast, whereas village life is calm.
+| therefore | result | Costs rose; therefore, prices increased.
+| due to | noun | The flight was delayed due to fog.
+## Hedging (cautious language)
+In academic writing, instead of strong claims: It seems that… · This may suggest… · tend to · appear to · It is likely that… — This may indicate a connection.
+## Examples
+> Although the results were positive, further research is needed. || Nəticələr müsbət olsa da, əlavə tədqiqat lazımdır.
+> Despite having little experience, she got the job. || Az təcrübəsi olmasına baxmayaraq, işi aldı.
+> The sample was small. Therefore, the results cannot be generalised. || Seçmə kiçik idi. Ona görə nəticələri ümumiləşdirmək olmaz.
+## Typical mistakes
+x Despite it was raining… || Although it was raining… / Despite the rain… || despite can't take a clause.
+x However it is expensive, … || Although it is expensive, … || however doesn't join two clauses.
+x Despite of… || Despite… / In spite of… || «despite of» doesn't exist.
+
+# debate | Discussion: opinions, agreeing, disagreeing
+- Opinion: I'd argue that… · It seems to me that… · I'm convinced that…
+- Agreeing: I completely agree. · That's a good point. · Fair enough.
+- Disagreeing (politely): I see your point, but… · I'm not sure I agree. · With respect, I think…
+## Phrases
+| Purpose | Phrases
+| Strong opinion | I strongly believe… · There's no doubt that…
+| Soft opinion | I tend to think… · It might be argued that…
+| Partial agreement | Up to a point. · That's true to some extent, but…
+| Disagreement | I'm afraid I disagree. · I see it differently. · That's not necessarily true.
+| Interrupting | Sorry to interrupt, but… · Can I just add something?
+| Argument | Firstly… · Another point is… · The evidence suggests… · To sum up…
+## Examples
+> I see your point, but I don't think remote work suits everyone. || Fikrini başa düşürəm, amma məncə, uzaqdan iş hamıya uyğun deyil.
+> That's true to some extent, but we also need to consider the costs. || Müəyyən qədər doğrudur, amma xərcləri də nəzərə almalıyıq.
+## Typical mistakes
+x I am agree with you. || I agree with you. || agree is a verb.
+x You are wrong. (too harsh) || I see it a bit differently. || Disagree softly in professional settings.
+
+# star | Interview language: STAR · strong verbs
+- STAR: Situation → Task → Action (what you did) → Result.
+- Tell the story in the Past Simple with «I», not «we»: I organised, I negotiated.
+- Strong verbs: led, managed, launched, improved, increased, reduced, resolved, negotiated.
+## STAR structure
+| Part | Question | Example
+| Situation | What was happening? | Our team was behind schedule on a client project.
+| Task | What was your role? | I was responsible for getting it back on track.
+| Action | What exactly did you do? | I reorganised the tasks and held daily check-ins.
+| Result | What was the outcome? (with numbers) | We delivered on time and the client renewed the contract.
+## Strong verbs
+| Weak | Strong
+| I was responsible for sales | I increased sales by 20%
+| I helped with the event | I coordinated a 200-person event
+| I did social media | I grew our Instagram audience from 1k to 10k
+## Salary and questions
+What is the salary range for this role? · I'm looking for something in the range of… · Could you tell me more about the team? · What does success look like in the first six months?
+## Typical mistakes
+x We did a great job. («we» everywhere) || I led the team, and we delivered… || Your personal contribution must be visible.
+x I am responsible for… (a past job) || I was responsible for… || Past experience → Past Simple.
+## Examples
+> I was asked to reduce customer complaints, so I introduced a weekly feedback call. || Müştəri şikayətlərini azaltmaq tapşırıldı, ona görə həftəlik rəy zəngi tətbiq etdim.
+> As a result, complaints fell by 30% in three months. || Nəticədə şikayətlər üç ayda 30% azaldı.
+
+# passiveadv | Advanced passives: have something done · It is said that…
+- have / get something done — someone else does it for you: I had my hair cut. We're getting the car repaired.
+- It is said / believed / reported that… — a general view: It is believed that the painting is fake.
+- Subject + is said to + verb: He is said to be the richest man. Modal + passive: must be done, should be checked.
+## Form
+| Structure | Example | Meaning
+| have + object + V3 | I had my phone repaired. | Someone repaired it for me.
+| get + object + V3 | You should get your eyes tested. | Have someone test them.
+| It is said that… | It is said that he left the country. | People say he left.
+| be said to + verb | She is said to be very talented. | People say she's talented.
+| be thought to have + V3 | He is thought to have escaped. | People think he escaped.
+| modal + be + V3 | The form must be signed. | Someone must sign it.
+## Examples
+> We're having our flat painted next week. || Gələn həftə mənzilimizi boyatdırırıq.
+> It is reported that prices will rise. || Bildirilir ki, qiymətlər qalxacaq.
+> The documents should be submitted by Friday. || Sənədlər cümə gününədək təqdim edilməlidir.
+## Typical mistakes
+x I cut my hair at the barber's. || I had my hair cut. || If someone else did it — have something done.
+x It is said he to be… || He is said to be… / It is said that he is… || Don't mix the two structures.
+
+# phrasal | Phrasal verbs and idioms
+- Phrasal verb: verb + small word; the meaning often changes completely: look → look into (investigate).
+- Separable ones: put off the meeting = put the meeting off; a pronoun goes in the middle: put it off.
+- Idioms aren't translated word for word: a piece of cake = very easy.
+## For work
+| Phrasal verb | Meaning
+| look into | investigate
+| put off | postpone
+| come up with | think of (an idea)
+| carry out | do, perform
+| set up | establish, organise
+| deal with | handle
+| follow up | contact later
+| run out of | have none left
+## Idioms
+| Idiom | Meaning
+| break the ice | ease tension when meeting
+| a piece of cake | very easy
+| hit the nail on the head | be exactly right
+| on the same page | in agreement
+| the ball is in your court | it's your decision
+| cut corners | do something cheaply or badly
+## Examples
+> We need to come up with a better solution. || Daha yaxşı həll yolu tapmalıyıq.
+> Let's put the meeting off until Monday. || Görüşü bazar ertəsinə qədər təxirə salaq.
+> The exam was a piece of cake. || İmtahan çox asan idi.
+## Typical mistakes
+x put off it || put it off || The pronoun goes in the middle.
+x look after the problem (meaning investigate) || look into the problem || look after = take care of.
+
+# present | Presentation language · signposting
+- Opening: Good morning, everyone. Today I'd like to talk about… · My presentation is divided into three parts.
+- Signposting: Let's move on to… · This brings me to… · As you can see on this slide…
+- Closing: To sum up… · Thank you for your attention. · I'm happy to take any questions.
+## Structure
+| Part | Phrases
+| Introduction | I'm here today to… · I'll start by… · Then I'll… · Finally…
+| Transition | Moving on to… · Let's now look at… · Turning to…
+| Visuals | This chart shows… · As you can see… · Notice how…
+| Emphasis | What's really important is… · I'd like to stress that…
+| Conclusion | To summarise… · The key takeaway is… · In conclusion…
+| Questions | That's a great question. · I'm not sure, but I'll find out. · Does that answer your question?
+## Examples
+> Let's move on to the results of our survey. || Sorğumuzun nəticələrinə keçək.
+> As you can see, sales doubled in the second quarter. || Gördüyünüz kimi, ikinci rübdə satışlar iki dəfə artdı.
+## Typical mistakes
+x I will speak about… (in every sentence) || Today I'd like to talk about… || A more natural opening.
+x Now I will say… || Let's move on to… || A professional transition phrase.
+
+# causinv | Causatives · inversion (Not only…)
+- Causatives: make / let / have / get — getting someone to do something: The manager made us stay late. She let me leave.
+- make / let / have + object + base verb; get + object + to + verb: I got him to sign.
+- Inversion — for emphasis a negative word goes first and the auxiliary comes before the subject: Not only did she lead the team, but she also…
+## Form
+| Verb | Structure | Example
+| make | make sb do | They made me wait.
+| let | let sb do | Let me explain.
+| have | have sb do | I'll have my assistant call you.
+| get | get sb to do | I got the team to agree.
+## Inversion
+| Normal | Inversion
+| She not only led the project, but… | Not only did she lead the project, but she also trained the staff.
+| I have never seen such a team. | Never have I seen such a team.
+| We rarely meet. | Rarely do we meet.
+## Typical mistakes
+x He made me to wait. || He made me wait. || make + base verb.
+x Not only she led… || Not only did she lead… || In inversion the auxiliary comes first.
+## Examples
+> The coach made us practise every morning. || Məşqçi bizi hər səhər məşq etdirirdi.
+> My parents let me choose my university. || Valideynlərim universitetimi seçməyə icazə verdilər.
+> Not only did he miss the deadline, but he also lost the files. || O, nəinki son tarixi qaçırdı, həm də faylları itirdi.
+
+# negotiate | Conditions: provided, unless, as long as
+- provided (that) / providing — «on condition that»: We'll agree provided you deliver on time.
+- as long as — «only if»: You can borrow it as long as you return it.
+- unless = if not: We won't sign unless the price changes.
+## Form
+| Linker | Meaning | Example
+| if | if | If you order 100, we'll give a discount.
+| unless | if not | Unless you pay today, the offer expires.
+| provided / providing (that) | on condition that | Provided the budget is approved, we'll start in May.
+| as long as | only if | As long as quality stays high, we're happy.
+| on condition that | (formal) on condition that | We agree on condition that…
+| suppose / supposing | imagine that | Supposing we lowered the price, would you sign?
+## Negotiation phrases
+Would you be willing to…? · We could consider… if… · That's our final offer. · Let's meet halfway. · I'm afraid that's not acceptable.
+## Typical mistakes
+x Unless you don't pay… || Unless you pay… || unless is already negative.
+x provided you will deliver || provided you deliver || No will in the condition.
+## Examples
+> We can offer a 10% discount provided that you sign a two-year contract. || İki illik müqavilə imzalasanız, 10% endirim təklif edə bilərik.
+> Unless we receive payment by Friday, the order will be cancelled. || Cümə gününədək ödəniş almasaq, sifariş ləğv ediləcək.
+
+# verbmean | Gerund / infinitive: verbs that change meaning
+- stop doing (quit) — stop to do (stop in order to do something).
+- remember doing (remember a past action) — remember to do (don't forget to do).
+- try doing (experiment) — try to do (make an effort, something difficult).
+## Table
+| Verb | + -ing | + to + verb
+| stop | I stopped smoking. (I quit) | I stopped to smoke. (I stopped in order to smoke)
+| remember | I remember meeting her. (I recall it) | Remember to call her. (don't forget)
+| forget | I'll never forget visiting Rome. | Don't forget to lock the door.
+| try | Try restarting the phone. (see if it helps) | I tried to open the door. (I made an effort, it didn't work)
+| regret | I regret saying that. (I'm sorry I said it) | We regret to inform you… (formal bad news)
+| go on | She went on talking. (continued) | She went on to become CEO. (later became)
+## Typical mistakes
+x I remember to lock the door yesterday. || I remember locking the door. || Recalling the past → -ing.
+x Stop to talk! (meaning «be quiet») || Stop talking! || To quit → -ing.
+## Examples
+> I'll never forget meeting you for the first time. || Səninlə ilk dəfə görüşdüyümü heç vaxt unutmaram.
+> On the way home, we stopped to buy some bread. || Evə gedərkən çörək almaq üçün dayandıq.
+> If the app freezes, try clearing the cache. || Tətbiq donarsa, keşi təmizləməyə çalış.
+
+# hedging | Hedging: may, appear, tend to · the passive
+- Scientific language uses cautious forms instead of strong claims: The results suggest… (not «prove»).
+- Modals: may, might, could. Verbs: appear, seem, tend, suggest, indicate.
+- The passive is the main style of scientific texts: The samples were analysed.
+## Strong → cautious
+| Strong | Cautious
+| This proves that… | This suggests / indicates that…
+| X causes Y. | X may contribute to Y.
+| People are lazy. | People tend to prefer convenience.
+| It is true that… | It appears that… / It is likely that…
+## Examples
+> The findings suggest that sleep may affect memory. || Nəticələr göstərir ki, yuxu yaddaşa təsir edə bilər.
+> Older participants tended to score higher. || Yaşlı iştirakçılar daha yüksək bal toplamağa meyilli idi.
+> The data were collected over six months. || Məlumatlar altı ay ərzində toplandı.
+## Typical mistakes
+x This proves coffee is healthy. (one study) || This suggests coffee may have health benefits. || In science one study isn't «proof».
+
+# futureadv | Future forms: will be doing, will have done
+- Future Continuous (will be + -ing) — an action in progress at a future moment: This time tomorrow I'll be flying.
+- Future Perfect (will have + V3) — an action finished before a future time: By 2030, we will have reduced emissions.
+- by — «no later than», the signal of the Future Perfect.
+## Form
+| Tense | Structure | Example
+| Future Simple | will + verb | Temperatures will rise.
+| Future Continuous | will be + V-ing | In 2050, people will be living longer.
+| Future Perfect | will have + V3 | By the end of the year, I will have finished my thesis.
+## Examples
+> Don't call at 8 — I'll be having dinner. || 8-də zəng etmə — şam edəcəyəm (edirəm olacaq).
+> By 2040, many glaciers will have melted. || 2040-a qədər bir çox buzlaq əriyib qurtaracaq.
+## Typical mistakes
+x By next year I will finish. (stressing completion) || By next year I will have finished. || by + a future point → Future Perfect.
+
+# reportverbs | Reporting verbs: claim, deny, admit
+- Each verb needs its own structure: claim (that), deny + -ing, admit + -ing / that, refuse + to.
+- These verbs show the source's attitude — important for media literacy.
+- claim — a statement that may be unproven, state — say officially, reveal — make known.
+## Structures
+| Structure | Verbs | Example
+| verb + that | claim, state, explain, admit, argue | The minister claimed that the economy was growing.
+| verb + -ing | deny, admit, recommend, suggest | He denied taking the money.
+| verb + to + verb | refuse, agree, promise, threaten | They refused to comment.
+| verb + sb + to + verb | urge, warn, advise, persuade | Experts urged people to stay inside.
+| verb + sb + of + -ing | accuse | She accused him of lying.
+## Examples
+> The company denied using customer data. || Şirkət müştəri məlumatlarından istifadə etdiyini inkar etdi.
+> Scientists warned that the situation could worsen. || Alimlər vəziyyətin pisləşə biləcəyini xəbərdar etdilər.
+## Typical mistakes
+x He denied to take… || He denied taking… || deny + -ing.
+x She suggested me to go. || She suggested that I (should) go. || suggest + sb + to isn't used.
+
+# mixedbiz | Mixed conditionals · business language
+- Past decision → present result: If we had invested earlier, we would be profitable now.
+- Present quality → past result: If I weren't so cautious, I would have started a business years ago.
+- Business plans: target market, revenue, cash flow, break even, scale up.
+## Form
+| Type | If | Result
+| past → now | had + V3 | would + verb
+| now → past | Past Simple | would have + V3
+## Business vocabulary
+| Term | Meaning
+| start-up | a newly founded company
+| revenue | income from sales
+| profit / loss | money gained / lost
+| break even | cover all costs
+| cash flow | money moving in and out
+| scale up | grow, expand
+| pitch | a presentation to investors
+## Examples
+> If we hadn't tested the idea, we would be in trouble now. || İdeyanı yoxlamasaydıq, indi çətin vəziyyətdə olardıq.
+> We expect to break even in the second year. || İkinci ildə xərcləri ödəyəcəyimizi gözləyirik.
+
+# rev4 | B2 review
+- Conditionals: Third (imaginary past), Mixed (past ↔ present), wish / if only.
+- Modal deduction: must / might / can't have + V3.
+- Passive structures, inversion, reporting verbs.
+## Map
+| Structure | Example
+| Third Conditional | If I had known, I would have come.
+| Mixed | If I had studied law, I would be a lawyer now.
+| wish | I wish I had more free time.
+| Modal perfect | She must have missed the train.
+| Causative | We had the system upgraded.
+| It is said that | It is believed that the project will succeed.
+| Inversion | Never have I seen such results.
+| Reporting verbs | He admitted making a mistake.
+## Examples
+> If I had known about the meeting, I would have prepared better. || Görüşdən xəbərim olsaydı, daha yaxşı hazırlaşardım.
+> Rarely do we receive such positive feedback. || Nadir hallarda belə müsbət rəy alırıq.
