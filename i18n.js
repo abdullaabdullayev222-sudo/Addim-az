@@ -19,6 +19,7 @@ const SKIP='script,style,textarea,code,[data-noi18n],[lang="en"]:not(html),.noi1
 function lookup(t,dp){dp=dp||0;const d=D();if(d[t]!=null)return d[t];
   const nums=t.match(NUM)||[],k=t.replace(NUM,'#').replace(SUF,'#-');
   if(k!==t&&d[k]!=null)return fill(d[k],nums,[],dp);
+  const X=window.I18N_EX;if(X&&X[t]!=null)return X[t];
   for(const [re,v,ty] of pats()){const m=t.match(re);if(!m)continue;const ns=[],ws=[];[...ty].forEach((c,i)=>(c==='n'?ns:ws).push(m[i+1]));return fill(v,ns,ws,dp)}
   return null}
 function tr(s){const t=s.trim();if(!t||t.length>600)return null;const r=lookup(t);return r==null?null:s.replace(t,r)}
@@ -60,6 +61,7 @@ if(!document.getElementById('i18nCss')){const st=document.createElement('style')
 .dlb{display:inline-flex;margin-top:6px;border:0;background:#0000000d;color:inherit;border-radius:999px;padding:4px 10px;font:800 12px inherit;cursor:pointer}
 .dlb .c{display:none}.dl.az .dlb .o{display:none}.dl.az .dlb .c{display:inline}
 @media (max-width:430px){header.top{padding-left:12px;padding-right:12px;gap:6px}header.top .pills{gap:5px}header.top .pill{padding-left:7px;padding-right:7px}.pill.lang{padding:0 6px}}
+@media (max-width:440px){header.top .logo span{display:none}}
 @media (max-width:370px){header.top .logo span{display:none}}
 `;document.head.appendChild(st)}
 window.I18N={ensure,get lang(){return LANG},set:setLang,tr:t=>LANG==='en'?(lookup(String(t).trim())??t):t,ex,dual,dualHTML,walk,refresh:()=>{if(LANG==='en')walk(document.body)}};

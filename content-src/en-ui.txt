@@ -2059,3 +2059,14 @@ Motivasiya məktubunda nə OLMAMALIDIR? => What should NOT be in a cover letter?
 Ən akademik ifadə: => The most academic phrase:
 «articulate» (sifət) nə deməkdir? => What does «articulate» (adjective) mean?
 «*» nədir? => What is «*»?
+// --- 3-cü partiya ---
+Dərs #: * => Lesson #: *
+Dərs # — * => Lesson # — *
+A# · Elementar => A# · Elementary
+B# · Orta => B# · Intermediate
+# / # dərs => # / # lessons
+# dərs => # lessons
+review => review
+təkrar => review
+Tələffüz məsləhəti: * => Pronunciation tip: *
+İngiliscədə adi söz sırası: kim + nə edir + nəyi + harada + nə vaxt. Məs: I + read + books + at home + every day. => Normal English word order: who + does what + to what + where + when. E.g. I + read + books + at home + every day.
