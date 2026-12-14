@@ -793,6 +793,8 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
 <script src="talk.js"></script>
 <script src="talkgame.js"></script>
 <script src="tree.js"></script>
+<script src="grammar.js"></script>
+<script src="gramui.js"></script>
 <script>
 {
 /* games.js üçün körpü: bu blokdakı const-lar qlobal deyil */
@@ -1455,7 +1457,7 @@ function startLesson(id,part){const a=ALL.find(z=>z.x.id===id);if(!a)return;
   if(costly&&enNow()<EN_LES()){play('down');track('limit_hit');return enSheet(true)}
   const items=circ?circleItems(a.x,part):a.x.review?reviewItems(a):itemsOf(a.x);if(a.x.review)track('review',a.x.id);
   if(!circ&&!a.x.review&&!items.some(i=>i.t==='speak')){const o=items.find(i=>i.t==='order');if(o)items.splice(items.length-1,0,{t:'speak',en:[].concat(o.en)[0],az:o.az})}
-  LS={a,items,i:0,ok:0,scored:0,run:0,best:0,xp:0,xpf:0,xpg:0,part:circ?part:null,fresh,costly,plan:xpPlan(items,circ?fresh:!a.x.review&&!isDone(id))};prefetchAudio(lessonAudio(items));location.hash='lesson';if(location.hash==='#lesson')route();renderStep()}
+  LS={a,items,i:0,ok:0,scored:0,run:0,best:0,intro:fresh&&!a.x.review&&!a.mist&&(!circ||part===0),xp:0,xpf:0,xpg:0,part:circ?part:null,fresh,costly,plan:xpPlan(items,circ?fresh:!a.x.review&&!isDone(id))};prefetchAudio(lessonAudio(items));location.hash='lesson';if(location.hash==='#lesson')route();renderStep()}
 function fbBox(ok,title,body){return `<div class="fb ${ok?'ok':'no'}">${ok?'':'<button class="why" id="lWhy" aria-label="Niyə səhvdir? İzah və təklif">?</button>'}<b>${esc(title)}</b>${body?'<div>'+esc(body)+'</div>':''}<button class="btn ${ok?'':'sun'}" id="lNext">Davam et</button></div>`}
 /* XP: hər dərs cəmi 15–20 XP (tapşırıqların çətinliyinə görə); 80%-i düzgün cavablara çəkiyə görə, 20%-i dərsi bitirməyə.
    Təkrar cəhd XP vermir; keçilmiş dərsin təkrarı yarı XP verir. */
@@ -1468,10 +1470,11 @@ function answered(ok,right,e,el,mine){const it=LS.items[LS.i];
   play(ok?'ok':'no');
   if(ok){if(!it.re){LS.xpf+=(XPW[it.t]||1)*LS.plan.unit;xpGive(el)}if(it.fix&&it.src){S.mist=(S.mist||[]).filter(x=>x!==it.src);save()}}
   else{if(EN_MIS()&&LS.costly&&!isPrem())enSpend(EN_MIS(),el);if(!it.re)LS.items.push({...it,re:1});if(it.src&&!it.fix){S.mist=[it.src].concat((S.mist||[]).filter(x=>x!==it.src)).slice(0,40);save()}}
-  const f=document.createElement('div');f.innerHTML=fbBox(ok,ok?['Əla!','Düzgündür!','Bravo!','Tam doğru!'][LS.i%4]:'Düzgün cavab: '+right,ok?'':e||'');$('lBox').appendChild(f.firstElementChild);
+  const f=document.createElement('div');f.innerHTML=fbBox(ok,ok?['Əla!','Düzgündür!','Bravo!','Tam doğru!'][LS.i%4]:'Düzgün cavab: '+right,ok?'':e||'');$('lBox').appendChild(f.firstElementChild);if(window.gramFb)try{gramFb(it,ok,right,$('lBox').lastElementChild)}catch(x){}
   $('lNext').onclick=()=>{LS.i++;renderStep()};if(!ok&&$('lWhy'))$('lWhy').onclick=()=>whySheet({kind:'item',type:it.t,q:it.t==='order'?it.az:it.t==='mc'?it.q:'',right,mine,e,ref:it.src||(LS.a&&LS.a.x.id)});$('lNext').focus({preventScroll:true});$('lNext').scrollIntoView({block:'nearest'})}
 function renderStep(){
   stopSpeech();if(!LS)return;const n=LS.items.length;$('lBar').style.width=(LS.i/n*100)+'%';
+  if(LS.intro&&window.gramIntro){$('lBar').style.width='0%';return gramIntro(LS,renderStep)}
   if(LS.i>=n)return finishLesson();
   const it=LS.items[LS.i],box=$('lBox');window.scrollTo(0,0);
   if(it.t==='learn'){

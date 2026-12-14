@@ -17,7 +17,7 @@ with sync_playwright() as p:
         for _ in range(mist):
             m.evaluate("answered(false,'x','',null)"); m.wait_for_timeout(50)
         aftermist=m.evaluate("enNow()")
-        m.evaluate(f"LS.scored={scored};LS.ok={ok};LS.best={best};LS.i=LS.items.length;renderStep()"); m.wait_for_timeout(500)
+        m.evaluate(f"LS.intro=false;LS.scored={scored};LS.ok={ok};LS.best={best};LS.i=LS.items.length;renderStep()"); m.wait_for_timeout(500)
         return start,aftermist,m.evaluate("enNow()"),m.inner_text('#lBox')
     s,am,e,t=run(10,10,10)
     check('dərsə başlayanda şimşəkcik getmir', s==20, s)

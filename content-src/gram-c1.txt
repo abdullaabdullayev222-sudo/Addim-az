@@ -1,0 +1,329 @@
+# inversion | Inversion · cleft sentences
+- Inversion: inkar və məhdudlaşdırıcı zərf önə keçir, sonra köməkçi fel + subyekt: Never have I seen…, Only then did I realise…
+- Cleft sentence — vurğu üçün cümləni bölmək: It was Anar who solved it. What I need is time.
+- Hər iki quruluş rəsmi, yazılı və natiq dilinə xas vurğu verir.
+## Inversion siyahısı
+| Önə keçən söz | Nümunə
+| Never / Rarely / Seldom | Rarely do we see such dedication.
+| Hardly / Scarcely … when | Hardly had I arrived when the phone rang.
+| No sooner … than | No sooner had we started than it began to rain.
+| Not only … but also | Not only is it cheap, but it is also reliable.
+| Only then / Only after / Only when | Only after reading the report did I understand.
+| Not until | Not until midnight did they finish.
+| Under no circumstances | Under no circumstances should you share your password.
+| Little | Little did she know that…
+## Cleft sentences
+| Növ | Quruluş | Nümunə
+| It-cleft | It is / was + vurğu + who / that… | It was the price that surprised me.
+| Wh-cleft | What + cümlə + is / was… | What surprised me was the price.
+| All-cleft | All (that) + cümlə + is… | All I want is a quiet evening.
+| The reason why | The reason why… is that… | The reason why I left is that I needed a change.
+## Nümunələr
+> Not until I moved abroad did I appreciate my family. || Xaricə köçənə qədər ailəmin qədrini bilmirdim.
+> What we need now is a clear strategy. || İndi bizə lazım olan aydın strategiyadır.
+> It was in Baku that they first met. || Onlar ilk dəfə məhz Bakıda tanış oldular.
+## Tipik səhvlər
+x Never I have seen… || Never have I seen… || Köməkçi fel subyektdən ƏVVƏL.
+x Only then I realised… || Only then did I realise… || Köməkçi fel (did) önə keçir, əsas fel sadə formada qalır.
+x What I need it is time. || What I need is time. || Əlavə «it» lazım deyil.
+
+# stance | Hedging · stance adverbs · yumşaldılmış iddia
+- Stance adverbs müəllifin mövqeyini göstərir: arguably, undoubtedly, admittedly, presumably, notably.
+- İddianın gücünü idarə et: This clearly shows… (güclü) ↔ This may partly explain… (zəif).
+- Boosters: clearly, certainly, undeniably. Hedges: somewhat, to some extent, possibly, in most cases.
+## Mövqe zərfləri
+| Zərf | Mövqe | Nümunə
+| arguably | mübahisəli, amma əsaslandırıla bilər | It is arguably the best solution.
+| admittedly | zəif tərəfi etiraf etmək | Admittedly, the sample was small.
+| undoubtedly | tam əminlik | This is undoubtedly a major step.
+| presumably | güman | Presumably, the data were checked.
+| notably | xüsusilə | Several countries, notably Japan, …
+| surprisingly | təəccüb | Surprisingly, prices fell.
+## İddia şkalası
+| Güc | Nümunə
+| Güclü | This demonstrates that… · There is clear evidence that…
+| Orta | This indicates that… · It is likely that…
+| Zəif | This might suggest… · It could be argued that…
+## Nümunələr
+> Admittedly, the policy has some drawbacks, but its benefits are considerable. || Etiraf etmək lazımdır ki, siyasətin çatışmazlıqları var, amma faydaları böyükdür.
+> This is, arguably, the most important reform of the decade. || Bu, ehtimal ki, onilliyin ən vacib islahatıdır.
+## Tipik səhvlər
+x This proves always… || This strongly suggests… || Akademik dildə mütləq iddialardan çəkin.
+
+# citation | Akademik istinad · reporting verbs
+- Mənbəyə istinad: According to Smith (2020)… · As Smith (2020) points out…
+- Neytral fellər: state, report, note, describe. Mövqeli fellər: argue, claim, emphasise, challenge, acknowledge.
+- Ədəbiyyat icmalı: əvvəlki tədqiqatları müqayisə et, boşluğu (gap) göstər.
+## Reporting verbs
+| Fel | Mövqe | Nümunə
+| state / report / note | neytral | Ahmadov (2021) notes that…
+| argue / contend | güclü iddia | Lee argues that the model is flawed.
+| suggest / propose | ehtiyatlı təklif | The authors suggest that…
+| emphasise / highlight | vurğu | The report highlights the risks.
+| challenge / question | etiraz | Recent studies challenge this view.
+| acknowledge / concede | etiraf | She acknowledges the limitations.
+## Ədəbiyyat icmalı ifadələri
+Previous research has shown… · Several studies have examined… · However, little attention has been paid to… · This study aims to address this gap.
+## Nümunələr
+> While earlier studies focused on urban areas, little is known about rural regions. || Əvvəlki tədqiqatlar şəhər ərazilərinə yönəlsə də, kənd regionları haqqında az məlumat var.
+> As Hasanova (2019) argues, digital skills are essential for employability. || Həsənovanın (2019) qeyd etdiyi kimi, rəqəmsal bacarıqlar işə düzəlmək üçün vacibdir.
+## Tipik səhvlər
+x Smith says in his article… (akademik yazıda) || Smith (2020) argues that… || Rəsmi istinad forması.
+x According to me… || I would argue that… || Öz mövqeyini göstərmək üçün.
+
+# formal | Rəsmi yazışma · diplomatik dil
+- Rəsmi e-poçt: Dear Mr / Ms…, I am writing regarding… · Please find attached… · Kind regards.
+- Diplomatik imtina: Unfortunately, we are unable to… · I'm afraid that won't be possible.
+- Yumşaltma: would, could, might, «a little», «slightly», passiv: Mistakes were made.
+## Qeyri-rəsmi → rəsmi
+| Qeyri-rəsmi | Rəsmi
+| I want to know… | I would be grateful if you could tell me…
+| Sorry for… | Please accept our apologies for…
+| Can you send…? | Could you kindly send…?
+| We can't do that. | Unfortunately, we are unable to accommodate this request.
+| Your report is late. | It appears the report has not yet been received.
+| See you soon. | I look forward to hearing from you.
+## Nümunələr
+> I am writing to follow up on our meeting last Tuesday. || Keçən çərşənbə axşamı keçirdiyimiz görüşlə bağlı yazıram.
+> Thank you for your proposal. Unfortunately, it does not quite fit our current priorities. || Təklifiniz üçün təşəkkür edirik. Təəssüf ki, hazırkı prioritetlərimizə tam uyğun gəlmir.
+## Tipik səhvlər
+x Hi Mr Aliyev, … || Dear Mr Aliyev, … || Rəsmi müraciət.
+x I wait your answer. || I look forward to hearing from you. || Standart rəsmi sonluq.
+
+# collocations | Idiomlar · collocations · register
+- Collocation — təbii birləşən sözlər: make a decision (do a decision yox), heavy rain, strong coffee.
+- İdiom — məcazi ifadə: get the ball rolling (işə başlamaq), on cloud nine (çox xoşbəxt).
+- Register — üslub səviyyəsi: rəsmi (commence), neytral (start), danışıq (kick off).
+## Vacib collocations
+| Fel | Birləşmələr
+| make | a decision, a mistake, progress, an effort, a difference
+| do | research, business, your best, a favour, damage
+| take | a risk, responsibility, action, advantage of
+| pay | attention, a visit, a compliment
+| reach | an agreement, a conclusion, a target
+## İdiomlar
+| İdiom | Mənası
+| get the ball rolling | işə başlamaq
+| think outside the box | qeyri-standart düşünmək
+| over the moon / on cloud nine | çox xoşbəxt
+| down in the dumps | qəmgin
+| keep your head above water | çətinliyə tab gətirmək
+| a blessing in disguise | əvvəlcə pis görünən, amma faydalı olan
+## Tipik səhvlər
+x do a mistake || make a mistake || Sabit birləşmə.
+x make research || do research || Sabit birləşmə.
+x strong rain || heavy rain || Təbii collocation.
+## Nümunələr
+> We need to make a decision by Friday. || Cümə gününədək qərar verməliyik.
+> She did some research before the interview. || O, müsahibədən əvvəl araşdırma apardı.
+> Losing that job was a blessing in disguise. || O işi itirmək əslində xeyirli oldu.
+
+# argument | Arqument: güzəşt · təkzib · ritorika
+- Güzəşt (concession): əks fikri qəbul et — While it is true that…, Admittedly…
+- Təkzib (rebuttal): sonra onu zəiflət — …nevertheless…, This argument overlooks…
+- Ritorik vasitələr: üçlük qaydası, ritorik sual, kontrast, təkrar.
+## Arqument quruluşu
+| Addım | İfadələr
+| İddia | I would argue that… · The central claim is…
+| Dəlil | Evidence suggests… · Data from … indicate…
+| Güzəşt | Admittedly… · It must be acknowledged that… · Granted, …
+| Təkzib | Nevertheless… · However, this view fails to consider… · This overlooks the fact that…
+| Nəticə | It follows that… · Ultimately…
+## Məntiqi səhvlər
+| Səhv | Nümunə
+| Ad hominem (şəxsə hücum) | He's not an expert, so his idea is wrong.
+| Straw man (fikri təhrif) | So you want no rules at all?
+| False dilemma (iki seçim) | Either we ban cars or the city dies.
+| Slippery slope | If we allow this, soon everything will collapse.
+## Nümunələr
+> Granted, remote work reduces costs. Nevertheless, it may weaken team culture. || Razıyam, uzaqdan iş xərcləri azaldır. Buna baxmayaraq, komanda mədəniyyətini zəiflədə bilər.
+## Tipik səhvlər
+x Everybody knows that… || Research consistently shows that… || Dəlilə əsaslan.
+
+# participle | Participle clauses · nominalizasiya
+- Participle clause cümləni qısaldır: Having finished the report, she left. (Hesabatı bitirdikdən sonra getdi.)
+- -ing (aktiv, eyni vaxt), V3 (passiv), Having + V3 (daha əvvəl).
+- Nominalizasiya — fel/sifət → isim: decide → decision, analyse → analysis. Rəsmi və yığcam üslub yaradır.
+## Participle clauses
+| Növ | Nümunə | Açılışı
+| -ing | Working late, he missed dinner. | Because he was working late…
+| V3 | Built in 1900, the house needs repair. | Because it was built in 1900…
+| Having + V3 | Having analysed the data, we drew conclusions. | After we had analysed…
+| Not + -ing | Not knowing the answer, she stayed silent. | Because she didn't know…
+## Nominalizasiya
+| Fel üslubu | Nominal üslub
+| We analysed the market carefully. | A careful analysis of the market was carried out.
+| Prices increased rapidly. | There was a rapid increase in prices.
+| The company decided to expand. | The company's decision to expand…
+## Tipik səhvlər
+x Walking to work, the rain started. || Walking to work, I got caught in the rain. || Participle-ın subyekti əsas cümlənin subyekti ilə eyni olmalıdır.
+## Nümunələr
+> Having considered all the options, the board approved the merger. || Bütün variantları nəzərdən keçirdikdən sonra idarə heyəti birləşməni təsdiqlədi.
+> Founded in 2010, the company now employs 500 people. || 2010-da yaradılan şirkətdə indi 500 nəfər çalışır.
+> The implementation of the new strategy took two years. || Yeni strategiyanın həyata keçirilməsi iki il çəkdi.
+
+# nominal | Nominalizasiya · passiv reporting · rəy yazısı
+- Rəy yazısı (op-ed): güclü giriş, aydın mövqe, dəlil, əks arqumentə cavab, çağırış.
+- Passiv reporting: It has been suggested that… · X is widely regarded as…
+- Nominalizasiya: The rise in unemployment… (Unemployment rose…)
+## Rəy yazısının quruluşu
+| Hissə | Məqsəd | İfadələr
+| Hook | diqqəti cəlb et | Imagine a city where…
+| Mövqe | aydın fikir | It is time we recognised that…
+| Dəlil | əsaslandır | Figures released last month show…
+| Əks fikir | cavab ver | Critics argue that… Yet…
+| Yekun | çağırış | Policymakers must now…
+## Passiv reporting
+| Quruluş | Nümunə
+| It is widely believed that… | It is widely believed that the policy failed.
+| X is considered to be… | The film is considered to be a masterpiece.
+| X has been criticised for… | The decision has been criticised for its lack of transparency.
+## Tipik səhvlər
+x It is time we recognise… || It is time we recognised… || «It's time» + Past Simple.
+## Nümunələr
+> It is widely believed that social media has changed politics. || Geniş yayılmış fikrə görə, sosial media siyasəti dəyişib.
+> The closure of local libraries has been criticised by parents. || Yerli kitabxanaların bağlanması valideynlər tərəfindən tənqid olunub.
+
+# modalperf | Modal perfect · spekulyasiya · hipotetik dil
+- Keçmiş haqqında spekulyasiya: must / might / could / can't have + V3.
+- Tənqid və peşmançılıq: should have / ought to have / needn't have + V3.
+- Hipotetik dil: Suppose…, What if…?, Were we to…, Had they known…
+## Forma
+| Quruluş | Mənası | Nümunə
+| must have + V3 | yəqin ki, olub | The data must have been leaked.
+| could have + V3 | ola bilərdi (amma olmadı) | AI could have prevented the error.
+| should have + V3 | etməli idi | The company should have informed users.
+| needn't have + V3 | lazım deyildi, amma etdi | You needn't have worried.
+| Were we to… | rəsmi şərt | Were we to ban this technology, innovation would slow.
+| Had they known… | rəsmi Third Conditional | Had they known the risks, they would have acted.
+## Nümunələr
+> The algorithm might have been trained on biased data. || Alqoritm qərəzli məlumatla öyrədilmiş ola bilər.
+> What if machines were to make all hiring decisions? || Bəs bütün işə qəbul qərarlarını maşınlar versəydi?
+## Tipik səhvlər
+x must have leak || must have leaked || have + V3.
+x If they would have known… || Had they known… / If they had known… || Şərt hissəsində would yox.
+
+# datadesc | Şərtlər · data təsviri
+- Trend fellər: rise, increase, grow / fall, decline, drop / remain stable, fluctuate, peak.
+- Dərəcə: slightly, gradually, steadily, sharply, significantly, dramatically.
+- İsim forması: a sharp rise in…, a gradual decline in…
+## Trend dili
+| Fel | İsim | Nümunə
+| rise / increase | a rise / an increase | Inflation rose sharply in 2022.
+| fall / decline | a fall / a decline | There was a gradual decline in sales.
+| peak | a peak | Unemployment peaked at 9%.
+| fluctuate | a fluctuation | Prices fluctuated throughout the year.
+| remain stable | stability | Interest rates remained stable.
+## Ön sözlər
+rise **to** 5% (son nöqtə) · rise **by** 2% (fərq) · **from** 3% **to** 5% · stand **at** 4% (səviyyə)
+## Nümunələr
+> GDP grew by 3% in the first quarter. || ÜDM birinci rübdə 3% artdı.
+> Should interest rates rise, borrowing will become more expensive. || Faiz dərəcələri qalxarsa, borc almaq bahalaşacaq.
+## Tipik səhvlər
+x increased with 5% || increased by 5% || Fərq — by.
+
+# legal | Hüquqi dil: passiv · rəsmi dil · şərtlər
+- Hüquqi mətnlər passiv və modallarla yazılır: shall, must, may: The tenant shall pay rent monthly.
+- Şərt ifadələri: in the event of, subject to, provided that, notwithstanding.
+- Rəsmi lüğət: terminate (bitirmək), comply with (riayət etmək), liable (məsuliyyətli).
+## Modallar hüquqi mətndə
+| Modal | Mənası | Nümunə
+| shall | öhdəlik | The employer shall provide a written contract.
+| must | məcburiyyət | Employees must comply with safety rules.
+| may | icazə | Either party may terminate the agreement.
+| shall not | qadağa | The tenant shall not sublet the property.
+## Şərt ifadələri
+| İfadə | Mənası
+| in the event of | … halında
+| subject to | … şərti ilə, … -a tabe olaraq
+| provided that | şərtilə ki
+| notwithstanding | … -a baxmayaraq
+| unless otherwise agreed | başqa cür razılaşdırılmayıbsa
+## Nümunələr
+> In the event of dismissal, the employee is entitled to compensation. || İşdən çıxarılma halında işçinin kompensasiya hüququ var.
+> The contract may be terminated by either party with 30 days' notice. || Müqavilə tərəflərdən biri tərəfindən 30 gün əvvəlcədən xəbərdarlıqla ləğv edilə bilər.
+
+# science | Hedging · nəticələrin şərhi · elmi xəbər
+- Elmi nəticə ehtiyatla şərh olunur: The results indicate a possible link between…
+- Korrelyasiya ≠ səbəb: «is associated with» deyilir, «causes» yox.
+- Məhdudiyyətləri göstər: The study has several limitations…
+## Şərh ifadələri
+| Məqsəd | İfadələr
+| Nəticə | The findings indicate / reveal / demonstrate…
+| Əlaqə | X was associated with Y · X correlated with Y
+| Ehtiyat | These results should be interpreted with caution.
+| Məhdudiyyət | The sample size was relatively small.
+| Gələcək tədqiqat | Further research is needed to…
+## Nümunələr
+> Regular exercise was associated with a lower risk of depression. || Müntəzəm idman depressiya riskinin aşağı olması ilə əlaqəli idi.
+> The trial was not designed to establish causation. || Sınaq səbəb-nəticə əlaqəsini müəyyən etmək üçün qurulmamışdı.
+## Tipik səhvlər
+x Coffee causes long life. (müşahidə tədqiqatı) || Coffee consumption was associated with longer life. || Korrelyasiya səbəb deyil.
+
+# policy | Proqnoz · təklif dili
+- Proqnoz: is expected to, is likely to, is set to, is projected to.
+- Təklif: It is recommended that…, should be prioritised, Governments need to…
+- Subjunctive: It is essential that every country reduce emissions. (reduces yox)
+## Forma
+| Quruluş | Nümunə
+| be expected to | Emissions are expected to fall by 2030.
+| be likely / unlikely to | The target is unlikely to be met.
+| be set to | The policy is set to take effect next year.
+| It is essential / vital that + sadə fel | It is vital that the plan be implemented.
+| recommend / propose that + sadə fel | Experts recommend that subsidies be removed.
+## Nümunələr
+> Renewable energy is projected to supply half of demand by 2040. || Bərpa olunan enerjinin 2040-a qədər tələbatın yarısını ödəyəcəyi proqnozlaşdırılır.
+> We propose that a carbon tax be introduced gradually. || Karbon vergisinin tədricən tətbiq edilməsini təklif edirik.
+## Tipik səhvlər
+x It is important that he goes. (rəsmi yazıda) || It is important that he go. || Rəsmi subjunctive.
+
+# narrative | Narrative tenses · təsviri dil
+- Past Simple — əsas hadisələr; Past Continuous — fon; Past Perfect — daha əvvəlki hadisə; Past Perfect Continuous — əvvəlki müddət.
+- Təsviri dil: güclü fellər (stumbled, whispered), məcazlar (simile: as cold as ice), sensor detallar.
+- Ritm: qısa cümlə gərginlik yaradır.
+## Hekayə zamanları
+| Zaman | Rolu | Nümunə
+| Past Simple | əsas hadisə | She opened the door.
+| Past Continuous | fon, atmosfer | Rain was falling softly.
+| Past Perfect | daha əvvəl | Someone had been there before her.
+| Past Perfect Continuous | əvvəlki müddət | She had been waiting for hours.
+## Təsviri dil
+| Vasitə | Nümunə
+| Güclü fel | walked → strolled, crept, marched
+| Simile | as quiet as a whisper · like a shadow
+| Metafora | The city was a sleeping giant.
+| Personifikasiya | The wind howled.
+## Nümunələr
+> The house was silent. Someone had left the window open, and the curtains were dancing in the wind. || Ev səssiz idi. Kimsə pəncərəni açıq qoymuşdu, pərdələr küləkdə rəqs edirdi.
+
+# career | Karyera keçidi: mixed conditionals · rəsmi müraciət
+- Karyera dəyişikliyini izah et: Having worked in X for five years, I am now seeking…
+- Mixed conditional: If I hadn't changed careers, I wouldn't be as fulfilled as I am today.
+- Köçürülə bilən bacarıqları vurğula: transferable skills — communication, project management, analysis.
+## İfadələr
+| Məqsəd | İfadə
+| Keçidi izah | I am keen to transition into… · My background in… has equipped me with…
+| Motiv | What draws me to this field is…
+| Bacarıq | I have developed strong… which I believe are directly transferable.
+| Dəyər | I am confident I could contribute to…
+## Nümunələr
+> Having spent six years in teaching, I developed strong communication and training skills. || Altı il müəllimlik etdikdən sonra güclü ünsiyyət və təlim bacarıqları qazandım.
+> Had I not taken that course, I would never have discovered data analysis. || O kursu keçməsəydim, data analitikasını heç vaxt kəşf etməzdim.
+
+# rev5 | C1 təkrarı
+- Inversion və cleft — vurğu. Participle clauses və nominalizasiya — yığcam, rəsmi üslub.
+- Hedging və stance — mövqeni dəqiq idarə etmək.
+- Modal perfect və hipotetik dil — keçmiş və xəyali vəziyyətlər.
+## Xəritə
+| Struktur | Nümunə
+| Inversion | Seldom have we faced such a challenge.
+| Cleft | What matters most is consistency.
+| Participle clause | Having reviewed the evidence, the committee decided…
+| Nominalizasiya | The implementation of the policy…
+| Hedging | This may partly explain the decline.
+| Modal perfect | They should have consulted the public.
+| Formal conditional | Were the plan to fail, costs would rise.
+## Nümunələr
+> Not only does the policy reduce costs, but it also improves quality. || Siyasət nəinki xərcləri azaldır, həm də keyfiyyəti artırır.
+> Having analysed the results, we propose three changes. || Nəticələri təhlil etdikdən sonra üç dəyişiklik təklif edirik.
+

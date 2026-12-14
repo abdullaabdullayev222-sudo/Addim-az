@@ -29,6 +29,7 @@ def play_lesson(m):
     for _ in range(90):
         close_overlays(m)
         if m.locator('#lGoNext, .res').count(): return seen
+        if m.locator('#grStart').count(): seen.add('gram'); m.click('#grStart'); continue
         if m.locator('#kMic').count(): seen.add('speak'); m.click('#kSkip'); continue
         if m.locator('#lNext').count() and m.locator('#lNext').is_visible(): m.click('#lNext'); continue
         if m.locator('#oBank').count():
@@ -86,6 +87,8 @@ with sync_playwright() as p:
         if not m.locator('#wBox .opt').count(): break
         m.click('#wBox .opt >> nth=0'); m.wait_for_timeout(230); asked += 1
     check('adaptiv test: səhvlər çox olanda tez bitir və ya 24 sual', 6 <= asked <= 24, str(asked))
+    try: m.wait_for_selector('.ptbars .ptb', timeout=4000)
+    except Exception: pass
     check('nəticədə səviyyə qrafiki göstərilir', m.locator('.ptbars .ptb').count() == 5)
     check('test nəticəsi və tövsiyə', m.locator('.lvopt.rec').count() == 1)
     m.click('.lvopt[data-l="a1"]'); m.wait_for_timeout(500)

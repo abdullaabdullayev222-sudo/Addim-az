@@ -1,0 +1,330 @@
+# cond3 | Third Conditional · I wish / If only · qarışıq şərtlər
+- Third Conditional — keçmişdə baş verməmiş xəyali vəziyyət: If I had studied, I would have passed.
+- I wish + Past Simple — indiki arzu: I wish I had more time. I wish + Past Perfect — keçmişə peşmançılıq: I wish I had listened.
+- Qarışıq şərt: keçmiş səbəb → indiki nəticə: If I had taken the job, I would be rich now.
+## Forma
+| Növ | If hissəsi | Nəticə | Mənası
+| Third | had + V3 | would have + V3 | keçmişdə olmayan: If she had left earlier, she wouldn't have missed the flight.
+| Mixed (keçmiş → indi) | had + V3 | would + fel | If I had saved money, I would have a car now.
+| Mixed (indi → keçmiş) | Past Simple | would have + V3 | If I were braver, I would have told her.
+## wish və if only
+| Quruluş | Mənası | Nümunə
+| wish + Past Simple | indiki vəziyyətdən narazılıq | I wish I lived closer to work.
+| wish + Past Perfect | keçmişə peşmançılıq | I wish I hadn't said that.
+| wish + would | başqasının davranışından narazılıq | I wish you would stop interrupting.
+| If only… | daha güclü emosiya | If only I had known!
+## Nümunələr
+> If you had told me, I would have helped you. || Mənə desəydin, kömək edərdim.
+> I wish I had studied medicine. || Kaş tibb oxuyaydım.
+> If she hadn't missed the bus, she would be here now. || Avtobusu qaçırmasaydı, indi burada olardı.
+## Tipik səhvlər
+x If I would have known… || If I had known… || If hissəsində would yox.
+x I wish I have a car. || I wish I had a car. || wish-dən sonra bir addım keçmiş.
+x If I had studied, I would pass. (keçmiş imtahan) || …I would have passed. || Keçmiş nəticə — would have + V3.
+
+# deduction | must / might / can't (have done)
+- Ehtimal dərəcəsi: must (əminəm ki, bəli) · might / may / could (ola bilər) · can't (əminəm ki, yox).
+- İndi haqqında: She must be tired. He can't be at home.
+- Keçmiş haqqında: modal + have + V3: She must have forgotten. They can't have seen us.
+## Ehtimal şkalası
+| Dərəcə | İndi | Keçmiş
+| ~100% bəli | must be | must have been
+| ~50% | might / may / could be | might / may / could have been
+| ~100% yox | can't / couldn't be | can't / couldn't have been
+## Nümunələr
+> The lights are on. They must be at home. || İşıqlar yanır. Yəqin ki, evdədirlər.
+> He might be stuck in traffic. || Ola bilər ki, tıxacda qalıb.
+> She can't have finished already — she only started an hour ago. || Ola bilməz ki, artıq bitirsin — cəmi bir saat əvvəl başladı.
+> I must have left my keys in the car. || Yəqin açarlarımı maşında qoymuşam.
+## Tipik səhvlər
+x He mustn't be at home. (əminəm ki, yox) || He can't be at home. || Ehtimalda inkar — can't.
+x She must have forget. || She must have forgotten. || have + V3.
+
+# linkers | Bağlayıcılar: ziddiyyət, səbəb, nəticə, əlavə
+- Ziddiyyət: although / though + cümlə · despite / in spite of + isim / -ing · however (yeni cümlədə) · whereas (müqayisə).
+- Nəticə: therefore, as a result, consequently. Əlavə: moreover, furthermore, in addition.
+- Səbəb: because + cümlə, because of / due to + isim.
+## Forma
+| Bağlayıcı | Ardınca | Nümunə
+| although | tam cümlə | Although it was late, we kept working.
+| despite / in spite of | isim və ya -ing | Despite the rain, the event continued. / Despite being tired, she finished.
+| however | yeni cümlə, vergül | The plan is good. However, it is expensive.
+| whereas / while | müqayisə | City life is fast, whereas village life is calm.
+| therefore | nəticə | Costs rose; therefore, prices increased.
+| due to | isim | The flight was delayed due to fog.
+## Hedging (ehtiyatlı dil)
+Akademik yazıda kəskin iddia əvəzinə: It seems that… · This may suggest… · tend to · appear to · It is likely that… — This may indicate a connection.
+## Nümunələr
+> Although the results were positive, further research is needed. || Nəticələr müsbət olsa da, əlavə tədqiqat lazımdır.
+> Despite having little experience, she got the job. || Az təcrübəsi olmasına baxmayaraq, işi aldı.
+> The sample was small. Therefore, the results cannot be generalised. || Seçmə kiçik idi. Ona görə nəticələri ümumiləşdirmək olmaz.
+## Tipik səhvlər
+x Despite it was raining… || Although it was raining… / Despite the rain… || despite + cümlə olmaz.
+x However it is expensive, … || Although it is expensive, … || however iki cümləni birləşdirmir.
+x Despite of… || Despite… / In spite of… || «despite of» yoxdur.
+
+# debate | Müzakirə: fikir, razılaşma, etiraz
+- Fikir: I'd argue that… · It seems to me that… · I'm convinced that…
+- Razılaşma: I completely agree. · That's a good point. · Fair enough.
+- Etiraz (nəzakətlə): I see your point, but… · I'm not sure I agree. · With respect, I think…
+## İfadələr
+| Məqsəd | İfadələr
+| Güclü fikir | I strongly believe… · There's no doubt that…
+| Yumşaq fikir | I tend to think… · It might be argued that…
+| Qismən razılaşma | Up to a point. · That's true to some extent, but…
+| Etiraz | I'm afraid I disagree. · I see it differently. · That's not necessarily true.
+| Sözü kəsmək | Sorry to interrupt, but… · Can I just add something?
+| Arqument | Firstly… · Another point is… · The evidence suggests… · To sum up…
+## Nümunələr
+> I see your point, but I don't think remote work suits everyone. || Fikrini başa düşürəm, amma məncə, uzaqdan iş hamıya uyğun deyil.
+> That's true to some extent, but we also need to consider the costs. || Müəyyən qədər doğrudur, amma xərcləri də nəzərə almalıyıq.
+## Tipik səhvlər
+x I am agree with you. || I agree with you. || agree feldir.
+x You are wrong. (çox kəskin) || I see it a bit differently. || Peşəkar mühitdə yumşaq etiraz.
+
+# star | Müsahibə dili: STAR · güclü fellər
+- STAR: Situation (vəziyyət) → Task (vəzifə) → Action (nə etdin) → Result (nəticə).
+- Hekayə Past Simple ilə danışılır, «I» ilə — «we» yox: I organised, I negotiated.
+- Güclü fellər: led, managed, launched, improved, increased, reduced, resolved, negotiated.
+## STAR quruluşu
+| Hissə | Sual | Nümunə
+| Situation | Nə baş verirdi? | Our team was behind schedule on a client project.
+| Task | Sənin rolun nə idi? | I was responsible for getting it back on track.
+| Action | Konkret nə etdin? | I reorganised the tasks and held daily check-ins.
+| Result | Nəticə nə oldu? (rəqəmlə) | We delivered on time and the client renewed the contract.
+## Güclü fellər
+| Zəif | Güclü
+| I was responsible for sales | I increased sales by 20%
+| I helped with the event | I coordinated a 200-person event
+| I did social media | I grew our Instagram audience from 1k to 10k
+## Maaş və suallar
+What is the salary range for this role? · I'm looking for something in the range of… · Could you tell me more about the team? · What does success look like in the first six months?
+## Tipik səhvlər
+x We did a great job. (hər yerdə «we») || I led the team, and we delivered… || Sənin şəxsi töhfən görünməlidir.
+x I am responsible for… (keçmiş iş) || I was responsible for… || Keçmiş təcrübə — Past Simple.
+## Nümunələr
+> I was asked to reduce customer complaints, so I introduced a weekly feedback call. || Müştəri şikayətlərini azaltmaq tapşırıldı, ona görə həftəlik rəy zəngi tətbiq etdim.
+> As a result, complaints fell by 30% in three months. || Nəticədə şikayətlər üç ayda 30% azaldı.
+
+# passiveadv | Mürəkkəb passiv: have something done · It is said that…
+- have / get something done — işi başqasına gördürmək: I had my hair cut. We're getting the car repaired.
+- It is said / believed / reported that… — ümumi fikir: It is believed that the painting is fake.
+- Subyekt + is said to + fel: He is said to be the richest man. Modal + passiv: must be done, should be checked.
+## Forma
+| Quruluş | Nümunə | Mənası
+| have + obyekt + V3 | I had my phone repaired. | Telefonumu təmir etdirdim.
+| get + obyekt + V3 | You should get your eyes tested. | Gözlərini yoxlatdırmalısan.
+| It is said that… | It is said that he left the country. | Deyilir ki, o, ölkəni tərk edib.
+| be said to + fel | She is said to be very talented. | Deyilənə görə, çox istedadlıdır.
+| be thought to have + V3 | He is thought to have escaped. | Qaçdığı güman edilir.
+| modal + be + V3 | The form must be signed. | Forma imzalanmalıdır.
+## Nümunələr
+> We're having our flat painted next week. || Gələn həftə mənzilimizi boyatdırırıq.
+> It is reported that prices will rise. || Bildirilir ki, qiymətlər qalxacaq.
+> The documents should be submitted by Friday. || Sənədlər cümə gününədək təqdim edilməlidir.
+## Tipik səhvlər
+x I cut my hair at the barber's. || I had my hair cut. || Başqası etdisə — have something done.
+x It is said he to be… || He is said to be… / It is said that he is… || İki quruluşu qarışdırma.
+
+# phrasal | Phrasal verbs və idiomlar
+- Phrasal verb: fel + kiçik söz, mənası çox vaxt tamamilə dəyişir: look → look into (araşdırmaq).
+- Ayrıla bilənlər: put off the meeting = put the meeting off; əvəzlik ortada: put it off.
+- İdiomlar hərfi tərcümə edilmir: a piece of cake = çox asan.
+## İş üçün
+| Phrasal verb | Mənası
+| look into | araşdırmaq
+| put off | təxirə salmaq
+| come up with | (ideya) tapmaq
+| carry out | həyata keçirmək
+| set up | qurmaq, təşkil etmək
+| deal with | həll etmək, məşğul olmaq
+| follow up | sonradan əlaqə saxlamaq
+| run out of | tükənmək
+## İdiomlar
+| İdiom | Mənası
+| break the ice | tanışlıqda gərginliyi aradan qaldırmaq
+| a piece of cake | çox asan
+| hit the nail on the head | düz hədəfə vurmaq
+| on the same page | eyni fikirdə olmaq
+| the ball is in your court | qərar səndədir
+| cut corners | işi yarımçıq / ucuz yolla görmək
+## Nümunələr
+> We need to come up with a better solution. || Daha yaxşı həll yolu tapmalıyıq.
+> Let's put the meeting off until Monday. || Görüşü bazar ertəsinə qədər təxirə salaq.
+> The exam was a piece of cake. || İmtahan çox asan idi.
+## Tipik səhvlər
+x put off it || put it off || Əvəzlik ortada gəlir.
+x look after the problem (araşdırmaq) || look into the problem || look after = qayğısına qalmaq.
+
+# present | Təqdimatın dili · keçid ifadələri
+- Başlanğıc: Good morning, everyone. Today I'd like to talk about… · My presentation is divided into three parts.
+- Keçidlər: Let's move on to… · This brings me to… · As you can see on this slide…
+- Sonluq: To sum up… · Thank you for your attention. · I'm happy to take any questions.
+## Strukturu
+| Hissə | İfadələr
+| Giriş | I'm here today to… · I'll start by… · Then I'll… · Finally…
+| Keçid | Moving on to… · Let's now look at… · Turning to…
+| Vizuallar | This chart shows… · As you can see… · Notice how…
+| Vurğu | What's really important is… · I'd like to stress that…
+| Yekun | To summarise… · The key takeaway is… · In conclusion…
+| Suallar | That's a great question. · I'm not sure, but I'll find out. · Does that answer your question?
+## Nümunələr
+> Let's move on to the results of our survey. || Sorğumuzun nəticələrinə keçək.
+> As you can see, sales doubled in the second quarter. || Gördüyünüz kimi, ikinci rübdə satışlar iki dəfə artdı.
+## Tipik səhvlər
+x I will speak about… (hər cümlədə) || Today I'd like to talk about… || Daha təbii giriş.
+x Now I will say… || Let's move on to… || Peşəkar keçid ifadəsi.
+
+# causinv | Causative · inversion (Not only…)
+- Causative: make / let / have / get — başqasına iş gördürmək: The manager made us stay late. She let me leave.
+- make / let / have + obyekt + sadə fel; get + obyekt + to + fel: I got him to sign.
+- Inversion — vurğu üçün inkar sözü önə keçir, köməkçi fel subyektdən əvvəl gəlir: Not only did she lead the team, but she also…
+## Forma
+| Fel | Quruluş | Nümunə
+| make | make sb do | They made me wait.
+| let | let sb do | Let me explain.
+| have | have sb do | I'll have my assistant call you.
+| get | get sb to do | I got the team to agree.
+## Inversion
+| Adi | Inversion
+| She not only led the project, but… | Not only did she lead the project, but she also trained the staff.
+| I have never seen such a team. | Never have I seen such a team.
+| We rarely meet. | Rarely do we meet.
+## Tipik səhvlər
+x He made me to wait. || He made me wait. || make + sadə fel.
+x Not only she led… || Not only did she lead… || Inversion-da köməkçi fel önə keçir.
+## Nümunələr
+> The coach made us practise every morning. || Məşqçi bizi hər səhər məşq etdirirdi.
+> My parents let me choose my university. || Valideynlərim universitetimi seçməyə icazə verdilər.
+> Not only did he miss the deadline, but he also lost the files. || O, nəinki son tarixi qaçırdı, həm də faylları itirdi.
+
+# negotiate | Şərt variantları: provided, unless, as long as
+- provided (that) / providing — «şərtilə ki»: We'll agree provided you deliver on time.
+- as long as — «nə qədər ki, şərtilə»: You can borrow it as long as you return it.
+- unless = if not: We won't sign unless the price changes.
+## Forma
+| Bağlayıcı | Mənası | Nümunə
+| if | əgər | If you order 100, we'll give a discount.
+| unless | …mazsa | Unless you pay today, the offer expires.
+| provided / providing (that) | şərtilə ki | Provided the budget is approved, we'll start in May.
+| as long as | şərtilə ki | As long as quality stays high, we're happy.
+| on condition that | (rəsmi) şərti ilə | We agree on condition that…
+| suppose / supposing | fərz edək ki | Supposing we lowered the price, would you sign?
+## Danışıq ifadələri
+Would you be willing to…? · We could consider… if… · That's our final offer. · Let's meet halfway. · I'm afraid that's not acceptable.
+## Tipik səhvlər
+x Unless you don't pay… || Unless you pay… || unless özü inkardır.
+x provided you will deliver || provided you deliver || Şərt hissəsində will yox.
+## Nümunələr
+> We can offer a 10% discount provided that you sign a two-year contract. || İki illik müqavilə imzalasanız, 10% endirim təklif edə bilərik.
+> Unless we receive payment by Friday, the order will be cancelled. || Cümə gününədək ödəniş almasaq, sifariş ləğv ediləcək.
+
+# verbmean | Gerund / infinitive: məna dəyişən fellər
+- stop doing (dayandırmaq) — stop to do (bir şey etmək üçün dayanmaq).
+- remember doing (etdiyini xatırlamaq) — remember to do (etməyi unutmamaq).
+- try doing (sınaq üçün etmək) — try to do (cəhd etmək, çətin iş).
+## Cədvəl
+| Fel | + -ing | + to + fel
+| stop | I stopped smoking. (siqareti atdım) | I stopped to smoke. (siqaret çəkmək üçün dayandım)
+| remember | I remember meeting her. (görüşdüyümü xatırlayıram) | Remember to call her. (zəng etməyi unutma)
+| forget | I'll never forget visiting Rome. | Don't forget to lock the door.
+| try | Try restarting the phone. (yoxla, bəlkə kömək etdi) | I tried to open the door. (cəhd etdim, alınmadı)
+| regret | I regret saying that. (dediyimə peşmanam) | We regret to inform you… (təəssüf ki, bildiririk)
+| go on | She went on talking. (danışmağa davam etdi) | She went on to become CEO. (sonra CEO oldu)
+## Tipik səhvlər
+x I remember to lock the door yesterday. || I remember locking the door. || Keçmişi xatırlamaq — -ing.
+x Stop to talk! (danışmayın) || Stop talking! || Dayandırmaq — -ing.
+## Nümunələr
+> I'll never forget meeting you for the first time. || Səninlə ilk dəfə görüşdüyümü heç vaxt unutmaram.
+> On the way home, we stopped to buy some bread. || Evə gedərkən çörək almaq üçün dayandıq.
+> If the app freezes, try clearing the cache. || Tətbiq donarsa, keşi təmizləməyə çalış.
+
+# hedging | Hedging: may, appear, tend to · passiv
+- Elmi dildə kəskin iddia əvəzinə ehtiyatlı formalar: The results suggest… (sübut edir yox).
+- Modal: may, might, could. Fellər: appear, seem, tend, suggest, indicate.
+- Passiv elmi mətnin əsas üslubudur: The samples were analysed.
+## Güclü → ehtiyatlı
+| Güclü | Ehtiyatlı
+| This proves that… | This suggests / indicates that…
+| X causes Y. | X may contribute to Y.
+| People are lazy. | People tend to prefer convenience.
+| It is true that… | It appears that… / It is likely that…
+## Nümunələr
+> The findings suggest that sleep may affect memory. || Nəticələr göstərir ki, yuxu yaddaşa təsir edə bilər.
+> Older participants tended to score higher. || Yaşlı iştirakçılar daha yüksək bal toplamağa meyilli idi.
+> The data were collected over six months. || Məlumatlar altı ay ərzində toplandı.
+## Tipik səhvlər
+x This proves coffee is healthy. (bir tədqiqat) || This suggests coffee may have health benefits. || Elmdə tək tədqiqat «sübut» deyil.
+
+# futureadv | Gələcək formaları: will be doing, will have done
+- Future Continuous (will be + -ing) — gələcəkdə müəyyən anda davam edən iş: This time tomorrow I'll be flying.
+- Future Perfect (will have + V3) — gələcəkdə müəyyən vaxta qədər bitmiş iş: By 2030, we will have reduced emissions.
+- by — «…-a qədər», gələcək perfect-in siqnalı.
+## Forma
+| Zaman | Quruluş | Nümunə
+| Future Simple | will + fel | Temperatures will rise.
+| Future Continuous | will be + V-ing | In 2050, people will be living longer.
+| Future Perfect | will have + V3 | By the end of the year, I will have finished my thesis.
+## Nümunələr
+> Don't call at 8 — I'll be having dinner. || 8-də zəng etmə — şam edəcəyəm (edirəm olacaq).
+> By 2040, many glaciers will have melted. || 2040-a qədər bir çox buzlaq əriyib qurtaracaq.
+## Tipik səhvlər
+x By next year I will finish. (nəticə vurğusu) || By next year I will have finished. || by + gələcək nöqtə → Future Perfect.
+
+# reportverbs | Reporting verbs: claim, deny, admit
+- Hər fel öz quruluşunu tələb edir: claim (that), deny + -ing, admit + -ing / that, refuse + to.
+- Bu fellər mənbənin mövqeyini göstərir — media savadlılığında vacibdir.
+- claim — iddia (sübutsuz ola bilər), state — rəsmi bildirmək, reveal — üzə çıxarmaq.
+## Quruluşlar
+| Quruluş | Fellər | Nümunə
+| verb + that | claim, state, explain, admit, argue | The minister claimed that the economy was growing.
+| verb + -ing | deny, admit, recommend, suggest | He denied taking the money.
+| verb + to + fel | refuse, agree, promise, threaten | They refused to comment.
+| verb + sb + to + fel | urge, warn, advise, persuade | Experts urged people to stay inside.
+| verb + sb + of + -ing | accuse | She accused him of lying.
+## Nümunələr
+> The company denied using customer data. || Şirkət müştəri məlumatlarından istifadə etdiyini inkar etdi.
+> Scientists warned that the situation could worsen. || Alimlər vəziyyətin pisləşə biləcəyini xəbərdar etdilər.
+## Tipik səhvlər
+x He denied to take… || He denied taking… || deny + -ing.
+x She suggested me to go. || She suggested that I (should) go. || suggest + sb + to işlənmir.
+
+# mixedbiz | Mixed conditionals · biznes dili
+- Keçmiş qərar → indiki nəticə: If we had invested earlier, we would be profitable now.
+- İndiki xüsusiyyət → keçmiş nəticə: If I weren't so cautious, I would have started a business years ago.
+- Biznes planı: target market, revenue, cash flow, break even, scale up.
+## Forma
+| Növ | If | Nəticə
+| keçmiş → indi | had + V3 | would + fel
+| indi → keçmiş | Past Simple | would have + V3
+## Biznes lüğəti
+| Termin | Mənası
+| start-up | yeni yaranmış şirkət
+| revenue | gəlir (dövriyyə)
+| profit / loss | mənfəət / zərər
+| break even | xərcləri ödəmək (sıfıra çıxmaq)
+| cash flow | pul axını
+| scale up | böyümək, genişlənmək
+| pitch | investorlara təqdimat
+## Nümunələr
+> If we hadn't tested the idea, we would be in trouble now. || İdeyanı yoxlamasaydıq, indi çətin vəziyyətdə olardıq.
+> We expect to break even in the second year. || İkinci ildə xərcləri ödəyəcəyimizi gözləyirik.
+
+# rev4 | B2 təkrarı
+- Şərtlər: Third (keçmiş xəyal), Mixed (keçmiş ↔ indi), wish / if only.
+- Modal nəticə: must / might / can't have + V3.
+- Passiv quruluşlar, inversion, reporting verbs.
+## Xəritə
+| Struktur | Nümunə
+| Third Conditional | If I had known, I would have come.
+| Mixed | If I had studied law, I would be a lawyer now.
+| wish | I wish I had more free time.
+| Modal perfect | She must have missed the train.
+| Causative | We had the system upgraded.
+| It is said that | It is believed that the project will succeed.
+| Inversion | Never have I seen such results.
+| Reporting verbs | He admitted making a mistake.
+## Nümunələr
+> If I had known about the meeting, I would have prepared better. || Görüşdən xəbərim olsaydı, daha yaxşı hazırlaşardım.
+> Rarely do we receive such positive feedback. || Nadir hallarda belə müsbət rəy alırıq.
+

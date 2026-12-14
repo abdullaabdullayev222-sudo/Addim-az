@@ -1,0 +1,323 @@
+# pastreg | Past Simple: qaydalı fellər · did
+- Keçmişdə bitmiş iş: I worked yesterday. Qaydalı fellərə -ed əlavə olunur.
+- İnkar: didn't + felin sadə forması: I didn't work.
+- Sual: Did + kim + fel? Did you watch the match?
+## Nə vaxt işlənir?
+Keçmişdə müəyyən vaxtda başlayıb bitmiş hərəkətlər üçün: yesterday, last week, two days ago, in 2020. Azərbaycan dilindəki «-dı, -di» (işlədim, baxdı) əksər hallarda bu zamana uyğun gəlir.
+## Forma
+| | Təsdiq | İnkar | Sual
+| Bütün şəxslər | She worked. | She didn't work. | Did she work?
+## -ed yazılışı və tələffüzü
+| Qayda | Nümunə
+| Adi hal: +ed | work → worked, play → played
+| Sonda -e: +d | like → liked, dance → danced
+| Samit + y: y → ied | study → studied, try → tried
+| Qısa söz: samit qoşalaşır | stop → stopped, plan → planned
+| Tələffüz /t/ | worked, watched, stopped
+| Tələffüz /d/ | played, lived, opened
+| Tələffüz /ɪd/ (t, d-dən sonra) | wanted, needed, visited
+## Nümunələr
+> I visited my grandparents last weekend. || Keçən həftəsonu nənəmgilə baş çəkdim.
+> We didn't watch TV yesterday. || Dünən televizora baxmadıq.
+> Did you call her? — Yes, I did. || Ona zəng etdin? — Bəli.
+> She studied for three hours. || O, üç saat dərs oxudu.
+## Tipik səhvlər
+x I didn't worked. || I didn't work. || «didn't»-dən sonra fel sadə qalır.
+x Did you watched…? || Did you watch…? || Keçmiş zaman artıq «did»-dədir.
+x I watch a film yesterday. || I watched a film yesterday. || -ed unudulmamalıdır.
+
+# pastirr | Past Simple: qaydasız fellər
+- Çox işlənən fellərin keçmişi -ed ilə deyil, xüsusi formadadır: go → went, see → saw.
+- İnkar və sualda yenə did / didn't + sadə forma: I didn't go. Did you see it?
+- Ən vacib 30-40 qaydasız feli əzbər bilmək lazımdır.
+## Ən çox işlənən qaydasız fellər
+| Fel | Keçmiş | Mənası
+| go | went | getmək
+| come | came | gəlmək
+| see | saw | görmək
+| eat | ate | yemək
+| drink | drank | içmək
+| buy | bought | almaq
+| take | took | götürmək
+| make | made | düzəltmək
+| get | got | almaq, olmaq
+| have | had | malik olmaq
+| do | did | etmək
+| say | said | demək
+| tell | told | danışmaq
+| write | wrote | yazmaq
+| fly | flew | uçmaq
+| leave | left | tərk etmək
+| find | found | tapmaq
+| think | thought | düşünmək
+## Nümunələr
+> Last summer we went to Gabala. || Keçən yay Qəbələyə getdik.
+> I saw a great film on Saturday. || Şənbə günü əla bir film gördüm.
+> She bought a new dress. || O, yeni paltar aldı.
+> We didn't take any photos. || Heç şəkil çəkmədik.
+## Tipik səhvlər
+x I goed to the market. || I went to the market. || go qaydasızdır.
+x Did you went…? || Did you go…? || Sualda forma sadə qalır.
+x I didn't saw him. || I didn't see him. || didn't + sadə forma.
+
+# comp | Müqayisə: -er / the -est
+- Qısa sifətlər: -er (müqayisə), the -est (ən): cheap → cheaper → the cheapest.
+- Uzun sifətlər: more / the most: expensive → more expensive → the most expensive.
+- Müqayisədə «than» işlənir: This phone is cheaper than that one.
+## Forma
+| Sifət | Müqayisə | Üstünlük
+| cheap (1 heca) | cheaper | the cheapest
+| big (sait+samit) | bigger | the biggest
+| happy (-y) | happier | the happiest
+| modern (2+ heca) | more modern | the most modern
+| good | better | the best
+| bad | worse | the worst
+| far | further | the furthest
+## Bərabərlik
+as … as — eyni dərəcədə: She is as tall as her brother. · not as … as — o qədər deyil: This bag isn't as expensive as that one.
+## Nümunələr
+> Baku is bigger than Ganja. || Bakı Gəncədən böyükdür.
+> This is the best restaurant in the city. || Bu, şəhərin ən yaxşı restoranıdır.
+> Online shopping is more convenient. || Onlayn alış-veriş daha rahatdır.
+> It's the most expensive car in the shop. || Bu, mağazadakı ən bahalı maşındır.
+## Tipik səhvlər
+x more cheaper || cheaper || İki formanı birləşdirmə.
+x She is taller that me. || She is taller than me. || than — «-dan, -dən».
+x the most good || the best || good qaydasızdır.
+
+# future | Gələcək: be going to · Present Continuous
+- be going to — qərar verilmiş plan, niyyət: I'm going to learn to drive.
+- Present Continuous — vaxtı və yeri razılaşdırılmış görüş: I'm meeting Anar at 6.
+- be going to — gözlə görünən əlamətə əsaslanan proqnoz: Look, it's going to rain.
+## Fərq
+| Quruluş | Nə vaxt | Nümunə
+| be going to | qərar verilib, amma təşkil olunmaya bilər | I'm going to save money.
+| Present Continuous | dəqiq vaxtı, yeri, bileti var | We're flying to Istanbul on Friday.
+| will | danışan anda verilən qərar, ümumi proqnoz | I'll help you.
+## Nümunələr
+> What are you doing this weekend? || Bu həftəsonu nə edirsən?
+> I'm going to start a new course. || Yeni kursa başlayacağam.
+> She's having a party on Saturday. || Şənbə günü ziyafət verir.
+> Be careful! You're going to fall! || Ehtiyatlı ol! Yıxılacaqsan!
+## Tipik səhvlər
+x I go to meet her tomorrow. || I'm meeting her tomorrow. || Planlar üçün Present Simple yox.
+x I'm going to going. || I'm going to go. || going to + sadə fel.
+
+# should | should / shouldn't
+- should — məsləhət: You should drink more water.
+- shouldn't — etməmək məsləhəti: You shouldn't eat late at night.
+- Sual: Should I…? — Nə edim? What should I do?
+## Nə vaxt işlənir?
+«should» Azərbaycan dilindəki «-malısan, yaxşı olar ki» mənasını verir — amma məcburiyyət deyil, tövsiyədir. Daha güclü və rəsmi məsləhət üçün «ought to» (B1), məcburiyyət üçün «must / have to» işlənir.
+## Forma
+| | Təsdiq | İnkar | Sual
+| Bütün şəxslər | You should rest. | You shouldn't worry. | Should I call a doctor?
+## Nümunələr
+> You look tired. You should go to bed early. || Yorğun görünürsən. Tez yatmalısan.
+> You shouldn't take antibiotics without a prescription. || Reseptsiz antibiotik qəbul etməməlisən.
+> Should I see a doctor? || Həkimə getməliyəm?
+> I think you should talk to her. || Məncə, onunla danışmalısan.
+## Tipik səhvlər
+x You should to rest. || You should rest. || Modal feldən sonra «to» işlənmir.
+x She shoulds… || She should… || Modal fellər -s almır.
+## Yumşaq məsləhət
+Why don't you…? · If I were you, I'd… · It's a good idea to… — Why don't you take a break?
+
+# pp | Present Perfect: ever / never / just / yet
+- have / has + V3 (üçüncü forma): I have visited London. She has finished.
+- Həyat təcrübəsi (vaxt göstərmədən): Have you ever been to Paris?
+- Nəticəsi indi əhəmiyyətli olan yaxın keçmiş: I've just eaten. Have you done it yet?
+## Nə vaxt işlənir?
+Present Perfect keçmişi indiki anla bağlayır. Vaxtı dəqiq demirik — vacib olan nəticə və ya təcrübədir. Azərbaycan dilində «-mışam» (görmüşəm, olmuşam) bu mənaya yaxındır. Dəqiq keçmiş vaxt (yesterday, in 2019, last week) deyiriksə — Past Simple!
+## Forma
+| | Təsdiq | İnkar | Sual
+| I / you / we / they | I have (I've) seen | I haven't seen | Have you seen?
+| he / she / it | she has (she's) seen | she hasn't seen | Has she seen?
+## Siqnal sözləri
+| Söz | Mənası | Yeri
+| ever | heç (sualda) | Have you ever…?
+| never | heç vaxt | I've never…
+| just | indicə | I've just finished.
+| already | artıq | She's already left.
+| yet | hələ (inkar), artıq (sual) | sonda: I haven't eaten yet.
+## Present Perfect yoxsa Past Simple?
+| Present Perfect | Past Simple
+| I've been to Paris. (nə vaxt — vacib deyil) | I went to Paris in 2022. (dəqiq vaxt)
+| She has lost her keys. (indi yoxdur) | She lost her keys yesterday.
+## Nümunələr
+> Have you ever eaten sushi? — No, I've never tried it. || Heç suşi yemisən? — Xeyr, heç vaxt dadmamışam.
+> I've just finished my homework. || Ev tapşırığımı indicə bitirdim.
+> He hasn't called me yet. || O, hələ mənə zəng etməyib.
+## Tipik səhvlər
+x I have seen him yesterday. || I saw him yesterday. || Dəqiq keçmiş vaxt — Past Simple.
+x Did you ever be in London? || Have you ever been to London? || Təcrübə — Present Perfect; «been to».
+x She have finished. || She has finished. || he / she / it → has.
+
+# must | must / have to
+- must — danışanın öz fikrincə vacib olan və ya qayda: I must study harder. You must wear a seatbelt.
+- have to — xarici məcburiyyət: I have to work on Saturdays.
+- mustn't — qadağa! don't have to — məcburi deyil (lazım deyil).
+## Ən vacib fərq
+| Forma | Mənası | Nümunə
+| mustn't | QADAĞANDIR | You mustn't smoke here. (siqaret çəkmək olmaz)
+| don't have to | LAZIM DEYİL | You don't have to come. (gəlməyə bilərsən)
+## Forma
+| | Təsdiq | İnkar | Sual
+| must | I must go. | I mustn't go. | Must I go?
+| have to | She has to go. | She doesn't have to go. | Does she have to go?
+| keçmiş | I had to go. | I didn't have to go. | Did you have to go?
+## Nümunələr
+> Students must arrive on time. || Tələbələr vaxtında gəlməlidir.
+> I have to get up early tomorrow. || Sabah tez durmalıyam.
+> You mustn't use your phone during the exam. || İmtahanda telefondan istifadə etmək olmaz.
+> We don't have to wear a uniform. || Forma geyinmək məcburi deyil.
+## Tipik səhvlər
+x I musted… || I had to… || must-un keçmişi yoxdur — had to.
+x She must to go. || She must go. || must + sadə fel.
+x You mustn't come (lazım deyil mənasında). || You don't have to come. || mustn't = qadağa.
+
+# pastcont | Past Continuous · when / while
+- was / were + fel-ing — keçmişdə müəyyən anda davam edən iş: At 8 pm I was watching TV.
+- Uzun iş + qısa iş: I was cooking when the phone rang.
+- while — iki paralel uzun iş: While I was reading, she was sleeping.
+## Forma
+| | Təsdiq | İnkar | Sual
+| I / he / she / it | I was working | I wasn't working | Was he working?
+| you / we / they | they were working | they weren't working | Were they working?
+## when və while
+| Söz | Ardınca adətən | Nümunə
+| when | qısa iş (Past Simple) | I was walking when I saw him.
+| while | uzun iş (Past Continuous) | While I was walking, I saw him.
+## Nümunələr
+> What were you doing at 10 last night? || Dünən gecə saat 10-da nə edirdin?
+> It was raining when we left the house. || Evdən çıxanda yağış yağırdı.
+> While she was studying, her brother was playing games. || O dərs oxuyarkən qardaşı oyun oynayırdı.
+## Tipik səhvlər
+x When I watched TV, the light went off. (davam edən iş) || When I was watching TV, the light went off. || Uzun, davam edən fon — Past Continuous.
+x I was know the answer. || I knew the answer. || «know» davamlı formada işlənmir.
+
+# psvspc | Present Simple və Present Continuous
+- Present Simple — daimi iş, vərdiş: I work in a bank.
+- Present Continuous — indi və ya müvəqqəti: I'm working on a big project this month.
+- Vəziyyət felləri (know, like, need, want) adətən Simple-da qalır.
+## Müqayisə
+| Present Simple | Present Continuous
+| She teaches English. (peşəsi) | She's teaching a class now.
+| I live in Baku. (daimi) | I'm living with friends this summer.
+| What do you do? (peşən nədir?) | What are you doing? (indi nə edirsən?)
+## Nümunələr
+> He usually works from the office, but today he's working from home. || Adətən ofisdən işləyir, amma bu gün evdən işləyir.
+> What do you do? — I'm a nurse. || Nə işləyirsən? — Tibb bacısıyam.
+## Tipik səhvlər
+x I am working in a bank for five years. || I have worked / I work in a bank. || Daimi iş — Simple (və ya Present Perfect).
+x What do you do now? (indi nə edirsən) || What are you doing now? || İndiki an — Continuous.
+
+# could | could / couldn't
+- Keçmişdə bacarıq: When I was young, I could run fast.
+- Nəzakətli xahiş: Could you help me, please?
+- Ehtimal: It could be true. (Doğru ola bilər.)
+## Forma
+| | Təsdiq | İnkar | Sual
+| Bütün şəxslər | I could swim. | I couldn't swim. | Could you swim?
+## Nümunələr
+> I couldn't open the file. || Faylı aça bilmədim.
+> Could you send me the link? || Linki mənə göndərə bilərsiniz?
+> We could meet online tomorrow. || Sabah onlayn görüşə bilərik. (təklif)
+## Tipik səhvlər
+x I could to go. || I could go. || could + sadə fel.
+x Could you to help me? || Could you help me? || «to» işlənmir.
+## Yadda saxla
+Keçmişdə bir dəfəlik bacarılan konkret iş üçün «was able to / managed to» daha düzgündür: The fire was big, but everyone was able to escape.
+
+# few | a few / a little · a lot of
+- a few — sayılanla «bir neçə»: a few eggs. a little — sayılmayanla «bir az»: a little sugar.
+- a lot of / lots of — hər ikisi ilə «çox»: a lot of tomatoes, a lot of oil.
+- few / little (a olmadan) — mənfi məna: «çox az, demək olar ki, yox».
+## Forma
+| | Sayılan | Sayılmayan
+| çox | many, a lot of | much, a lot of
+| bir az | a few | a little
+| çox az (mənfi) | few | little
+## Nümunələr
+> Add a little salt and a few onions. || Bir az duz və bir neçə soğan əlavə et.
+> I have a lot of work today. || Bu gün çoxlu işim var.
+> Few people came to the meeting. || İclasa çox az adam gəldi.
+> There's little time left. || Az vaxt qalıb.
+## Tipik səhvlər
+x a few water || a little water || water sayılmır.
+x a little apples || a few apples || apples sayılır.
+## Resept dili
+Əmr cümlələri ilə yazılır: Chop the onions. Add the rice. Cook for 20 minutes. Serve hot.
+
+# adv | Zərflər: quickly, carefully
+- Zərf feli təsvir edir (necə?): She speaks slowly. Sifət isə ismi: She is a slow speaker.
+- Əksər zərflər sifət + -ly: quick → quickly, careful → carefully, happy → happily.
+- Qaydasız: good → well, fast → fast, hard → hard, late → late.
+## Forma
+| Sifət | Zərf
+| quick | quickly
+| careful | carefully
+| easy | easily
+| good | well
+| fast | fast
+| hard | hard (hardly — «çətin ki, demək olar ki»)
+## Nümunələr
+> Please drive carefully. || Zəhmət olmasa, ehtiyatla sür.
+> He speaks English very well. || O, ingiliscə çox yaxşı danışır.
+> She works hard. || O, çox çalışır.
+> I'm sorry, I didn't mean to hurt you. || Bağışla, səni incitmək istəmədim.
+## Tipik səhvlər
+x He speaks English very good. || He speaks English very well. || Fel — zərf (well).
+x I feel badly. || I feel bad. || feel, look, seem, be-dən sonra sifət işlənir.
+## Üzr istəmək
+I'm sorry for being late. · I apologise. · It was my fault. · It won't happen again. — Cavab: That's OK. / Don't worry about it.
+
+# ppps | Present Perfect və Past Simple
+- Present Perfect — vaxtsız təcrübə və nəticə: I've seen this film twice.
+- Past Simple — dəqiq vaxt və ya bitmiş dövr: I saw it last week.
+- Söhbət çox vaxt Present Perfect ilə başlayır, detallar Past Simple ilə gəlir.
+## Müqayisə
+| Present Perfect | Past Simple
+| Have you seen the new Marvel film? | When did you see it? Did you like it?
+| I've read this book. | I read it in summer.
+| She has written three songs. (karyera davam edir) | Mozart wrote 600 pieces. (həyatı bitib)
+## Fikir bildirmək
+I think it's… · In my opinion… · I really liked… because… · It wasn't my cup of tea. · I'd recommend it.
+## Nümunələr
+> Have you heard their new song? — Yes, I heard it yesterday. || Onların yeni mahnısını eşitmisən? — Bəli, dünən eşitdim.
+> I've never been to a concert. || Heç vaxt konsertdə olmamışam.
+## Tipik səhvlər
+x I've watched it last night. || I watched it last night. || last night — dəqiq vaxt.
+
+# will | will (proqnoz, qərar, söz)
+- will + fel — proqnoz (fikir): I think it will be hot tomorrow.
+- Danışan anda verilən qərar: I'm cold. — I'll close the window.
+- Söz və təklif: I'll help you. I won't tell anyone.
+## Forma
+| | Təsdiq | İnkar | Sual
+| Bütün şəxslər | It will (it'll) rain. | It won't rain. | Will it rain?
+## Nümunələr
+> Scientists say temperatures will rise. || Alimlər deyir ki, temperatur artacaq.
+> I think plastic bags will disappear. || Məncə, plastik paketlər yox olacaq.
+> Don't worry, I'll call you later. || Narahat olma, sonra zəng edəcəyəm.
+## Tipik səhvlər
+x I will to go. || I will go. || will + sadə fel.
+x It will raining. || It will rain. || Sadə forma.
+x I won't probably come. || I probably won't come. || probably will-dən sonra (I'll probably come), won't-dan isə əvvəl gəlir.
+
+# rev2 | A2 təkrarı
+- Keçmiş: Past Simple (bitmiş), Past Continuous (fon), Present Perfect (təcrübə).
+- Gələcək: be going to (plan), Present Continuous (görüş), will (proqnoz, ani qərar).
+- Müqayisə: -er / more, the -est / the most.
+## Zamanların xəritəsi
+| Məqsəd | Zaman | Nümunə
+| Vərdiş | Present Simple | I usually cycle to work.
+| İndi | Present Continuous | I'm writing an email.
+| Bitmiş keçmiş | Past Simple | I moved to Baku in 2021.
+| Keçmişdə fon | Past Continuous | I was living in Sumgait then.
+| Təcrübə | Present Perfect | I've visited five countries.
+| Plan | be going to | I'm going to apply for a master's.
+| Proqnoz | will | It'll be a great year.
+## Nümunələr
+> The most memorable trip was to Sheki. We went there in 2023. || Ən yaddaqalan səfər Şəkiyə idi. Ora 2023-də getdik.
+> While we were walking in the old town, it started to rain. || Köhnə şəhərdə gəzərkən yağış başladı.

@@ -1,0 +1,258 @@
+# forsince | Present Perfect · for / since · Present Perfect Continuous
+- Keçmişdə başlayıb indi də davam edən vəziyyət: I have lived here for five years.
+- for — müddət (for two hours, for a year); since — başlanğıc nöqtəsi (since 2020, since Monday).
+- Davam edən fəaliyyət üçün Present Perfect Continuous: I've been studying since 9 am.
+## Nə vaxt işlənir?
+Azərbaycan dilində «Beş ildir burada yaşayıram» deyirik — indiki zamanla. İngilis dilində isə bu fikir Present Perfect ilə verilir, çünki hərəkət keçmişdə başlayıb indiyə qədər gəlir. «I live here for five years» — səhvdir!
+## Forma
+| Zaman | Quruluş | Nümunə
+| Present Perfect | have / has + V3 | I've known her for ten years.
+| Present Perfect Continuous | have / has + been + V-ing | She's been working here since May.
+## for və since
+| for + müddət | since + başlanğıc
+| for three days | since Monday
+| for a long time | since 2019
+| for ages | since I was a child
+## Simple yoxsa Continuous?
+| Present Perfect Simple | Present Perfect Continuous
+| nəticə, say: I've written three emails. | proses, müddət: I've been writing emails all morning.
+| vəziyyət felləri: I've known him for years. | fəaliyyət: I've been waiting for an hour.
+## Nümunələr
+> How long have you been learning English? || Neçə vaxtdır ingiliscə öyrənirsən?
+> I've worked as a teacher since 2018. || 2018-dən müəllim işləyirəm.
+> You look tired. — Yes, I've been running. || Yorğun görünürsən. — Bəli, qaçırdım.
+## Tipik səhvlər
+x I live here since 2015. || I've lived here since 2015. || İndiyə qədər davam edən — Present Perfect.
+x I've been knowing him for years. || I've known him for years. || know davamlı formada işlənmir.
+x for 2020 / since two years || since 2020 / for two years || Nöqtə — since, müddət — for.
+
+# willgoing | will və going to · when / as soon as
+- will — ani qərar, proqnoz (fikir), söz: I'll call you. It will probably rain.
+- going to — əvvəlcədən verilmiş qərar və aydın əlamət: I'm going to apply. Look — it's going to rain.
+- Gələcək vaxt bildirən when, as soon as, before, after, until-dən sonra İNDİKİ zaman işlənir: I'll call you when I arrive.
+## Müqayisə
+| will | be going to
+| Ani qərar: The phone is ringing. — I'll get it. | Plan: I'm going to buy a laptop next month.
+| Fikir, proqnoz: I think she'll win. | Əlamət: The sky is dark — it's going to rain.
+| Söz, təklif: I'll help you. | Niyyət: We're going to get married.
+## Zaman budaq cümlələri
+| Səhv | Düzgün
+| When I will finish, I'll call you. | When I finish, I'll call you.
+| As soon as she will arrive… | As soon as she arrives…
+## Nümunələr
+> I'll send you the file as soon as I get home. || Evə çatan kimi faylı sənə göndərərəm.
+> She's going to study abroad next year. || O, gələn il xaricdə oxuyacaq.
+> Don't worry, I won't forget. || Narahat olma, unutmaram.
+## Tipik səhvlər
+x I call you tomorrow. (söz verirəm) || I'll call you tomorrow. || Söz və ani qərar — will.
+x before you will leave || before you leave || Zaman bağlayıcısından sonra will işlənmir.
+
+# cond12 | First və Second Conditional
+- First Conditional — real ehtimal: If it rains, we will stay home.
+- Second Conditional — xəyali, indiki/gələcək qeyri-real vəziyyət: If I had money, I would travel.
+- If hissəsində will / would işlənmir!
+## Forma
+| Növ | If hissəsi | Nəticə | Mənası
+| Zero | Present Simple | Present Simple | ümumi həqiqət: If you heat ice, it melts.
+| First | Present Simple | will + fel | real ehtimal: If you study, you'll pass.
+| Second | Past Simple | would + fel | xəyali: If I were rich, I'd buy a house.
+## Second Conditional-da «were»
+Rəsmi və düzgün ingiliscədə bütün şəxslərlə «were» işlənir: If I were you, I would accept the offer. (Mən sənin yerinə olsaydım…) Danışıqda «If I was» da eşidilir.
+## unless
+unless = if … not: You won't pass unless you study. (Oxumasan, keçməyəcəksən.)
+## Nümunələr
+> If you leave now, you'll catch the bus. || İndi çıxsan, avtobusa çatarsan.
+> If I spoke French, I would move to Paris. || Fransızca danışsaydım, Parisə köçərdim.
+> What would you do if you lost your job? || İşini itirsəydin nə edərdin?
+## Tipik səhvlər
+x If it will rain, we'll stay. || If it rains, we'll stay. || If hissəsində will yox.
+x If I would have time, I would help. || If I had time, I would help. || If hissəsində would yox.
+x If I am you… || If I were you… || Xəyali məsləhət — Second.
+
+# passive | Passiv (indiki və keçmiş)
+- Passiv: işi görən yox, iş özü vacib olanda: The bridge was built in 1990.
+- Forma: be + V3. Present: is / are made. Past: was / were made.
+- İşi görən «by» ilə göstərilə bilər: The book was written by Nizami.
+## Nə vaxt işlənir?
+Xəbərlərdə, elmi və rəsmi mətnlərdə, iş görən naməlum və ya vacib olmayanda: «Telefonum oğurlandı» — My phone was stolen. Azərbaycan dilindəki «-ıl, -il, -ın, -in» (tikildi, yazılır) passivinə uyğundur.
+## Forma
+| Zaman | Aktiv | Passiv
+| Present Simple | They make cars here. | Cars are made here.
+| Past Simple | Someone stole my bike. | My bike was stolen.
+| Present Perfect | They have opened a new mall. | A new mall has been opened.
+| will | They will announce the results. | The results will be announced.
+| can | You can download it. | It can be downloaded.
+## Nümunələr
+> English is spoken all over the world. || İngilis dilində bütün dünyada danışılır.
+> The match was cancelled because of the rain. || Oyun yağışa görə ləğv edildi.
+> Three people were injured in the accident. || Qəzada üç nəfər yaralandı.
+> The winners will be announced tomorrow. || Qaliblər sabah elan olunacaq.
+## Tipik səhvlər
+x The house built in 1950. || The house was built in 1950. || «be» buraxılmamalıdır.
+x The letter was wrote. || The letter was written. || V3 forması lazımdır.
+x It was happened. || It happened. || happen, arrive, die kimi fellər passiv olmur.
+
+# gerinf | Gerund və infinitive
+- Bəzi fellərdən sonra -ing gəlir: enjoy, finish, avoid, mind, suggest — I enjoy reading.
+- Bəzilərindən sonra to + fel: want, decide, hope, plan, agree, need — I decided to apply.
+- Ön sözdən sonra həmişə -ing: I'm interested in working here.
+## Siyahılar
+| -ing ilə | to + fel ilə
+| enjoy, finish, avoid, mind, suggest, consider, keep, practise, miss, can't stand | want, need, decide, hope, plan, agree, promise, refuse, manage, would like, afford
+| ön sözlərdən sonra: good at, interested in, look forward to, before, after | sifətlərdən sonra: happy to, easy to, ready to
+## Nümunələr
+> I'm looking forward to hearing from you. || Cavabınızı səbirsizliklə gözləyirəm.
+> I'd like to apply for the position of marketing assistant. || Marketinq assistenti vəzifəsinə müraciət etmək istərdim.
+> She avoided answering the question. || O, suala cavab verməkdən yayındı.
+> I'm good at working in a team. || Komandada işləməyi bacarıram.
+## Tipik səhvlər
+x I enjoy to read. || I enjoy reading. || enjoy + -ing.
+x I look forward to hear from you. || I look forward to hearing from you. || Burada «to» ön sözdür → -ing.
+x I decided applying. || I decided to apply. || decide + to.
+## Motivasiya məktubu
+I am writing to apply for… · I have experience in… · I am particularly interested in… · I would welcome the opportunity to… · I look forward to hearing from you.
+
+# reported | Reported speech (dolayı nitq)
+- Başqasının sözünü ötürərkən zaman bir addım keçmişə gedir: «I'm tired» → She said she was tired.
+- say — kimə dediyimizi göstərmir; tell — mütləq kimə: He told me that…
+- Suallar: He asked if / whether I was ready. She asked where I lived. (söz sırası düz)
+## Zamanların dəyişməsi
+| Birbaşa nitq | Dolayı nitq
+| Present Simple: «I work here.» | Past Simple: he said he worked there.
+| Present Continuous: «I'm leaving.» | Past Continuous: she said she was leaving.
+| Past Simple / Present Perfect: «I saw it.» | Past Perfect: he said he had seen it.
+| will: «I'll help.» | would: she said she would help.
+| can: «I can come.» | could: he said he could come.
+## Söz dəyişiklikləri
+now → then · today → that day · tomorrow → the next day · yesterday → the day before · here → there · this → that
+## Nümunələr
+> «I'm busy,» Anar said. → Anar said (that) he was busy. || Anar məşğul olduğunu dedi.
+> She told me she would call later. || O, mənə sonra zəng edəcəyini dedi.
+> He asked me where I worked. || O, harada işlədiyimi soruşdu.
+> They asked if we had finished. || Bitirib-bitirmədiyimizi soruşdular.
+## Tipik səhvlər
+x He said me that… || He told me that… / He said that… || say + kimə işlənmir.
+x She asked where did I live. || She asked where I lived. || Dolayı sualda söz sırası adi cümlə kimidir.
+## Yadda saxla
+Fakt hələ də doğrudursa, zaman dəyişməyə bilər: She said Baku is the capital.
+
+# relative | Relative clauses: who / which / that / where / whose
+- who — insanlar üçün: the woman who lives next door.
+- which — əşya və heyvanlar üçün: the phone which I bought. that — hər ikisi üçün (danışıqda).
+- where — yer, whose — kimin, when — vaxt: the city where I was born, the man whose car…
+## Nə vaxt işlənir?
+Relative clause ismi təsvir edən budaq cümlədir. Azərbaycan dilində bu məna «-an, -ən, -dığı» feli sifətləri ilə verilir və isimdən ƏVVƏL gəlir (yanımda yaşayan qadın). İngilis dilində isə təsvir isimdən SONRA gəlir: the woman who lives next to me.
+## Forma
+| Söz | Nə üçün | Nümunə
+| who | insan | The man who called you is my boss.
+| which | əşya, heyvan | The book which you gave me is great.
+| that | insan / əşya (qeyri-rəsmi) | The film that we watched was long.
+| where | yer | This is the café where we met.
+| whose | yiyəlik | She's the girl whose brother is a pilot.
+| when | vaxt | I remember the day when we met.
+## Defining və non-defining
+| Defining (vergülsüz) | Non-defining (vergüllə)
+| Students who study hard pass. (yalnız çox oxuyanlar) | My mother, who is a nurse, works nights. (əlavə məlumat)
+| that işlənə bilər | that işlənmir, who / which lazımdır
+## Nümunələr
+> A friend is someone who supports you. || Dost səni dəstəkləyən adamdır.
+> That's the house where I grew up. || Bu, böyüdüyüm evdir.
+> I have a friend whose father is a famous writer. || Atası məşhur yazıçı olan bir dostum var.
+## Tipik səhvlər
+x The man which called… || The man who called… || İnsan — who.
+x The book that I read it… || The book that I read… || Obyekti təkrar etmə.
+x Baku, that is the capital, … || Baku, which is the capital, … || Vergüllə — that yox.
+
+# usedto | used to / be used to / would
+- used to + fel — keçmişdə vərdiş və ya vəziyyət, indi yoxdur: I used to smoke.
+- be / get used to + -ing — öyrəşmək: I'm used to getting up early.
+- would + fel — keçmişdə təkrarlanan hərəkət (nostalji): Every summer we would go to the village.
+## Forma
+| Quruluş | Mənası | Nümunə
+| used to + fel | əvvəllər …ardı | I used to live in Shusha.
+| didn't use to | əvvəllər …mazdı | She didn't use to like coffee.
+| Did you use to…? | əvvəllər …ardın? | Did you use to play football?
+| be used to + -ing | öyrəşmiş olmaq | I'm used to working at night.
+| get used to + -ing | öyrəşmək (proses) | You'll get used to living here.
+| would + fel | təkrarlanan keçmiş hərəkət | Grandma would tell us stories.
+## Nümunələr
+> We used to have a dog when I was little. || Mən kiçik olanda itimiz var idi.
+> I'm not used to driving on the left. || Solda maşın sürməyə öyrəşməmişəm.
+> It took me a year to get used to the climate. || İqlimə öyrəşməyim bir il çəkdi.
+## Tipik səhvlər
+x I am used to get up early. || I'm used to getting up early. || be used to + -ing.
+x I use to live there. || I used to live there. || Keçmiş — used.
+x We would live in Baku. (vəziyyət) || We used to live in Baku. || would yalnız hərəkətlər üçün, vəziyyət üçün yox.
+
+# ought | should / ought to · məsləhət
+- should və ought to — məsləhət, düzgün olan iş: You ought to see a doctor.
+- had better — xəbərdarlıq, güclü məsləhət: You'd better hurry, or you'll miss the train.
+- Keçmişlə bağlı peşmançılıq: should have + V3 — I should have slept more.
+## Forma
+| Quruluş | Güc | Nümunə
+| should | tövsiyə | You should take a break.
+| ought to | tövsiyə (bir az rəsmi) | We ought to protect our mental health.
+| had better | xəbərdarlıq | You'd better not be late.
+| should have + V3 | keçmişə peşmançılıq | I should have asked for help.
+## Nümunələr
+> If you feel stressed, you should talk to someone you trust. || Stress hiss edirsənsə, etibar etdiyin biri ilə danışmalısan.
+> You'd better save that file. || O faylı yaddaşda saxlasan yaxşıdır.
+## Tipik səhvlər
+x You ought study. || You ought to study. || ought + to.
+x You had better to go. || You'd better go. || had better + sadə fel.
+
+# pastperf | Past Perfect
+- had + V3 — keçmişdəki bir hadisədən DAHA ƏVVƏL baş vermiş hadisə.
+- When I arrived at the airport, the plane had already left. (Mən çatanda təyyarə artıq uçmuşdu.)
+- Hekayədə zaman ardıcıllığını aydınlaşdırır.
+## Forma
+| | Təsdiq | İnkar | Sual
+| Bütün şəxslər | I had (I'd) finished | I hadn't finished | Had you finished?
+## Zaman xətti
+Birinci hadisə (Past Perfect) → ikinci hadisə (Past Simple): The film had started when we got to the cinema. Əgər hadisələr ardıcıl sadalanırsa, Past Simple kifayətdir: I woke up, had breakfast and left.
+## Şikayət dili
+I'm afraid there's a problem with… · I'd like to make a complaint about… · I was told that… · Could you look into it? · I'd like a refund.
+## Nümunələr
+> By the time we arrived, the shop had closed. || Biz çatanda mağaza artıq bağlanmışdı.
+> I realised I had left my passport at home. || Pasportumu evdə qoyduğumu başa düşdüm.
+> They had never flown before that trip. || O səfərdən əvvəl heç vaxt təyyarə ilə uçmamışdılar.
+## Tipik səhvlər
+x When I came, she already left. || When I came, she had already left. || Daha əvvəlki hadisə — Past Perfect.
+x I had went. || I had gone. || V3 forması.
+
+# opinion | Fikir bildirmək və əsaslandırmaq
+- Fikrə başlamaq: In my opinion… · I believe… · From my point of view…
+- Əsaslandırmaq: because… · The main reason is that… · For example… · This means that…
+- Yekun: Overall… · That's why I think…
+## Faydalı ifadələr
+| Məqsəd | İfadələr
+| Fikir | I think / I believe / In my view / Personally, I feel that…
+| Səbəb | because / since / as / The reason is that…
+| Nümunə | for example / for instance / such as
+| Əlavə | also / moreover / what's more / in addition
+| Ziddiyyət | but / however / on the other hand / although
+| Nəticə | so / therefore / as a result / that's why
+## Nümunələr
+> In my opinion, young people should learn digital skills because most jobs require them. || Məncə, gənclər rəqəmsal bacarıqlar öyrənməlidir, çünki işlərin çoxu bunu tələb edir.
+> On the other hand, social media can be harmful. || Digər tərəfdən, sosial media zərərli ola bilər.
+## Tipik səhvlər
+x According to me… || In my opinion… || «According to» başqasının fikri üçündür.
+x I am agree. || I agree. || agree feldir — «am» lazım deyil.
+
+# rev3 | B1 təkrarı
+- Present Perfect (for / since) — indiyə qədər davam edən təcrübə.
+- Şərtlər: First (real), Second (xəyali). Passiv: be + V3.
+- Dolayı nitq: zaman bir addım keçmişə gedir.
+## Müsahibədə özünü təqdim et
+> I've been working in sales for three years. || Üç ildir satış sahəsində işləyirəm.
+> I was promoted to team leader last year. || Keçən il komanda rəhbəri vəzifəsinə yüksəldim.
+> If I got this job, I would focus on… || Bu işi alsaydım, … üzərində cəmləşərdim.
+> My manager told me I had excellent communication skills. || Rəhbərim mənə əla ünsiyyət bacarıqlarım olduğunu dedi.
+## Xəritə
+| Struktur | Nümunə
+| Present Perfect + for / since | I've lived here since 2019.
+| First Conditional | If you apply early, you'll have more chances.
+| Second Conditional | If I were the manager, I'd change the schedule.
+| Passiv | The project was completed on time.
+| Reported speech | She said she was interested.
+| Relative clause | The company that hired me is international.
