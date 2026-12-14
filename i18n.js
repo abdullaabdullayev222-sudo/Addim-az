@@ -15,7 +15,7 @@ const ord=s=>s.replace(/\b(\d+)th\b/g,(m,n)=>{const x=+n%100,y=+n%10;return n+(x
 function fill(v,nums,ws,dp){let i=0,j=0;return ord(v.replace(/[#*]/g,c=>{if(c==='#')return nums[i++]??'#';const w=ws[j++]??'';return (dp<2&&w&&lookup(w.trim(),dp+1))||w}))}
 const done=new Set();          // tərcümə olunmuş mətn düyünləri
 const ATTR=['placeholder','title','aria-label'];
-const SKIP='script,style,textarea,code,[data-noi18n],[lang="en"],.noi18n,.opt,.opts,.chip,.chipx,.chipsx,.gtile,.gtiles,.extab,.wgrid,.whints,.wh,.dsent,.xopts,.xtiles,.xslots,.tkopts,.tkbub,.tkans,.tkaz,#oBank,#oAns,.grt,.grfb,.grlock .chips';
+const SKIP='script,style,textarea,code,[data-noi18n],[lang="en"]:not(html),.noi18n,.opt,.opts,.chip,.gtile,.gtiles,.extab,.wgrid,.whints,.wh,.dsent,.xopts,.xtiles,.xslots,.tkopts,.tkbub,.tkans,.tkaz,#oBank,#oAns,.grt,.grfb,.grlock .chips';
 function lookup(t,dp){dp=dp||0;const d=D();if(d[t]!=null)return d[t];
   const nums=t.match(NUM)||[],k=t.replace(NUM,'#').replace(SUF,'#-');
   if(k!==t&&d[k]!=null)return fill(d[k],nums,[],dp);
@@ -37,7 +37,7 @@ function flush(){raf=0;const q=[...queued];queued.clear();q.forEach(walk);/* bo�
 function observe(){if(mo)return;mo=new MutationObserver(ms=>{if(LANG!=='en')return;for(const m of ms){if(m.type==='characterData')queued.add(m.target);else if(m.type==='attributes')queued.add(m.target);else m.addedNodes.forEach(x=>queued.add(x))}
     if(!raf)raf=requestAnimationFrame(flush);/* sinxron göstərmə üçün mikrotapşırıqda da */Promise.resolve().then(()=>{if(queued.size){cancelAnimationFrame(raf);flush()}})});
   mo.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTR})}
-function setLang(l){LANG=l==='en'?'en':'az';try{localStorage.setItem(KEY,LANG)}catch(e){}document.documentElement.setAttribute('data-ui',LANG);
+function setLang(l){LANG=l==='en'?'en':'az';try{localStorage.setItem(KEY,LANG)}catch(e){}document.documentElement.setAttribute('data-ui',LANG);document.documentElement.lang=LANG;
   if(LANG==='en'){ensure().then(()=>{if(LANG==='en')walk(document.body);window.dispatchEvent(new CustomEvent('langchange',{detail:LANG}))})}else{restore();window.dispatchEvent(new CustomEvent('langchange',{detail:LANG}))}drawBtn()}
 /* ---------- düymə: başlıqda ---------- */
 function drawBtn(){let b=document.getElementById('langBtn');const host=document.querySelector('header.top .pills');if(!host)return;
@@ -63,6 +63,6 @@ if(!document.getElementById('i18nCss')){const st=document.createElement('style')
 @media (max-width:370px){header.top .logo span{display:none}}
 `;document.head.appendChild(st)}
 window.I18N={ensure,get lang(){return LANG},set:setLang,tr:t=>LANG==='en'?(lookup(String(t).trim())??t):t,ex,dual,dualHTML,walk,refresh:()=>{if(LANG==='en')walk(document.body)}};
-function boot(){document.documentElement.setAttribute('data-ui',LANG);drawBtn();observe();if(LANG==='en')ensure().then(()=>walk(document.body))}
+function boot(){document.documentElement.setAttribute('data-ui',LANG);document.documentElement.lang=LANG;drawBtn();observe();if(LANG==='en')ensure().then(()=>walk(document.body))}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();

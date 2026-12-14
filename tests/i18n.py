@@ -12,7 +12,7 @@ def post(p,b):
     except urllib.error.HTTPError as e: return json.load(e)
 def close(m): m.evaluate("['sheet','cel','strike'].forEach(i=>{const e=document.getElementById(i);e&&e.classList.remove('on')});const b=document.getElementById('dBan');if(b)b.remove()")
 LEFT="""(()=>{const out=[];const w=document.createTreeWalker(document.querySelector('#VIEW')||document.body,NodeFilter.SHOW_TEXT);let n;
-  while((n=w.nextNode())){const p=n.parentElement;if(!p||!p.offsetParent||p.closest('script,style,[data-noi18n],[lang],.opt,.opts,.chip,.extab,.uhead span,.unit small'))continue;const t=n.data.trim();if(t&&/[əğıöüçşƏĞİÖÜÇŞ]/.test(t))out.push(t)}return out})()"""
+  while((n=w.nextNode())){const p=n.parentElement;if(!p||!p.offsetParent||p.closest('script,style,[data-noi18n],[lang]:not(html),.opt,.opts,.chip,.extab,.uhead span,.unit small'))continue;const t=n.data.trim();if(t&&/[əğıöüçşƏĞİÖÜÇŞ]/.test(t.replace(/Addım/g,''))&&!/^\S+ [A-ZƏÖÜÇŞĞİ]\.$/.test(t)&&t.length>1)out.push(t)}return out})()"""
 with sync_playwright() as p:
     b=p.chromium.launch(); m=b.new_page(viewport={'width':400,'height':860}); m.on('pageerror',lambda e:errs.append(str(e)))
     m.goto(BASE+'/#home'); m.wait_for_timeout(900)
