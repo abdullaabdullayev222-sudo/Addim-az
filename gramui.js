@@ -189,7 +189,7 @@ const RULES_EN=[
 const REL_EN=w=>`«${w}» — relative clause: a clause that describes a noun (who — people, which — things, where — places, whose — possession).`;
 const TENSE=new Set(['be','there','cond3','deduction','futureadv','pastperf','forsince','pp','passive','passiveadv','want','usedto','pc','pastcont','cond12','will','must','should','can','could','pastreg','ps','was','pastirr','imp','gerinf']);
 function notes(sent,max){const s=String(sent||'').replace(/[’]/g,"'");if(!/[a-z]/i.test(s)||/[əğışçöü]/i.test(s))return [];const out=[],seen=new Set(),spans=[];let tense=false;
-  for(const [re,k,f,fb] of RULES){if(out.length>=max)break;if(seen.has(k))continue;if(fb&&tense)continue;if((k==='pastperf'||k==='cond12')&&seen.has('cond3'))continue;const m=s.match(re);if(!m)continue;
+  for(const [re,k,f,fb] of RULES){if(out.length>=max)break;if(seen.has(k))continue;if(fb&&tense)continue;if((k==='pastperf'||k==='cond12'||k==='pastirr')&&seen.has('cond3'))continue;const m=s.match(re);if(!m)continue;
     const a=m.index,b=a+m[0].length;if(spans.some(([x,y])=>a>=x&&b<=y))continue;
     const mm=Object.assign(String(m[0]).trim(),{input:s}),ri=RULES.findIndex(r=>r[0]===re);
     let t=k==='relative'?relNote(m[0],s):f(mm);if(!t)continue;
