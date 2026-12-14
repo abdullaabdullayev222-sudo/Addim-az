@@ -116,7 +116,7 @@ with sync_playwright() as p:
     check('növbəti dairə hələ bağlıdır (4 dərs bitməyib)', m.locator('#units .node[data-id="a1-u1-l2"].lock').count() == 1)
     m.evaluate("S.goalDone[today()]=1;save()"); close_overlays(m)
     en0 = m.evaluate("enNow()")
-    check('şimşəkciklər: dərs başlanğıcı 2 aparıb, başlıqda göstərilir', en0 < 20 and m.inner_text('#enN') == str(en0), str(en0))
+    check('şimşəkciklər: tamamlanan dərs aparıb, başlıqda göstərilir', en0 < 20 and m.inner_text('#enN') == str(en0), str(en0))
     m.evaluate("S.en={n:1,t0:Date.now()};save();drawEnergy()")
     m.evaluate("startLesson('a1-u1-l1',1)"); m.wait_for_timeout(200)
     check('şimşəkcik bitəndə yeni dərs açılmır, pəncərə çıxır', m.evaluate("location.hash") != '#lesson' and 'bitdi' in m.locator('#shT').inner_text())
