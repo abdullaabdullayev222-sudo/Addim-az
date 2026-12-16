@@ -29,7 +29,10 @@ check('indi yalnız açarla stats olmur', post('/api/admin', {'key': KEY, 'actio
 check('başqa hesab + açar: stats olmur', post('/api/admin', {'key': KEY, 'token': other['token'], 'action': 'stats'}).get('error') == 'not_owner')
 check('başqa hesab + açar: kod yarada bilmir', post('/api/admin', {'key': KEY, 'token': other['token'], 'action': 'create', 'days': 30}).get('error') == 'not_owner')
 check('sahib, amma səhv açar: rədd', post('/api/admin', {'key': 'wrong-key-xxxxx', 'token': own['token'], 'action': 'stats'}).get('error') == 'forbidden')
+code = post('/api/admin', {'key': KEY, 'token': own['token'], 'action': 'create', 'days': 30})['codes'][0]
+post('/api/premium', {'id': 'paid-user-00001', 'code': code}); post('/api/premium', {'id': 'gift-user-00001', 'action': 'trial'})
 st = post('/api/admin', {'key': KEY, 'token': own['token'], 'action': 'stats'})
+check('Premium bölünür: hədiyyə və kodla', st.get('premGift') == 1 and st.get('premPaid') == 1 and st.get('premActive') == 2, str({k: st.get(k) for k in ['premGift','premPaid','premActive']}))
 check('sahib + açar: statistika gəlir', st.get('totalUsers', 0) >= 2, str(st)[:120])
 check('whoami: sahib admindir', post('/api/admin', {'action': 'whoami', 'token': own['token']}).get('admin') is True)
 check('whoami: başqası admin deyil', post('/api/admin', {'action': 'whoami', 'token': other['token']}).get('admin') is False)

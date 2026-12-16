@@ -100,13 +100,16 @@ export async function onRequest({ request, env }) {
     const limitHits7 = (await one("SELECT COUNT(DISTINCT uid) AS n FROM events WHERE ev = 'limit_hit' AND day > ?1", dayAgo(7))).n || 0;
     const premViews7 = (await one("SELECT COUNT(DISTINCT uid) AS n FROM events WHERE ev = 'premium_view' AND day > ?1", dayAgo(7))).n || 0;
     const premActive = (await one('SELECT COUNT(*) AS n FROM premium WHERE until > ?1', now)).n || 0;
+    let premGift = 0, premPaid = 0;
+    try { premGift = (await one('SELECT COUNT(*) AS n FROM premium p JOIN trials t ON t.id = p.id WHERE p.until > ?1 AND p.until <= t.until', now)).n || 0; } catch {}
+    try { premPaid = (await one('SELECT COUNT(DISTINCT p.id) AS n FROM premium p JOIN codes c ON c.redeemed_by = p.id WHERE p.until > ?1', now)).n || 0; } catch {}
     const codesUsed = (await one('SELECT COUNT(*) AS n FROM codes WHERE redeemed_by IS NOT NULL')).n || 0;
     let league = [];
     try { league = await all("SELECT league, COUNT(*) AS n, MAX(xp) AS top FROM scores_v2 WHERE week = (SELECT MAX(week) FROM scores_v2) GROUP BY league ORDER BY league"); } catch {}
 
     return json({ today, totalUsers, dau, wau, mau, installed, days,
       retention: { cohort: ret.cohort || 0, d1: ret.d1 || 0, cohort7, d7: ret.d7 || 0 },
-      lessons7, lessonsAll, quiz7, funnel, levels, placement, limitHits7, premViews7, premActive, codesUsed, league });
+      lessons7, lessonsAll, quiz7, funnel, levels, placement, limitHits7, premViews7, premActive, premGift, premPaid, codesUsed, league });
   }
   return json({ error: 'unknown_action' }, 400);
 }

@@ -143,7 +143,9 @@ async function stats(){$('smsg').textContent='Yüklənir…';
       <div class="tile"><b>${d.mau}</b><span>Son 30 gündə aktiv</span></div>
       <div class="tile"><b>${d.totalUsers}</b><span>Ümumi istifadəçi</span></div>
       <div class="tile"><b>${d.installed}</b><span>Telefona yükləyib</span></div>
-      <div class="tile"><b>${d.premActive}</b><span>Aktiv Premium</span></div></div>
+      <div class="tile"><b>${d.premActive}</b><span>Aktiv Premium</span></div>
+      <div class="tile"><b>${d.premGift??'—'}</b><span>· hədiyyə (5 gün, avtomatik)</span></div>
+      <div class="tile"><b>${d.premPaid??'—'}</b><span>· kodla (ödənişli)</span></div></div>
     <h3>Son 14 gün</h3>
     <div class="chart">${d.days.map(x=>`<div class="col" title="${esc(x.day)}: ${x.active} aktiv, ${x.fresh} yeni"><i class="a" style="height:${x.active/mx*100}%"></i><i class="n" style="height:${x.fresh/mx*100}%"></i><em>${esc(x.day.slice(8))}</em></div>`).join('')}</div>
     <div class="legend"><span><i style="background:#2f7de1"></i>Aktiv</span><span><i style="background:#ff9f1c"></i>Yeni</span></div>
