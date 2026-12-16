@@ -1600,8 +1600,11 @@ window.__gauth=onCred;
 function acctLogout(){sheet('Hesabdan çıxırsan?','<p>İrəliləyişin hesabında saxlanılıb — yenidən daxil olanda geri gələcək. Bu cihazda isə yeni qonaq profili açılacaq.</p>','<button class="btn" id="loStay">Qal</button><button class="btn ghost" id="loGo">Çıx</button>');
   $('loStay').onclick=closeSheet;$('loGo').onclick=async()=>{const t=AUTH&&AUTH.token;await acctPush();try{await fetch('/api/sync',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({token:t,logout:1})})}catch(e){}
     AUTH=null;localStorage.removeItem('addim-auth');S=blank();S.uid=newId();S.onboarded=1;save();closeSheet();BOARD=null;drawHeader();renderHome();renderNext();renderMist();location.hash='home';toast('Hesabdan çıxdın')}}
+// Admin düyməsi yalnız server bu hesabı admin kimi tanıyanda görünür
+async function adminBtn(el){try{const r=await fetch('/api/admin',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'whoami',token:AUTH.token})});const d=await r.json();
+  if(d.admin&&!el.querySelector('#admBtn')){const a=document.createElement('a');a.id='admBtn';a.href='/admin.html';a.className='btn ghost';a.style.cssText='display:block;text-align:center;margin-top:10px;text-decoration:none';a.textContent='🛠 Admin panel · statistika';el.appendChild(a)}}catch(e){}}
 async function acctCard(){const el=$('acctCard');if(!el)return;
-  if(AUTH){el.hidden=false;el.className='card acct on';el.innerHTML=`<div class="acth"><span class="aok">✓</span><span><b>Hesab: ${esc(AUTH.email||'')}</b><span class="lim">İrəliləyişin saxlanılır — istənilən cihazda daxil ol</span></span></div><button class="w" id="loBtn" style="font-weight:800">Çıxış</button>`;$('loBtn').onclick=acctLogout;return}
+  if(AUTH){el.hidden=false;el.className='card acct on';el.innerHTML=`<div class="acth"><span class="aok">✓</span><span><b>Hesab: ${esc(AUTH.email||'')}</b><span class="lim">İrəliləyişin saxlanılır — istənilən cihazda daxil ol</span></span></div><button class="w" id="loBtn" style="font-weight:800">Çıxış</button>`;$('loBtn').onclick=acctLogout;adminBtn(el);return}
   const id=await gid();if(!id){el.hidden=true;return}
   el.hidden=false;el.className='card acct';el.innerHTML=`<b>Qonaq rejimi</b><span class="lim">İrəliləyişin yalnız bu cihazdadır. Telefon dəyişsə və ya brauzer təmizlənsə, itə bilər. Qeydiyyatdan keç — dərslərin, XP, seriya və Premium hesabında saxlansın.</span><div id="gBtn" class="gbtn"></div>`;
   gisButton($('gBtn'))}

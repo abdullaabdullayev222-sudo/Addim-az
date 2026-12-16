@@ -4,6 +4,12 @@
 // Açar Cloudflare-də ADMIN_KEY dəyişəni kimi saxlanılır (kodda yoxdur).
 import { json, ensureSchema, newCode, bakuDay } from '../_shared.js';
 import { FB_SCHEMA } from './feedback.js';
+import { authSchema, sessionAccount } from '../_auth.js';
+
+// Admin yalnız bir Google hesabına bağlanır: ilk dəfə doğru açar + Google sessiyası ilə «claim» edilir.
+// Bundan sonra hər admin əməliyyatı üçün HƏM açar, HƏM də həmin hesabın sessiyası lazımdır.
+const CFG = 'CREATE TABLE IF NOT EXISTS admin_cfg (k TEXT PRIMARY KEY, v TEXT)';
+async function owner(DB) { await DB.prepare(CFG).run(); const r = await DB.prepare("SELECT v FROM admin_cfg WHERE k = 'owner'").first(); return r ? r.v : null; }
 
 function safeEqual(a, b) {
   a = String(a || ''); b = String(b || '');
@@ -17,7 +23,19 @@ export async function onRequest({ request, env }) {
   if (!env.DB) return json({ error: 'db_not_bound' }, 503);
   if (!env.ADMIN_KEY || String(env.ADMIN_KEY).length < 12) return json({ error: 'admin_key_not_set' }, 503);
   let b; try { b = await request.json(); } catch { return json({ error: 'bad_json' }, 400); }
+  await authSchema(env.DB);
+  const acc = await sessionAccount(env.DB, b.token);
+  const own = await owner(env.DB);
+  // açarsız: yalnız «bu hesab admindirmi?» sualı
+  if (b.action === 'whoami') return json({ admin: !!(acc && own && acc.sub === own), claimed: !!own, signedIn: !!acc, email: acc ? acc.email : null });
   if (!safeEqual(b.key, env.ADMIN_KEY)) return json({ error: 'forbidden' }, 403);
+  if (b.action === 'claim') {
+    if (!acc) return json({ error: 'need_login' }, 401);
+    if (own && own !== acc.sub) return json({ error: 'not_owner' }, 403);
+    if (!own) await env.DB.prepare("INSERT INTO admin_cfg (k, v) VALUES ('owner', ?1)").bind(acc.sub).run();
+    return json({ ok: true, email: acc.email });
+  }
+  if (own && (!acc || acc.sub !== own)) return json({ error: acc ? 'not_owner' : 'need_login' }, 403);
   await ensureSchema(env.DB);
 
   if (b.action === 'create') {

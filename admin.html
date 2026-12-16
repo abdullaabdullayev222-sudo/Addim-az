@@ -65,9 +65,12 @@ h3{font-size:16px;margin:18px 0 6px}
   <p style="margin:0;color:var(--mut)">Ödəniş edənlər üçün Premium aktivasiya kodu yarat.</p>
 
   <div class="card">
-    <h2>Admin açarı</h2>
+    <h2>Giriş</h2>
+    <p class="msg" id="who">Yoxlanılır…</p>
     <input type="password" id="key" placeholder="Cloudflare-də yazdığın ADMIN_KEY" autocomplete="current-password">
-    <p class="msg">Açar yalnız bu brauzer tabında yadda qalır.</p>
+    <label class="msg" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="remember" style="width:auto"> Açarı bu cihazda yadda saxla</label>
+    <button id="claim" hidden>Bu Google hesabını admin et</button>
+    <p class="msg">Admin panelinə yalnız admin kimi bağlanmış Google hesabı <b>və</b> doğru açarla girmək olur.</p>
   </div>
 
   <div class="card" id="statCard">
@@ -107,11 +110,13 @@ h3{font-size:16px;margin:18px 0 6px}
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-try{$('key').value=sessionStorage.getItem('addim-admin')||''}catch(e){}
-$('key').oninput=()=>{try{sessionStorage.setItem('addim-admin',$('key').value)}catch(e){}};
+let TOK='';try{TOK=(JSON.parse(localStorage.getItem('addim-auth')||'null')||{}).token||''}catch(e){}
+try{const k=localStorage.getItem('addim-admin-key');$('remember').checked=!!k;$('key').value=k||sessionStorage.getItem('addim-admin')||''}catch(e){}
+const keep=()=>{try{const v=$('key').value;sessionStorage.setItem('addim-admin',v);if($('remember').checked)localStorage.setItem('addim-admin-key',v);else localStorage.removeItem('addim-admin-key')}catch(e){}};
+$('key').oninput=keep;$('remember').onchange=keep;
 const fmt=t=>t?new Date(t).toLocaleString('az-AZ',{dateStyle:'short',timeStyle:'short'}):'';
-const ERR={forbidden:'Açar səhvdir.',admin_key_not_set:'Cloudflare-də ADMIN_KEY hələ əlavə olunmayıb (ən azı 12 simvol).',db_not_bound:'Baza qoşulmayıb.'};
-async function api(body){const r=await fetch('/api/admin',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({key:$('key').value.trim(),...body})});const d=await r.json().catch(()=>({error:'bad'}));if(d.error)throw new Error(ERR[d.error]||'Xəta: '+d.error);return d}
+const ERR={need_login:'Əvvəlcə tətbiqdə Google ilə daxil ol.',not_owner:'Bu Google hesabı admin deyil.',forbidden:'Açar səhvdir.',admin_key_not_set:'Cloudflare-də ADMIN_KEY hələ əlavə olunmayıb (ən azı 12 simvol).',db_not_bound:'Baza qoşulmayıb.'};
+async function api(body){const r=await fetch('/api/admin',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({key:$('key').value.trim(),token:TOK,...body})});const d=await r.json().catch(()=>({error:'bad'}));if(d.error)throw new Error(ERR[d.error]||'Xəta: '+d.error);return d}
 function copy(t,btn){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{btn.textContent='Kopyalandı';setTimeout(()=>btn.textContent='Kopyala',1500)}).catch(()=>{btn.textContent='Əl ilə kopyala'})}
 $('gen').onclick=async()=>{$('gmsg').textContent='';$('gen').disabled=true;
   try{const d=await api({action:'create',days:$('days').value,count:$('count').value,note:$('note').value});
@@ -170,7 +175,15 @@ function fbDraw(){const L=FB.filter(x=>FBF==='all'||!x.done);
 async function fbLoad(){try{const d=await api({action:'feedback'});FB=d.items||[];$('fbn').textContent=d.open?`(${d.open} yeni)`:'';fbDraw()}catch(e){$('fbmsg').textContent=e.message}}
 document.querySelectorAll('.fbf button').forEach(b=>b.onclick=()=>{FBF=b.dataset.f;document.querySelectorAll('.fbf button').forEach(x=>x.classList.toggle('on',x===b));fbDraw()});
 $('fbload').onclick=fbLoad;
-if($('key').value){stats();fbLoad()}
+let ME={};
+async function who(){try{const r=await fetch('/api/admin',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'whoami',token:TOK})});ME=await r.json()}catch(e){ME={}}
+  const w=$('who');$('claim').hidden=true;
+  if(!ME.signedIn){w.innerHTML='Google ilə daxil olmamısan. <a href="/#profile">Tətbiqdə Profil → Google ilə daxil ol</a>, sonra bu səhifəni yenidən aç.';return}
+  if(ME.admin){w.innerHTML='✓ Admin: <b>'+esc(ME.email)+'</b>';if($('key').value){stats();fbLoad()}return}
+  if(!ME.claimed){w.innerHTML='Hesab: <b>'+esc(ME.email)+'</b> · admin hələ heç bir hesaba bağlanmayıb. Açarı yaz və bu hesabı admin et.';$('claim').hidden=false;return}
+  w.innerHTML='Hesab: <b>'+esc(ME.email)+'</b> · bu hesab admin deyil.'}
+$('claim').onclick=async()=>{try{await api({action:'claim'});await who()}catch(e){$('who').textContent=e.message}};
+who();
 }
 </script>
 </body>
