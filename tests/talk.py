@@ -53,7 +53,7 @@ with sync_playwright() as p:
     check('səhnə oyunçunun səviyyəsinə uyğundur', lvok)
     # ---------- zal: pulsuz istifadəçi ----------
     m.evaluate("location.hash='games'"); m.wait_for_timeout(1500)
-    check('zalda Söhbət Ustası (🔒 Premium), Söz Ovu və Detektiv — hamı üçün', 'Söhbət Ustası' in m.inner_text('#gsBox') and '🔒 Premium' in m.inner_text('#gsTalk') and 'Hamı üçün' in m.inner_text('#gsWord') and 'Hamı üçün' in m.inner_text('#gsDet'))
+    check('zalda Söhbət Ustası (🔒 Premium), Söz Ovu və Detektiv — hamı üçün', 'Söhbət Ustası' in m.inner_text('#gsBox') and 'Premium' in m.inner_text('#gsTalk') and m.locator('#gsTalk img.em[alt="🔒"]').count() > 0 and 'Hamı üçün' in m.inner_text('#gsWord') and 'Hamı üçün' in m.inner_text('#gsDet'))
     check('arena: bu gün 3/3 pulsuz duel', '3/3' in m.inner_text('#gsQuota'), m.inner_text('#gsQuota')[:120])
     m.screenshot(path='/tmp/t_hall.png', full_page=True)
     m.click('#gsTalk'); m.wait_for_timeout(400)

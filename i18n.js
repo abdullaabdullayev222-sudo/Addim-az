@@ -21,7 +21,13 @@ function lookup(t,dp){dp=dp||0;const d=D();if(d[t]!=null)return d[t];
   if(k!==t&&d[k]!=null)return fill(d[k],nums,[],dp);
   const X=window.I18N_EX;if(X&&X[t]!=null)return X[t];
   for(const [re,v,ty] of pats()){const m=t.match(re);if(!m)continue;const ns=[],ws=[];[...ty].forEach((c,i)=>(c==='n'?ns:ws).push(m[i+1]));return fill(v,ns,ws,dp)}
+  /* emoji şəkillə əvəz olunanda mətn hissələrə bölünür: açarları emojisiz də axtar */
+  const d2=D2();if(d2[t]!=null)return d2[t];if(k!==t&&d2[k]!=null)return fill(d2[k],nums,[],dp);
   return null}
+const EMO=/(?:\p{Extended_Pictographic}|\p{Regional_Indicator})(?:\uFE0F|\p{Emoji_Modifier})?(?:\u200D\p{Extended_Pictographic}\uFE0F?)*\uFE0F?/gu;
+let _d2=null,_d2src=null;function D2(){const d=D();if(_d2&&_d2src===d)return _d2;_d2={};_d2src=d;
+  for(const k in d){if(!EMO.test(k)){EMO.lastIndex=0;continue}EMO.lastIndex=0;const a=k.replace(EMO,'').trim().replace(/\s+/g,' ');if(a&&_d2[a]==null)_d2[a]=String(d[k]).replace(EMO,'').trim().replace(/\s+/g,' ')}
+  return _d2}
 function tr(s){const t=s.trim();if(!t||t.length>600)return null;const r=lookup(t);return r==null?null:s.replace(t,r)}
 function skip(el){return !el||el.closest&&el.closest(SKIP)}
 function doText(n){if(n.__az!=null&&n.data===n.__en)return;const src=n.data;const r=tr(src);if(r==null)return;n.__az=src;n.__en=r;n.data=r;done.add(n)}
@@ -38,13 +44,13 @@ function flush(){raf=0;const q=[...queued];queued.clear();q.forEach(walk);/* bo�
 function observe(){if(mo)return;mo=new MutationObserver(ms=>{if(LANG!=='en')return;for(const m of ms){if(m.type==='characterData')queued.add(m.target);else if(m.type==='attributes')queued.add(m.target);else m.addedNodes.forEach(x=>queued.add(x))}
     if(!raf)raf=requestAnimationFrame(flush);/* sinxron göstərmə üçün mikrotapşırıqda da */Promise.resolve().then(()=>{if(queued.size){cancelAnimationFrame(raf);flush()}})});
   mo.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTR})}
-function setLang(l){LANG=l==='en'?'en':'az';try{localStorage.setItem(KEY,LANG)}catch(e){}document.documentElement.setAttribute('data-ui',LANG);document.documentElement.lang=LANG;
+function setLang(l){if(window.EMOJI)EMOJI.unwrap();LANG=l==='en'?'en':'az';try{localStorage.setItem(KEY,LANG)}catch(e){}document.documentElement.setAttribute('data-ui',LANG);document.documentElement.lang=LANG;
   if(LANG==='en'){ensure().then(()=>{if(LANG==='en')walk(document.body);window.dispatchEvent(new CustomEvent('langchange',{detail:LANG}))})}else{restore();window.dispatchEvent(new CustomEvent('langchange',{detail:LANG}))}drawBtn()}
 /* ---------- düymə: başlıqda ---------- */
 function drawBtn(){let b=document.getElementById('langBtn');const host=document.querySelector('header.top .pills');if(!host)return;
   if(!b){b=document.createElement('button');b.id='langBtn';b.className='pill lang';b.setAttribute('data-noi18n','');host.insertBefore(b,document.getElementById('hdAv'));
     b.onclick=()=>{setLang(LANG==='en'?'az':'en');try{window.__A&&__A.play&&__A.play('tap')}catch(e){}}}
-  b.innerHTML=`<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><b>${LANG==='en'?'EN':'AZ'}</b>`;
+  b.innerHTML=`<img class="pi3" src="/e/1f310.webp" alt="" style="width:20px;height:20px"><b>${LANG==='en'?'EN':'AZ'}</b>`;
   b.setAttribute('aria-label',LANG==='en'?'Language: English — switch to Azerbaijani':'Dil: Azərbaycanca — ingiliscəyə keç')}
 /* ---------- izahlar üçün: EN mətn + «Azərbaycanca» düyməsi ---------- */
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));

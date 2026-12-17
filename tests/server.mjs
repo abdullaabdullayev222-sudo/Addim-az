@@ -71,6 +71,6 @@ http.createServer(async (req, res) => {
   }
   let f = path.join(root, u.pathname === '/' ? 'index.html' : u.pathname);
   if (!fs.existsSync(f)) { res.writeHead(404); res.end(); return; }
-  const ext = path.extname(f); res.writeHead(200, { 'content-type': { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.png': 'image/png', '.webmanifest': 'application/manifest+json' }[ext] || 'application/octet-stream' });
+  const ext = path.extname(f); res.writeHead(200, { 'content-type': { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.png': 'image/png', '.webp': 'image/webp', '.webmanifest': 'application/manifest+json' }[ext] || 'application/octet-stream' });
   fs.createReadStream(f).pipe(res);
 }).listen(8790, () => console.log('up'));

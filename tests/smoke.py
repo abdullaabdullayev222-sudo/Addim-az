@@ -105,7 +105,7 @@ with sync_playwright() as p:
     check('dərs sonunda video kartı', m.locator('#vidLesson .vid').count() == 1)
     m.wait_for_timeout(1600)
     check('ilk gün: şimşək çaxır (seriya animasiyası)', m.locator('#strike.on').is_visible() and m.locator('#stkN').inner_text() == '1')
-    check('başlıqda şimşək ikonu', m.locator('#stIco').get_attribute('href') == '#boltI')
+    check('başlıqda şimşək ikonu (3D)', '26a1' in m.locator('#stIco').get_attribute('src') and 'off' not in (m.locator('#stIco').get_attribute('class') or ''))
     m.click('#stkGo'); m.wait_for_timeout(200)
     check('şimşək pəncərəsi bağlanır', not m.locator('#strike').is_visible())
     m.evaluate("location.hash='home'"); m.wait_for_timeout(300)

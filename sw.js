@@ -1,15 +1,16 @@
 // Addım service worker: tətbiqi oflayn işlədir
-const CACHE = 'addim-v78';
+const CACHE = 'addim-v80';
 const AUDIO = 'addim-audio-v2';
+const EMO = 'addim-emoji-v1';
 const INFLIGHT = new Map();
-const FILES = ['./', './index.html', './course.js', './course-extra.js', './a1-more.js', './a1-examples.js', './examples-more.js', './sent-a1.js', './sent-a2.js', './sent-b1.js', './sent-b2.js', './sent-c1.js', './more-lib.js', './more-a2.js', './more-a2b.js', './more-b1.js', './more-b1b.js', './more-b2.js', './more-b2b.js', './more-c1a.js', './more-c1b.js', './more-c1c.js', './practice.js', './practice-more.js', './practice-c1.js', './avatars.js', './config.js', './games.js', './social.js', './pgames.js', './talk.js', './talkgame.js', './tree.js', './grammar.js', './gramui.js', './i18n.js', './i18n-en.js', './xmas.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const FILES = ['./', './index.html', './course.js', './course-extra.js', './a1-more.js', './a1-examples.js', './examples-more.js', './sent-a1.js', './sent-a2.js', './sent-b1.js', './sent-b2.js', './sent-c1.js', './more-lib.js', './more-a2.js', './more-a2b.js', './more-b1.js', './more-b1b.js', './more-b2.js', './more-b2b.js', './more-c1a.js', './more-c1b.js', './more-c1c.js', './practice.js', './practice-more.js', './practice-c1.js', './avatars.js', './config.js', './games.js', './social.js', './pgames.js', './talk.js', './talkgame.js', './tree.js', './grammar.js', './gramui.js', './i18n.js', './emoji.js', './e/26a1.webp', './e/2b50.webp', './e/1f310.webp', './e/1f3e0.webp', './e/1f4da.webp', './e/1f3ae.webp', './e/1f3c6.webp', './e/1f3af.webp', './i18n-en.js', './xmas.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== AUDIO).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== AUDIO && k !== EMO).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 
 // Əvvəl şəbəkə (yeni versiya üçün), alınmasa yaddaşdakı nüsxə. Liqa API-si heç vaxt keşlənmir.
@@ -28,6 +29,11 @@ self.addEventListener('fetch', e => {
     return;
   }
   if (url.pathname.startsWith('/api/')) return;
+  // 3D emoji şəkilləri dəyişmir: əvvəl yaddaş
+  if (url.pathname.startsWith('/e/')) {
+    e.respondWith(caches.open(EMO).then(c => c.match(e.request).then(m => m || fetch(e.request).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; }))));
+    return;
+  }
   e.respondWith(
     fetch(e.request).then(r => {
       if (r.ok && url.origin === location.origin) {

@@ -605,6 +605,19 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
 .pro2.pulse{animation:proBg 6s ease-in-out infinite,proPulse .8s ease-in-out 3}@keyframes proPulse{50%{transform:scale(1.03)}}
 .pro2 .pgo{font-size:28px;font-weight:900;color:#c26a00;animation:proGo 1.2s ease-in-out infinite}@keyframes proGo{50%{transform:translateX(4px)}}
 @media (prefers-reduced-motion:reduce){.pro2,.pro2:after,.pro2 .pbolt,.pro2 .pcrown,.pro2 .pgo{animation:none}}
+
+/* ---------- 3D ikonlar (Fluent Emoji 3D) ---------- */
+img.em{width:1.25em;height:1.25em;vertical-align:-.27em;display:inline-block;margin:0 .04em;object-fit:contain;-webkit-user-drag:none;user-select:none}
+.pill img.pi3{width:24px;height:24px;flex:none;filter:drop-shadow(0 2px 2px rgba(80,50,0,.18))}
+.pill img.pi3.blue{filter:hue-rotate(185deg) saturate(1.5) brightness(1.05) drop-shadow(0 2px 2px rgba(40,40,140,.22))}
+.pill img.pi3.off{filter:grayscale(1) opacity(.45)}
+nav.tabs a img.ti3{width:32px;height:32px;transition:filter .2s,transform .25s cubic-bezier(.3,1.6,.5,1)}
+nav.tabs a.on img.ti3{filter:drop-shadow(0 3px 3px rgba(40,30,90,.22));transform:translateY(-2px) scale(1.08)}
+.skill .ic.ic3{background:none;box-shadow:none;width:58px;height:58px}.skill .ic.ic3 img{width:54px;height:54px;filter:drop-shadow(0 4px 5px rgba(30,27,58,.16));transition:transform .25s cubic-bezier(.3,1.6,.5,1)}.skill:hover .ic3 img,.skill:active .ic3 img{transform:scale(1.08) rotate(-4deg)}
+nav.tabs a:not(.on) img.ti3{filter:saturate(.8) opacity(.82)}
+img.lk3{width:60%;height:60%;max-width:40px;max-height:40px;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(0,0,0,.15))}
+.ph img.crown3{width:84px;height:84px;display:block;margin:0 auto 4px;filter:drop-shadow(0 6px 8px rgba(160,100,0,.28));animation:crB 3s ease-in-out infinite}@keyframes crB{50%{transform:translateY(-5px) rotate(3deg)}}
+nav.tabs a:not(.on) img.ti3{filter:none;opacity:.9}
 </style>
 </head>
 <body>
@@ -630,9 +643,9 @@ nav.tabs a.on .tib{transform:translateY(-2px) scale(1.12)}
 <header class="top">
   <div class="logo"><svg width="30" height="30" viewBox="0 0 64 64"><use href="#boltI"/></svg><span>Ad<b>dım</b></span></div>
   <div class="pills">
-    <div class="pill stk" title="Günlük seriya"><svg viewBox="0 0 64 64"><use href="#boltI" id="stIco"/></svg><span id="stPill">0</span></div>
-    <button class="pill en" id="enPill" title="Şimşəkciklər" aria-label="Şimşəkciklər"><svg viewBox="0 0 64 64"><use href="#boltE"/></svg><span id="enN">20</span></button>
-    <div class="pill" title="Bu həftə qazanılan ulduzlar (XP)"><svg viewBox="0 0 24 24"><use href="#starI"/></svg><span id="xpTot">0</span></div>
+    <div class="pill stk" title="Günlük seriya"><img class="pi3" id="stIco" src="/e/26a1.webp" alt=""><span id="stPill">0</span></div>
+    <button class="pill en" id="enPill" title="Şimşəkciklər" aria-label="Şimşəkciklər"><img class="pi3 blue" src="/e/26a1.webp" alt=""><span id="enN">20</span></button>
+    <div class="pill" title="Bu həftə qazanılan ulduzlar (XP)"><img class="pi3" src="/e/2b50.webp" alt=""><span id="xpTot">0</span></div>
     <a class="hdav" href="#profile" id="hdAv" aria-label="Profil"></a>
   </div>
 </header>
@@ -870,7 +883,7 @@ function enSheet(empty){const n=enNow(),inf=n===Infinity,mx=EN_MAX(),left=enLeft
 const PXL=()=>CFG.premiumXpLessons||4,boostOn=()=>isPrem()&&((S.pbd||{})[today()]||0)<PXL();
 const bonusXP=n=>boostOn()?Math.round(n*(1+(CFG.premiumXpBonus||0))):n;window.bonusXP=bonusXP;
 const CROWN='<svg class="crown" viewBox="0 0 24 24" aria-label="Premium"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z" fill="#f5b800" stroke="#c98a00" stroke-width="1.2" stroke-linejoin="round"/></svg>';
-const LOCKI='<svg viewBox="0 0 24 24" fill="none" stroke="#c98a00" stroke-width="2.6" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+const LOCKI='<img class="lk3" src="/e/1f512.webp" alt="" draggable="false">';
 const active=k=>S.days[k]>0||S.frozen[k];
 function applyFreeze(){const t=today(),y=shiftDay(t,-1),yy=shiftDay(t,-2);
   if(!active(y)&&active(yy)&&S.freeze>0){S.freeze--;S.frozen[y]=1;save();sheet('Seriyan qorundu!','<p>Dünən dərs keçmədin, amma <b>seriya qoruyucusu</b> şimşəyini söndürməyə qoymadı. Bu gün bir dərs keç ki, seriya davam etsin.</p>')}}
@@ -1087,7 +1100,7 @@ function renderHome(){
   $('streak').textContent=st;$('stPill').textContent=st;
   const lit=xp>0,hr=+new Intl.DateTimeFormat('en-GB',{hour:'numeric',hourCycle:'h23',timeZone:'Asia/Baku'}).format(new Date()),ever=Object.keys(S.days).some(k=>S.days[k]>0);
   const mood=lit?'happy':st>0?(hr>=18?'angry':'worried'):ever?'sad':'sleep';
-  $('bigBolt').setAttribute('class','bigsun bolt m-'+mood);$('stIco').setAttribute('href',st||lit?'#boltI':'#boltOff');$('stPill').parentElement.classList.toggle('dim',!(st||lit));
+  $('bigBolt').setAttribute('class','bigsun bolt m-'+mood);$('stIco').classList.toggle('off',!(st||lit));$('stPill').parentElement.classList.toggle('dim',!(st||lit));
   const MH={worried:'Şimşəyin narahatdır — bu gün hələ dərs keçməmisən.',angry:'Şimşək əsəbiləşib! Gün bitmədən bir dərs keç, yoxsa seriya sönəcək.',sad:'Şimşəyin söndü… Bir dərs keç — yenidən çaxsın.',sleep:'İlk dərsini keç və şimşəyi çaxdır'};
   $('best').textContent=xp>=goalXP()?'Bugünkü hədəf tamamlandı':xp>0?'Hədəfə '+(goalXP()-xp)+' XP qalıb':MH[mood];$('best').className='hint '+(xp>0?'':'mood-hint mood-'+mood);
   $('xpTot').textContent=weekXP();
@@ -1095,7 +1108,7 @@ function renderHome(){
   $('goalBar').style.width=Math.min(100,xp/g*100)+'%';$('goalBar').classList.toggle('over',ex>0)}
   $('week').innerHTML=[6,5,4,3,2,1,0].map(n=>{const k=shiftDay(t,-n),d=new Date(k+'T12:00:00Z').getUTCDay(),on=S.days[k]>0,fr=!on&&S.frozen[k];
     return `<div class="day">${WD[d]}<div class="dot ${on||fr?'on':''} ${n===0?'today':''}">${on?'<svg viewBox="0 0 64 64"><use href="#boltI"/></svg>':fr?'<svg viewBox="0 0 64 64"><use href="#boltIce"/></svg>':''}</div></div>`}).join('');
-  $('skills').innerHTML=SK.map(([id,n,d,c,b])=>`<a class="skill" href="#${id}" style="background:var(${b})"><div class="ic" style="color:var(${c})">${IC[id]}</div><b>${n}</b><span>${d}</span><div class="mini"><i style="width:${S.skills[id]||0}%;background:var(${c})"></i></div></a>`).join('');
+  $('skills').innerHTML=SK.map(([id,n,d,c,b])=>`<a class="skill" href="#${id}" style="background:var(${b})"><div class="ic ic3"><img src="/e/${{reading:'1f4d6',listening:'1f3a7',speaking:'1f399',writing:'270d'}[id]}.webp" alt="" draggable="false"></div><b>${n}</b><span>${d}</span><div class="mini"><i style="width:${S.skills[id]||0}%;background:var(${c})"></i></div></a>`).join('');
   const q=S.quiz[t];$('quizState').textContent=q!=null?`Bu gün: ${q}/8 düzgün · yenidən keç`:'8 sual · hər düzgün cavab +2 XP';
   if(typeof renderNext==='function')renderNext();
   $('freezeNote').textContent=S.freeze?`Seriya qoruyucusu: ${S.freeze} ədəd — bir gün buraxsan, seriyan sönməz.`:'Hər 7 günlük seriyada seriya qoruyucusu qazanırsan.';
@@ -1382,7 +1395,7 @@ function chooseLevel(l,rec){S.lvl=l;S.placed=l;S.onboarded=1;save();track('open'
   if(!has)setTimeout(()=>sheet(l.toUpperCase()+' səviyyəsi seçildi',`<p>Bu səviyyənin dərsləri hazırlanır və tezliklə əlavə olunacaq. Hələlik A1 dərslərini təkrar kimi keçə bilərsən — hamısı sənin üçün açıqdır. Liqada isə <b>${l.toUpperCase()} liqasında</b> yarışırsan.</p>`),400)}
 
 /* ---------- course ---------- */
-const LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="#9aa59a" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+const LOCK='<img class="lk3" src="/e/1f512.webp" alt="" draggable="false">';
 const ALL=(window.COURSE||[]).flatMap(l=>l.units.flatMap((u,ui)=>(u.lessons||[]).map((x,xi)=>({lv:l,u,ui,x,xi}))));
 const isDone=id=>S.course[id]!=null;
 const LVORD=['a1','a2','b1','b2','c1'];
@@ -1672,7 +1685,7 @@ function PLANS(){const m=CFG.price||'5,9 AZN',y=CFG.priceYear||'49,9 AZN',mv=azn
   return [{k:'m',name:'Aylıq',price:m,per:CFG.period||'ay',note:'İstədiyin vaxt dayandır',tag:''},
           {k:'y',name:'İllik',price:y,per:'il',note:`Ayda cəmi ~${fmtAzn(yv/12)} AZN`,tag:save>0?`${save}% qənaət`:'Sərfəli'}]}
 function renderPremium(){const b=$('prBox'),P=isPrem(),ig=(CFG.instagram||'career.m_').replace(/^@/,'');track('premium_view');
-  b.innerHTML=`<div class="ph"><svg width="64" height="64" viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z" fill="#f5b800" stroke="#c98a00" stroke-width="1.2" stroke-linejoin="round"/></svg><h1>Addım Premium</h1><div class="plans">${PLANS().map(p=>`<button class="plan ${PLAN===p.k?'on':''}" data-k="${p.k}" aria-pressed="${PLAN===p.k}">${p.tag?`<span class="ptag">${esc(p.tag)}</span>`:''}<b>${esc(p.name)}</b><span class="pp">${esc(p.price)}<small>/${esc(p.per)}</small></span><span class="pn">${esc(p.note)}</span></button>`).join('')}</div><p class="pwarn">Qiymətlər sonradan qalxa bilər. İndi qoşulanlar abunəni vaxtında uzatdıqca bu qiymətlə davam edir.</p>${P?`<p style="margin:10px 0 0;font-weight:800">Premium aktivdir — ${azDate(S.prem.until)} tarixinədək. Təşəkkürlər!</p>`:''}</div>
+  b.innerHTML=`<div class="ph"><img class="crown3" src="/e/1f451.webp" alt="" draggable="false"><h1>Addım Premium</h1><div class="plans">${PLANS().map(p=>`<button class="plan ${PLAN===p.k?'on':''}" data-k="${p.k}" aria-pressed="${PLAN===p.k}">${p.tag?`<span class="ptag">${esc(p.tag)}</span>`:''}<b>${esc(p.name)}</b><span class="pp">${esc(p.price)}<small>/${esc(p.per)}</small></span><span class="pn">${esc(p.note)}</span></button>`).join('')}</div><p class="pwarn">Qiymətlər sonradan qalxa bilər. İndi qoşulanlar abunəni vaxtında uzatdıqca bu qiymətlə davam edir.</p>${P?`<p style="margin:10px 0 0;font-weight:800">Premium aktivdir — ${azDate(S.prem.until)} tarixinədək. Təşəkkürlər!</p>`:''}</div>
   <ul class="ben">${BEN.map(x=>`<li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="${x[2]}"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>${esc(x[0])}</b><span>${esc(x[1])}</span></span></li>`).join('')}</ul>
   <div class="card pay"><h2 style="margin:0">${P?'Müddəti uzat':'Necə qoşulmaq olar?'}</h2>
     <ol><li>Instagram-da <b>@${esc(ig)}</b> səhifəmizə <b>Direct</b> yaz və <b>${esc(PLANS().find(p=>p.k===PLAN).name.toLocaleLowerCase('az'))} plan</b> (${esc(PLANS().find(p=>p.k===PLAN).price)}) istədiyini bildir.<a class="btn igdm" id="igDm" href="https://ig.me/m/${encodeURIComponent(ig)}" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>Instagram-da yaz</a></li>
@@ -1777,7 +1790,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 
 /* ---------- routing ---------- */
 const VIEWS=['welcome','profile','premium','home','course','league','practice','quiz','lesson','reading','listening','speaking','writing','games','game'];
-const TABI={'games':'<svg viewBox="0 0 32 32" class="ti"><path d="M9 10h14a6 6 0 0 1 6 6v3.5a4.5 4.5 0 0 1-8.2 2.6L19.5 20h-7l-1.3 2.1A4.5 4.5 0 0 1 3 19.5V16a6 6 0 0 1 6-6z" fill="#ffe4f1" stroke="#db2777" stroke-width="2.4" stroke-linejoin="round"/><path d="M10 14v5M7.5 16.5h5" stroke="#db2777" stroke-width="2.4" stroke-linecap="round"/><circle cx="21" cy="15" r="1.7" fill="#ffb703"/><circle cx="24" cy="18.5" r="1.7" fill="#7b56d6"/></svg>','home': '<svg viewBox="0 0 32 32" class="ti"><path d="M4 15L16 5l12 10" fill="none" stroke="#5b4ee6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 14v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V14L16 7z" fill="#e9e6ff" stroke="#5b4ee6" stroke-width="2.4" stroke-linejoin="round"/><path d="M17.5 13l-5 7h4l-1.5 6 5-7.5h-4z" fill="#ffb703" stroke="#d97706" stroke-width="1.2" stroke-linejoin="round"/></svg>', 'course': '<svg viewBox="0 0 32 32" class="ti"><path d="M16 9c-3-2.4-7-3-11-2.4v18c4-.6 8 0 11 2.4 3-2.4 7-3 11-2.4v-18C23 6 19 6.6 16 9z" fill="#dcf7ea" stroke="#16a36a" stroke-width="2.4" stroke-linejoin="round"/><path d="M16 9v18" stroke="#16a36a" stroke-width="2.2"/><path d="M8.5 12.5c2-.2 3.6.2 5 1M8.5 17c2-.2 3.6.2 5 1M18.5 13.5c1.4-.8 3-1.2 5-1" stroke="#34d399" stroke-width="2" stroke-linecap="round"/><circle cx="23.5" cy="19" r="3.2" fill="#ffb703" stroke="#d97706" stroke-width="1.2"/></svg>', 'league': '<svg viewBox="0 0 32 32" class="ti"><path d="M10 5h12v6a6 6 0 0 1-12 0z" fill="#ffd54a" stroke="#d97706" stroke-width="2.2" stroke-linejoin="round"/><path d="M10 7H6a4 4 0 0 0 4.4 5M22 7h4a4 4 0 0 1-4.4 5" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/><path d="M16 17v4" stroke="#d97706" stroke-width="2.4"/><rect x="10" y="21" width="12" height="6" rx="2" fill="#a78bfa" stroke="#6d4bdc" stroke-width="2"/><path d="M16 6.8l1.1 2.2 2.4.3-1.8 1.6.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.6 2.4-.3z" fill="#fff"/></svg>', 'practice': '<svg viewBox="0 0 32 32" class="ti"><circle cx="16" cy="16" r="12" fill="#ffe4e6" stroke="#f43f5e" stroke-width="2.4"/><circle cx="16" cy="16" r="7.5" fill="#fff" stroke="#fb7185" stroke-width="2.2"/><circle cx="16" cy="16" r="3" fill="#f43f5e"/><path d="M16 16l9-9" stroke="#5b4ee6" stroke-width="2.4" stroke-linecap="round"/><path d="M22.5 6.5l3.5-1-1 3.5" fill="#5b4ee6" stroke="#5b4ee6" stroke-width="2" stroke-linejoin="round"/></svg>'};
+const TABI={home:'1f3e0',course:'1f4da',games:'1f3ae',league:'1f3c6',practice:'1f3af'};Object.keys(TABI).forEach(k=>TABI[k]=`<img class="ti3" src="/e/${TABI[k]}.webp" alt="" draggable="false">`);
 $('tabs').innerHTML=[['home','Bu gün'],['course','Kurs'],['games','Oyun'],['league','Liqa'],['practice','Məşq']].map(([k,n])=>`<a href="#${k}" data-k="${k}"><i class="tib">${TABI[k]}</i><span>${n}</span></a>`).join('');
 let LAST_V='';
 function route(){let v=location.hash.slice(1);if(v==='lesson'&&LAST_V==='lesson'&&LS)return;if(v==='game'&&LAST_V==='game')return;LAST_V=v;stopSpeech();if(v.startsWith('duel/')){openDuel(v.slice(5));history.replaceState(null,'','#game');v=LAST_V='game'}
@@ -1923,5 +1936,6 @@ if(window.claude&&claude.use){
 </script>
 <script>window.addEventListener('langchange',()=>{const h=location.hash;if(h!=='#lesson'&&h!=='#game'&&h!=='#quiz'){try{typeof renderHome==='function'&&renderHome()}catch(e){}try{typeof route==='function'&&route()}catch(e){}}})</script>
 <script src="xmas.js"></script>
+<script src="emoji.js"></script>
 </body>
 </html>
