@@ -122,28 +122,26 @@ with sync_playwright() as p:
     c.evaluate("location.hash='home'"); c.wait_for_timeout(300)
     check('qoşulandan sonra lobbidən çıxır', not any(d['id'] == od for d in get('/api/duel?open=1&uid=someoneelse-01')['items']))
     a.evaluate("location.hash='games'"); a.wait_for_timeout(1500); a.screenshot(path='/tmp/s_hub.png', full_page=True)
-    # ---------- hədiyyə Premium ----------
+    # ---------- hədiyyə Premium: 17.12.2026-dan yeni istifadəçilərə verilmir ----------
     g = page(b)
     g.evaluate("S.uid='gift-user-0001';S.onboarded=1;delete S.trial;S.prem={until:0};save()")
-    check('hədiyyədən əvvəl Premium deyil', not g.evaluate("__A.isPrem()"))
     g.evaluate("__social.giftCheck()"); g.wait_for_timeout(1500)
-    check('5 günlük hədiyyə: pəncərə + Premium aktiv', 'hədiyyə' in g.inner_text('#sheet').lower() and g.evaluate("__A.isPrem()") and abs(g.evaluate("(S.prem.until-Date.now())/864e5") - 5) < 0.1)
-    g.screenshot(path='/tmp/s_gift.png'); close(g)
+    check('yeni istifadəçi hədiyyə Premium almır (pəncərə yox, Premium yox)', not g.locator('#sheet.on').count() and not g.evaluate("__A.isPrem()") and g.evaluate("!!(S.trial&&S.trial.old)"))
     again = post('/api/premium', {'id': 'gift-user-0001', 'action': 'trial'})
-    check('hədiyyə ikinci dəfə verilmir', again.get('already') is True and not again.get('ok'))
-    g.evaluate("S.trial.until=Date.now()-1000;S.prem.until=Date.now()-1000;save()"); g.evaluate("__social.giftShow()"); g.wait_for_timeout(500)
-    check('5 gün sonra: «Premium-u saxlamaq istəyirsən?»', 'saxlamaq istəyirsən' in g.inner_text('#sheet') and g.locator('#gfKeep').get_attribute('href') == '#premium')
+    check('server də hədiyyə vermir', again.get('already') is True and not again.get('ok') and not again.get('premium'))
+    # köhnə hədiyyəsi bitən istifadəçiyə bir dəfə «saxlamaq istəyirsən?» təklifi qalır
+    g.evaluate("S.trial={until:Date.now()-1000,shown:1};S.prem={until:Date.now()-1000};save()"); g.evaluate("__social.giftShow()"); g.wait_for_timeout(500)
+    check('köhnə hədiyyə bitəndə: «Premium-u saxlamaq istəyirsən?»', 'saxlamaq istəyirsən' in g.inner_text('#sheet') and g.locator('#gfKeep').get_attribute('href') == '#premium')
     close(g); g.evaluate("__social.giftShow()"); g.wait_for_timeout(300)
     check('təklif bir dəfə göstərilir', not g.locator('#sheet.on').count())
-
-    # artıq Premium olan istifadəçi: hədiyyə üstünə 5 gün əlavə olunur, il göstərilir
+    # kodla Premium hədiyyəsiz də işləyir
     h = page(b)
     code = post('/api/admin', {'key': 'test-admin-key-123', 'action': 'create', 'days': 365, 'count': 1})['codes'][0]
     post('/api/premium', {'id': 'gift-user-0002', 'code': code})
     h.evaluate("S.uid='gift-user-0002';S.onboarded=1;delete S.trial;save()"); h.evaluate("__social.giftCheck()"); h.wait_for_timeout(1500)
-    ht = h.inner_text('#sheet'); days = h.evaluate("(S.prem.until-Date.now())/864e5")
-    check('artıq Premium: «üstünə 5 gün», tarix ilə (370 gün)', 'üstünə 5 gün' in ht and abs(days - 370) < 0.1 and h.evaluate("azDate(S.prem.until)") in ht and h.evaluate("String(new Date(S.prem.until).getFullYear())") in ht, ht[:160])
-    close(h); h.evaluate("location.hash='home'"); h.wait_for_timeout(200); h.evaluate("location.hash='profile'"); h.wait_for_timeout(800)
+    days = h.evaluate("(S.prem.until-Date.now())/864e5")
+    check('kodla Premium: 365 gün qalır, hədiyyə əlavə olunmur', abs(days - 365) < 0.1 and not h.locator('#sheet.on').count(), str(days))
+    h.evaluate("location.hash='home'"); h.wait_for_timeout(200); h.evaluate("location.hash='profile'"); h.wait_for_timeout(800)
     check('profildə Premium tarixi «gün ay il» formatında', h.evaluate("azDate(S.prem.until)") in h.inner_text('#pBox'))
     # ---------- Premium oyunlar ----------
     n = page(b)

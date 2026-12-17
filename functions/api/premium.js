@@ -4,6 +4,7 @@
 // POST /api/premium {id, action:'trial'} -> bir dəfəlik 5 günlük hədiyyə Premium
 import { json, validId, ensureSchema, premiumUntil } from '../_shared.js';
 const TRIAL_DAYS = 5;
+const TRIAL_ON = false; // 17.12.2026: yeni istifadəçilərə hədiyyə Premium verilmir (mövcud hədiyyələr müddəti bitənə qədər qalır)
 
 export async function onRequest({ request, env }) {
   if (!env.DB) return json({ error: 'db_not_bound' }, 503);
@@ -21,6 +22,7 @@ export async function onRequest({ request, env }) {
   // Hədiyyə: hər istifadəçiyə bir dəfə 5 günlük Premium (kodsuz)
   if (b.action === 'trial') {
     if (!validId(b.id)) return json({ error: 'bad_id' }, 400);
+    if (!TRIAL_ON) { const until = await premiumUntil(env.DB, b.id); return json({ already: true, off: true, premium: until > now, until }); }
     if (env.TRIAL_TEST_PREFIX && !b.id.startsWith(env.TRIAL_TEST_PREFIX)) return json({ already: true }); // yalnız testlər üçün
     await env.DB.prepare('CREATE TABLE IF NOT EXISTS trials (id TEXT PRIMARY KEY, ts INTEGER NOT NULL, until INTEGER NOT NULL)').run();
     const t = await env.DB.prepare('SELECT * FROM trials WHERE id = ?1').bind(b.id).first();
