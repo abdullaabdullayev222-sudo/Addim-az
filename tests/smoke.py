@@ -254,7 +254,7 @@ with sync_playwright() as p:
     print('5. Admin paneli')
     a = b.new_page(viewport={'width': 900, 'height': 900}); a.on('pageerror', lambda e: errs.append(f'admin: {e}'))
     a.goto(BASE + '/admin.html'); a.fill('#key', 'test-admin-key-123'); a.click('#sload'); a.wait_for_timeout(900)
-    check('statistika yükləndi', a.locator('.tile').count() == 6)
+    check('statistika yükləndi', a.locator('.tile').count() == 8)
     a.click('#gen'); a.wait_for_timeout(700)
     check('kod yaradıldı', a.locator('#out .code').count() == 1)
 
