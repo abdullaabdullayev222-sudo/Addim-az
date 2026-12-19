@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "az.careerm.addim",
+        "sha256_cert_fingerprints": ["A6:E4:1C:38:0F:60:CD:B7:A8:D8:27:00:63:75:75:FA:92:1C:F8:B4:10:1B:3A:4C:4A:78:85:EF:A9:F8:4E:BF"]
+      }
+    }]
