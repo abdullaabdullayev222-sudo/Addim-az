@@ -1,5 +1,5 @@
 // Addım service worker: tətbiqi oflayn işlədir
-const CACHE = 'addim-v80';
+const CACHE = 'addim-v81';
 const AUDIO = 'addim-audio-v2';
 const EMO = 'addim-emoji-v1';
 const INFLIGHT = new Map();
