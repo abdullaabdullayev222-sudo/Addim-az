@@ -119,7 +119,8 @@ export async function onRequest({ request, env }) {
   const realTotal = (await env.DB.prepare(`SELECT COUNT(*) AS n FROM scores_v2 WHERE week = ?1 AND ${LGQ(2)}`).bind(week, league).first()).n;
   const bots = botsTier(week, tier, realTotal, now);
   const total = realTotal + bots.length;
-  const botRows = bots.filter(b => b.xp > 0).map(b => ({ name: b.name, color: b.color, xp: b.xp, me: false, prem: false, medals: [0, 0, 0], pid: 'b' + b.pidKey, streak: b.streak, look: cleanCosmetics({ avatar: b.avatar }, false), _u: b.updated }));
+  // həftənin əvvəlində də liqa boş görünməsin: 0 XP-li iştirakçılar da siyahıda qalır
+  const botRows = bots.map(b => ({ name: b.name, color: b.color, xp: b.xp, me: false, prem: false, medals: [0, 0, 0], pid: 'b' + b.pidKey, streak: b.streak, look: cleanCosmetics({ avatar: b.avatar }, false), _u: b.updated }));
   const topAll = top.concat(botRows).sort((x, y) => y.xp - x.xp || (x._u || 0) - (y._u || 0)).slice(0, TOP_N).map(({ _u, ...r }) => r);
 
   let me = null, above = null;

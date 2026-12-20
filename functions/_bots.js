@@ -29,7 +29,7 @@ export function botsFor(week, league, realCount, now = Date.now(), mult = 1) {
     for (let d = 0; d < 7; d++) {
       const day = lo + Math.round(r() * (hi - lo));
       if (d + 1 <= el) xp += day;
-      else if (d < el) { const h = (el - d) * 24, f = Math.max(0, Math.min(1, (h - 8) / 14)); xp += Math.round(day * f); } // gün ərzində 08:00–22:00 arası toplanır
+      else if (d < el) { const h = (el - d) * 24, s0 = i % 4 === 0 ? 0 : 8, f = Math.max(0, Math.min(1, (h - s0) / (22 - s0))); xp += Math.round(day * f); } // gün ərzində 08:00–22:00 arası toplanır; hər 4-cü oyunçu gecə də oynayır // gün ərzində 08:00–22:00 arası toplanır
     }
     const updated = start + Math.min(el, 7) * 864e5 - (i + 1) * 61e3;
     out.push({ id: 'bot-' + league + '-' + i, name: pool[i], color: Math.floor(r() * 10), xp, updated, avatar: AV[Math.floor(r() * AV.length)], bot: true,
