@@ -28,6 +28,15 @@ export async function onRequest({ request, env }) {
   const own = await owner(env.DB);
   // açarsız: yalnız «bu hesab admindirmi?» sualı
   if (b.action === 'whoami') return json({ admin: !!(acc && own && acc.sub === own), claimed: !!own, signedIn: !!acc, email: acc ? acc.email : null });
+  // admin öz hesabında Premium-u yandırıb-söndürə bilər (görünüşü yoxlamaq üçün) — yalnız sahibin sessiyası ilə
+  if (b.action === 'selfPrem') {
+    if (!acc || !own || acc.sub !== own) return json({ error: acc ? 'not_owner' : 'need_login' }, 403);
+    await ensureSchema(env.DB);
+    const until = b.on ? Date.now() + 3650 * 864e5 : 0;
+    const ids = [...new Set([acc.uid, typeof b.uid === 'string' && /^[\w-]{8,64}$/.test(b.uid) ? b.uid : null].filter(Boolean))];
+    for (const id of ids) await env.DB.prepare('INSERT INTO premium (id, until) VALUES (?1, ?2) ON CONFLICT(id) DO UPDATE SET until = excluded.until').bind(id, until).run();
+    return json({ ok: true, until });
+  }
   if (!safeEqual(b.key, env.ADMIN_KEY)) return json({ error: 'forbidden' }, 403);
   if (b.action === 'claim') {
     if (!acc) return json({ error: 'need_login' }, 401);

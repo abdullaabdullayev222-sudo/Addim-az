@@ -38,6 +38,11 @@ check('whoami: sahib admindir', post('/api/admin', {'action': 'whoami', 'token':
 check('whoami: başqası admin deyil', post('/api/admin', {'action': 'whoami', 'token': other['token']}).get('admin') is False)
 check('whoami açar və ya məlumat sızdırmır', set(post('/api/admin', {'action': 'whoami', 'token': other['token']}).keys()) <= {'admin', 'claimed', 'signedIn', 'email'})
 
+check('selfPrem: başqası öz Premium-unu aça bilmir', post('/api/admin', {'action': 'selfPrem', 'token': other['token'], 'on': True}).get('error') == 'not_owner')
+check('selfPrem: girişsiz olmur', post('/api/admin', {'action': 'selfPrem', 'on': True}).get('error') == 'need_login')
+sp = post('/api/admin', {'action': 'selfPrem', 'token': own['token'], 'on': True})
+check('selfPrem: sahib Premium-u yandırır', sp.get('ok') and sp.get('until', 0) > 0)
+
 errs = []
 with sync_playwright() as p:
     b = p.chromium.launch()
@@ -50,6 +55,12 @@ with sync_playwright() as p:
     check('tətbiqdə sahibə «Admin panel» düyməsi görünür', m.locator('#admBtn').count() == 1)
     m2 = app(other['token'], 'someone@gmail.com')
     check('başqa istifadəçiyə admin düyməsi görünmür', m2.locator('#admBtn').count() == 0 and m2.locator('#acctCard').is_visible())
+    check('admin: «Mənim görünüşüm» keçidi var', m.locator('#admPrem').count() == 1 and m.locator('#admPrem button.on').count() == 1)
+    m.click('#admPrem button[data-on="0"]'); m.wait_for_timeout(900)
+    check('admin: Pulsuz-a keçəndə Premium sönür', not m.evaluate('__A.isPrem()') and m.locator('#admPrem button.on').inner_text().strip() == 'Pulsuz')
+    m.click('#admPrem button[data-on="1"]'); m.wait_for_timeout(900)
+    check('admin: Premium-a qayıdanda yenidən yanır', m.evaluate('__A.isPrem()'))
+    check('başqa istifadəçidə görünüş keçidi yoxdur', m2.locator('#admPrem').count() == 0)
     m.click('#admBtn'); m.wait_for_timeout(1200)
     check('düymə admin səhifəsini açır, sahib tanınır', '/admin' in m.url and '✓ Admin' in m.locator('#who').inner_text(), m.locator('#who').inner_text())
     m.fill('#key', KEY); m.check('#remember'); m.click('#sload'); m.wait_for_timeout(1200)

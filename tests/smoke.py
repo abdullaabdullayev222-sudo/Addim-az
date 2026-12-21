@@ -92,10 +92,11 @@ with sync_playwright() as p:
     check('nəticədə səviyyə qrafiki göstərilir', m.locator('.ptbars .ptb').count() == 5)
     check('test nəticəsi və tövsiyə', m.locator('.lvopt.rec').count() == 1)
     m.click('.lvopt[data-l="a1"]'); m.wait_for_timeout(500)
-    m.evaluate("S.nudgeDay=today();save()")  # qeydiyyat xatırlatması bu testə mane olmasın
+    m.evaluate("S.nudgeDay=today();S.goalAsked=1;save()")  # qeydiyyat xatırlatması və hədəf pəncərəsi bu testə mane olmasın
     check('kurs səhifəsi açıldı', m.evaluate('location.hash') == '#course')
 
     print('3. Dərslər (A1 və B2)')
+    if m.locator('#sheet.on').count(): m.evaluate('closeSheet()'); m.wait_for_timeout(300)
     m.click('#units .node.cur'); m.wait_for_timeout(200)
     check('dairəyə toxunanda 4 dərs + ümumi praktika görünür', m.locator('.prts .prt').count() == 5 and m.locator('.prt.cur').count() == 1)
     m.click('.prt.cur'); seen = play_lesson(m)

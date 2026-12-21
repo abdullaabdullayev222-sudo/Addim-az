@@ -628,6 +628,8 @@ img.lk3{width:60%;height:60%;max-width:40px;max-height:40px;object-fit:contain;f
 .ph img.crown3{width:84px;height:84px;display:block;margin:0 auto 4px;filter:drop-shadow(0 6px 8px rgba(160,100,0,.28));animation:crB 3s ease-in-out infinite}@keyframes crB{50%{transform:translateY(-5px) rotate(3deg)}}
 nav.tabs a:not(.on) img.ti3{filter:none;opacity:.9}
 html.play .plans,html.play .pwarn,html.play #promo,html.play #install{display:none!important}
+.admprem{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;padding:10px 12px;border-radius:14px;background:#fff;border:2px dashed #c7d2fe;font-weight:800;font-size:14px;color:#4338ca}.admprem.busy{opacity:.5;pointer-events:none}
+.admprem .seg{display:flex;background:#eef2ff;border-radius:12px;padding:3px}.admprem .seg button{border:0;background:none;font:inherit;font-weight:800;font-size:13.5px;padding:7px 12px;border-radius:10px;color:#6366f1;cursor:pointer}.admprem .seg button.on{background:#4f46e5;color:#fff;box-shadow:0 2px 6px rgba(79,70,229,.3)}
 </style>
 </head>
 <body>
@@ -1650,7 +1652,14 @@ function acctLogout(){sheet('Hesabdan çıxırsan?','<p>İrəliləyişin hesabı
     AUTH=null;localStorage.removeItem('addim-auth');S=blank();S.uid=newId();S.onboarded=1;save();closeSheet();BOARD=null;drawHeader();renderHome();renderNext();renderMist();location.hash='home';toast('Hesabdan çıxdın')}}
 // Admin düyməsi yalnız server bu hesabı admin kimi tanıyanda görünür
 async function adminBtn(el){try{const r=await fetch('/api/admin',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'whoami',token:AUTH.token})});const d=await r.json();
-  if(d.admin&&!el.querySelector('#admBtn')){const a=document.createElement('a');a.id='admBtn';a.href='/admin.html';a.className='btn ghost';a.style.cssText='display:block;text-align:center;margin-top:10px;text-decoration:none';a.textContent='🛠 Admin panel · statistika';el.appendChild(a)}}catch(e){}}
+  if(d.admin&&!el.querySelector('#admBtn')){const a=document.createElement('a');a.id='admBtn';a.href='/admin.html';a.className='btn ghost';a.style.cssText='display:block;text-align:center;margin-top:10px;text-decoration:none';a.textContent='🛠 Admin panel · statistika';el.appendChild(a);
+    // yalnız admin: öz hesabında Premium / Pulsuz görünüşə keçid
+    const w=document.createElement('div');w.id='admPrem';w.className='admprem';w.innerHTML='<span>Mənim görünüşüm</span><div class="seg"><button data-on="0">Pulsuz</button><button data-on="1">👑 Premium</button></div>';el.appendChild(w);
+    const mark=()=>w.querySelectorAll('button').forEach(x=>x.classList.toggle('on',(x.dataset.on==='1')===isPrem()));mark();
+    w.querySelectorAll('button').forEach(x=>x.onclick=async()=>{const on=x.dataset.on==='1';if(on===isPrem())return;w.classList.add('busy');
+      try{const r=await fetch('/api/admin',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'selfPrem',token:AUTH.token,uid:S.uid,on})});const j=await r.json();
+        if(j.ok){S.prem={until:j.until};save();drawHeader();renderNext();if(typeof premLook==='function')premLook();mark();toast(on?'Premium görünüşü aktivdir':'Pulsuz görünüş aktivdir')}else toast('Alınmadı')}catch(e){toast('Alınmadı')}
+      w.classList.remove('busy')})}}catch(e){}}
 async function acctCard(){const el=$('acctCard');if(!el)return;
   if(AUTH){el.hidden=false;el.className='card acct on';el.innerHTML=`<div class="acth"><span class="aok">✓</span><span><span class="lim acl">Google hesabı ilə daxil olmusan</span><b>${esc(AUTH.email||'')}</b><span class="lim">İrəliləyişin saxlanılır — istənilən cihazda daxil ol</span></span></div><div class="acbtns"><button id="loBtn">Çıxış</button><button id="delAcc">Hesabımı sil</button></div>`;$('loBtn').onclick=acctLogout;$('delAcc').onclick=acctDelete;adminBtn(el);return}
   const id=await gid();if(!id){el.hidden=true;return}
