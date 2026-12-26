@@ -5,7 +5,8 @@
 window.COURSE = [
   { id:'a1', name:'A1', title:'Başlanğıc', color:'#16956a', units:[] },
   { id:'a2', name:'A2', title:'Elementar', color:'#2f7de1', units:[] },
-  { id:'b1', name:'B1', title:'Orta', color:'#7b56d6', units:[{ id:'ib1-soon', title:'B1 dərsləri hazırlanır', grammar:'Tezliklə' }] }
+  { id:'b1', name:'B1', title:'Orta', color:'#7b56d6', units:[] },
+  { id:'b2', name:'B2', title:'Orta-yuxarı', color:'#d6567b', units:[{ id:'ib2-soon', title:'B2 dərsləri hazırlanır', grammar:'Tezliklə' }] }
 ];
 window.PLACEMENT = [];
 window.VIDEOS = {};
