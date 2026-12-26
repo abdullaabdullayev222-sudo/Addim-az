@@ -2110,3 +2110,6 @@ A1–B1 · yeni kurs — dərslər, oyunlar, dinləmə və danışıq => A1–B1
 YENİ => NEW
 İtalyan dili açılır… => Opening Italian…
 İngilis dili açılır… => Opening English…
+Yenilik: İtalyan dili! => New: Italian!
+İtalyan dilinə bax => Try Italian
+Sonra => Later

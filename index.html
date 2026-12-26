@@ -640,6 +640,7 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
 .tlchip svg.flag,.tlopt svg.flag{width:22px;height:16px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:none}
 .tlopts{display:grid;gap:10px;margin:6px 0 2px}.tlopt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:2px solid var(--line,#e6e1d6);background:#fff;border-radius:16px;padding:12px 14px;font:inherit;color:inherit;cursor:pointer}
 .tlopt b{display:block;font-size:16px}.tlopt small{color:var(--mut);font-weight:600}.tlopt[aria-pressed="true"]{border-color:#16956a;background:#effaf5}.tlopt svg.flag{width:34px;height:24px}
+.fbtr{margin:8px 0 2px;padding:8px 12px;border-radius:12px;background:#ffffffc7;font-weight:700;font-size:15px;line-height:1.4;text-align:left;color:#1e1b3a}.fbtr span{margin-right:4px}
 .tlpill svg.flag{width:20px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
 .tlopt .tlnew{margin-left:auto;background:#ffb52e;color:#3a2600;font-size:11px;font-weight:900;border-radius:999px;padding:3px 8px}
 </style>
@@ -823,7 +824,7 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
 </svg>
 
 <script>/* məzmun faylları öyrənilən dilə görə yüklənir */
-(function(){var L=window.TL==='it'?["it/it-lib.js","it/a1.js","it/a1b.js","it/a2.js","it/a2b.js","it/b1.js","it/b1b.js"]:["course.js", "course-extra.js", "a1-more.js", "a1-examples.js", "examples-more.js", "sent-a1.js", "sent-a2.js", "sent-b1.js", "sent-b2.js", "sent-c1.js", "more-lib.js", "more-a2.js", "more-a2b.js", "more-b1.js", "more-b1b.js", "more-b2.js", "more-b2b.js", "more-c1a.js", "more-c1b.js", "more-c1c.js", "practice.js", "practice-more.js", "practice-c1.js"];document.write(L.map(function(f){return '<script src="'+f+'"><\/script>'}).join(''))})();</script>
+(function(){var L=window.TL==='it'?["it/it-lib.js","it/it-gram.js","it/a1.js","it/a1b.js","it/a2.js","it/a2b.js","it/b1.js","it/b1b.js"]:["course.js", "course-extra.js", "a1-more.js", "a1-examples.js", "examples-more.js", "sent-a1.js", "sent-a2.js", "sent-b1.js", "sent-b2.js", "sent-c1.js", "more-lib.js", "more-a2.js", "more-a2b.js", "more-b1.js", "more-b1b.js", "more-b2.js", "more-b2b.js", "more-c1a.js", "more-c1b.js", "more-c1c.js", "practice.js", "practice-more.js", "practice-c1.js"];document.write(L.map(function(f){return '<script src="'+f+'"><\/script>'}).join(''))})();</script>
 <script src="avatars.js"></script>
 <script src="config.js"></script>
 <script src="games.js"></script>
@@ -1124,7 +1125,11 @@ window.walkGo=walkGo;setTimeout(()=>walkSoon(25000+Math.random()*15000),0);
 /* ---------- home ---------- */
 const SK=[['reading','Reading','Oxu və anla','--rd','--rdb'],['listening','Listening','Dinlə və anla','--ls','--lsb'],['speaking','Speaking','Danış, tələffüzü yoxla','--sp','--spb'],['writing','Writing','Yaz, rəy al','--wr','--wrb']];
 const WD_AZ=['B','B.e','Ç.a','Ç','C.a','C','Ş'],WD_EN=['Su','Mo','Tu','We','Th','Fr','Sa'],WD=new Proxy(WD_AZ,{get:(t,k)=>(window.I18N&&I18N.lang==='en'?WD_EN:WD_AZ)[k]});
-function renderHome(){
+/* İtalyan kursu haqqında birdəfəlik bildiriş (ingilis kursundakı köhnə istifadəçilərə) */
+function itAnnounce(){if(window.TL!=='en'||!S.onboarded||S.itAnn||LS)return;if(!Object.keys(S.days||{}).some(d=>d<'2026-12-27'))return;setTimeout(()=>{if(S.itAnn||LS||location.hash.replace('#','')!=='home'&&location.hash!=='')return;if($('sheet').classList.contains('on'))return;S.itAnn=1;save();track('itann','show');
+  sheet('Yenilik: İtalyan dili!',`<div style="text-align:center;margin:-4px 0 8px">${FLAG.it.replace('class="flag"','class="flag" style="width:64px;height:44px;border-radius:8px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"')}</div><p style="margin-top:0">Addımda artıq <b>italyan dilini</b> də Azərbaycan dilindən öyrənə bilərsən: A1-dən B1-ə qədər 200-dən çox dərs, oyunlar, dinləmə və danışıq.</p><p class="note">İngilis dili irəliləyişin yerində qalır — dillər arasında istədiyin vaxt keçə bilərsən. XP, liqa və seriya ortaqdır.</p>`,'<button class="btn sun" id="itGo">İtalyan dilinə bax</button><button class="btn ghost" id="itNo">Sonra</button>');
+  $('itGo').onclick=()=>{track('itann','go');closeSheet();setTimeout(tlSheet,250)};$('itNo').onclick=()=>{track('itann','later');closeSheet()}},1500)}
+function renderHome(){itAnnounce();
   const t=today(),xp=S.days[t]||0,st=streak();
   $('streak').textContent=st;$('stPill').textContent=st;
   const lit=xp>0,hr=+new Intl.DateTimeFormat('en-GB',{hour:'numeric',hourCycle:'h23',timeZone:'Asia/Baku'}).format(new Date()),ever=Object.keys(S.days).some(k=>S.days[k]>0);
@@ -1549,12 +1554,22 @@ const XPW={mc:1,listen:1.2,order:1.5,dict:1.8,speak:2};
 function xpPlan(items,first){const sc=items.filter(i=>i.t!=='learn'&&!i.re),sum=sc.reduce((a,i)=>a+(XPW[i.t]||1),0)||1,avg=sum/(sc.length||1);
   const T=Math.max(15,Math.min(20,Math.round(15+5*(avg-1)/0.8)))*(first?1:.5);return {T,unit:T*.8/sum}}
 function xpGive(el){const due=Math.round(LS.xpf)-LS.xpg;if(due>0){LS.xpg+=due;const g=bonusXP(due);addXP(g,null,el);LS.xp+=g}}
+/* cavabdan sonra cümlənin / sözün Azərbaycanca tərcüməsi (həm ingilis, həm italyan kursunda) */
+let AZM=null;
+function azOf(t){if(!t)return '';if(!AZM){AZM=new Map();const add=(e,a)=>{if(e&&a&&typeof e==='string'&&typeof a==='string'){const k=norm2(e);if(k&&!AZM.has(k))AZM.set(k,a)}};
+  try{for(const L of (window.COURSE||[]))for(const u of (L.units||[]))for(const x of (u.lessons||[]))for(const it of (x.items||[])){if(Array.isArray(it.ex))it.ex.forEach(p=>Array.isArray(p)&&add(p[0],p[1]));if(it.az)add(it.en,it.az)}
+    for(const k in (window.EX_MORE||{}))(EX_MORE[k]||[]).forEach(p=>Array.isArray(p)?add(p[0],p[1]):(typeof p==='string'&&p.includes('|')?add(p.split('|')[0],p.split('|')[1]):0));
+    for(const k in (window.MORE_SENT||{}))(MORE_SENT[k]||[]).forEach(p=>{if(typeof p==='string'){const i=p.indexOf('|');if(i>0)add(p.slice(0,i),p.slice(i+1))}else if(Array.isArray(p))add(p[0],p[1])});
+    for(const k in (window.A1_EX||{}))(A1_EX[k]||[]).forEach(p=>Array.isArray(p)&&add(p[0],p[1]))}catch(x){}}
+  return AZM.get(norm2(t))||''}
+window.azOf=azOf;
+function trOf(it,right){if(!it||it.t==='learn')return '';if(it.t==='order')return '';const src=it.t==='mc'?String(right||''):(it.en||String(right||''));if(/[əğışçöü]/i.test(src))return '';const a=azOf(src);return a&&norm2(a)!==norm2(src)?a:''}
 function answered(ok,right,e,el,mine){const it=LS.items[LS.i];
   if(!it.re){LS.scored++;if(ok)LS.ok++}if(ok){LS.run++;LS.best=Math.max(LS.best,LS.run)}else LS.run=0;
   play(ok?'ok':'no');
   if(ok){if(!it.re){LS.xpf+=(XPW[it.t]||1)*LS.plan.unit;xpGive(el)}if(it.fix&&it.src){S.mist=(S.mist||[]).filter(x=>x!==it.src);save()}}
   else{if(EN_MIS()&&LS.costly&&!isPrem())enSpend(EN_MIS(),el);if(!it.re)LS.items.push({...it,re:1});if(it.src&&!it.fix){S.mist=[it.src].concat((S.mist||[]).filter(x=>x!==it.src)).slice(0,40);save()}}
-  const f=document.createElement('div');f.innerHTML=fbBox(ok,ok?['Əla!','Düzgündür!','Bravo!','Tam doğru!'][LS.i%4]:'Düzgün cavab: '+right,ok?'':e||'');$('lBox').appendChild(f.firstElementChild);if(window.gramFb)try{gramFb(it,ok,right,$('lBox').lastElementChild)}catch(x){}
+  const f=document.createElement('div');f.innerHTML=fbBox(ok,ok?['Əla!','Düzgündür!','Bravo!','Tam doğru!'][LS.i%4]:'Düzgün cavab: '+right,ok?'':e||'');$('lBox').appendChild(f.firstElementChild);{const tr=trOf(it,right);if(tr){const d=document.createElement('div');d.className='fbtr';d.innerHTML='<span>🇦🇿</span> '+esc(tr);const fb=$('lBox').lastElementChild,nb=fb.querySelector('#lNext');fb.insertBefore(d,nb)}}if(window.gramFb)try{gramFb(it,ok,right,$('lBox').lastElementChild)}catch(x){}
   $('lNext').onclick=()=>{LS.i++;renderStep()};if(!ok&&$('lWhy'))$('lWhy').onclick=()=>whySheet({kind:'item',type:it.t,q:it.t==='order'?it.az:it.t==='mc'?it.q:'',right,mine,e,ref:it.src||(LS.a&&LS.a.x.id)});$('lNext').focus({preventScroll:true});$('lNext').scrollIntoView({block:'nearest'})}
 function renderStep(){
   stopSpeech();if(!LS)return;const n=LS.items.length;$('lBar').style.width=(LS.i/n*100)+'%';

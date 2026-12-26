@@ -200,7 +200,7 @@ function notes(sent,max){const s=String(sent||'').replace(/[’]/g,"'");if(!/[a-
 function sentOf(it,right){if(!it)return '';if(it.t==='mc'){const r=String(right||'');return /[əğışçöü]/i.test(r)?'':r}
   return [].concat(it.en||right||'')[0]}
 /* fbBox-a qrammatika əlavə et */
-function gramFb(it,ok,right,fb){if(!fb||!it||it.t==='learn'||(window.TL&&window.TL!=='en'))return;const full=P();if(!full&&ok)return;
+function gramFb(it,ok,right,fb){if(window.TL&&window.TL!=='en'){if(window.ITGRAM)ITGRAM.fb(it,ok,right,fb);return}if(!fb||!it||it.t==='learn')return;const full=P();if(!full&&ok)return;
   const en=EN(),s=sentOf(it,right),ns=notes(s,full?3:1),L=A().LS,ts=L&&L.a?topicsFor(L.a.x.id):[];
   const line=t=>`<p><span class="gm">•</span> ${fmt(t).replace(/«(.+?)»/,'<b lang="en">«$1»</b>')}</p>`;
   let az='',eng='';
