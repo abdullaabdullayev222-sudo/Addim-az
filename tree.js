@@ -164,7 +164,7 @@ function drawTree(extra){if(!$('xtT'))return;const s={o:XT.o,star:XT.star,gifts:
 function setCur(){const T=$('xtT');if(!T)return;T.querySelectorAll('.gh').forEach(g=>g.classList.toggle('cur',+g.dataset.s===(XT.i>=9?9:XT.i)))}
 function show(){if(!XT||XT.done)return;if(XT.i>=XT.R.length)return finish();const r=XT.R[XT.i];XT.tries=0;XT.hint=false;XT.lock=false;XT.t0=performance.now();XT.typed=[];
   $('gBar').style.width=(XT.i/XT.R.length*100)+'%';setCur();const boss=XT.i===9;
-  const head=`<div class="xk">${boss?'⭐ Son söz — ulduz':'Bəzək '+(XT.i+1)+' / 9'}</div><div class="xa">«${esc(r.az)}»<small>${r.k==='pick'?'ingiliscə hansıdır? Bəzəyi seç':'ingiliscə yaz — hərfləri yığ'}</small></div>`;
+  const head=`<div class="xk">${boss?'⭐ Son söz — ulduz':'Bəzək '+(XT.i+1)+' / 9'}</div><div class="xa">«${esc(r.az)}»<small>${r.k==='pick'?window.TLI.q+' hansıdır? Bəzəyi seç':window.TLI.q+' yaz — hərfləri yığ'}</small></div>`;
   const pv=XT.plan[Math.min(XT.i,8)],mini=boss?'star':pv.t,mc=pv.c;
   if(r.k==='pick'){$('gQ').innerHTML=`<div class="xtq">${head}<div class="xopts" lang="en">${r.opts.map((w,k)=>`<button data-k="${k}"><svg viewBox="-16 -22 32 40">${orn(boss?'star':k%2?'ball':pv.t,C[(k+XT.i)%C.length])}</svg><span>${esc(w)}</span></button>`).join('')}</div></div>`;
     $('gQ').querySelectorAll('.xopts button').forEach(b=>b.onclick=()=>pick(+b.dataset.k,b))}

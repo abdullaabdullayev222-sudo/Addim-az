@@ -6,7 +6,11 @@ try{if(/^android-app:\/\//.test(document.referrer)||/[?&]src=play\b/.test(locati
 window.IS_PLAY=document.documentElement.classList.contains('play');</script>
 <meta charset="utf-8">
 <meta name="google" content="notranslate">
-<script>try{if(localStorage.getItem('addim-lang')==='en')document.documentElement.lang='en'}catch(e){}</script>
+<script>/* Öyrənilən dil (hədəf): en — ingilis (standart), it — italyan. Hər dilin öz məzmun faylları və irəliləyişi var. */
+try{window.TL=localStorage.getItem('addim-tl')==='it'?'it':'en'}catch(e){window.TL='en'}
+window.TLS={en:{id:'en',n:'İngilis dili',q:'ingiliscə',adj:'ingilis',sr:'en-US',re:/^en([-_]|$)/i},it:{id:'it',n:'İtalyan dili',q:'italyanca',adj:'italyan',sr:'it-IT',re:/^it([-_]|$)/i}};
+window.TLI=window.TLS[window.TL];document.documentElement.classList.add('tl-'+window.TL);
+try{if(window.TL==='en'&&localStorage.getItem('addim-lang')==='en')document.documentElement.lang='en'}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Addım — İngilis dili</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -630,6 +634,14 @@ nav.tabs a:not(.on) img.ti3{filter:none;opacity:.9}
 html.play .plans,html.play .pwarn,html.play #promo,html.play #install{display:none!important}
 .admprem{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;padding:10px 12px;border-radius:14px;background:#fff;border:2px dashed #c7d2fe;font-weight:800;font-size:14px;color:#4338ca}.admprem.busy{opacity:.5;pointer-events:none}
 .admprem .seg{display:flex;background:#eef2ff;border-radius:12px;padding:3px}.admprem .seg button{border:0;background:none;font:inherit;font-weight:800;font-size:13.5px;padding:7px 12px;border-radius:10px;color:#6366f1;cursor:pointer}.admprem .seg button.on{background:#4f46e5;color:#fff;box-shadow:0 2px 6px rgba(79,70,229,.3)}
+
+html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:none!important}
+.tlchip{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--line,#e6e1d6);background:#fff;border-radius:999px;padding:5px 11px 5px 7px;font:800 13px/1 inherit;color:inherit;cursor:pointer}
+.tlchip svg.flag,.tlopt svg.flag{width:22px;height:16px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:none}
+.tlopts{display:grid;gap:10px;margin:6px 0 2px}.tlopt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:2px solid var(--line,#e6e1d6);background:#fff;border-radius:16px;padding:12px 14px;font:inherit;color:inherit;cursor:pointer}
+.tlopt b{display:block;font-size:16px}.tlopt small{color:var(--mut);font-weight:600}.tlopt[aria-pressed="true"]{border-color:#16956a;background:#effaf5}.tlopt svg.flag{width:34px;height:24px}
+.tlpill svg.flag{width:20px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.tlopt .tlnew{margin-left:auto;background:#ffb52e;color:#3a2600;font-size:11px;font-weight:900;border-radius:999px;padding:3px 8px}
 </style>
 </head>
 <body>
@@ -694,11 +706,11 @@ html.play .plans,html.play .pwarn,html.play #promo,html.play #install{display:no
   <section class="band">
     <a class="next" href="#course" id="nextCard"></a>
     <a class="promo pro2" href="#premium" id="promo" hidden></a>
-    <button class="daily" id="startQuiz"><svg width="46" height="46" viewBox="0 0 24 24"><use href="#starI"/></svg>
+    <button class="daily en-only" id="startQuiz"><svg width="46" height="46" viewBox="0 0 24 24"><use href="#starI"/></svg>
       <span><strong>Günün quizi</strong><span id="quizState">8 sual · hər düzgün cavab +2 XP</span></span><span class="go">›</span></button>
     <a class="daily gamesc" href="#games" id="gamesCard"><span class="gico2">🎮</span><span><strong>Oyunlar</strong><span>4 oyun · Söhbət Ustası 💬 · dostunu duelə çağır ⚔️</span></span><span class="go">›</span></a>
     <a class="nudge tab-league" href="#league" id="nudgeM"></a>
-    <div id="vidHome"></div>
+    <div id="vidHome" class="en-only"></div>
   </section>
   <section class="band" style="padding-top:0">
     <p class="note" id="freezeNote" style="margin-top:0"></p>
@@ -719,7 +731,7 @@ html.play .plans,html.play .pwarn,html.play #promo,html.play #install{display:no
 
 <!-- COURSE -->
 <main class="view" id="v-course"><section class="band">
-  <div class="lhead" style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap"><h2 style="margin:0">Kurs</h2><a class="w" href="#welcome" style="font-weight:800;text-decoration:none">Səviyyə testi</a></div>
+  <div class="lhead" style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap"><h2 style="margin:0">Kurs</h2><span style="display:flex;gap:10px;align-items:center"><button class="tlchip" id="tlChip" type="button"></button><a class="w en-only" href="#welcome" style="font-weight:800;text-decoration:none">Səviyyə testi</a></span></div>
   <div class="lvls" id="lvls" style="margin-top:12px"></div>
   <div id="units"></div>
 </section></main>
@@ -729,7 +741,7 @@ html.play .plans,html.play .pwarn,html.play #promo,html.play #install{display:no
   <h2>Məşq</h2>
   <p class="note" style="margin-top:-6px">Bacarıqları ayrıca məşq et — hər düzgün cavab XP qazandırır.</p>
   <div id="mistCard"></div>
-  <div class="grid" id="skills"></div>
+  <div class="grid en-only" id="skills"></div><p class="note it-only" style="text-align:center">Reading, Listening, Speaking və Writing məşqləri italyan dili üçün tezliklə əlavə olunacaq. Hələlik kursdakı dərslər və «Səhvlərim» məşqi işləyir.</p>
 </section></main>
 
 <!-- LESSON -->
@@ -810,22 +822,8 @@ html.play .plans,html.play .pwarn,html.play #promo,html.play #install{display:no
   <symbol id="starI" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z" fill="#ffc83d" stroke="#e0a400" stroke-width="1.2" stroke-linejoin="round"/></symbol>
 </svg>
 
-<script src="course.js"></script>
-<script src="course-extra.js"></script>
-<script src="a1-more.js"></script>
-<script src="a1-examples.js"></script>
-<script src="examples-more.js"></script>
-<script src="sent-a1.js"></script>
-<script src="sent-a2.js"></script>
-<script src="sent-b1.js"></script>
-<script src="sent-b2.js"></script>
-<script src="sent-c1.js"></script>
-<script src="more-lib.js"></script>
-<script src="more-a2.js"></script>
-<script src="more-a2b.js"></script>
-<script src="more-b1.js"></script>
-<script src="more-b1b.js"></script><script src="more-b2.js"></script><script src="more-b2b.js"></script><script src="more-c1a.js"></script><script src="more-c1b.js"></script><script src="more-c1c.js"></script>
-<script src="practice.js"></script><script src="practice-more.js"></script><script src="practice-c1.js"></script>
+<script>/* məzmun faylları öyrənilən dilə görə yüklənir */
+(function(){var L=window.TL==='it'?["it/it-lib.js","it/a1.js","it/a1b.js"]:["course.js", "course-extra.js", "a1-more.js", "a1-examples.js", "examples-more.js", "sent-a1.js", "sent-a2.js", "sent-b1.js", "sent-b2.js", "sent-c1.js", "more-lib.js", "more-a2.js", "more-a2b.js", "more-b1.js", "more-b1b.js", "more-b2.js", "more-b2b.js", "more-c1a.js", "more-c1b.js", "more-c1c.js", "practice.js", "practice-more.js", "practice-c1.js"];document.write(L.map(function(f){return '<script src="'+f+'"><\/script>'}).join(''))})();</script>
 <script src="avatars.js"></script>
 <script src="config.js"></script>
 <script src="games.js"></script>
@@ -865,7 +863,26 @@ const GOALS=[[20,'Həvəskar','~5 dəq · 1 dərs'],[40,'Orta','~12 dəq · 2–
 const goalXP=()=>{if(!S)return 40;if(S.goal&&!S.goalV2){S.goal={20:20,50:40,100:60,150:100}[S.goal]||40;S.goalV2=1}return S.goal||40};
 const blank=()=>({days:{},freeze:0,frozen:{},skills:{reading:0,listening:0,speaking:0,writing:0},quiz:{},goalDone:{},me:null,course:{},lvl:'a1',onboarded:0,placed:null,sound:1,lastRank:{},uid:'',look:{avatar:'',ncolor:0,nstyle:0,frame:0},prem:{until:0},lday:{},prac:{},mist:[],notif:1,nHour:20});
 const load=()=>{try{S=JSON.parse(localStorage.getItem('addim2')||'null')}catch(e){S=null}if(!S)S=blank();for(const k in blank())if(S[k]===undefined)S[k]=blank()[k];
-  if(!S.voiceV3){S.voiceV3=1;if(S.voiceSrc==='device')delete S.voiceSrc}};   // hamıda süni intellekt səsi standart olsun (əvvəl cihaz səsini seçənlər də daxil)
+  if(!S.voiceV3){S.voiceV3=1;if(S.voiceSrc==='device')delete S.voiceSrc}
+  tlSwap()};
+/* Hər öyrənilən dilin öz irəliləyişi: dərslər, dairələr, səviyyə, səhvlər. XP, liqa, enerji, seriya və Premium ortaqdır. */
+const TL_KEYS=['course','parts','lvl','placed','mist','prac','quiz','skills'];
+function tlAlign(st,want){if(!st)return st;const cur=st.tl||'en';if(cur===want){st.tl=want;return st}
+  const o={...st,tls:{...(st.tls||{})}},keep={};TL_KEYS.forEach(k=>{if(st[k]!==undefined)keep[k]=st[k]});o.tls[cur]=keep;
+  const b=blank(),nx=o.tls[want]||{lvl:'a1',placed:want==='en'?null:'a1'};TL_KEYS.forEach(k=>{o[k]=nx[k]!==undefined?nx[k]:(k==='parts'?{}:b[k])});
+  o.tl=want;delete o.tls[want];return o}
+function tlSwap(){S=tlAlign(S,window.TL||'en')}
+function setTL(l){if(!window.TLS[l]||l===window.TL)return;try{localStorage.setItem('addim-tl',l)}catch(e){}window.TL=l;tlSwap();save();track('tl',{to:l});setTimeout(()=>{let h='home';try{const d=sessionStorage.getItem('addim-duel-after');if(d){h='duel/'+d;sessionStorage.removeItem('addim-duel-after')}}catch(e){}location.hash=h;location.reload()},150)}
+window.setTL=setTL;
+const FLAG={en:'<svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="7"/></svg>',
+  it:'<svg class="flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ce2b37"/></svg>'};window.FLAG=FLAG;
+const TL_INFO={en:['A1–C1 · bütün dərslər, oyunlar və məşqlər',''],it:['A1 · yeni kurs — dərslər, oyunlar, dinləmə və danışıq','YENİ']};
+function tlSheet(){track('tl','open');
+  sheet('Hansı dili öyrənirsən?',`<p class="note" style="margin-top:-4px">Azərbaycan dilindən öyrən. Hər dilin irəliləyişi ayrıca saxlanılır — XP, liqa, seriya və Premium ortaqdır.</p><div class="tlopts">${Object.keys(window.TLS).map(l=>`<button class="tlopt" data-tl="${l}" aria-pressed="${l===window.TL}">${FLAG[l]}<span><b>${esc(window.TLS[l].n)}</b><small>${esc(TL_INFO[l][0])}</small></span>${l===window.TL?'<span class="tlnew" style="background:#16956a;color:#fff" aria-label="Seçilib">✓</span>':TL_INFO[l][1]?`<span class="tlnew">${TL_INFO[l][1]}</span>`:''}</button>`).join('')}</div>`,'<button class="btn ghost" id="tlNo">Bağla</button>');
+  document.querySelectorAll('.tlopt').forEach(b=>b.onclick=()=>{play('tap');if(b.dataset.tl===window.TL){closeSheet();return}closeSheet();toast(window.TLS[b.dataset.tl].n+' açılır…');setTL(b.dataset.tl)});
+  $('tlNo').onclick=closeSheet}
+window.tlSheet=tlSheet;
+function tlChip(){document.querySelectorAll('.tlchip').forEach(b=>{b.innerHTML=FLAG[window.TL]+'<span>'+esc(TLI.n)+'</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';b.setAttribute('data-noi18n','');b.onclick=tlSheet})}   // hamıda süni intellekt səsi standart olsun (əvvəl cihaz səsini seçənlər də daxil)
 const save=()=>{try{localStorage.setItem('addim2',JSON.stringify(S))}catch(e){}if(typeof acctSoon==='function')acctSoon()};window.save=save;
 const newId=()=>crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12);
 const CFG=window.ADDIM_CONFIG||{};
@@ -1227,12 +1244,12 @@ let VOICES=[],SPK_BTN=null,SPEAKING=false;
 const FEMALE=/female|samantha|ava|aria|jenny|karen|serena|libby|sonia|allison|susan|zira|victoria|moira|tessa|fiona|kate|emma|olivia|natasha|joanna/i;
 const BADV=/compact|eloquence|novelty|whisper|bells|boing|bubbles|cellos|zarvox|trinoids|organ|albert|fred|junior|ralph|jester|superstar|wobble|bahh|hysterical|deranged|good news|bad news|pipe/i;
 function rankVoice(v){let s=0;if(/natural|neural|enhanced|premium|online/i.test(v.name))s+=10;if(/Google US English|Google UK English|Samantha|Ava|Allison|Susan|Karen|Daniel|Serena|Aria|Jenny|Guy|Libby|Sonia|Ryan|Arthur|Martha/i.test(v.name))s+=5;if(/en[-_]US/i.test(v.lang))s+=2;else if(/en[-_]GB/i.test(v.lang))s+=1;if(BADV.test(v.name))s-=30;return s}
-function loadVoices(){try{VOICES=speechSynthesis.getVoices().filter(v=>/^en([-_]|$)/i.test(v.lang)&&!BADV.test(v.name)).sort((a,b)=>rankVoice(b)-rankVoice(a))}catch(e){VOICES=[]}if(S&&location.hash==='#profile'&&typeof drawVoice==='function')drawVoice()}
+function loadVoices(){try{VOICES=speechSynthesis.getVoices().filter(v=>TLI.re.test(v.lang)&&!BADV.test(v.name)).sort((a,b)=>rankVoice(b)-rankVoice(a))}catch(e){VOICES=[]}if(S&&location.hash==='#profile'&&typeof drawVoice==='function')drawVoice()}
 if(window.speechSynthesis){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){speechSynthesis.onvoiceschanged=loadVoices}}
 function voicePair(){const first=(S.voice&&VOICES.find(v=>v.name===S.voice))||VOICES[0]||null;
   const second=VOICES.find(v=>v!==first&&first&&FEMALE.test(v.name)!==FEMALE.test(first.name))||VOICES.find(v=>v!==first)||first;return [first,second]}
 const speakNative=(lines,rate,onLine)=>new Promise(res=>{const ss=window.speechSynthesis;if(!ss)return res(false);ss.cancel();const [v1,v2]=voicePair();
-  lines.forEach((l,i)=>{const u=new SpeechSynthesisUtterance(l.text),v=l.voice==='rounded'?v2:v1;u.lang=v?v.lang:'en-US';if(v)try{u.voice=v}catch(e){}u.rate=Math.max(.5,Math.min(1.5,rate*(S.rate||1)*0.95));u.pitch=1;if(onLine)u.onstart=()=>onLine(i);
+  lines.forEach((l,i)=>{const u=new SpeechSynthesisUtterance(l.text),v=l.voice==='rounded'?v2:v1;u.lang=v?v.lang:TLI.sr;if(v)try{u.voice=v}catch(e){}u.rate=Math.max(.5,Math.min(1.5,rate*(S.rate||1)*0.95));u.pitch=1;if(onLine)u.onstart=()=>onLine(i);
     if(i===lines.length-1){u.onend=()=>res(true);u.onerror=()=>res(true)}ss.speak(u)});
   setTimeout(()=>{if(ss.paused)ss.resume()},250)});
 /* Təbii səs: serverdə süni intellektlə yaradılmış və keşlənmiş mp3 (Deepgram Aura).
@@ -1240,7 +1257,7 @@ const speakNative=(lines,rate,onLine)=>new Promise(res=>{const ss=window.speechS
 const VOICE_TEST="Hi! I'm your English voice. How does this sound?";
 let AEL=null,SPEAK_TOKEN=0,AI_DOWN_UNTIL=0;
 Object.defineProperty(window,'S',{get:()=>S,configurable:true});window.today=today;Object.defineProperty(window,'STRIKE',{get:()=>STRIKE,configurable:true});Object.defineProperty(window,'LS',{get:()=>LS,set:v=>{LS=v},configurable:true});Object.defineProperty(window,'AEL',{get:()=>AEL||{paused:true},configurable:true});Object.defineProperty(window,'AI_DOWN_UNTIL',{get:()=>AI_DOWN_UNTIL,configurable:true});
-const aiOn=()=>S.voiceSrc!=='device'&&location.protocol==='https:'||S.voiceSrc!=='device'&&/^(localhost|127\.)/.test(location.hostname);
+const aiOn=()=>window.TL==='en'&&S.voiceSrc!=='device'&&(location.protocol==='https:'||/^(localhost|127\.)/.test(location.hostname));
 /* Süni intellekt səsi: faylı əvvəlcə yükləyirik (yeni cümlə serverdə 2–6 san. yaradılır), sonra çalırıq.
    403 (siyahıda olmayan cümlə) və ya gecikmə — yalnız HƏMİN cümlə cihaz səsi ilə oxunur, qalanları yenə süni intellektlə.
    Yalnız server «limit bitdi» (503) deyəndə bir neçə dəqiqəlik cihaz səsinə keçirik. */
@@ -1275,7 +1292,7 @@ async function speakAI(lines,rate,tok,onLine){for(let i=0;i<lines.length;i++){co
     // yalnız bu cümlə: cihaz səsi (növbəti dəfə süni intellekt səsi artıq hazır olacaq)
     if(m==='slow'||m==='http'||m==='audio')aiLoad(ttsUrl(l.text,l.voice));if(window.speechSynthesis)await speakNative([l],rate)}}}
 async function speak(lines,rate=1,onLine){const tok=++SPEAK_TOKEN;
-  if(TTS){try{await TTS.speak(lines.map(l=>({text:l.text,voice:l.voice||'buttery',language:'en',rate:rate*(S.rate||1)})));return}catch(e){if(e&&e.code==='busy')return}}
+  if(TTS){try{await TTS.speak(lines.map(l=>({text:l.text,voice:l.voice||'buttery',language:window.TL,rate:rate*(S.rate||1)})));return}catch(e){if(e&&e.code==='busy')return}}
   if(aiOn()){let at=0;try{await speakAI(lines,rate,tok,i=>{at=i;onLine&&onLine(i)});return}catch(e){if(tok!==SPEAK_TOKEN)return;if(e&&e.message==='down')AI_DOWN_UNTIL=Date.now()+3*60e3;else if(e&&e.message==='blocked')return;
     if(at>0){lines=lines.slice(at);const base=at,o=onLine;onLine=o&&(i=>o(base+i))}}}
   if(!window.speechSynthesis){toast('Bu brauzerdə səsləndirmə işləmir — mətni oxu.');return}
@@ -1295,7 +1312,8 @@ const SP=[["Nice to meet you.","Tanış olmağıma şadam.","«Meet» sözündə
 ["I would like to improve my English.","İngilis dilimi təkmilləşdirmək istərdim.","«Would» — «w» dodaqlar yumrulanır, «v» kimi tələffüz etmə."],
 ["What time does the lesson start?","Dərs saat neçədə başlayır?","«What» — yenə «w»: dodaqları qabağa ver, «vot» yox."]];
 let si=0,DIC=null,heard='',MT=null;
-const norm=s=>s.toLowerCase().replace(/[^a-z' ]/g,' ').split(/\s+/).filter(Boolean);
+const fold=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'');window.fold=fold;
+const norm=s=>fold(s).toLowerCase().replace(/[’`]/g,"'").replace(/[^a-z' ]/g,' ').split(/\s+/).filter(Boolean);
 function showS(){const s=SP[si];$('sCount').textContent=`Cümlə ${si+1} / ${SP.length}`;$('sEn').textContent=s[0];$('sAz').textContent=s[1];$('sTip').textContent='Tələffüz məsləhəti: '+s[2];$('sOut').innerHTML='';heard=''}
 function grade(alts){const {pct,toks}=speechScore(SP[si][0],alts||[heard]);if(pct>=80)addXP(2,'speaking',$('sMic'));
   $('sOut').innerHTML=`<div style="display:flex;gap:14px;align-items:center"><div class="score">${pct}%</div><div>${pct>=80?'Əla! +2 XP':'Qırmızı sözləri bir də dinlə və təkrar et.'}</div>${pct<80?'<button class="why" id="sWhy" aria-label="Niyə tanınmadı?">?</button>':''}</div><div style="margin-top:10px">${tokHTML(toks)}</div><p class="note">Eşidilən: «${esc(heard)}»</p>`;
@@ -1391,8 +1409,9 @@ const LVCOL={a1:'#16956a',a2:'#2f7de1',b1:'#7b56d6',b2:'#e0662f',c1:'#c2366f'};
 let PT=null;
 function lvScroll(){const bx=$('lvls'),on=bx&&bx.querySelector('.lvl[aria-pressed="true"]');if(on&&bx.clientWidth)bx.scrollLeft=Math.max(0,on.offsetLeft-bx.offsetLeft-(bx.clientWidth-on.offsetWidth)/2)}
 function welcome(){const w=$('wBox');
-  w.innerHTML=`<div class="wel"><svg width="110" height="110" viewBox="0 0 64 64"><use href="#boltI"/></svg><h1>Addıma xoş gəldin!</h1><p style="margin:0 auto;max-width:420px;color:var(--mut)">İngilis dilini hansı səviyyədən başlamaq sənin üçün daha uyğundur? Qısa testlə yoxla — 30 suala qədər, təxminən 5 dəqiqə. Suallar asandan çətinə gedir; çətin gəlsə, test tez bitir.</p><button class="btn sun" id="ptGo">Səviyyə testinə başla</button><button class="btn ghost" id="ptA1">Testsiz, sıfırdan başla (A1)</button><button class="w" id="ptPick" style="margin-top:14px;font-weight:800">Səviyyəmi özüm seçəcəm</button></div>`;
-  $('ptGo').onclick=()=>{PT={i:0,score:{a1:0,a2:0,b1:0,b2:0,c1:0},seen:{},items:(window.PLACEMENT||[]).map(q=>({...q,sh:shuffle(q.o)}))};ptStep()};
+  if(window.TL!=='en'){w.innerHTML=`<div class="wel"><svg width="110" height="110" viewBox="0 0 64 64"><use href="#boltI"/></svg><h1>Addıma xoş gəldin!</h1><p style="margin:6px 0"><button class="tlchip" type="button"></button></p><p style="margin:0 auto;max-width:420px;color:var(--mut)">${esc(TLI.n)} kursu sıfırdan — A1 səviyyəsindən başlayır. Sözlər, cümlələr, dinləmə və danışıq — hamısı Azərbaycan dilində izahla.</p><button class="btn sun" id="ptA1">A1-dən başla</button></div>`;tlChip();$('ptA1').onclick=()=>chooseLevel('a1');return}
+  w.innerHTML=`<div class="wel"><svg width="110" height="110" viewBox="0 0 64 64"><use href="#boltI"/></svg><h1>Addıma xoş gəldin!</h1><p style="margin:6px 0"><button class="tlchip" type="button"></button></p><p style="margin:0 auto;max-width:420px;color:var(--mut)">İngilis dilini hansı səviyyədən başlamaq sənin üçün daha uyğundur? Qısa testlə yoxla — 30 suala qədər, təxminən 5 dəqiqə. Suallar asandan çətinə gedir; çətin gəlsə, test tez bitir.</p><button class="btn sun" id="ptGo">Səviyyə testinə başla</button><button class="btn ghost" id="ptA1">Testsiz, sıfırdan başla (A1)</button><button class="w" id="ptPick" style="margin-top:14px;font-weight:800">Səviyyəmi özüm seçəcəm</button></div>`;
+  tlChip();$('ptGo').onclick=()=>{PT={i:0,score:{a1:0,a2:0,b1:0,b2:0,c1:0},seen:{},items:(window.PLACEMENT||[]).map(q=>({...q,sh:shuffle(q.o)}))};ptStep()};
   $('ptA1').onclick=()=>chooseLevel('a1');
   $('ptPick').onclick=()=>levelPicker(null)}
 const PT_PER=6,PT_PASS=4;
@@ -1433,13 +1452,13 @@ const isDone=id=>S.course[id]!=null;
 const LVORD=['a1','a2','b1','b2','c1'];
 const unlocked=id=>{const lvid=ALL.find(b=>b.x.id===id).lv.id;if(S.placed&&LVORD.indexOf(lvid)<LVORD.indexOf(S.placed))return true;const seq=ALL.filter(a=>a.lv.id===ALL.find(b=>b.x.id===id).lv.id),i=seq.findIndex(a=>a.x.id===id);return i===0||isDone(id)||isDone(seq[i-1].x.id)};
 const nextLesson=()=>ALL.find(a=>a.lv.id===S.lvl&&!isDone(a.x.id))||ALL.find(a=>!isDone(a.x.id))||null;
-const norm2=s=>String(s).toLowerCase().replace(/[’`]/g,"'").replace(/(\d),(\d)/g,'$1$2').replace(/[^a-z0-9' ]/g,' ').replace(/\s+/g,' ').trim();
+const norm2=s=>fold(s).toLowerCase().replace(/[’`]/g,"'").replace(/(\d),(\d)/g,'$1$2').replace(/[^a-z0-9' ]/g,' ').replace(/\s+/g,' ').trim();window.norm2=norm2;
 const toks=s=>s.split(' ').map(w=>w.replace(/[.,!?]/g,'')).filter(Boolean);
 function renderNext(){const n=nextLesson(),el=$('nextCard');
   if(!n){el.innerHTML=`<div class="lv">${IC.course}</div><span><small>Kurs</small><strong>Bütün dərsləri keçdin! Yeni bölmələr tezliklə.</strong></span>`;el.onclick=null;return}
   el.innerHTML=`<div class="lv" style="background:${n.lv.color}">${esc(n.lv.name)}</div><span><small>${ALL.some(a=>isDone(a.x.id))?'Növbəti dərs':'İlk dərsin'} · Bölmə ${n.ui+1}: ${esc(n.u.title)}</small><strong>${esc(n.x.title)}${isCircle(n)?` <span style="font-weight:800;color:var(--mut);font-size:14px">· Dərs ${partsDone(n.x.id)+1}/4</span>`:''}</strong>${isPrem()?'<span class="lim">Premium · limitsiz şimşəkcik ∞</span>':`<span class="lim">${enNow()} / ${EN_MAX()} şimşəkcik${enNow()<EN_LES()?' · '+fmtLeft(enLeft())+' sonra dolacaq':''}</span>`}</span><span class="go">›</span>`;
   el.onclick=e=>{e.preventDefault();if(S.lvl!==n.lv.id){S.lvl=n.lv.id;save()}location.hash='course';setTimeout(()=>{const c=document.querySelector('#units .node.cur');if(c){c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.add('pulse');setTimeout(()=>c.classList.remove('pulse'),2600)}},120)}}
-function renderCourse(){
+function renderCourse(){tlChip();
   const C=window.COURSE||[],lv=C.find(l=>l.id===S.lvl)||C[0];if(!lv)return;
   $('lvls').innerHTML=C.map(l=>`<button class="lvl" data-l="${l.id}" aria-pressed="${l.id===lv.id}" style="${l.id===lv.id?'background:'+l.color:''}">${esc(l.name)} · ${esc(l.title)}</button>`).join('');
   $('lvls').querySelectorAll('.lvl').forEach(b=>b.onclick=()=>{S.lvl=b.dataset.l;save();renderCourse();BOARD=null;renderBoards();sync();renderVideo($('vidHome'))});
@@ -1474,14 +1493,14 @@ function circleItems(x,part){const P=circlePool(x),S2=P.sents,V=P.vocab,az=S2.fi
   const others=(arr,cur,k,f)=>arr.filter(o=>o!==cur).map(f).filter((v,i,a)=>v&&v!==f(cur)&&a.indexOf(v)===i).slice(0,k);
   const ok2=i=>i&&i.o&&i.o.length>=2?i:null;
   const toks2=s=>new Set(s.toLowerCase().replace(/[.,!?]/g,'').split(/\s+/));
-  const extra=s=>{const t=toks2(s.en);return S2.filter(o=>o!==s).flatMap(o=>o.en.replace(/[.,!?]/g,'').split(/\s+/)).map(w=>/^i('|$)/i.test(w)?'I'+w.slice(1).toLowerCase():w.toLowerCase()).filter((w,i,a)=>w.length>2&&!t.has(w.toLowerCase())&&a.indexOf(w)===i).slice(0,2)};
+  const extra=s=>{const t=toks2(s.en);return S2.filter(o=>o!==s).flatMap(o=>o.en.replace(/[.,!?]/g,'').split(/\s+/)).map(w=>window.TL==='en'&&/^i('|$)/i.test(w)?'I'+w.slice(1).toLowerCase():w.toLowerCase()).filter((w,i,a)=>w.length>2&&!t.has(w.toLowerCase())&&a.indexOf(w)===i).slice(0,2)};
   const listenS=s=>ok2(s&&{t:'listen',en:s.en,o:[s.en].concat(others(S2,s,2,o=>o.en))});
   const orderS=s=>s&&(s.az?{t:'order',az:s.az,en:s.en,extra:extra(s)}:{t:'dict',en:s.en,extra:extra(s)});
   const dictS=s=>s&&{t:'dict',en:s.en,extra:extra(s)};
   const speakS=s=>s&&s.az&&{t:'speak',en:s.en,az:s.az};
-  const trAz=s=>ok2(s&&s.az&&{t:'mc',q:'«'+s.az+'» ingiliscə necədir?',o:[s.en].concat(others(az.filter(o=>o===s||o.az!==s.az),s,3,o=>o.en)),e:s.en+' — '+s.az});
+  const trAz=s=>ok2(s&&s.az&&{t:'mc',q:'«'+s.az+'» '+TLI.q+' necədir?',o:[s.en].concat(others(az.filter(o=>o===s||o.az!==s.az),s,3,o=>o.en)),e:s.en+' — '+s.az});
   const trEn=s=>ok2(s&&s.az&&{t:'mc',q:'«'+s.en+'» nə deməkdir?',o:[s.az].concat(others(az,s,3,o=>o.az)),e:s.en+' — '+s.az});
-  const vAz=w=>ok2(w&&w.az&&{t:'mc',q:'«'+w.az+'» ingiliscə necədir?',o:[w.en].concat(others(V.filter(o=>o===w||o.az!==w.az),w,3,o=>o.en)),e:w.en+' — '+w.az});
+  const vAz=w=>ok2(w&&w.az&&{t:'mc',q:'«'+w.az+'» '+TLI.q+' necədir?',o:[w.en].concat(others(V.filter(o=>o===w||o.az!==w.az),w,3,o=>o.en)),e:w.en+' — '+w.az});
   const vEn=w=>ok2(w&&w.az&&{t:'mc',q:'«'+w.en+'» nə deməkdir?',o:[w.az].concat(others(V,w,3,o=>o.az)),e:w.en+' — '+w.az});
   const vListen=w=>ok2(w&&V.length>=3&&{t:'listen',en:w.en,o:[w.en].concat(others(V,w,2,o=>o.en))});
   // hər hissə cümlə bankının öz payından başlayır — 4 dərs eyni cümlələri təkrarlamasın
@@ -1555,7 +1574,7 @@ function renderStep(){
       answered(ok,right,it.e,b,opts[+b.dataset.i])});return}
   if(it.t==='order'||it.t==='dict'){
     const vs=[].concat(it.en),bank=shuffle(toks(vs[0]).concat(it.extra||[])),ans=[],dict=it.t==='dict';
-    box.innerHTML=(dict?`<p class="q">Dinlə və eşitdiyin cümləni qur</p><button class="bigplay" id="lPlay" aria-label="Dinlə">${IC.spk}</button><div class="row" style="justify-content:center;margin:-8px 0 0"><button class="w" id="lSlow">yavaş dinlə</button></div>`:`<p class="q">Bu cümləni ingiliscə qur</p><div class="card" style="background:var(--wrb);border-color:#c5ecd8;font-size:19px;font-weight:800">${esc(it.az)}</div>`)+`<div class="ans" id="oAns" aria-live="polite"></div><div class="bank" id="oBank">${bank.map((w,i)=>`<button class="chip" data-i="${i}">${esc(w)}</button>`).join('')}</div><button class="btn" id="oChk" disabled>Yoxla</button>`;
+    box.innerHTML=(dict?`<p class="q">Dinlə və eşitdiyin cümləni qur</p><button class="bigplay" id="lPlay" aria-label="Dinlə">${IC.spk}</button><div class="row" style="justify-content:center;margin:-8px 0 0"><button class="w" id="lSlow">yavaş dinlə</button></div>`:`<p class="q">Bu cümləni ${TLI.q} qur</p><div class="card" style="background:var(--wrb);border-color:#c5ecd8;font-size:19px;font-weight:800">${esc(it.az)}</div>`)+`<div class="ans" id="oAns" aria-live="polite"></div><div class="bank" id="oBank">${bank.map((w,i)=>`<button class="chip" data-i="${i}">${esc(w)}</button>`).join('')}</div><button class="btn" id="oChk" disabled>Yoxla</button>`;
     if(dict){const p=()=>playBtn($('lPlay'),[{text:vs[0]}],1);$('lPlay').onclick=p;$('lSlow').onclick=()=>playBtn($('lSlow'),[{text:vs[0]}],0.7);p()}
     const draw=()=>{$('oAns').innerHTML=ans.map((bi,k)=>`<button class="chip" data-k="${k}">${esc(bank[bi])}</button>`).join('');
       $('oAns').querySelectorAll('.chip').forEach(c=>c.onclick=()=>{if(c.closest('.ans').dataset.lock)return;const bi=ans.splice(+c.dataset.k,1)[0];$('oBank').querySelector(`[data-i="${bi}"]`).classList.remove('used');draw()});
@@ -1608,13 +1627,16 @@ var AUTH=null,GID=null,ACCT_T=0,ACCT_BUSY=false;
 try{AUTH=JSON.parse(localStorage.getItem('addim-auth')||'null')}catch(e){AUTH=null}
 const SYNC_KEYS_MAX=['days','quiz','goalDone','course','parts','lday','pbd','prac','frozen','skills'];
 // İki cihazın irəliləyişini birləşdir: keçilən dərslər, XP və s. — hər birinin ən böyüyü; ayarlar — indiki cihazınkı
-function mergeState(a,b){if(!b)return a;if(!a)return b;const freshA=!Object.keys(a.days||{}).some(k=>a.days[k]>0);
+function mergeState(a,b){if(!b)return a;if(!a)return b;b=tlAlign(b,a.tl||'en');const freshA=!Object.keys(a.days||{}).some(k=>a.days[k]>0);
   const out=freshA?{...a,...b}:{...b,...a};
   for(const k of SYNC_KEYS_MAX){const x=a[k]||{},y=b[k]||{},m={...x};for(const j in y){const v=y[j];m[j]=typeof v==='number'?Math.max(v,typeof m[j]==='number'?m[j]:-Infinity):(m[j]??v)}out[k]=m}
   out.mist=[...new Set([...(a.mist||[]),...(b.mist||[])])].slice(0,40);
   out.prem={until:Math.max((a.prem||{}).until||0,(b.prem||{}).until||0)};out.freeze=Math.max(a.freeze||0,b.freeze||0);
   if(Array.isArray(a.medals)||Array.isArray(b.medals))out.medals=[0,1,2].map(i=>Math.max((a.medals||[])[i]||0,(b.medals||[])[i]||0));
-  out.me=(freshA?b.me||a.me:a.me||b.me)||null;return out}
+  out.me=(freshA?b.me||a.me:a.me||b.me)||null;
+  const ta=a.tls||{},tb=b.tls||{};out.tls={};for(const l of new Set([...Object.keys(ta),...Object.keys(tb)])){const x=ta[l],y=tb[l];if(!x||!y){out.tls[l]=x||y;continue}
+    const m={...y,...x};['course','parts','prac','skills','quiz'].forEach(k=>{const p={...(y[k]||{}),...(x[k]||{})};for(const j in (y[k]||{})){if(typeof y[k][j]==='number'&&typeof p[j]==='number')p[j]=Math.max(p[j],y[k][j])}m[k]=p});out.tls[l]=m}
+  out.tl=a.tl||'en';delete out.tls[out.tl];return out}
 const acctState=()=>{const o={...S};delete o.trk;return o};
 function acctSoon(){if(!AUTH)return;clearTimeout(ACCT_T);ACCT_T=setTimeout(acctPush,4000)}
 async function acctPush(){if(!AUTH||ACCT_BUSY)return;ACCT_BUSY=true;try{const r=await fetch('/api/sync',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({token:AUTH.token,state:acctState()})});
@@ -1684,7 +1706,7 @@ function drawVoice(){const c=$('voiceCard');if(!c)return;
   const wire=()=>{c.querySelectorAll('#vSrc .chipx').forEach(b=>b.onclick=()=>{S.voiceSrc=b.dataset.s;AI_DOWN_UNTIL=0;save();drawVoice()});const t=$('vTest');if(t)t.onclick=()=>playBtn(t,[{text:VOICE_TEST}],1);c.querySelectorAll('#vRate .chipx').forEach(b=>b.onclick=()=>{S.rate=+b.dataset.r;save();drawVoice()})};
   const rateRow=`<div class="row" style="margin-top:10px;align-items:center"><div class="chipsx" id="vRate" style="flex:1 1 auto">${RATES.map(r=>`<button class="chipx" data-r="${r[1]}" aria-pressed="${(S.rate||1)===r[1]}">${r[0]}</button>`).join('')}</div><button class="btn ghost" id="vTest" style="flex:0 0 auto;width:auto;margin:0">▶ Dinlə</button></div>`;
   if(src==='ai'){c.innerHTML=head+rateRow+'<p class="note">Təbii səs internet tələb edir. Əlçatmaz olanda tətbiq avtomatik cihazın səsinə keçir.</p>';wire();return}
-  if(!window.speechSynthesis||!VOICES.length){c.innerHTML=head+'<p class="note" style="margin:6px 0 0">Bu cihazda ingilis səsi tapılmadı. Telefonun parametrlərində (Əlçatanlıq → Danışıq məzmunu → Səslər) ingilis səsi yükləsən, dinləmə daha təbii olacaq.</p>';return}
+  if(!window.speechSynthesis||!VOICES.length){c.innerHTML=head+'<p class="note" style="margin:6px 0 0">Bu cihazda '+TLI.adj+' səsi tapılmadı. Telefonun parametrlərində (Əlçatanlıq → Danışıq məzmunu → Səslər) '+TLI.adj+' səsi yükləsən, dinləmə daha təbii olacaq.</p>';return}
   const cur=voicePair()[0];
   c.innerHTML=head+`
   <div class="row" style="margin-top:10px"><select id="vSel" style="flex:1 1 200px;min-height:46px;border-radius:14px;border:2px solid var(--line);font:16px Nunito,sans-serif;padding:8px 10px;background:#fbfdfb">${VOICES.map(v=>`<option value="${esc(v.name)}" ${cur&&v.name===cur.name?'selected':''}>${esc(v.name.replace(/Microsoft |Google /,''))} · ${esc(v.lang)}${rankVoice(v)>=10?' ★':''}</option>`).join('')}</select></div>`+rateRow+`
@@ -1919,7 +1941,7 @@ function recordOnce(btn,out,maxMs=7000){return new Promise(async(res,rej)=>{let 
   const stop=()=>{if(r.state!=='inactive')r.stop()};const tm=setTimeout(stop,maxMs);
   btn.dataset.on='1';btn.textContent='■ Bitirdim';btn.onclick=stop;out.innerHTML='<p class="note">Yazıram… cümləni de və «Bitirdim» bas.</p>';
   r.onstop=async()=>{clearTimeout(tm);RECN=null;st.getTracks().forEach(t=>t.stop());delete btn.dataset.on;btn.textContent='● Danış';out.innerHTML='<p class="note">Yoxlanılır…</p>';
-    try{const blob=new Blob(ch,{type:r.mimeType||mt||'audio/webm'});const q=await fetch('/api/stt?uid='+encodeURIComponent(S.uid),{method:'POST',body:blob,headers:{'content-type':blob.type}});const d=await q.json();
+    try{const blob=new Blob(ch,{type:r.mimeType||mt||'audio/webm'});const q=await fetch('/api/stt?uid='+encodeURIComponent(S.uid)+'&lang='+(window.TL||'en'),{method:'POST',body:blob,headers:{'content-type':blob.type}});const d=await q.json();
       if(!q.ok)return rej({code:d.error||'stt'});res(d.text||'')}catch(e){rej({code:'network'})}};r.start()})}
 const SR_FAIL=new Set(['network','service-not-allowed','audio-capture','language-not-supported','not-allowed-service']);
 // Ümumi mikrofon axını: əvvəl brauzerin tanıması, alınmasa — server.
@@ -1939,7 +1961,7 @@ function listenFor(btn,out,onText){const noSpeech='<p class="note">Səsini eşit
 
 /* ---------- «?» — niyə səhvdir + təklif / şikayət ---------- */
 const WHY_T={mc:'Variantları bir də oxu: düzgün cavab qrammatika və mənaya ən uyğun olandır.',listen:'Səsi bir də, yavaş sürətdə dinlə. Oxşar səslənən sözlərə (məs: thirteen / thirty) diqqət et.',
-  order:'İngiliscədə adi söz sırası: kim + nə edir + nəyi + harada + nə vaxt. Məs: I + read + books + at home + every day.',dict:'Səsi yavaş sürətdə dinlə və sözləri ardıcıl qur. Kiçik sözlər (a, the, to) tez-tez qaçırılır.',
+  order:window.TL==='it'?'İtalyancada adi söz sırası: kim + nə edir + nəyi + harada + nə vaxt. Məs: Io + leggo + libri + a casa + ogni giorno. Şəxs əvəzliyi (io, tu…) çox vaxt atılır: Leggo un libro.':'İngiliscədə adi söz sırası: kim + nə edir + nəyi + harada + nə vaxt. Məs: I + read + books + at home + every day.',dict:window.TL==='it'?'Səsi yavaş sürətdə dinlə və sözləri ardıcıl qur. Artikllar (il, la, un) və kiçik sözlər (di, a, in) tez-tez qaçırılır.':'Səsi yavaş sürətdə dinlə və sözləri ardıcıl qur. Kiçik sözlər (a, the, to) tez-tez qaçırılır.',
   speak:'Proqram səsini mətnə çevirib müqayisə edir. Qırmızı sözlər tanınmadı. Səbəb həmişə tələffüz deyil: səs-küy, zəif mikrofon və ya çox sürətli danışıq da təsir edir. Sakit yerdə, telefonu ağzına yaxın tutub aydın de. Adlar (Leyla, Kamran) yoxlanmır.'};
 function whySheet(o){const tip=o.e||WHY_T[o.type]||'';track('why',o.type||'x');
   sheet(o.kind==='speech'?'Niyə tanınmadı?':'Niyə səhvdir?',`${o.q?`<p class="lim" style="margin-top:0">${esc(o.q)}</p>`:''}
@@ -1959,7 +1981,7 @@ function fbSheet(){sheet('Təklif və şikayət',`<p style="margin-top:0">Nəyis
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 function nativeDictation(){const cb={p:()=>{},f:()=>{},s:()=>{}};let rec=null;
   return{onPartial:f=>cb.p=f,onFinal:f=>cb.f=f,onState:f=>cb.s=f,
-    start(){rec=new SR();rec.lang='en-US';rec.interimResults=true;rec.continuous=false;rec.maxAlternatives=5;let why='';
+    start(){rec=new SR();rec.lang=TLI.sr;rec.interimResults=true;rec.continuous=false;rec.maxAlternatives=5;let why='';
       rec.onresult=e=>{let part='';for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)cb.f({text:r[0].transcript,alts:Array.from(r).map(a=>a.transcript)});else part+=r[0].transcript}if(part)cb.p({text:part})};
       rec.onend=()=>cb.s({state:'idle',reason:why||'stopped'});
       return new Promise((res,rej)=>{rec.onstart=()=>{cb.s({state:'listening'});res()};rec.onerror=e=>{why=e.error;rej({code:e.error==='not-allowed'?'not_granted':e.error})};try{rec.start()}catch(x){rej({code:'start'})}})},

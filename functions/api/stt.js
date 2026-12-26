@@ -8,7 +8,7 @@ const MAX = 1.5 * 1024 * 1024, PER_DAY = 150;
 export async function onRequest({ request, env }) {
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
   if (!env.AI) return json({ error: 'ai_not_bound' }, 503);
-  const uid = new URL(request.url).searchParams.get('uid');
+  const q = new URL(request.url).searchParams, uid = q.get('uid'), lang = q.get('lang') === 'it' ? 'it' : 'en';
   if (!validId(uid)) return json({ error: 'invalid' }, 400);
   const buf = toBytes(await request.arrayBuffer());
   if (buf.length < 800) return json({ error: 'empty' }, 400);
@@ -19,6 +19,6 @@ export async function onRequest({ request, env }) {
     if (r && r.n >= PER_DAY) return json({ error: 'limit' }, 429);
     await env.DB.prepare('INSERT INTO stt_use (day, uid, n) VALUES (?1, ?2, 1) ON CONFLICT(day, uid) DO UPDATE SET n = n + 1').bind(day, uid).run();
   }
-  try { return json({ text: await hear(env, buf) }); }
+  try { return json({ text: await hear(env, buf, lang) }); }
   catch (e) { return json({ error: 'ai_failed' }, 503); }
 }

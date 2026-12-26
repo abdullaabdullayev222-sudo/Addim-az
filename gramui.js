@@ -68,7 +68,7 @@ function gramIntro(LS,go){const box=$('lBox'),ts=topicsFor(LS.a.x.id);if(!box||!
 function gramSheet(id){const ts=topicsFor(id);if(!ts.length)return;const full=P();
   sheet('📘 Qrammatika',`<div class="gri">${ts.map(t=>topicHTML(t,full)).join('')}${full?'':lockHTML(ts)}</div>`,'<button class="btn" id="shClose">Bağla</button>');
   $('shClose').onclick=()=>A().closeSheet();const b=document.querySelector('#sheet .gri');if(b)wire(b)}
-function lessonBtn(){const bar=document.querySelector('#v-lesson .lbar')||($('lQuit')&&$('lQuit').parentNode);if(!bar||$('lGram'))return;
+function lessonBtn(){if(window.TL&&window.TL!=='en')return;const bar=document.querySelector('#v-lesson .lbar')||($('lQuit')&&$('lQuit').parentNode);if(!bar||$('lGram'))return;
   const b=document.createElement('button');b.id='lGram';b.className='gbk';b.setAttribute('aria-label','Qrammatika');b.textContent='📘';bar.appendChild(b);
   b.onclick=()=>{const L=A().LS;if(L&&L.a)gramSheet(L.a.x.id)}}
 
@@ -200,7 +200,7 @@ function notes(sent,max){const s=String(sent||'').replace(/[’]/g,"'");if(!/[a-
 function sentOf(it,right){if(!it)return '';if(it.t==='mc'){const r=String(right||'');return /[əğışçöü]/i.test(r)?'':r}
   return [].concat(it.en||right||'')[0]}
 /* fbBox-a qrammatika əlavə et */
-function gramFb(it,ok,right,fb){if(!fb||!it||it.t==='learn')return;const full=P();if(!full&&ok)return;
+function gramFb(it,ok,right,fb){if(!fb||!it||it.t==='learn'||(window.TL&&window.TL!=='en'))return;const full=P();if(!full&&ok)return;
   const en=EN(),s=sentOf(it,right),ns=notes(s,full?3:1),L=A().LS,ts=L&&L.a?topicsFor(L.a.x.id):[];
   const line=t=>`<p><span class="gm">•</span> ${fmt(t).replace(/«(.+?)»/,'<b lang="en">«$1»</b>')}</p>`;
   let az='',eng='';

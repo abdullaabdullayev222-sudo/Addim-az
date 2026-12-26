@@ -15,7 +15,7 @@ const SCHEMA = `CREATE TABLE IF NOT EXISTS duels (
   id TEXT PRIMARY KEY, seed INTEGER NOT NULL, lv TEXT NOT NULL, created INTEGER NOT NULL, expires INTEGER NOT NULL,
   a_uid TEXT NOT NULL, a_name TEXT, a_look TEXT, a_score INTEGER, a_correct INTEGER, a_ms INTEGER, a_at INTEGER,
   b_uid TEXT, b_name TEXT, b_look TEXT, b_score INTEGER, b_correct INTEGER, b_ms INTEGER, b_at INTEGER, b_start INTEGER)`;
-const LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1'];
+const LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1', 'it-a1', 'it-a2'];
 const TTL = 48 * 3600e3, N_Q = 10, MAX_SCORE = 6000, MAX_PER_DAY = 30;
 // Oyunlar: mix — Şimşək Qarışığı, word — Söz Ovu, det — Səs Detektivi (pulsuz oyunlar; duel gündə 3 dəfə pulsuz, sonra Premium),
 // talk — Söhbət Ustası (Premium oyun; dueli yalnız Premium yarada bilər). Qəbul etmək hər zaman hamı üçün pulsuzdur.

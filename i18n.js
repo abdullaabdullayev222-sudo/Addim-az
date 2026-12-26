@@ -5,7 +5,7 @@
    İzahlar (qrammatika, cavab izahı) EN rejimində ingiliscə + «Azərbaycanca» düyməsi ilə göstərilir. */
 (function(){
 const KEY='addim-lang';
-const get=()=>{try{return localStorage.getItem(KEY)==='en'?'en':'az'}catch(e){return 'az'}};
+const get=()=>{if(window.TL&&window.TL!=='en')return 'az';try{return localStorage.getItem(KEY)==='en'?'en':'az'}catch(e){return 'az'}};
 let LANG=get();
 const D=()=>window.I18N_EN||{};
 const NUM=/\d+(?:[.,]\d+)?/g;
@@ -50,6 +50,7 @@ function setLang(l){if(window.EMOJI)EMOJI.unwrap();LANG=l==='en'?'en':'az';try{l
 function drawBtn(){let b=document.getElementById('langBtn');const host=document.querySelector('header.top .pills');if(!host)return;
   if(!b){b=document.createElement('button');b.id='langBtn';b.className='pill lang';b.setAttribute('data-noi18n','');host.insertBefore(b,document.getElementById('hdAv'));
     b.onclick=()=>{setLang(LANG==='en'?'az':'en');try{window.__A&&__A.play&&__A.play('tap')}catch(e){}}}
+  if(window.TL&&window.TL!=='en'){b.innerHTML=(window.FLAG&&window.FLAG[window.TL]||'')+'<b>'+window.TL.toUpperCase()+'</b>';b.classList.add('tlpill');b.onclick=()=>{try{window.__A&&__A.play&&__A.play('tap')}catch(e){}window.tlSheet&&window.tlSheet()};b.setAttribute('aria-label','Öyrəndiyin dil: '+(window.TLI&&window.TLI.n));return}
   b.innerHTML=`<img class="pi3" src="/e/1f310.webp" alt="" style="width:20px;height:20px"><b>${LANG==='en'?'EN':'AZ'}</b>`;
   b.setAttribute('aria-label',LANG==='en'?'Language: English — switch to Azerbaijani':'Dil: Azərbaycanca — ingiliscəyə keç')}
 /* ---------- izahlar üçün: EN mətn + «Azərbaycanca» düyməsi ---------- */
