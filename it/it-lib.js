@@ -4,7 +4,8 @@
 // Cümlələrin ilk 4-ü dərsin əsas tapşırıqlarına, qalanları dairənin əlavə nümunələrinə (EX_MORE) gedir.
 window.COURSE = [
   { id:'a1', name:'A1', title:'Başlanğıc', color:'#16956a', units:[] },
-  { id:'a2', name:'A2', title:'Elementar', color:'#2f7de1', units:[{ id:'ia2-soon', title:'A2 dərsləri hazırlanır', grammar:'Tezliklə' }] }
+  { id:'a2', name:'A2', title:'Elementar', color:'#2f7de1', units:[] },
+  { id:'b1', name:'B1', title:'Orta', color:'#7b56d6', units:[{ id:'ib1-soon', title:'B1 dərsləri hazırlanır', grammar:'Tezliklə' }] }
 ];
 window.PLACEMENT = [];
 window.VIDEOS = {};
