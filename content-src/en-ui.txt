@@ -2106,7 +2106,7 @@ Azərbaycan dilindən öyrən. Hər dilin irəliləyişi ayrıca saxlanılır �
 İngilis dili => English
 İtalyan dili => Italian
 A1–C1 · bütün dərslər, oyunlar və məşqlər => A1–C1 · all lessons, games and practice
-A1–B1 · yeni kurs — dərslər, oyunlar, dinləmə və danışıq => A1–B1 · new course — lessons, games, listening and speaking
+A1–B2 · yeni kurs — dərslər, oyunlar, dinləmə və danışıq => A1–B2 · new course — lessons, games, listening and speaking
 YENİ => NEW
 İtalyan dili açılır… => Opening Italian…
 İngilis dili açılır… => Opening English…
