@@ -8,7 +8,7 @@ const MAX = 1.5 * 1024 * 1024, PER_DAY = 150;
 export async function onRequest({ request, env }) {
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
   if (!env.AI) return json({ error: 'ai_not_bound' }, 503);
-  const q = new URL(request.url).searchParams, uid = q.get('uid'), lang = q.get('lang') === 'it' ? 'it' : 'en';
+  const q = new URL(request.url).searchParams, uid = q.get('uid'), lang = ['it', 'es'].includes(q.get('lang')) ? q.get('lang') : 'en';
   if (!validId(uid)) return json({ error: 'invalid' }, 400);
   const buf = toBytes(await request.arrayBuffer());
   if (buf.length < 800) return json({ error: 'empty' }, 400);

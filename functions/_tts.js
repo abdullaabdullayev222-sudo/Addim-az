@@ -52,6 +52,6 @@ export function similarity(expected, heard) {
 }
 export const b64 = u8 => { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(s); };
 export async function hear(env, audio, lang) {
-  const r = await env.AI.run('@cf/openai/whisper-large-v3-turbo', { audio: b64(audio), language: lang === 'it' ? 'it' : 'en' });
+  const r = await env.AI.run('@cf/openai/whisper-large-v3-turbo', { audio: b64(audio), language: lang === 'it' || lang === 'es' ? lang : 'en' });
   return String((r && (r.text || (r.result && r.result.text))) || '').trim();
 }

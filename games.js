@@ -24,7 +24,7 @@ st.textContent='#gQ .gtile{position:static;display:inline-flex;align-items:cente
 document.head.appendChild(st)})();
 /* ---------- suallar: eyni seed + səviyyə = eyni suallar (duel üçün vacibdir) ---------- */
 const GPOOL={};
-function gamePool(lv){lv=String(lv||'a1').replace(/^it-/,'');if(GPOOL[lv])return GPOOL[lv];
+function gamePool(lv){lv=String(lv||'a1').replace(/^(it|es)-/,'');if(GPOOL[lv])return GPOOL[lv];
   const L=(window.COURSE||[]).find(l=>l.id===lv)||COURSE[0],words=[],sents=[],lis=[],sw=new Set(),ss=new Set();
   L.units.forEach(u=>u.lessons.forEach(x=>{if(x.review||!x.items)return;let P;try{P=circlePool(x)}catch(e){return}
     P.vocab.forEach(w=>{const en=String(w.en).trim(),k=en.toLowerCase();if(w.az&&/^[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ' -]{1,18}$/.test(en)&&!sw.has(k)){sw.add(k);words.push({en,az:w.az})}});
@@ -40,7 +40,7 @@ function genGame(seed,lv){const P=gamePool(lv),r=mulberry(seed>>>0),used=new Set
     listen:()=>{const s=pick(P.lis);return s&&{k:'listen',a:s,o:shuffle([s,...dist(P.lis,s,2,o=>o)],r)}},
     tf:()=>{const w=pick(P.words);if(!w)return null;const t=r()<.5,f=dist(P.words,w,1,o=>o.az,o=>!same(o.az,w.az)&&!same(o.en,w.en))[0];return {k:'tf',en:w.en,az:t||!f?w.az:f,a:t||!f}},
     spell:()=>{const w=pick(P.words,x=>/^[a-z]{3,8}$/i.test(x.en));if(!w)return null;const a=w.en.toLowerCase();let t=a.split('');for(let i=0;i<6&&t.join('')===a;i++)t=shuffle(t,r);return {k:'spell',az:w.az,a,tiles:t}},
-    order:()=>{const s=pick(P.sents);if(!s)return null;const toks=s.en.split(/\s+/).map(w=>w.replace(/[.,!?;:]+$/,'')).filter(Boolean),plain=toks.join(' ');let t=toks;for(let i=0;i<6&&t.join(' ')===plain;i++)t=shuffle(toks,r);return {k:'order',az:s.az,a:s.en,tiles:t}}};
+    order:()=>{const s=pick(P.sents);if(!s)return null;const toks=s.en.split(/\s+/).map(w=>w.replace(/^[¿¡]+|[.,!?;:]+$/g,'')).filter(Boolean),plain=toks.join(' ');let t=toks;for(let i=0;i<6&&t.join(' ')===plain;i++)t=shuffle(toks,r);return {k:'order',az:s.az,a:s.en,tiles:t}}};
   const plan=shuffle(['vAz','vEn','listen','tf','spell','order','vAz','tf','listen'],r).concat([r()<.5?'order':'spell']);
   return plan.map((k,i)=>{const q=B[k]()||B.vAz()||B.vEn();if(q&&i===plan.length-1)q.boss=1;return q}).filter(Boolean)}
 window.genGame=genGame;
@@ -98,7 +98,7 @@ function gShow(){if(!G||G.done)return;if(G.i>=G.qs.length)return gEnd();
     const draw=()=>{ln.innerHTML=got.map((i,n)=>`<button class="gtile w2 in" data-n="${n}">${esc(q.tiles[i])}</button>`).join('');
       ln.querySelectorAll('.in').forEach(b=>b.onclick=()=>{if(G.locked)return;const [i]=got.splice(+b.dataset.n,1);tiles[i].disabled=false;draw()})};
     tiles.forEach(t=>t.onclick=()=>{if(G.locked||t.disabled)return;play('tap');t.disabled=true;got.push(+t.dataset.i);draw();
-      if(got.length===q.tiles.length){const norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/(\d),(\d)/g,'$1$2').replace(/[^a-z0-9' ]/g,' ').replace(/\s+/g,' ').trim(),ok=norm(got.map(i=>q.tiles[i]).join(' '))===norm(q.a);
+      if(got.length===q.tiles.length){const norm=s=>(window.fold?fold(s):s).toLowerCase().replace(/[’`]/g,"'").replace(/(\d),(\d)/g,'$1$2').replace(/[^a-z0-9' ]/g,' ').replace(/\s+/g,' ').trim(),ok=norm(got.map(i=>q.tiles[i]).join(' '))===norm(q.a);
         ln.classList.add(ok?'ok':'bad');if(!ok)ln.insertAdjacentHTML('afterend',`<p class="gfix">✔ ${esc(q.a)}</p>`);gAnswer(ok)}})}}
 function gAnswer(ok,late){if(!G||G.locked||G.done)return;G.locked=true;clearTimeout(G.tm);clearTimeout(G.lowT);
   const q=G.qs[G.i],used=Math.min(G.lim,performance.now()-G.t0),left=1-used/G.lim;G.ms+=Math.round(used);
@@ -173,7 +173,8 @@ async function pickFriend(game){const F=window.__social?await __social.frLoad():
   if(!list.length){sheet('Dost seç 👥','<p>Hələ dostun yoxdur. Liqada birinin adına toxunub dostluq göndər və ya Profil → Dostlar bölməsindən dost linkini paylaş.</p>','<a class="btn" href="#profile" id="pfGo">Dostlar bölməsinə keç</a><button class="btn ghost" id="shClose">Bağla</button>');$('pfGo').onclick=closeSheet;$('shClose').onclick=closeSheet;return}
   sheet('Kimi çağırırsan? ⚔️',`<div class="fpick">${list.map(f=>`<button class="frow fp" data-p="${f.pid}">${avatar(f.name,f.color,f.look)}<span><b>${esc(f.name)}</b><small>${esc(f.tierName||'')} · 🔥 ${f.streak} · ⚡ ${f.xp} XP</small></span><span class="go">›</span></button>`).join('')}</div>`,'<button class="btn ghost" id="shClose">Geri</button>');
   $('shClose').onclick=()=>createDuel(game);document.querySelectorAll('.fp').forEach(b=>b.onclick=()=>doCreateDuel(game,'friend',b.dataset.p))}
-async function doCreateDuel(game,mode,pid){closeSheet();let r=null;try{r=await gApi({action:'create',lv:(window.TL==='it'?'it-':'')+(S.lvl||'a1'),mode,pid,game})}catch(e){}
+const dlOf=d=>(/^(it|es)-/.exec(String(d.lv||''))||[,'en'])[1];
+async function doCreateDuel(game,mode,pid){closeSheet();let r=null;try{r=await gApi({action:'create',lv:(window.TL&&window.TL!=='en'?window.TL+'-':'')+(S.lvl||'a1'),mode,pid,game})}catch(e){}
   if(!r||r.error){if(r&&r.error==='premium')return duelPremSheet(`«${DG[game].n}» duelini yaratmaq`);if(r&&r.error==='free_limit')return duelPremSheet(`Bu günün ${FREE_DUELS} pulsuz duelini istifadə etdin. Sabah yenə ${FREE_DUELS} duel pulsuz olacaq — indi daha çox duel`);
     toast(r&&r.error==='limit'?'Bu gün çox duel yaratdın — sabah davam et.':r&&r.error==='not_friends'?'Bu istifadəçi dost siyahında deyil.':'Duel yaradılmadı — interneti yoxla.');return}
   track('duel','create_'+game+'_'+mode);startDuelGame(r.game||game,{id:r.id,role:'a',kind:r.mode,to:r.to,game:r.game||game,left:r.left},r.seed,r.lv,null)}
@@ -223,7 +224,7 @@ async function openDuel(id){id=String(id||'').toUpperCase().replace(/[^A-Z0-9]/g
   const q=$('gQ');if(!q)return;
   if(!d||d.error){q.innerHTML=`<div class="card gres"><h2>Duel tapılmadı 🤔</h2><p>Link səhv ola bilər. Yenisini istə və ya özün oyna.</p><button class="btn" id="gSolo">⚡ Şimşək Qarışığı oyna</button></div>`;$('gSolo').onclick=soloGame;return}
   track('duel','open');const game=dgOf(d),G0=DG[game];
-  const dl=/^it-/.test(String(d.lv||''))?'it':'en';if(d.status!=='done'&&d.you!=='a'&&dl!==(window.TL||'en')){const N=window.TLS[dl].n;q.innerHTML=`<div class="card gres"><h2>Bu duel ${esc(N.toLowerCase())} üçündür</h2><p>Qəbul etmək üçün tətbiqdə ${esc(N.toLowerCase())} kursuna keç. İrəliləyişin itmir — hər dilin öz irəliləyişi saxlanılır.</p><button class="btn" id="gSw">${esc(N)}nə keç</button><a class="btn ghost" href="#games">Oyunlar</a></div>`;$('gSw').onclick=()=>{try{sessionStorage.setItem('addim-duel-after',d.id)}catch(e){}window.setTL(dl)};return}
+  const dl=dlOf(d);if(d.status!=='done'&&d.you!=='a'&&dl!==(window.TL||'en')){const N=window.TLS[dl].n;q.innerHTML=`<div class="card gres"><h2>Bu duel ${esc(N.toLowerCase())} üçündür</h2><p>Qəbul etmək üçün tətbiqdə ${esc(N.toLowerCase())} kursuna keç. İrəliləyişin itmir — hər dilin öz irəliləyişi saxlanılır.</p><button class="btn" id="gSw">${esc(N)}nə keç</button><a class="btn ghost" href="#games">Oyunlar</a></div>`;$('gSw').onclick=()=>{try{sessionStorage.setItem('addim-duel-after',d.id)}catch(e){}window.setTL(dl)};return}
   if(d.status==='done'){const xp=duelXP(d);q.innerHTML=`<div class="gres">${vsHTML(d)}<h2>${d.you?(d.winner==='tie'?'Heç-heçə 🤝':d.winner===d.you?'Qalib sənsən! 🏆':'Bu dəfə uduzdun 😅'):'Duel bitib'}</h2>${xp?`<p class="gxp" id="gXp">+${xp} XP</p>`:''}${talkReplay(d)}<button class="btn duelb" id="gRev">⚔️ Yeni duel</button><a class="btn ghost" href="#games">Oyunlar</a></div>`;
     if(xp){if(d.winner===d.you){gConf()}setTimeout(()=>addXP(xp,null,$('gXp')),400)}$('gRev').onclick=()=>createDuel(game);return}
   if(d.you==='a'){q.innerHTML=`<div class="gres">${vsHTML(d)}<h2>${d.status==='expired'?'Rəqib gəlmədi ⌛':'Rəqibini gözləyirsən ⏳'}</h2><p>${d.status==='expired'?'48 saat ərzində heç kim oynamadı. Yeni duel yarat.':'Linki hələ göndərməmisənsə, indi göndər.'}</p>${d.status==='expired'?'':duelLinks(d.id,0,game)}<a class="btn ghost" href="#games">Oyunlar</a></div>`;if(d.status!=='expired')bindLinks(d.id,0,game);return}
@@ -262,7 +263,7 @@ async function renderGames(){const g=GM(),P=isPrem(),b=$('gsBox'),t=today(),play
   $('gsPlay').onclick=soloGame;$('gsDuel').onclick=()=>createDuel();$('gsNew').onclick=()=>createDuel();$('gsWord').onclick=()=>__pg.wordHunt();$('gsDet').onclick=()=>__pg.detective();if($('gsTalk'))$('gsTalk').onclick=()=>window.__talk&&__talk.start();if($('gsTree'))$('gsTree').onclick=()=>__tree.start();
   const U=encodeURIComponent(S.uid),J=u=>fetch(u).then(r=>r.json()).catch(()=>null);
   const [mine,open,inv,qt]=await Promise.all([J('/api/duel?mine=1&uid='+U),J('/api/duel?open=1&uid='+U),J('/api/duel?invites=1&uid='+U),P?null:J('/api/duel?quota=1&uid='+U)]);
-  if(!$('gsList'))return;const dlang=d=>/^it-/.test(String(d.lv||''))?'it':'en',items=(mine&&mine.items)||[],oi=((open&&open.items)||[]).filter(d=>dlang(d)===(window.TL||'en')),ii=(inv&&inv.items)||[];
+  if(!$('gsList'))return;const dlang=d=>dlOf(d),items=(mine&&mine.items)||[],oi=((open&&open.items)||[]).filter(d=>dlang(d)===(window.TL||'en')),ii=(inv&&inv.items)||[];
   if(qt&&!qt.prem&&$('gsQuota'))$('gsQuota').innerHTML=`🎟️ Bu gün <b>${Math.max(0,(qt.limit||FREE_DUELS)-(qt.used||0))}/${qt.limit||FREE_DUELS}</b> pulsuz duelin qalıb (Şimşək Qarışığı, Söz Ovu, Səs Detektivi). «Söhbət Ustası» dueli — Premium. Çağırışları qəbul etmək həmişə pulsuzdur.`;
   else if(P&&$('gsQuota'))$('gsQuota').textContent='👑 Premium: bütün oyunlarda limitsiz duel. Çağırışları və açıq duelləri hamı pulsuz qəbul edə bilər.';
   $('gsInv').innerHTML=ii.length?`<h4>📨 Sənə gələn çağırışlar</h4>${ii.map(d=>duelRow(d,'inv')).join('')}`:'';

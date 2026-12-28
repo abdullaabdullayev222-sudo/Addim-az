@@ -21,11 +21,11 @@ window.addIt = function (levelId, UNITS) {
     items.push({ t: 'learn', title: note ? 'Yeni sözlər və ifadələr' : title, body: 'Hər birinə toxun, dinlə və ucadan təkrar et. Sonra onları cümlələrdə görəcəksən.', ex: words });
     if (note) items.push({ t: 'learn', title: note[0], body: note[1], ex: sents.slice(0, 3) });
     const W = words.map(w => w[0]), A = words.map(w => w[1]);
-    [0, 2].forEach(i => { if (words[i]) items.push({ t: 'mc', q: '«' + A[i] + '» italyanca necədir?', o: [W[i]].concat(pick(W, 3, [W[i]])), e: W[i] + ' — ' + A[i] + '.' }); });
+    [0, 2].forEach(i => { if (words[i]) items.push({ t: 'mc', q: '«' + A[i] + '» ' + window.TLI.q + ' necədir?', o: [W[i]].concat(pick(W, 3, [W[i]])), e: W[i] + ' — ' + A[i] + '.' }); });
     if (words[4]) items.push({ t: 'mc', q: '«' + W[4] + '» nə deməkdir?', o: [A[4]].concat(pick(A, 3, [A[4]])), e: W[4] + ' — ' + A[4] + '.' });
     (qs || []).forEach(q => items.push({ t: 'mc', q: q[0], o: q.slice(1, -1), e: q[q.length - 1] }));
     const S = sents.map(s => s[0]);
-    const extras = s => { const t = new Set(s.toLowerCase().replace(/[.,!?]/g, '').split(/\s+/)); return W.map(lower).filter(w => !w.includes(' ') && !w.includes("'") && !t.has(w)).slice(0, 2); };
+    const extras = s => { const t = new Set(s.toLowerCase().replace(/[.,!?¿¡]/g, '').split(/\s+/)); return W.map(lower).filter(w => !w.includes(' ') && !w.includes("'") && !t.has(w)).slice(0, 2); };
     items.push({ t: 'listen', en: S[0], o: [S[0]].concat(pick(S.slice(0, 4), 2, [S[0]])) });
     items.push({ t: 'order', az: sents[1][1], en: S[1], extra: extras(S[1]) });
     items.push({ t: 'listen', en: S[2], o: [S[2]].concat(pick(S.slice(0, 4), 2, [S[2]])) });

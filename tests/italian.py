@@ -8,12 +8,12 @@ def check(n,c):
 with sync_playwright() as p:
     b=p.chromium.launch();m=b.new_page(viewport={'width':390,'height':844});errs=[];m.on('pageerror',lambda e:errs.append(str(e)))
     m.goto(B+'/');m.wait_for_timeout(600)
-    m.evaluate("()=>{const s=JSON.parse(localStorage.getItem('addim2')||'{}');s.onboarded=1;s.goalAsked=1;s.itAnn=1;s.lvl='b1';s.placed='b1';s.course={'a1-u1-l1':3};localStorage.setItem('addim2',JSON.stringify(s));localStorage.removeItem('addim-tl')}")
+    m.evaluate("()=>{const s=JSON.parse(localStorage.getItem('addim2')||'{}');s.onboarded=1;s.goalAsked=1;s.itAnn=1;s.esAnn=1;s.lvl='b1';s.placed='b1';s.course={'a1-u1-l1':3};localStorage.setItem('addim2',JSON.stringify(s));localStorage.removeItem('addim-tl')}")
     m.goto(B+'/#course');m.reload();m.wait_for_timeout(1500)
     check('standart dil ingiliscədir',m.evaluate('window.TL')=='en' and m.evaluate("document.documentElement.classList.contains('tl-en')"))
     check('kurs başlığında dil seçimi düyməsi var',m.locator('#tlChip').is_visible() and 'İngilis' in m.inner_text('#tlChip'))
     m.click('#tlChip');m.wait_for_timeout(500)
-    check('dil pəncərəsində ingilis və italyan seçimi',m.locator('.tlopt').count()==2 and 'İtalyan' in m.inner_text('#sheet'))
+    check('dil pəncərəsində ingilis və italyan seçimi',m.locator('.tlopt').count()==3 and 'İtalyan' in m.inner_text('#sheet'))
     m.click('.tlopt[data-tl="it"]');m.wait_for_timeout(2500)
     check('italyan dilinə keçid: səhifə yenidən açıldı',m.evaluate('window.TL')=='it' and m.evaluate("document.documentElement.classList.contains('tl-it')"))
     c=m.evaluate("({u:COURSE[0].units.length,id:COURSE[0].units[0].id,l:COURSE[0].units.reduce((a,u)=>a+u.lessons.filter(x=>!x.review).length,0)})")
@@ -58,7 +58,8 @@ with sync_playwright() as p:
     # dərs
     m.goto(B+'/#course');m.wait_for_timeout(700);m.click('#units .node:not(.lock)');m.wait_for_timeout(900)
     if m.locator('#sheet.on').count():
-        bt=m.locator('#sheet.on button:not(.btn)').first;bt.click();m.wait_for_timeout(1200)
+        m.evaluate("['cel','strike'].forEach(i=>document.getElementById(i).classList.remove('on'))")
+    bt=m.locator('#sheet.on button:not(.btn)').first;bt.click();m.wait_for_timeout(1200)
     lt=m.inner_text('body')
     check('ilk dərs açılır, italyanca söz kartı görünür',m.evaluate('location.hash')=='#lesson' and ('Ciao' in lt or 'ciao' in lt or 'buongiorno' in lt))
     items=m.evaluate("(()=>{const x=COURSE[0].units[0].lessons[0];return [0,1,2,3].flatMap(p=>circleItems(x,p))})()")
@@ -111,10 +112,10 @@ with sync_playwright() as p:
     k.goto(B+'/');k.evaluate("()=>{localStorage.removeItem('addim-tl');localStorage.setItem('addim2',JSON.stringify({onboarded:1,goalAsked:1,nudgeDay:'2099-01-01',days:{'2026-12-20':30},lvl:'a1',placed:'a1'}))}")
     k.goto(B+'/#home');k.reload();k.wait_for_timeout(2800)
     st_=k.inner_text('#sheet') if k.locator('#sheet.on').count() else ''
-    check('köhnə istifadəçiyə bir dəfə «Yenilik: İtalyan dili!» bildirişi',('İtalyan dili' in st_) and k.evaluate('S.itAnn')==1)
+    check('köhnə istifadəçiyə bir dəfə yeni dillər haqqında bildiriş',('italyan və ispan dili' in st_) and k.evaluate('S.itAnn')==1)
     if k.locator('#itGo').count():
         k.click('#itGo');k.wait_for_timeout(700)
-        check('bildirişdən dil seçiminə keçid',k.locator('.tlopt').count()==2)
+        check('bildirişdən dil seçiminə keçid',k.locator('.tlopt').count()==3)
     k.reload();k.wait_for_timeout(2600)
     check('bildiriş təkrar çıxmır',not (k.locator('#sheet.on').count() and 'Yenilik' in k.inner_text('#sheet')))
     check('JS xətası yoxdur',not errs)

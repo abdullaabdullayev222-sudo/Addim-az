@@ -6,9 +6,9 @@ try{if(/^android-app:\/\//.test(document.referrer)||/[?&]src=play\b/.test(locati
 window.IS_PLAY=document.documentElement.classList.contains('play');</script>
 <meta charset="utf-8">
 <meta name="google" content="notranslate">
-<script>/* Öyrənilən dil (hədəf): en — ingilis (standart), it — italyan. Hər dilin öz məzmun faylları və irəliləyişi var. */
-try{window.TL=localStorage.getItem('addim-tl')==='it'?'it':'en'}catch(e){window.TL='en'}
-window.TLS={en:{id:'en',n:'İngilis dili',q:'ingiliscə',adj:'ingilis',sr:'en-US',re:/^en([-_]|$)/i},it:{id:'it',n:'İtalyan dili',q:'italyanca',adj:'italyan',sr:'it-IT',re:/^it([-_]|$)/i}};
+<script>/* Öyrənilən dil (hədəf): en — ingilis (standart), it — italyan, es — ispan. Hər dilin öz məzmun faylları və irəliləyişi var. */
+try{var _t=localStorage.getItem('addim-tl');window.TL=_t==='it'||_t==='es'?_t:'en'}catch(e){window.TL='en'}
+window.TLS={en:{id:'en',n:'İngilis dili',q:'ingiliscə',adj:'ingilis',sr:'en-US',re:/^en([-_]|$)/i},it:{id:'it',n:'İtalyan dili',q:'italyanca',adj:'italyan',sr:'it-IT',re:/^it([-_]|$)/i,wp:'Scrivi qui in italiano…'},es:{id:'es',n:'İspan dili',q:'ispanca',adj:'ispan',sr:'es-ES',re:/^es([-_]|$)/i,wp:'Escribe aquí en español…'}};
 window.TLI=window.TLS[window.TL];document.documentElement.classList.add('tl-'+window.TL);
 try{if(window.TL==='en'&&localStorage.getItem('addim-lang')==='en')document.documentElement.lang='en'}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -643,7 +643,7 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
 .fbtr{margin:8px 0 2px;padding:8px 12px;border-radius:12px;background:#ffffffc7;font-weight:700;font-size:15px;line-height:1.4;text-align:left;color:#1e1b3a}.fbtr span{margin-right:4px}
 .wks{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.wk{border:1.5px solid #bfe5d1;background:#fff;color:var(--ink);border-radius:999px;padding:7px 12px;font:700 14px/1.2 inherit;font-family:inherit;cursor:pointer}.wck{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-weight:600;cursor:pointer}.wck input{width:20px;height:20px;flex:none;accent-color:#16956a}
 .tlpill svg.flag{width:20px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
-.tlopt .tlnew{margin-left:auto;background:#ffb52e;color:#3a2600;font-size:11px;font-weight:900;border-radius:999px;padding:3px 8px}
+.tlopt .tlnew{margin-left:auto;flex:none;white-space:nowrap;background:#ffb52e;color:#3a2600;font-size:11px;font-weight:900;border-radius:999px;padding:3px 8px}
 </style>
 </head>
 <body>
@@ -828,7 +828,7 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
 </svg>
 
 <script>/* məzmun faylları öyrənilən dilə görə yüklənir */
-(function(){var L=window.TL==='it'?["it/it-lib.js","it/it-gram.js","it/a1.js","it/a1b.js","it/a2.js","it/a2b.js","it/b1.js","it/b1b.js","it/b2.js","it/b2b.js","it/practice.js"]:["course.js", "course-extra.js", "a1-more.js", "a1-examples.js", "examples-more.js", "sent-a1.js", "sent-a2.js", "sent-b1.js", "sent-b2.js", "sent-c1.js", "more-lib.js", "more-a2.js", "more-a2b.js", "more-b1.js", "more-b1b.js", "more-b2.js", "more-b2b.js", "more-c1a.js", "more-c1b.js", "more-c1c.js", "practice.js", "practice-more.js", "practice-c1.js"];document.write(L.map(function(f){return '<script src="'+f+'"><\/script>'}).join(''))})();</script>
+(function(){var L=window.TL==='es'?["it/it-lib.js","es/es-lib.js","gram-lib.js","es/es-gram.js","es/a1.js","es/a1b.js","es/practice.js"]:window.TL==='it'?["it/it-lib.js","gram-lib.js","it/it-gram.js","it/a1.js","it/a1b.js","it/a2.js","it/a2b.js","it/b1.js","it/b1b.js","it/b2.js","it/b2b.js","it/practice.js"]:["course.js", "course-extra.js", "a1-more.js", "a1-examples.js", "examples-more.js", "sent-a1.js", "sent-a2.js", "sent-b1.js", "sent-b2.js", "sent-c1.js", "more-lib.js", "more-a2.js", "more-a2b.js", "more-b1.js", "more-b1b.js", "more-b2.js", "more-b2b.js", "more-c1a.js", "more-c1b.js", "more-c1c.js", "practice.js", "practice-more.js", "practice-c1.js"];document.write(L.map(function(f){return '<script src="'+f+'"><\/script>'}).join(''))})();</script>
 <script src="avatars.js"></script>
 <script src="config.js"></script>
 <script src="games.js"></script>
@@ -880,8 +880,9 @@ function tlSwap(){S=tlAlign(S,window.TL||'en')}
 function setTL(l){if(!window.TLS[l]||l===window.TL)return;try{localStorage.setItem('addim-tl',l)}catch(e){}window.TL=l;tlSwap();save();track('tl',{to:l});setTimeout(()=>{let h='home';try{const d=sessionStorage.getItem('addim-duel-after');if(d){h='duel/'+d;sessionStorage.removeItem('addim-duel-after')}}catch(e){}location.hash=h;location.reload()},150)}
 window.setTL=setTL;
 const FLAG={en:'<svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="7"/></svg>',
-  it:'<svg class="flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ce2b37"/></svg>'};window.FLAG=FLAG;
-const TL_INFO={en:['A1–C1 · bütün dərslər, oyunlar və məşqlər',''],it:['A1–B2 · yeni kurs — dərslər, oyunlar, dinləmə və danışıq','YENİ']};
+  it:'<svg class="flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ce2b37"/></svg>',
+  es:'<svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#aa151b"/><rect y="10" width="60" height="20" fill="#f1bf00"/></svg>'};window.FLAG=FLAG;
+const TL_INFO={en:['A1–C1 · bütün dərslər, oyunlar və məşqlər',''],it:['A1–B2 · dərslər, oyunlar və məşqlər',''],es:['A1 · yeni kurs — dərslər, oyunlar və məşqlər. A2 tezliklə','YENİ']};
 function tlSheet(){track('tl','open');
   sheet('Hansı dili öyrənirsən?',`<p class="note" style="margin-top:-4px">Azərbaycan dilindən öyrən. Hər dilin irəliləyişi ayrıca saxlanılır — XP, liqa, seriya və Premium ortaqdır.</p><div class="tlopts">${Object.keys(window.TLS).map(l=>`<button class="tlopt" data-tl="${l}" aria-pressed="${l===window.TL}">${FLAG[l]}<span><b>${esc(window.TLS[l].n)}</b><small>${esc(TL_INFO[l][0])}</small></span>${l===window.TL?'<span class="tlnew" style="background:#16956a;color:#fff" aria-label="Seçilib">✓</span>':TL_INFO[l][1]?`<span class="tlnew">${TL_INFO[l][1]}</span>`:''}</button>`).join('')}</div>`,'<button class="btn ghost" id="tlNo">Bağla</button>');
   document.querySelectorAll('.tlopt').forEach(b=>b.onclick=()=>{play('tap');if(b.dataset.tl===window.TL){closeSheet();return}closeSheet();toast(window.TLS[b.dataset.tl].n+' açılır…');setTL(b.dataset.tl)});
@@ -1129,10 +1130,11 @@ window.walkGo=walkGo;setTimeout(()=>walkSoon(25000+Math.random()*15000),0);
 /* ---------- home ---------- */
 const SK=[['reading','Reading','Oxu və anla','--rd','--rdb'],['listening','Listening','Dinlə və anla','--ls','--lsb'],['speaking','Speaking','Danış, tələffüzü yoxla','--sp','--spb'],['writing','Writing',window.TL==='en'?'Yaz, rəy al':'Yaz, nümunə ilə müqayisə et','--wr','--wrb']];
 const WD_AZ=['B','B.e','Ç.a','Ç','C.a','C','Ş'],WD_EN=['Su','Mo','Tu','We','Th','Fr','Sa'],WD=new Proxy(WD_AZ,{get:(t,k)=>(window.I18N&&I18N.lang==='en'?WD_EN:WD_AZ)[k]});
-/* İtalyan kursu haqqında birdəfəlik bildiriş (ingilis kursundakı köhnə istifadəçilərə) */
-function itAnnounce(){if(window.TL!=='en'||!S.onboarded||S.itAnn||LS)return;if(!Object.keys(S.days||{}).some(d=>d<'2026-12-27'))return;setTimeout(()=>{if(S.itAnn||LS||location.hash.replace('#','')!=='home'&&location.hash!=='')return;if($('sheet').classList.contains('on'))return;S.itAnn=1;save();track('itann','show');
-  sheet('Yenilik: İtalyan dili!',`<div style="text-align:center;margin:-4px 0 8px">${FLAG.it.replace('class="flag"','class="flag" style="width:64px;height:44px;border-radius:8px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"')}</div><p style="margin-top:0">Addımda artıq <b>italyan dilini</b> də Azərbaycan dilindən öyrənə bilərsən: A1-dən B2-yə qədər 288 dərs, oyunlar, dinləmə və danışıq.</p><p class="note">İngilis dili irəliləyişin yerində qalır — dillər arasında istədiyin vaxt keçə bilərsən. XP, liqa və seriya ortaqdır.</p>`,'<button class="btn sun" id="itGo">İtalyan dilinə bax</button><button class="btn ghost" id="itNo">Sonra</button>');
-  $('itGo').onclick=()=>{track('itann','go');closeSheet();setTimeout(tlSheet,250)};$('itNo').onclick=()=>{track('itann','later');closeSheet()}},1500)}
+/* Yeni dil kursları haqqında birdəfəlik bildiriş (köhnə istifadəçilərə): itAnn — italyan, esAnn — ispan göstərilib */
+function itAnnounce(){if(!S.onboarded||S.esAnn||LS)return;if(window.TL==='es'){S.esAnn=S.itAnn=1;save();return}if(!Object.keys(S.days||{}).some(d=>d<'2026-12-28'))return;setTimeout(()=>{if(S.esAnn||LS||location.hash.replace('#','')!=='home'&&location.hash!=='')return;if($('sheet').classList.contains('on'))return;
+  const both=!S.itAnn&&window.TL==='en',big=l=>FLAG[l].replace('class="flag"','class="flag" style="width:64px;height:44px;border-radius:8px;margin:0 5px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"');S.itAnn=S.esAnn=1;save();track('esann','show');
+  sheet(both?'Yenilik: italyan və ispan dili!':'Yenilik: İspan dili!',`<div style="text-align:center;margin:-4px 0 8px">${both?big('it'):''}${big('es')}</div>`+(both?'<p style="margin-top:0">İtalyan dilini A1-dən B2-yə qədər, ispan dilini isə A1 səviyyəsində Azərbaycan dilindən öyrənə bilərsən: dərslər, oyunlar, dinləmə və danışıq.</p>':'<p style="margin-top:0">İspan dilini də Azərbaycan dilindən öyrənə bilərsən: A1 səviyyəsi hazırdır — 72 dərs, oyunlar, dinləmə və danışıq. A2 tezliklə.</p>')+'<p class="note">İndiki irəliləyişin yerində qalır — dillər arasında istədiyin vaxt keçə bilərsən. XP, liqa və seriya ortaqdır.</p>','<button class="btn sun" id="itGo">Dillərə bax</button><button class="btn ghost" id="itNo">Sonra</button>');
+  $('itGo').onclick=()=>{track('esann','go');closeSheet();setTimeout(tlSheet,250)};$('itNo').onclick=()=>{track('esann','later');closeSheet()}},1500)}
 function renderHome(){itAnnounce();
   const t=today(),xp=S.days[t]||0,st=streak();
   $('streak').textContent=st;$('stPill').textContent=st;
@@ -1345,13 +1347,13 @@ const showW=()=>{$('wPrompt').textContent=WP[wi]};showW();
 let wrLv=null;
 function renderWrite(l){if(!window.WRITEP)return;const n=srcLv(WRITEP,l||wrLv||S.lvl||'a1');if(n!==wrLv){wrLv=n;wi=0}const list=WRITEP[wrLv],t=list[wi%list.length];
   lvChips('wrLv',WRITEP,wrLv,x=>{$('wIn').value='';$('wIn').oninput();renderWrite(x)});
-  $('wPrompt').textContent=(wi%list.length+1)+' / '+list.length+' · '+t.t;$('wIn').placeholder='Scrivi qui in italiano…';$('wIn').lang='it';$('wCheck').textContent='Nümunə ilə yoxla';$('wOut').innerHTML='';
-  $('wHelp').innerHTML='<p class="note" style="margin:0 0 6px">Köməkçi ifadələr — toxun, mətnə əlavə olunsun:</p><div class="wks">'+t.k.map(k=>`<button type="button" class="wk" lang="it">${esc(k)}</button>`).join('')+'</div>';
+  $('wPrompt').textContent=(wi%list.length+1)+' / '+list.length+' · '+t.t;$('wIn').placeholder=TLI.wp;$('wIn').lang=window.TL;$('wCheck').textContent='Nümunə ilə yoxla';$('wOut').innerHTML='';
+  $('wHelp').innerHTML='<p class="note" style="margin:0 0 6px">Köməkçi ifadələr — toxun, mətnə əlavə olunsun:</p><div class="wks">'+t.k.map(k=>`<button type="button" class="wk" lang="${window.TL}">${esc(k)}</button>`).join('')+'</div>';
   $('wHelp').querySelectorAll('.wk').forEach(b=>b.onclick=()=>{const i=$('wIn'),v=i.value;i.value=v+(v&&!/\s$/.test(v)?' ':'')+b.textContent.replace(/…/g,'').trim()+' ';i.oninput();i.focus()})}
-function checkWrite(){const list=WRITEP[wrLv],k=wi%list.length,t=list[k],id='it-wr-'+wrLv+'-'+k,min={a1:10,a2:20,b1:35,b2:50}[wrLv]||10,n=$('wIn').value.trim().split(/\s+/).filter(Boolean).length;
+function checkWrite(){const list=WRITEP[wrLv],k=wi%list.length,t=list[k],id=window.TL+'-wr-'+wrLv+'-'+k,min={a1:10,a2:20,b1:35,b2:50}[wrLv]||10,n=$('wIn').value.trim().split(/\s+/).filter(Boolean).length;
   if(n<min){$('wOut').innerHTML=`<p class="note">Əvvəl özün yaz: bu mövzu üçün ən azı ${min} söz (indi ${n}). Sonra nümunəni görəcəksən.</p>`;return}
   const first=!pDone(id);S.prac=S.prac||{};S.prac[id]=100;save();if(first){addXP(5,'writing',$('wCheck'));track('practice',id)}play('done');
-  $('wOut').innerHTML=`<h3 style="margin:16px 0 4px">Nümunə cavab</h3><div class="expl" lang="it" style="margin:0">${esc(t.s)}</div><button class="btn ghost" id="wHear" style="margin-top:10px">▶ Nümunəni dinlə</button><h3 style="margin:16px 0 4px">Özünü yoxla</h3>${t.c.map(c=>`<label class="wck"><input type="checkbox"><span>${esc(c)}</span></label>`).join('')}<p class="note">Mətnini nümunə ilə müqayisə et və işarələ. Mətn avtomatik yoxlanılmır — nümunə tək düzgün cavab deyil.</p>`;
+  $('wOut').innerHTML=`<h3 style="margin:16px 0 4px">Nümunə cavab</h3><div class="expl" lang="${window.TL}" style="margin:0">${esc(t.s)}</div><button class="btn ghost" id="wHear" style="margin-top:10px">▶ Nümunəni dinlə</button><h3 style="margin:16px 0 4px">Özünü yoxla</h3>${t.c.map(c=>`<label class="wck"><input type="checkbox"><span>${esc(c)}</span></label>`).join('')}<p class="note">Mətnini nümunə ilə müqayisə et və işarələ. Mətn avtomatik yoxlanılmır — nümunə tək düzgün cavab deyil.</p>`;
   $('wHear').onclick=()=>playBtn($('wHear'),t.s.match(/[^.!?]+[.!?]+/g).map(x=>({text:x.trim()})),0.95)}
 $('wNew').onclick=()=>{if(window.WRITEP){stopSpeech();wi++;$('wIn').value='';$('wIn').oninput();renderWrite();return}wi=(wi+1)%WP.length;showW();$('wOut').innerHTML=''};
 $('wIn').oninput=()=>{const n=$('wIn').value.trim().split(/\s+/).filter(Boolean).length;$('wCount').textContent=n+' söz'};
@@ -1479,7 +1481,7 @@ const LVORD=['a1','a2','b1','b2','c1'];
 const unlocked=id=>{const lvid=ALL.find(b=>b.x.id===id).lv.id;if(S.placed&&LVORD.indexOf(lvid)<LVORD.indexOf(S.placed))return true;const seq=ALL.filter(a=>a.lv.id===ALL.find(b=>b.x.id===id).lv.id),i=seq.findIndex(a=>a.x.id===id);return i===0||isDone(id)||isDone(seq[i-1].x.id)};
 const nextLesson=()=>ALL.find(a=>a.lv.id===S.lvl&&!isDone(a.x.id))||ALL.find(a=>!isDone(a.x.id))||null;
 const norm2=s=>fold(s).toLowerCase().replace(/[’`]/g,"'").replace(/(\d),(\d)/g,'$1$2').replace(/[^a-z0-9' ]/g,' ').replace(/\s+/g,' ').trim();window.norm2=norm2;
-const toks=s=>s.split(' ').map(w=>w.replace(/[.,!?]/g,'')).filter(Boolean);
+const toks=s=>s.split(' ').map(w=>w.replace(/[.,!?¿¡]/g,'')).filter(Boolean);
 function renderNext(){const n=nextLesson(),el=$('nextCard');
   if(!n){el.innerHTML=`<div class="lv">${IC.course}</div><span><small>Kurs</small><strong>Bütün dərsləri keçdin! Yeni bölmələr tezliklə.</strong></span>`;el.onclick=null;return}
   el.innerHTML=`<div class="lv" style="background:${n.lv.color}">${esc(n.lv.name)}</div><span><small>${ALL.some(a=>isDone(a.x.id))?'Növbəti dərs':'İlk dərsin'} · Bölmə ${n.ui+1}: ${esc(n.u.title)}</small><strong>${esc(n.x.title)}${isCircle(n)?` <span style="font-weight:800;color:var(--mut);font-size:14px">· Dərs ${partsDone(n.x.id)+1}/4</span>`:''}</strong>${isPrem()?'<span class="lim">Premium · limitsiz şimşəkcik ∞</span>':`<span class="lim">${enNow()} / ${EN_MAX()} şimşəkcik${enNow()<EN_LES()?' · '+fmtLeft(enLeft())+' sonra dolacaq':''}</span>`}</span><span class="go">›</span>`;
@@ -1518,8 +1520,8 @@ function circleItems(x,part){const P=circlePool(x),S2=P.sents,V=P.vocab,az=S2.fi
   const at=(arr,i)=>arr.length?arr[((i%arr.length)+arr.length)%arr.length]:null;
   const others=(arr,cur,k,f)=>arr.filter(o=>o!==cur).map(f).filter((v,i,a)=>v&&v!==f(cur)&&a.indexOf(v)===i).slice(0,k);
   const ok2=i=>i&&i.o&&i.o.length>=2?i:null;
-  const toks2=s=>new Set(s.toLowerCase().replace(/[.,!?]/g,'').split(/\s+/));
-  const extra=s=>{const t=toks2(s.en);return S2.filter(o=>o!==s).flatMap(o=>o.en.replace(/[.,!?]/g,'').split(/\s+/)).map(w=>window.TL==='en'&&/^i('|$)/i.test(w)?'I'+w.slice(1).toLowerCase():w.toLowerCase()).filter((w,i,a)=>w.length>2&&!t.has(w.toLowerCase())&&a.indexOf(w)===i).slice(0,2)};
+  const toks2=s=>new Set(s.toLowerCase().replace(/[.,!?¿¡]/g,'').split(/\s+/));
+  const extra=s=>{const t=toks2(s.en);return S2.filter(o=>o!==s).flatMap(o=>o.en.replace(/[.,!?¿¡]/g,'').split(/\s+/)).map(w=>window.TL==='en'&&/^i('|$)/i.test(w)?'I'+w.slice(1).toLowerCase():w.toLowerCase()).filter((w,i,a)=>w.length>2&&!t.has(w.toLowerCase())&&a.indexOf(w)===i).slice(0,2)};
   const listenS=s=>ok2(s&&{t:'listen',en:s.en,o:[s.en].concat(others(S2,s,2,o=>o.en))});
   const orderS=s=>s&&(s.az?{t:'order',az:s.az,en:s.en,extra:extra(s)}:{t:'dict',en:s.en,extra:extra(s)});
   const dictS=s=>s&&{t:'dict',en:s.en,extra:extra(s)};
@@ -1958,7 +1960,8 @@ const NUMW=['zero','one','two','three','four','five','six','seven','eight','nine
 const numW=n=>n<20?NUMW[n]:n<100?TENW[n/10|0]+(n%10?' '+NUMW[n%10]:''):n<1000?NUMW[n/100|0]+' hundred'+(n%100?' '+numW(n%100):''):n<2100&&n>=1900?numW(n/100|0)+' '+(n%100?(n%100<10?'oh '+NUMW[n%10]:numW(n%100)):'hundred'):String(n);
 const CONTR=[[/\bo'? ?clock\b/g,'oclock'],[/\bits\b/g,'it is'],[/\bcan't\b/g,'can not'],[/\bcannot\b/g,'can not'],[/\bwon't\b/g,'will not'],[/\bshan't\b/g,'shall not'],[/\bain't\b/g,'is not'],[/n't\b/g,' not'],[/'re\b/g,' are'],[/'m\b/g,' am'],[/'ll\b/g,' will'],[/'ve\b/g,' have'],[/'d\b/g,' would'],[/\b(he|she|it|that|what|where|who|there|here|how|let)'s\b/g,'$1 is']];
 const HOMO={two:'to',too:'to',four:'for',fore:'for',their:'there',theyre:'there',write:'right',here:'hear',no:'know',buy:'by',bye:'by',ate:'eight',won:'one',sea:'see',where:'wear',ok:'okay',hi:'hey',color:'colour',favorite:'favourite',center:'centre',theater:'theatre',realize:'realise',organize:'organise'};
-function spTok(t){let x=String(t).toLowerCase().replace(/[’`]/g,"'").replace(/(\d+)%/g,'$1 percent').replace(/\d+/g,d=>' '+numW(+d)+' ');CONTR.forEach(([r,v])=>x=x.replace(r,v));
+const TLNUM={it:'zero uno due tre quattro cinque sei sette otto nove dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove venti',es:'cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho diecinueve veinte'};
+function spTok(t){if(window.TL!=='en'){const N=(TLNUM[window.TL]||'').split(' ');return fold(String(t)).toLowerCase().replace(/\d+/g,d=>' '+(N[+d]||d)+' ').replace(/[^a-z0-9]/g,' ').split(/\s+/).filter(Boolean)}let x=String(t).toLowerCase().replace(/[’`]/g,"'").replace(/(\d+)%/g,'$1 percent').replace(/\d+/g,d=>' '+numW(+d)+' ');CONTR.forEach(([r,v])=>x=x.replace(r,v));
   return x.replace(/'s\b/g,'').replace(/[^a-z ]/g,' ').split(/\s+/).filter(Boolean).map(w=>HOMO[w]||w)}
 const lev=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 9;const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]};
 // target: düzgün cümlə; heard: eşidilən variantlar (massiv). Adlar avtomatik sayılır.
@@ -1998,7 +2001,7 @@ function listenFor(btn,out,onText){const noSpeech='<p class="note">Səsini eşit
 
 /* ---------- «?» — niyə səhvdir + təklif / şikayət ---------- */
 const WHY_T={mc:'Variantları bir də oxu: düzgün cavab qrammatika və mənaya ən uyğun olandır.',listen:'Səsi bir də, yavaş sürətdə dinlə. Oxşar səslənən sözlərə (məs: thirteen / thirty) diqqət et.',
-  order:window.TL==='it'?'İtalyancada adi söz sırası: kim + nə edir + nəyi + harada + nə vaxt. Məs: Io + leggo + libri + a casa + ogni giorno. Şəxs əvəzliyi (io, tu…) çox vaxt atılır: Leggo un libro.':'İngiliscədə adi söz sırası: kim + nə edir + nəyi + harada + nə vaxt. Məs: I + read + books + at home + every day.',dict:window.TL==='it'?'Səsi yavaş sürətdə dinlə və sözləri ardıcıl qur. Artikllar (il, la, un) və kiçik sözlər (di, a, in) tez-tez qaçırılır.':'Səsi yavaş sürətdə dinlə və sözləri ardıcıl qur. Kiçik sözlər (a, the, to) tez-tez qaçırılır.',
+  order:window.TL==='es'?'İspancada adi söz sırası: kim + nə edir + nəyi + harada + nə vaxt. Məs: Yo + leo + libros + en casa + todos los días. Şəxs əvəzliyi (yo, tú…) çox vaxt atılır: Leo un libro. Sifət isimdən sonra gəlir.':window.TL==='it'?'İtalyancada adi söz sırası: kim + nə edir + nəyi + harada + nə vaxt. Məs: Io + leggo + libri + a casa + ogni giorno. Şəxs əvəzliyi (io, tu…) çox vaxt atılır: Leggo un libro.':'İngiliscədə adi söz sırası: kim + nə edir + nəyi + harada + nə vaxt. Məs: I + read + books + at home + every day.',dict:window.TL==='es'?'Səsi yavaş sürətdə dinlə və sözləri ardıcıl qur. Artikllar (el, la, un) və kiçik sözlər (de, a, en) tez-tez qaçırılır.':window.TL==='it'?'Səsi yavaş sürətdə dinlə və sözləri ardıcıl qur. Artikllar (il, la, un) və kiçik sözlər (di, a, in) tez-tez qaçırılır.':'Səsi yavaş sürətdə dinlə və sözləri ardıcıl qur. Kiçik sözlər (a, the, to) tez-tez qaçırılır.',
   speak:'Proqram səsini mətnə çevirib müqayisə edir. Qırmızı sözlər tanınmadı. Səbəb həmişə tələffüz deyil: səs-küy, zəif mikrofon və ya çox sürətli danışıq da təsir edir. Sakit yerdə, telefonu ağzına yaxın tutub aydın de. Adlar (Leyla, Kamran) yoxlanmır.'};
 function whySheet(o){const tip=o.e||WHY_T[o.type]||'';track('why',o.type||'x');
   sheet(o.kind==='speech'?'Niyə tanınmadı?':'Niyə səhvdir?',`${o.q?`<p class="lim" style="margin-top:0">${esc(o.q)}</p>`:''}
