@@ -1,5 +1,5 @@
 """İtalyan dili kursu (AZ → IT): dil seçimi, ayrıca irəliləyiş, məzmun, oyunlar. Server işləyərkən: python3 tests/italian.py"""
-import sys
+import sys,re
 from playwright.sync_api import sync_playwright
 B='http://localhost:8790';F=[]
 def check(n,c):
@@ -33,7 +33,28 @@ with sync_playwright() as p:
     m.goto(B+'/#home');m.wait_for_timeout(800)
     check('ingilis gündəlik quiz və video gizlidir',not m.locator('#startQuiz').is_visible() and not m.locator('#vidHome').is_visible())
     m.goto(B+'/#practice');m.wait_for_timeout(600)
-    check('məşq bölməsində italyan üçün qeyd, ingilis bacarıqları gizli',not m.locator('#skills').is_visible() and 'italyan' in m.inner_text('#v-practice'))
+    check('məşq bölməsində 4 bacarıq kartı görünür',m.locator('#skills a.skill').count()==4 and m.locator('#skills').is_visible())
+    cnt=m.evaluate("['a1','a2','b1','b2'].map(l=>[PRAC.listening.filter(e=>e.lvl===l).length,PRAC.reading.filter(e=>e.lvl===l).length].join('/')).join(' ')")
+    check('məşq paketləri: hər səviyyədə 8 dinləmə, 6 oxu',cnt=='8/6 8/6 8/6 8/6')
+    for kind,box in (('listening','#lsBox'),('reading','#rdBox')):
+        m.goto(B+'/#'+kind);m.wait_for_timeout(500)
+        check(kind+': siyahı və 4 səviyyə (C1 yoxdur)',m.locator(box+' .ep').count()==(8 if kind=='listening' else 6) and m.locator(box+' .lvl').count()==4)
+        m.click(box+' .ep >> nth=0');m.wait_for_timeout(600)
+        if kind=='reading':
+            m.click('#rText .w >> nth=0');m.wait_for_timeout(150);check('oxu: sözə toxunanda tərcümə',' — ' in m.inner_text('#tip'))
+        e=m.evaluate("k=>{const e=PRAC[k][0];return {id:e.id,a:e.qs.map(q=>q[1][0])}}",kind)
+        for n,a in enumerate(e['a']):m.locator(f"#epQs .opts[data-n='{n}'] .opt").filter(has_text=re.compile('^'+re.escape(a)+'$')).click()
+        m.wait_for_timeout(900);check(kind+': bitirmə və 100% nəticə',m.evaluate('id=>S.prac[id]',e['id'])==100 and 'tamamlandı' in m.inner_text('#epEnd'))
+        m.evaluate("['sheet','cel','strike'].forEach(i=>document.getElementById(i).classList.remove('on'))")
+    m.goto(B+'/#speaking');m.wait_for_timeout(500)
+    check('speaking: italyanca 10 cümlə, səviyyələr','Cümlə 1 / 10' in m.inner_text('#sCount') and 'Buongiorno' in m.inner_text('#sEn') and m.locator('#spLv .lvl').count()==4)
+    m.click('#spLv .lvl[data-l="b2"]');m.wait_for_timeout(200);check('speaking: B2-yə keçid','fatta' in m.inner_text('#sEn'))
+    check('speaking: cümlə ekranda həqiqətən görünür',m.evaluate("(()=>{const c=getComputedStyle(document.getElementById('sEn'));return c.opacity=='1'&&c.position=='static'})()"))
+    m.goto(B+'/#writing');m.wait_for_timeout(1500);m.evaluate("['sheet','cel','strike'].forEach(i=>document.getElementById(i).classList.remove('on'))");m.click('#wHelp .wk >> nth=0');check('writing: köməkçi ifadə mətnə düşür',m.input_value('#wIn').startswith('Mi chiamo'))
+    m.click('#wCheck');check('writing: qısa mətndə nümunə açılmır','ən azı 10 söz' in m.inner_text('#wOut'))
+    m.fill('#wIn','Mi chiamo Aysel e ho ventun anni. Sono di Baku e studio lingue.');m.click('#wCheck');m.wait_for_timeout(300)
+    check('writing: nümunə cavab və özünü yoxlama siyahısı','Nümunə cavab' in m.inner_text('#wOut') and m.locator('#wOut .wck').count()==3)
+    m.evaluate("S.prac={};S.skills={reading:0,listening:0,speaking:0,writing:0};save()")
     # dərs
     m.goto(B+'/#course');m.wait_for_timeout(700);m.click('#units .node:not(.lock)');m.wait_for_timeout(900)
     if m.locator('#sheet.on').count():

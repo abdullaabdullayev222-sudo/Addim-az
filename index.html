@@ -97,7 +97,7 @@ h2{font-size:22px;font-weight:900;margin:0 0 12px;line-height:1.15}
 .w{border:0;border-bottom:2px dotted var(--rd);cursor:pointer;background:none;padding:0;font:inherit}
 .tip{position:sticky;bottom:96px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 14px;font-weight:800;margin-top:12px;display:none}
 .line{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.line b{flex:none;width:72px;color:var(--mut)}
-.say{font-size:26px;font-weight:900;line-height:1.2;margin:6px 0}
+.spksay{font-size:26px;font-weight:900;line-height:1.2;margin:6px 0}
 .tok{display:inline-block;margin:2px 3px;padding:2px 8px;border-radius:8px;font-weight:800}
 .tok.hit{background:#dff5ea;color:var(--ok)}.tok.miss{background:#fde6e6;color:var(--coral)}
 .score{font-size:52px;font-weight:900;line-height:1;color:var(--blue)}
@@ -641,6 +641,7 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
 .tlopts{display:grid;gap:10px;margin:6px 0 2px}.tlopt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:2px solid var(--line,#e6e1d6);background:#fff;border-radius:16px;padding:12px 14px;font:inherit;color:inherit;cursor:pointer}
 .tlopt b{display:block;font-size:16px}.tlopt small{color:var(--mut);font-weight:600}.tlopt[aria-pressed="true"]{border-color:#16956a;background:#effaf5}.tlopt svg.flag{width:34px;height:24px}
 .fbtr{margin:8px 0 2px;padding:8px 12px;border-radius:12px;background:#ffffffc7;font-weight:700;font-size:15px;line-height:1.4;text-align:left;color:#1e1b3a}.fbtr span{margin-right:4px}
+.wks{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.wk{border:1.5px solid #bfe5d1;background:#fff;color:var(--ink);border-radius:999px;padding:7px 12px;font:700 14px/1.2 inherit;font-family:inherit;cursor:pointer}.wck{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-weight:600;cursor:pointer}.wck input{width:20px;height:20px;flex:none;accent-color:#16956a}
 .tlpill svg.flag{width:20px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
 .tlopt .tlnew{margin-left:auto;background:#ffb52e;color:#3a2600;font-size:11px;font-weight:900;border-radius:999px;padding:3px 8px}
 </style>
@@ -742,7 +743,7 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
   <h2>Məşq</h2>
   <p class="note" style="margin-top:-6px">Bacarıqları ayrıca məşq et — hər düzgün cavab XP qazandırır.</p>
   <div id="mistCard"></div>
-  <div class="grid en-only" id="skills"></div><p class="note it-only" style="text-align:center">Reading, Listening, Speaking və Writing məşqləri italyan dili üçün tezliklə əlavə olunacaq. Hələlik kursdakı dərslər və «Səhvlərim» məşqi işləyir.</p>
+  <div class="grid" id="skills"></div>
 </section></main>
 
 <!-- LESSON -->
@@ -779,9 +780,10 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
 <main class="view" id="v-speaking"><section class="band">
   <a class="back" href="#practice">‹ Geri</a>
   <h2>Speaking</h2>
+  <div class="lvls" id="spLv" hidden></div>
   <div class="card" style="background:var(--spb);border-color:#fbd8c5">
     <div class="note" id="sCount" style="margin:0"></div>
-    <div class="say" id="sEn"></div>
+    <div class="spksay" id="sEn"></div>
     <div style="color:var(--mut)" id="sAz"></div>
     <div class="expl" id="sTip" style="font-size:15px;background:#fffaf6"></div>
     <div class="row"><button class="btn ghost" id="sHear">▶ Nümunəni dinlə</button><button class="btn sun" id="sMic">● Danış</button></div>
@@ -795,8 +797,10 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
 <main class="view" id="v-writing"><section class="band">
   <a class="back" href="#practice">‹ Geri</a>
   <h2>Writing</h2>
+  <div class="lvls" id="wrLv" hidden></div>
   <div class="card" style="background:var(--wrb);border-color:#c5ecd8">
     <p style="margin:0 0 10px;font-weight:800" id="wPrompt"></p>
+    <div id="wHelp"></div>
     <textarea id="wIn" placeholder="Write here in English..."></textarea>
     <div class="note" id="wCount">0 söz</div>
     <div class="row"><button class="btn" id="wCheck">Yoxla</button><button class="btn ghost" id="wNew">Başqa mövzu</button></div>
@@ -824,7 +828,7 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
 </svg>
 
 <script>/* məzmun faylları öyrənilən dilə görə yüklənir */
-(function(){var L=window.TL==='it'?["it/it-lib.js","it/it-gram.js","it/a1.js","it/a1b.js","it/a2.js","it/a2b.js","it/b1.js","it/b1b.js","it/b2.js","it/b2b.js"]:["course.js", "course-extra.js", "a1-more.js", "a1-examples.js", "examples-more.js", "sent-a1.js", "sent-a2.js", "sent-b1.js", "sent-b2.js", "sent-c1.js", "more-lib.js", "more-a2.js", "more-a2b.js", "more-b1.js", "more-b1b.js", "more-b2.js", "more-b2b.js", "more-c1a.js", "more-c1b.js", "more-c1c.js", "practice.js", "practice-more.js", "practice-c1.js"];document.write(L.map(function(f){return '<script src="'+f+'"><\/script>'}).join(''))})();</script>
+(function(){var L=window.TL==='it'?["it/it-lib.js","it/it-gram.js","it/a1.js","it/a1b.js","it/a2.js","it/a2b.js","it/b1.js","it/b1b.js","it/b2.js","it/b2b.js","it/practice.js"]:["course.js", "course-extra.js", "a1-more.js", "a1-examples.js", "examples-more.js", "sent-a1.js", "sent-a2.js", "sent-b1.js", "sent-b2.js", "sent-c1.js", "more-lib.js", "more-a2.js", "more-a2b.js", "more-b1.js", "more-b1b.js", "more-b2.js", "more-b2b.js", "more-c1a.js", "more-c1b.js", "more-c1c.js", "practice.js", "practice-more.js", "practice-c1.js"];document.write(L.map(function(f){return '<script src="'+f+'"><\/script>'}).join(''))})();</script>
 <script src="avatars.js"></script>
 <script src="config.js"></script>
 <script src="games.js"></script>
@@ -1123,7 +1127,7 @@ window.walkGo=walkGo;setTimeout(()=>walkSoon(25000+Math.random()*15000),0);
 
 
 /* ---------- home ---------- */
-const SK=[['reading','Reading','Oxu və anla','--rd','--rdb'],['listening','Listening','Dinlə və anla','--ls','--lsb'],['speaking','Speaking','Danış, tələffüzü yoxla','--sp','--spb'],['writing','Writing','Yaz, rəy al','--wr','--wrb']];
+const SK=[['reading','Reading','Oxu və anla','--rd','--rdb'],['listening','Listening','Dinlə və anla','--ls','--lsb'],['speaking','Speaking','Danış, tələffüzü yoxla','--sp','--spb'],['writing','Writing',window.TL==='en'?'Yaz, rəy al':'Yaz, nümunə ilə müqayisə et','--wr','--wrb']];
 const WD_AZ=['B','B.e','Ç.a','Ç','C.a','C','Ş'],WD_EN=['Su','Mo','Tu','We','Th','Fr','Sa'],WD=new Proxy(WD_AZ,{get:(t,k)=>(window.I18N&&I18N.lang==='en'?WD_EN:WD_AZ)[k]});
 /* İtalyan kursu haqqında birdəfəlik bildiriş (ingilis kursundakı köhnə istifadəçilərə) */
 function itAnnounce(){if(window.TL!=='en'||!S.onboarded||S.itAnn||LS)return;if(!Object.keys(S.days||{}).some(d=>d<'2026-12-27'))return;setTimeout(()=>{if(S.itAnn||LS||location.hash.replace('#','')!=='home'&&location.hash!=='')return;if($('sheet').classList.contains('on'))return;S.itAnn=1;save();track('itann','show');
@@ -1201,7 +1205,7 @@ function mcq(box,qs,skill,onDone){let cnt=0,good=0;
   box.querySelectorAll('.opts').forEach(g=>{const q=qs[+g.dataset.n];g.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
     const ok=b.dataset.v===q[1][0];g.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.dataset.v===q[1][0])x.classList.add('right')});
     play(ok?'ok':'no');if(!ok)b.classList.add('wrong');else addXP(1,skill,b);
-    g.nextElementSibling.innerHTML=`<div class="expl"><b style="color:${ok?'var(--ok)':'var(--coral)'}">${ok?'Düzgün! +5 XP':'Diqqət:'}</b>${esc(q[2])}</div>`;
+    g.nextElementSibling.innerHTML=`<div class="expl"><b style="color:${ok?'var(--ok)':'var(--coral)'}">${ok?'Düzgün! +1 XP':'Diqqət:'}</b>${esc(q[2])}</div>`;
     cnt++;if(ok)good++;if(cnt===qs.length&&onDone)setTimeout(()=>onDone(good),350)})})
 }
 
@@ -1210,9 +1214,10 @@ const PRAC=window.PRAC||{listening:[],reading:[]};
 const PK={listening:{box:'lsBox',name:'Listening',noun:'dinləmə',col:'--lsb',bd:'#e0d4fb'},reading:{box:'rdBox',name:'Reading',noun:'oxu mətni',col:'--rdb',bd:'#cfe2fb'}};
 let PCUR={listening:null,reading:null},PLV={listening:null,reading:null};
 const pDone=id=>S.prac&&S.prac[id]!=null;
-function packList(kind){const lv=PLV[kind]||S.lvl||'a1',all=PRAC[kind],eps=all.filter(e=>e.lvl===lv),k=PK[kind],box=$(k.box),dn=eps.filter(e=>pDone(e.id)).length;
+function packLv(all,want){const have=LVORD.filter(l=>all.some(e=>e.lvl===l));return have.includes(want)?want:(have[have.length-1]||'a1')}
+function packList(kind){const all=PRAC[kind],lv=packLv(all,PLV[kind]||S.lvl||'a1'),eps=all.filter(e=>e.lvl===lv),k=PK[kind],box=$(k.box),dn=eps.filter(e=>pDone(e.id)).length;
   box.innerHTML=`<a class="back" href="#practice">‹ Geri</a><h2>${k.name}</h2><p class="note" style="margin-top:-6px">${kind==='listening'?'Dialoqu dinlə, sonra sualları cavabla.':'Mətni oxu — tanış olmayan sözə toxun, tərcüməsi görünəcək.'} ${dn} / ${eps.length} tamamlandı.</p>
-  <div class="lvls">${LVORD.map(l=>`<button class="lvl" data-l="${l}" aria-pressed="${l===lv}" style="${l===lv?'background:'+LVCOL[l]:''}">${l.toUpperCase()}</button>`).join('')}</div>
+  <div class="lvls">${LVORD.filter(l=>all.some(e=>e.lvl===l)).map(l=>`<button class="lvl" data-l="${l}" aria-pressed="${l===lv}" style="${l===lv?'background:'+LVCOL[l]:''}">${l.toUpperCase()}</button>`).join('')}</div>
   <div class="eplist">${eps.map((e,i)=>{const d=pDone(e.id);return `<button class="ep ${d?'done':''}" data-id="${e.id}"><span class="n" style="background:${d?'#fff4d6':'var('+k.col+')'}">${d?'<svg viewBox="0 0 64 64" width="26" height="26"><use href="#boltI"/></svg>':i+1}</span><span><b>${esc(e.title)}</b><small>${d?S.prac[e.id]+'% düzgün · yenidən keç':(kind==='listening'?e.lines.length+' replika':Math.round(e.text.split(' ').length)+' söz')+' · '+e.qs.length+' sual'}</small></span><span class="go">›</span></button>`}).join('')}</div>`;
   box.querySelectorAll('.lvl').forEach(b=>b.onclick=()=>{PLV[kind]=b.dataset.l;packList(kind)});
   box.querySelectorAll('.ep').forEach(b=>b.onclick=()=>openEp(kind,b.dataset.id))}
@@ -1220,8 +1225,8 @@ let tipT;
 function openEp(kind,id){stopSpeech();const e=PRAC[kind].find(x=>x.id===id);if(!e)return packList(kind);PCUR[kind]=id;const k=PK[kind],box=$(k.box),eps=PRAC[kind].filter(x=>x.lvl===e.lvl),n=eps.indexOf(e);
   const lines=kind==='listening'?e.lines.map(l=>({text:l[1],voice:l[2]})):null;
   box.innerHTML=`<button class="back" id="epBack">‹ Siyahı</button><h2>${k.name} · ${esc(e.title)}</h2><div class="note" style="margin:-6px 0 10px">${e.lvl.toUpperCase()} · ${n+1} / ${eps.length}</div>`+(kind==='listening'?
-   `<div class="card" style="background:var(--lsb);border-color:${k.bd}"><p style="margin:0">Dialoq özü başlayır. İstədiyin an dayandır və «Davam et» ilə qaldığın yerdən davam et.</p><div class="row"><button class="btn" id="play">▶ Dinlə</button><button class="btn ghost" id="slow">Yavaş</button></div><div class="row" style="justify-content:space-between;align-items:center;margin-top:-4px"><span class="note" id="lsPos" style="margin:0"></span><button class="w" id="restart" style="font-weight:800">↺ Əvvəldən</button></div><button class="btn ghost" id="showTr">Transkripti göstər</button><div id="tr" hidden style="margin-top:12px">${e.lines.map(l=>`<div class="line"><b>${esc(l[0])}</b><span>${esc(l[1])}</span></div>`).join('')}</div></div>`:
-   `<div class="card" style="background:var(--rdb);border-color:${k.bd}"><div class="text" id="rText">${e.text.split(/(\s+)/).map(w=>{const kk=w.replace(/[.,()!?:;]/g,'').toLowerCase();return e.gl[kk]?`<button class="w" data-k="${esc(kk)}">${esc(w)}</button>`:esc(w)}).join('')}</div></div><div class="tip" id="tip"></div>`)+
+   `<div class="card" style="background:var(--lsb);border-color:${k.bd}"><p style="margin:0">Dialoq özü başlayır. İstədiyin an dayandır və «Davam et» ilə qaldığın yerdən davam et.</p><div class="row"><button class="btn" id="play">▶ Dinlə</button><button class="btn ghost" id="slow">Yavaş</button></div><div class="row" style="justify-content:space-between;align-items:center;margin-top:-4px"><span class="note" id="lsPos" style="margin:0"></span><button class="w" id="restart" style="font-weight:800">↺ Əvvəldən</button></div><button class="btn ghost" id="showTr">Transkripti göstər</button>${window.TL!=='en'&&!VOICES.length?`<p class="note" style="margin:10px 0 0">Bu cihazda ${TLI.adj} səsi tapılmadı — səs yad aksentlə çıxa bilər. Telefonun parametrlərində ${TLI.adj} səsini yüklə və ya transkripti oxu.</p>`:''}<div id="tr" hidden style="margin-top:12px">${e.lines.map(l=>`<div class="line"><b>${esc(l[0])}</b><span>${esc(l[1])}</span></div>`).join('')}</div></div>`:
+   `<div class="card" style="background:var(--rdb);border-color:${k.bd}"><div class="text" id="rText">${e.text.split(/(\s+)/).map(w=>{let kk=w.replace(/[.,()!?:;«»]/g,'').toLowerCase();if(!e.gl[kk])kk=kk.replace(/^.*[’']/,'');return e.gl[kk]?`<button class="w" data-k="${esc(kk)}">${esc(w)}</button>`:esc(w)}).join('')}</div></div><div class="tip" id="tip"></div>`)+
    `<h2 style="margin-top:22px">Suallar</h2><div id="epQs"></div><div id="epEnd"></div>`;
   $('epBack').onclick=()=>{stopSpeech();PCUR[kind]=null;packList(kind);window.scrollTo(0,0)};
   if(lines){prefetchAudio(lines.slice(1));let pos=0;const trs=()=>[...$('tr').querySelectorAll('.line')];
@@ -1311,7 +1316,7 @@ function stopSpeech(){SPEAK_TOKEN++;if(AEL){try{AEL.pause();const st=AEL._stop;s
 function playBtn(btn,lines,rate=1,o={}){if(SPEAKING&&SPK_BTN===btn){stopSpeech();return}stopSpeech();SPK_BTN=btn;SPEAKING=true;markBtn(btn,true);
   speak(lines,rate,o.onLine).catch(()=>{}).finally(()=>{const fin=SPK_BTN===btn;if(fin){SPEAKING=false;SPK_BTN=null;markBtn(btn,false)}if(o.onEnd)o.onEnd(fin)})}
 /* ---------- speaking ---------- */
-const SP=[["Nice to meet you.","Tanış olmağıma şadam.","«Meet» sözündə uzun «i:» səsi var — «mit» yox, «mii:t»."],
+let SP=[["Nice to meet you.","Tanış olmağıma şadam.","«Meet» sözündə uzun «i:» səsi var — «mit» yox, «mii:t»."],
 ["I study economics at university.","Universitetdə iqtisadiyyat oxuyuram.","«University» — «yu-ni-VÖR-si-ti». Vurğu üçüncü hecaya düşür."],
 ["Could you repeat that, please?","Zəhmət olmasa, təkrar edə bilərsiniz?","«That» sözündə «th» — dilin ucu dişlərin arasında, «zet» yox."],
 ["I would like to improve my English.","İngilis dilimi təkmilləşdirmək istərdim.","«Would» — «w» dodaqlar yumrulanır, «v» kimi tələffüz etmə."],
@@ -1319,10 +1324,14 @@ const SP=[["Nice to meet you.","Tanış olmağıma şadam.","«Meet» sözündə
 let si=0,DIC=null,heard='',MT=null;
 const fold=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'');window.fold=fold;
 const norm=s=>fold(s).toLowerCase().replace(/[’`]/g,"'").replace(/[^a-z' ]/g,' ').split(/\s+/).filter(Boolean);
+function lvChips(id,src,cur,pick){const b=$(id);if(!src){b.hidden=true;return}b.hidden=false;b.innerHTML=LVORD.filter(l=>src[l]).map(l=>`<button class="lvl" data-l="${l}" aria-pressed="${l===cur}" style="${l===cur?'background:'+LVCOL[l]:''}">${l.toUpperCase()}</button>`).join('');b.querySelectorAll('.lvl').forEach(x=>x.onclick=()=>pick(x.dataset.l))}
+const srcLv=(src,want)=>src[want]?want:LVORD.filter(l=>src[l]).pop();
+let spLv=null;
+function renderSpeak(l){if(!window.SPEAKP)return;const n=srcLv(SPEAKP,l||spLv||S.lvl||'a1');if(n!==spLv){stopSpeech();spLv=n;SP=SPEAKP[n];si=0;showS()}lvChips('spLv',SPEAKP,spLv,renderSpeak)}
 function showS(){const s=SP[si];$('sCount').textContent=`Cümlə ${si+1} / ${SP.length}`;$('sEn').textContent=s[0];$('sAz').textContent=s[1];$('sTip').textContent='Tələffüz məsləhəti: '+s[2];$('sOut').innerHTML='';heard=''}
 function grade(alts){const {pct,toks}=speechScore(SP[si][0],alts||[heard]);if(pct>=80)addXP(2,'speaking',$('sMic'));
   $('sOut').innerHTML=`<div style="display:flex;gap:14px;align-items:center"><div class="score">${pct}%</div><div>${pct>=80?'Əla! +2 XP':'Qırmızı sözləri bir də dinlə və təkrar et.'}</div>${pct<80?'<button class="why" id="sWhy" aria-label="Niyə tanınmadı?">?</button>':''}</div><div style="margin-top:10px">${tokHTML(toks)}</div><p class="note">Eşidilən: «${esc(heard)}»</p>`;
-  if($('sWhy'))$('sWhy').onclick=()=>whySheet({kind:'speech',type:'speak',q:SP[si][1],right:SP[si][0],mine:heard,ref:'speaking#'+si})}
+  if($('sWhy'))$('sWhy').onclick=()=>whySheet({kind:'speech',type:'speak',q:SP[si][1],right:SP[si][0],mine:heard,ref:'speaking#'+(spLv?spLv+'-':'')+si})}
 $('sHear').onclick=()=>playBtn($('sHear'),[{text:SP[si][0]}],0.9);
 $('sNext').onclick=()=>{stopSpeech();si=(si+1)%SP.length;showS()};
 $('sMic').onclick=()=>{heard='';listenFor($('sMic'),$('sOut'),(t,alts)=>{heard=t;MT=null;grade(alts)})};
@@ -1332,9 +1341,21 @@ showS();
 const WP=["Özünü təqdim et: adın, nə ilə məşğul olursan və hobbin (3–5 cümlə).","Dünənki gününü təsvir et: nə etdin? (Past Simple işlət, 4–6 cümlə)","Gələcək planların: 5 ildən sonra harada olmaq istəyirsən? (4–6 cümlə)","Sevdiyin şəhəri təsvir et və niyə sevdiyini yaz (4–6 cümlə)."];
 let wi=0,SAMPLE=null;
 const showW=()=>{$('wPrompt').textContent=WP[wi]};showW();
-$('wNew').onclick=()=>{wi=(wi+1)%WP.length;showW();$('wOut').innerHTML=''};
+/* italyan (və nümunəli digər kurslar): səviyyə, köməkçi ifadələr, nümunə cavab və özünü yoxlama siyahısı */
+let wrLv=null;
+function renderWrite(l){if(!window.WRITEP)return;const n=srcLv(WRITEP,l||wrLv||S.lvl||'a1');if(n!==wrLv){wrLv=n;wi=0}const list=WRITEP[wrLv],t=list[wi%list.length];
+  lvChips('wrLv',WRITEP,wrLv,x=>{$('wIn').value='';$('wIn').oninput();renderWrite(x)});
+  $('wPrompt').textContent=(wi%list.length+1)+' / '+list.length+' · '+t.t;$('wIn').placeholder='Scrivi qui in italiano…';$('wIn').lang='it';$('wCheck').textContent='Nümunə ilə yoxla';$('wOut').innerHTML='';
+  $('wHelp').innerHTML='<p class="note" style="margin:0 0 6px">Köməkçi ifadələr — toxun, mətnə əlavə olunsun:</p><div class="wks">'+t.k.map(k=>`<button type="button" class="wk" lang="it">${esc(k)}</button>`).join('')+'</div>';
+  $('wHelp').querySelectorAll('.wk').forEach(b=>b.onclick=()=>{const i=$('wIn'),v=i.value;i.value=v+(v&&!/\s$/.test(v)?' ':'')+b.textContent.replace(/…/g,'').trim()+' ';i.oninput();i.focus()})}
+function checkWrite(){const list=WRITEP[wrLv],k=wi%list.length,t=list[k],id='it-wr-'+wrLv+'-'+k,min={a1:10,a2:20,b1:35,b2:50}[wrLv]||10,n=$('wIn').value.trim().split(/\s+/).filter(Boolean).length;
+  if(n<min){$('wOut').innerHTML=`<p class="note">Əvvəl özün yaz: bu mövzu üçün ən azı ${min} söz (indi ${n}). Sonra nümunəni görəcəksən.</p>`;return}
+  const first=!pDone(id);S.prac=S.prac||{};S.prac[id]=100;save();if(first){addXP(5,'writing',$('wCheck'));track('practice',id)}play('done');
+  $('wOut').innerHTML=`<h3 style="margin:16px 0 4px">Nümunə cavab</h3><div class="expl" lang="it" style="margin:0">${esc(t.s)}</div><button class="btn ghost" id="wHear" style="margin-top:10px">▶ Nümunəni dinlə</button><h3 style="margin:16px 0 4px">Özünü yoxla</h3>${t.c.map(c=>`<label class="wck"><input type="checkbox"><span>${esc(c)}</span></label>`).join('')}<p class="note">Mətnini nümunə ilə müqayisə et və işarələ. Mətn avtomatik yoxlanılmır — nümunə tək düzgün cavab deyil.</p>`;
+  $('wHear').onclick=()=>playBtn($('wHear'),t.s.match(/[^.!?]+[.!?]+/g).map(x=>({text:x.trim()})),0.95)}
+$('wNew').onclick=()=>{if(window.WRITEP){stopSpeech();wi++;$('wIn').value='';$('wIn').oninput();renderWrite();return}wi=(wi+1)%WP.length;showW();$('wOut').innerHTML=''};
 $('wIn').oninput=()=>{const n=$('wIn').value.trim().split(/\s+/).filter(Boolean).length;$('wCount').textContent=n+' söz'};
-$('wCheck').onclick=async()=>{
+$('wCheck').onclick=async()=>{if(window.WRITEP){checkWrite();return}
   const txt=$('wIn').value.trim();
   if(txt.split(/\s+/).length<5){$('wOut').innerHTML='<p class="note">Ən azı 1–2 cümlə yaz, sonra yoxla.</p>';return}
   if(!SAMPLE){$('wOut').innerHTML='<p class="note">Süni intellekt ilə avtomatik yoxlama növbəti versiyada əlavə olunacaq.</p>';return}
@@ -1599,7 +1620,7 @@ function renderStep(){
       if(ok)speak([{text:vs[0]}],1).catch(()=>{});answered(ok,vs[0],'',$('oAns'),ans.map(i=>bank[i]).join(' '))};return}
   if(it.t==='speak'){
     let said='';
-    box.innerHTML=`<p class="q">Ucadan de</p><div class="card" style="background:var(--spb);border-color:#fbd8c5"><div class="say">${esc(it.en)}</div><div style="color:var(--mut)">${esc(it.az||'')}</div></div><div class="row"><button class="btn ghost" id="kHear">▶ Dinlə</button><button class="btn sun" id="kMic">● Danış</button></div><div id="kOut" style="margin-top:12px"></div><button class="w" id="kSkip" style="display:block;margin:16px auto 0;font-weight:800">İndi danışa bilmirəm — keç</button>`;
+    box.innerHTML=`<p class="q">Ucadan de</p><div class="card" style="background:var(--spb);border-color:#fbd8c5"><div class="spksay">${esc(it.en)}</div><div style="color:var(--mut)">${esc(it.az||'')}</div></div><div class="row"><button class="btn ghost" id="kHear">▶ Dinlə</button><button class="btn sun" id="kMic">● Danış</button></div><div id="kOut" style="margin-top:12px"></div><button class="w" id="kSkip" style="display:block;margin:16px auto 0;font-weight:800">İndi danışa bilmirəm — keç</button>`;
     $('kHear').onclick=()=>playBtn($('kHear'),[{text:it.en}],0.9);
     $('kSkip').onclick=()=>{if(DIC&&$('kMic').dataset.on)DIC.stop().catch(()=>{});if(RECN&&RECN.state!=='inactive'){RECN.onstop=()=>{};RECN.stop()}MT=null;LS.i++;renderStep()};
     const judge=(heard)=>{const {pct,toks}=speechScore(it.en,heard),tk=tokHTML(toks);
@@ -1886,6 +1907,7 @@ function route(){let v=location.hash.slice(1);if(v==='lesson'&&LAST_V==='lesson'
   if(v==='profile')renderProfile();
   if(v==='premium')renderPremium();
   if(v==='reading'||v==='listening')renderPack(v);
+  if(v==='speaking')renderSpeak();if(v==='writing')renderWrite();
   if(v==='practice')renderMist();
   if(v==='games')renderGames();
   if(v==='league'&&matchMedia('(min-width:1000px)').matches)v='home';
