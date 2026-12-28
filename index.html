@@ -641,6 +641,9 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
 .tlopts{display:grid;gap:10px;margin:6px 0 2px}.tlopt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:2px solid var(--line,#e6e1d6);background:#fff;border-radius:16px;padding:12px 14px;font:inherit;color:inherit;cursor:pointer}
 .tlopt b{display:block;font-size:16px}.tlopt small{color:var(--mut);font-weight:600}.tlopt[aria-pressed="true"]{border-color:#16956a;background:#effaf5}.tlopt svg.flag{width:34px;height:24px}
 .fbtr{margin:8px 0 2px;padding:8px 12px;border-radius:12px;background:#ffffffc7;font-weight:700;font-size:15px;line-height:1.4;text-align:left;color:#1e1b3a}.fbtr span{margin-right:4px}
+.gw,.exr div b .gw,.fbtr .gw{color:inherit;font:inherit;display:inline;margin:0}.gw{cursor:pointer;border-radius:5px;-webkit-tap-highlight-color:rgba(22,149,106,.18)}.gw.nw,.chip.nw{text-decoration:underline dotted #16956a 2px;text-underline-offset:4px}
+#gwTip{position:fixed;z-index:80;max-width:min(300px,calc(100vw - 16px));background:#1d1b38;color:#fff;border-radius:12px;padding:8px 12px;font:600 15px/1.35 inherit;font-family:inherit;box-shadow:0 6px 20px rgba(20,16,60,.28);opacity:0;pointer-events:none;transform:translateY(4px);transition:opacity .12s,transform .12s;left:0;top:0}#gwTip.on{opacity:1;transform:none}#gwTip b{color:#ffd36b;margin-right:4px}#gwTip:after{content:'';position:absolute;left:var(--ax,50%);bottom:-6px;margin-left:-7px;border:7px solid transparent;border-top-color:#1d1b38;border-bottom:0}#gwTip.dn:after{bottom:auto;top:-6px;border-top:0;border-bottom:7px solid #1d1b38}
+.fbtr>b{display:block;font-weight:800;margin-bottom:2px}.gwn{margin:10px 0 0!important}
 .wks{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.wk{border:1.5px solid #bfe5d1;background:#fff;color:var(--ink);border-radius:999px;padding:7px 12px;font:700 14px/1.2 inherit;font-family:inherit;cursor:pointer}.wck{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-weight:600;cursor:pointer}.wck input{width:20px;height:20px;flex:none;accent-color:#16956a}
 .tlpill svg.flag{width:20px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
 .tlopt .tlnew{margin-left:auto;flex:none;white-space:nowrap;background:#ffb52e;color:#3a2600;font-size:11px;font-weight:900;border-radius:999px;padding:3px 8px}
@@ -828,7 +831,7 @@ html:not(.tl-en) .en-only{display:none!important}html.tl-en .it-only{display:non
 </svg>
 
 <script>/* məzmun faylları öyrənilən dilə görə yüklənir */
-(function(){var L=window.TL==='es'?["it/it-lib.js","es/es-lib.js","gram-lib.js","es/es-gram.js","es/a1.js","es/a1b.js","es/a2.js","es/a2b.js","es/practice.js"]:window.TL==='it'?["it/it-lib.js","gram-lib.js","it/it-gram.js","it/a1.js","it/a1b.js","it/a2.js","it/a2b.js","it/b1.js","it/b1b.js","it/b2.js","it/b2b.js","it/practice.js"]:["course.js", "course-extra.js", "a1-more.js", "a1-examples.js", "examples-more.js", "sent-a1.js", "sent-a2.js", "sent-b1.js", "sent-b2.js", "sent-c1.js", "more-lib.js", "more-a2.js", "more-a2b.js", "more-b1.js", "more-b1b.js", "more-b2.js", "more-b2b.js", "more-c1a.js", "more-c1b.js", "more-c1c.js", "practice.js", "practice-more.js", "practice-c1.js"];document.write(L.map(function(f){return '<script src="'+f+'"><\/script>'}).join(''))})();</script>
+(function(){var L=window.TL==='es'?["it/it-lib.js","es/es-lib.js","gram-lib.js","es/es-gram.js","es/a1.js","es/a1b.js","es/a2.js","es/a2b.js","es/b1.js","es/b1b.js","es/practice.js","gloss-es.js"]:window.TL==='it'?["it/it-lib.js","gram-lib.js","it/it-gram.js","it/a1.js","it/a1b.js","it/a2.js","it/a2b.js","it/b1.js","it/b1b.js","it/b2.js","it/b2b.js","it/practice.js","gloss-it.js"]:["course.js", "course-extra.js", "a1-more.js", "a1-examples.js", "examples-more.js", "sent-a1.js", "sent-a2.js", "sent-b1.js", "sent-b2.js", "sent-c1.js", "more-lib.js", "more-a2.js", "more-a2b.js", "more-b1.js", "more-b1b.js", "more-b2.js", "more-b2b.js", "more-c1a.js", "more-c1b.js", "more-c1c.js", "practice.js", "practice-more.js", "practice-c1.js","gloss-en.js"];document.write(L.map(function(f){return '<script src="'+f+'"><\/script>'}).join(''))})();</script>
 <script src="avatars.js"></script>
 <script src="config.js"></script>
 <script src="games.js"></script>
@@ -882,7 +885,7 @@ window.setTL=setTL;
 const FLAG={en:'<svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="7"/></svg>',
   it:'<svg class="flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ce2b37"/></svg>',
   es:'<svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#aa151b"/><rect y="10" width="60" height="20" fill="#f1bf00"/></svg>'};window.FLAG=FLAG;
-const TL_INFO={en:['A1–C1 · bütün dərslər, oyunlar və məşqlər',''],it:['A1–B2 · dərslər, oyunlar və məşqlər',''],es:['A1–A2 · yeni kurs — dərslər, oyunlar və məşqlər. B1 tezliklə','YENİ']};
+const TL_INFO={en:['A1–C1 · bütün dərslər, oyunlar və məşqlər',''],it:['A1–B2 · dərslər, oyunlar və məşqlər',''],es:['A1–B1 · yeni kurs — dərslər, oyunlar və məşqlər. B2 tezliklə','YENİ']};
 function tlSheet(){track('tl','open');
   sheet('Hansı dili öyrənirsən?',`<p class="note" style="margin-top:-4px">Azərbaycan dilindən öyrən. Hər dilin irəliləyişi ayrıca saxlanılır — XP, liqa, seriya və Premium ortaqdır.</p><div class="tlopts">${Object.keys(window.TLS).map(l=>`<button class="tlopt" data-tl="${l}" aria-pressed="${l===window.TL}">${FLAG[l]}<span><b>${esc(window.TLS[l].n)}</b><small>${esc(TL_INFO[l][0])}</small></span>${l===window.TL?'<span class="tlnew" style="background:#16956a;color:#fff" aria-label="Seçilib">✓</span>':TL_INFO[l][1]?`<span class="tlnew">${TL_INFO[l][1]}</span>`:''}</button>`).join('')}</div>`,'<button class="btn ghost" id="tlNo">Bağla</button>');
   document.querySelectorAll('.tlopt').forEach(b=>b.onclick=()=>{play('tap');if(b.dataset.tl===window.TL){closeSheet();return}closeSheet();toast(window.TLS[b.dataset.tl].n+' açılır…');setTL(b.dataset.tl)});
@@ -1133,7 +1136,7 @@ const WD_AZ=['B','B.e','Ç.a','Ç','C.a','C','Ş'],WD_EN=['Su','Mo','Tu','We','T
 /* Yeni dil kursları haqqında birdəfəlik bildiriş (köhnə istifadəçilərə): itAnn — italyan, esAnn — ispan göstərilib */
 function itAnnounce(){if(!S.onboarded||S.esAnn||LS)return;if(window.TL==='es'){S.esAnn=S.itAnn=1;save();return}if(!Object.keys(S.days||{}).some(d=>d<'2026-12-28'))return;setTimeout(()=>{if(S.esAnn||LS||location.hash.replace('#','')!=='home'&&location.hash!=='')return;if($('sheet').classList.contains('on'))return;
   const both=!S.itAnn&&window.TL==='en',big=l=>FLAG[l].replace('class="flag"','class="flag" style="width:64px;height:44px;border-radius:8px;margin:0 5px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"');S.itAnn=S.esAnn=1;save();track('esann','show');
-  sheet(both?'Yenilik: italyan və ispan dili!':'Yenilik: İspan dili!',`<div style="text-align:center;margin:-4px 0 8px">${both?big('it'):''}${big('es')}</div>`+(both?'<p style="margin-top:0">İtalyan dilini A1-dən B2-yə qədər, ispan dilini isə A1–A2 səviyyələrində Azərbaycan dilindən öyrənə bilərsən: dərslər, oyunlar, dinləmə və danışıq.</p>':'<p style="margin-top:0">İspan dilini də Azərbaycan dilindən öyrənə bilərsən: A1 və A2 səviyyələri hazırdır — 144 dərs, oyunlar, dinləmə və danışıq.</p>')+'<p class="note">İndiki irəliləyişin yerində qalır — dillər arasında istədiyin vaxt keçə bilərsən. XP, liqa və seriya ortaqdır.</p>','<button class="btn sun" id="itGo">Dillərə bax</button><button class="btn ghost" id="itNo">Sonra</button>');
+  sheet(both?'Yenilik: italyan və ispan dili!':'Yenilik: İspan dili!',`<div style="text-align:center;margin:-4px 0 8px">${both?big('it'):''}${big('es')}</div>`+(both?'<p style="margin-top:0">İtalyan dilini A1-dən B2-yə qədər, ispan dilini isə A1-dən B1-ə qədər Azərbaycan dilindən öyrənə bilərsən: dərslər, oyunlar, dinləmə və danışıq.</p>':'<p style="margin-top:0">İspan dilini də Azərbaycan dilindən öyrənə bilərsən: A1, A2 və B1 səviyyələri hazırdır — 216 dərs, oyunlar, dinləmə və danışıq.</p>')+'<p class="note">İndiki irəliləyişin yerində qalır — dillər arasında istədiyin vaxt keçə bilərsən. XP, liqa və seriya ortaqdır.</p>','<button class="btn sun" id="itGo">Dillərə bax</button><button class="btn ghost" id="itNo">Sonra</button>');
   $('itGo').onclick=()=>{track('esann','go');closeSheet();setTimeout(tlSheet,250)};$('itNo').onclick=()=>{track('esann','later');closeSheet()}},1500)}
 function renderHome(){itAnnounce();
   const t=today(),xp=S.days[t]||0,st=streak();
@@ -1511,7 +1514,7 @@ function circlePool(x){
   const vocab=[],sents=[],seen=new Set();
   const addS=(en,az)=>{en=String(en).trim();if(!okS(en)||seen.has(en))return;seen.add(en);(en.split(' ').length<=2&&!/[.?!]$/.test(en)?vocab:sents).push({en,az:az||''})};
   learns.forEach(l=>l.ex.forEach(e=>addS(e[0],e[1])));
-  x.items.forEach(i=>{if(i.t==='order'||i.t==='speak')addS([].concat(i.en)[0],i.az);if(i.t==='listen'||i.t==='dict')addS(i.en,'')});
+  x.items.forEach(i=>{if(i.t==='order'||i.t==='speak')addS([].concat(i.en)[0],i.az);if(i.t==='listen'||i.t==='dict')addS(i.en,i.az||azOf([].concat(i.en)[0]))});
   ((window.A1_EX||{})[x.id]||(window.EX_MORE||{})[x.id]||[]).forEach(e=>addS(e[0],e[1]));
   // əlavə cümlə bankı (sent-*.js): hər dərsə mövzusuna uyğun ~20 yeni cümlə — dərslər təkrarçı olmasın
   ((window.MORE_SENT||{})[x.id]||[]).forEach(e=>{const [en,az]=String(e).split('|');addS(en,az)});
@@ -1580,19 +1583,48 @@ function xpGive(el){const due=Math.round(LS.xpf)-LS.xpg;if(due>0){LS.xpg+=due;co
 /* cavabdan sonra cümlənin / sözün Azərbaycanca tərcüməsi (həm ingilis, həm italyan kursunda) */
 let AZM=null;
 function azOf(t){if(!t)return '';if(!AZM){AZM=new Map();const add=(e,a)=>{if(e&&a&&typeof e==='string'&&typeof a==='string'){const k=norm2(e);if(k&&!AZM.has(k))AZM.set(k,a)}};
-  try{for(const L of (window.COURSE||[]))for(const u of (L.units||[]))for(const x of (u.lessons||[]))for(const it of (x.items||[])){if(Array.isArray(it.ex))it.ex.forEach(p=>Array.isArray(p)&&add(p[0],p[1]));if(it.az)add(it.en,it.az)}
+  try{for(const k in (window.TRX||{}))add(k,TRX[k]);for(const L of (window.COURSE||[]))for(const u of (L.units||[]))for(const x of (u.lessons||[]))for(const it of (x.items||[])){if(Array.isArray(it.ex))it.ex.forEach(p=>Array.isArray(p)&&add(p[0],p[1]));if(it.az)add(it.en,it.az)}
     for(const k in (window.EX_MORE||{}))(EX_MORE[k]||[]).forEach(p=>Array.isArray(p)?add(p[0],p[1]):(typeof p==='string'&&p.includes('|')?add(p.split('|')[0],p.split('|')[1]):0));
     for(const k in (window.MORE_SENT||{}))(MORE_SENT[k]||[]).forEach(p=>{if(typeof p==='string'){const i=p.indexOf('|');if(i>0)add(p.slice(0,i),p.slice(i+1))}else if(Array.isArray(p))add(p[0],p[1])});
     for(const k in (window.A1_EX||{}))(A1_EX[k]||[]).forEach(p=>Array.isArray(p)&&add(p[0],p[1]))}catch(x){}}
   return AZM.get(norm2(t))||''}
-window.azOf=azOf;
-function trOf(it,right){if(!it||it.t==='learn')return '';if(it.t==='order')return '';const src=it.t==='mc'?String(right||''):(it.en||String(right||''));if(/[əğışçöü]/i.test(src))return '';const a=azOf(src);return a&&norm2(a)!==norm2(src)?a:''}
+window.azOf=azOf;window.__TR={ALL,pair:(i,r)=>trPair(i,r),items:(x,k)=>circleItems(x,k),gw:t=>gw(t)};
+/* Söz lüğəti (gloss-*.js): dərsdəki yad sözə toxunanda tərcüməsi çıxır; söz ilk dəfə bu dərsdə keçilirsə, altı nöqtəli olur */
+const GWRE=/[\p{L}]+(?:['’][\p{L}]+)*/gu,isAz=t=>/[əğışƏĞŞ]/.test(t),gkey=w=>String(w).toLowerCase().replace(/’/g,"'");
+const glossOf=w=>{const G=window.GLOSS||{},k=gkey(w);return (Object.prototype.hasOwnProperty.call(G,k)&&G[k])||''};
+let FIRSTW=null;
+function isNewW(w){if(!LS||!LS.a||!LS.a.x)return false;if(!FIRSTW){FIRSTW=new Map();const put=(t,id)=>{if(typeof t==='string'&&!isAz(t))for(const m of t.match(GWRE)||[]){const k=gkey(m);if(!FIRSTW.has(k))FIRSTW.set(k,id)}};
+    for(const z of ALL){const x=z.x;(x.items||[]).forEach(i=>{if(i.t==='learn')(i.ex||[]).forEach(e=>put(e[0],x.id));else if(i.t==='mc')put(i.o[0],x.id);else[].concat(i.en).forEach(e=>put(e,x.id))});((window.A1_EX||{})[x.id]||(window.EX_MORE||{})[x.id]||[]).forEach(e=>put(Array.isArray(e)?e[0]:String(e).split('|')[0],x.id))}}
+  return FIRSTW.get(gkey(w))===LS.a.x.id}
+function gw(t){t=String(t==null?'':t);let o='',p=0;for(const m of t.matchAll(GWRE)){o+=esc(t.slice(p,m.index));p=m.index+m[0].length;o+=glossOf(m[0])?`<span class="gw${isNewW(m[0])?' nw':''}">${esc(m[0])}</span>`:esc(m[0])}return o+esc(t.slice(p))}
+/* sual mətni: yalnız yad dildəki hissə toxunulandır; «… nə deməkdir?» tipli suallarda cavabı açmırıq */
+function gwQ(q){q=String(q);const ask=/nə deməkdir|nədir|necədir|necə deyilir|nə soruşur|mənası|kimə|hansı/i.test(q)&&!q.includes('___');if(ask)return esc(q);if(!isAz(q)&&!/[«»]/.test(q)&&(window.TL==='en'||q.includes('___')))return gw(q);
+  return q.split(/(«[^»]*»)/).map(x=>x[0]==='«'&&!isAz(x)&&!/ (ispanca|italyanca|ingiliscə)/.test(q)?'«'+gw(x.slice(1,-1))+'»':esc(x)).join('')}
+let GWT=0;
+function gwTip(el,w){const g=glossOf(w);if(!g)return;let t=$('gwTip');if(!t){t=document.createElement('div');t.id='gwTip';t.setAttribute('role','status');document.body.appendChild(t)}
+  t.innerHTML=`<b lang="${window.TL}">${esc(w)}</b> ${esc(g)}`;t.className='on';const r=el.getBoundingClientRect(),W=t.offsetWidth,H=t.offsetHeight,x=Math.max(8,Math.min(innerWidth-W-8,r.left+r.width/2-W/2)),up=r.top-H-10>4;t.style.left=x+'px';t.style.top=(up?r.top-H-9:r.bottom+9)+'px';t.style.setProperty('--ax',Math.max(12,Math.min(W-12,r.left+r.width/2-x))+'px');t.classList.toggle('dn',!up);clearTimeout(GWT);GWT=setTimeout(gwHide,3200)}
+function gwHide(){const t=$('gwTip');if(t)t.className=''}
+document.addEventListener('click',e=>{const el=e.target.closest&&e.target.closest('.gw');if(el){e.stopPropagation();gwTip(el,el.textContent)}else if(!(e.target.closest&&e.target.closest('.chip')))gwHide()},true);
+addEventListener('scroll',gwHide,{passive:true});
+/* boşluqlu sualda bütöv cümlə: boşluqlara düzgün cavab qoyulur */
+function gapFull(q,r){const m=q.match(/«([^»]*___[^»]*)»/);let t=m&&(q.match(/___/g)||[]).length===(m[1].match(/___/g)||[]).length&&!q.includes('→')?m[1]:q;const n=(t.match(/___/g)||[]).length,ps=n>1?String(r).split(/\s*[\/,]\s*/):[r];let k=0;return t.replace(/___/g,()=>ps[Math.min(k++,ps.length-1)]).replace(/\s*\([^)]*[əğışçöü][^)]*\)/gi,'').replace(/’ (?=\S)/g,'’')}
+/* cavabdan sonra göstərilən tərcümə: {f: yad dildə mətn, a: azərbaycanca} */
+function trPair(it,right){if(!it||it.t==='learn')return null;const r=String(right||'');
+  if(it.t==='order')return {f:r,a:it.az||azOf(r)};
+  if(it.t!=='mc'){const f=[].concat(it.en)[0]||r,a=it.az||azOf(f);return a&&norm2(a)!==norm2(f)?{f,a}:null}
+  if(it.q.includes('___')){const a=(window.GAPT||{})[it.q+' → '+r];if(a){const f=gapFull(it.q,r);return {f:isAz(f)?r:f,a}}}
+  {const m=it.q.match(/«([^»]+)»/);if(m&&!isAz(m[1])&&/nə deməkdir|nədir|kimdir|kimlərdir|mənası|nə qədərdir/.test(it.q))return norm2(m[1])!==norm2(r)?{f:m[1],a:r}:null}
+  if(isAz(r))return null;
+  let a=azOf(r);if(!a){const m=it.q.match(/^«([^»]+)»/);if(m&&(isAz(m[1])||/ispanca|italyanca|ingiliscə/.test(it.q)))a=m[1]}
+  if(!a&&(r.match(GWRE)||[]).length===1)a=glossOf(r.trim().replace(/[.!?¿¡]/g,''));
+  return a&&norm2(a)!==norm2(r)?{f:r,a}:null}
+function trOf(it,right){const p=trPair(it,right);return p?p.a:''}
 function answered(ok,right,e,el,mine){const it=LS.items[LS.i];
   if(!it.re){LS.scored++;if(ok)LS.ok++}if(ok){LS.run++;LS.best=Math.max(LS.best,LS.run)}else LS.run=0;
   play(ok?'ok':'no');
   if(ok){if(!it.re){LS.xpf+=(XPW[it.t]||1)*LS.plan.unit;xpGive(el)}if(it.fix&&it.src){S.mist=(S.mist||[]).filter(x=>x!==it.src);save()}}
   else{if(EN_MIS()&&LS.costly&&!isPrem())enSpend(EN_MIS(),el);if(!it.re)LS.items.push({...it,re:1});if(it.src&&!it.fix){S.mist=[it.src].concat((S.mist||[]).filter(x=>x!==it.src)).slice(0,40);save()}}
-  const f=document.createElement('div');f.innerHTML=fbBox(ok,ok?['Əla!','Düzgündür!','Bravo!','Tam doğru!'][LS.i%4]:'Düzgün cavab: '+right,ok?'':e||'');$('lBox').appendChild(f.firstElementChild);{const tr=trOf(it,right);if(tr){const d=document.createElement('div');d.className='fbtr';d.innerHTML='<span>🇦🇿</span> '+esc(tr);const fb=$('lBox').lastElementChild,nb=fb.querySelector('#lNext');fb.insertBefore(d,nb)}}if(window.gramFb)try{gramFb(it,ok,right,$('lBox').lastElementChild)}catch(x){}
+  const f=document.createElement('div');f.innerHTML=fbBox(ok,ok?['Əla!','Düzgündür!','Bravo!','Tam doğru!'][LS.i%4]:'Düzgün cavab: '+right,ok?'':e||'');$('lBox').appendChild(f.firstElementChild);{const tr=trPair(it,right);if(tr){const d=document.createElement('div');d.className='fbtr';const same=!ok&&norm2(tr.f)===norm2(right);if(same){const h=$('lBox').lastElementChild.querySelector('b');if(h)h.innerHTML='Düzgün cavab: '+gw(right)}d.innerHTML=(same?'':'<b lang="'+window.TL+'">'+gw(tr.f)+'</b>')+'<div><span>🇦🇿</span> '+esc(tr.a)+'</div>';const fb=$('lBox').lastElementChild,nb=fb.querySelector('#lNext');fb.insertBefore(d,nb)}}if(window.gramFb)try{gramFb(it,ok,right,$('lBox').lastElementChild)}catch(x){}
   $('lNext').onclick=()=>{LS.i++;renderStep()};if(!ok&&$('lWhy'))$('lWhy').onclick=()=>whySheet({kind:'item',type:it.t,q:it.t==='order'?it.az:it.t==='mc'?it.q:'',right,mine,e,ref:it.src||(LS.a&&LS.a.x.id)});$('lNext').focus({preventScroll:true});$('lNext').scrollIntoView({block:'nearest'})}
 function renderStep(){
   stopSpeech();if(!LS)return;const n=LS.items.length;$('lBar').style.width=(LS.i/n*100)+'%';
@@ -1600,29 +1632,29 @@ function renderStep(){
   if(LS.i>=n)return finishLesson();
   const it=LS.items[LS.i],box=$('lBox');window.scrollTo(0,0);
   if(it.t==='learn'){
-    box.innerHTML=`<div class="card learn"><div class="note" style="margin:0 0 4px">Yeni mövzu</div><h3>${window.I18N?I18N.dual(it.title):esc(it.title)}</h3><div style="margin:0">${window.I18N?I18N.dual(it.body):esc(it.body)}</div><div class="extab">${it.ex.map((r,i)=>`<div class="exr"><button class="spk" data-i="${i}" aria-label="Dinlə">${IC.spk}</button><div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div></div>`).join('')}</div></div><button class="btn" id="lNext">Başa düşdüm</button>`;
+    box.innerHTML=`<div class="card learn"><div class="note" style="margin:0 0 4px">Yeni mövzu</div><h3>${window.I18N?I18N.dual(it.title):esc(it.title)}</h3><div style="margin:0">${window.I18N?I18N.dual(it.body):esc(it.body)}</div><div class="extab">${it.ex.map((r,i)=>`<div class="exr"><button class="spk" data-i="${i}" aria-label="Dinlə">${IC.spk}</button><div><b>${String(r[0]).trim().includes(' ')?gw(r[0]):esc(r[0])}</b><span>${esc(r[1])}</span></div></div>`).join('')}</div>${it.ex.some(r=>String(r[0]).split(' ').length>2)?'<p class="note gwn">👆 Sözün üstünə toxun — tərcüməsi çıxacaq. Altı nöqtəli sözlər yenidir.</p>':''}</div><button class="btn" id="lNext">Başa düşdüm</button>`;
     box.querySelectorAll('.spk').forEach(b=>b.onclick=()=>playBtn(b,[{text:it.ex[+b.dataset.i][0].replace(/ \/ /g,', ')}],0.9));
     $('lNext').onclick=()=>{LS.i++;renderStep()};return}
   if(it.t==='mc'||it.t==='listen'){
     const right=it.t==='listen'?it.en:it.o[0],opts=shuffle(it.o);
-    box.innerHTML=(it.t==='listen'?`<p class="q">Eşitdiyin cümləni seç</p><button class="bigplay" id="lPlay" aria-label="Dinlə">${IC.spk}</button><div class="row" style="justify-content:center;margin:-8px 0 14px"><button class="w" id="lSlow">yavaş dinlə</button></div>`:`<p class="q">${esc(it.q)}</p>`)+`<div class="opts">${opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>`;
+    box.innerHTML=(it.t==='listen'?`<p class="q">Eşitdiyin cümləni seç</p><button class="bigplay" id="lPlay" aria-label="Dinlə">${IC.spk}</button><div class="row" style="justify-content:center;margin:-8px 0 14px"><button class="w" id="lSlow">yavaş dinlə</button></div>`:`<p class="q">${gwQ(it.q)}</p>`)+`<div class="opts">${opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>`;
     if(it.t==='listen'){const p=()=>playBtn($('lPlay'),[{text:it.en}],1);$('lPlay').onclick=p;$('lSlow').onclick=()=>playBtn($('lSlow'),[{text:it.en}],0.7);p()}
     box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const ok=opts[+b.dataset.i]===right;
       box.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(opts[+x.dataset.i]===right)x.classList.add('right')});if(!ok)b.classList.add('wrong');
       answered(ok,right,it.e,b,opts[+b.dataset.i])});return}
   if(it.t==='order'||it.t==='dict'){
     const vs=[].concat(it.en),bank=shuffle(toks(vs[0]).concat(it.extra||[])),ans=[],dict=it.t==='dict';
-    box.innerHTML=(dict?`<p class="q">Dinlə və eşitdiyin cümləni qur</p><button class="bigplay" id="lPlay" aria-label="Dinlə">${IC.spk}</button><div class="row" style="justify-content:center;margin:-8px 0 0"><button class="w" id="lSlow">yavaş dinlə</button></div>`:`<p class="q">Bu cümləni ${TLI.q} qur</p><div class="card" style="background:var(--wrb);border-color:#c5ecd8;font-size:19px;font-weight:800">${esc(it.az)}</div>`)+`<div class="ans" id="oAns" aria-live="polite"></div><div class="bank" id="oBank">${bank.map((w,i)=>`<button class="chip" data-i="${i}">${esc(w)}</button>`).join('')}</div><button class="btn" id="oChk" disabled>Yoxla</button>`;
+    box.innerHTML=(dict?`<p class="q">Dinlə və eşitdiyin cümləni qur</p><button class="bigplay" id="lPlay" aria-label="Dinlə">${IC.spk}</button><div class="row" style="justify-content:center;margin:-8px 0 0"><button class="w" id="lSlow">yavaş dinlə</button></div>`:`<p class="q">Bu cümləni ${TLI.q} qur</p><div class="card" style="background:var(--wrb);border-color:#c5ecd8;font-size:19px;font-weight:800">${esc(it.az)}</div>`)+`<div class="ans" id="oAns" aria-live="polite"></div><div class="bank" id="oBank">${bank.map((w,i)=>`<button class="chip${isNewW(w)&&glossOf(w)?' nw':''}" data-i="${i}">${esc(w)}</button>`).join('')}</div><button class="btn" id="oChk" disabled>Yoxla</button>`;
     if(dict){const p=()=>playBtn($('lPlay'),[{text:vs[0]}],1);$('lPlay').onclick=p;$('lSlow').onclick=()=>playBtn($('lSlow'),[{text:vs[0]}],0.7);p()}
     const draw=()=>{$('oAns').innerHTML=ans.map((bi,k)=>`<button class="chip" data-k="${k}">${esc(bank[bi])}</button>`).join('');
       $('oAns').querySelectorAll('.chip').forEach(c=>c.onclick=()=>{if(c.closest('.ans').dataset.lock)return;const bi=ans.splice(+c.dataset.k,1)[0];$('oBank').querySelector(`[data-i="${bi}"]`).classList.remove('used');draw()});
       $('oChk').disabled=!ans.length};
-    $('oBank').querySelectorAll('.chip').forEach(c=>c.onclick=()=>{if(c.classList.contains('used')||$('oAns').dataset.lock)return;c.classList.add('used');ans.push(+c.dataset.i);draw()});
+    $('oBank').querySelectorAll('.chip').forEach(c=>c.onclick=()=>{if(c.classList.contains('used')||$('oAns').dataset.lock)return;if(c.classList.contains('nw'))gwTip(c,bank[+c.dataset.i]);c.classList.add('used');ans.push(+c.dataset.i);draw()});
     $('oChk').onclick=()=>{const said=norm2(ans.map(i=>bank[i]).join(' ')),ok=vs.some(v=>norm2(v)===said);$('oAns').dataset.lock=1;$('oChk').remove();
       if(ok)speak([{text:vs[0]}],1).catch(()=>{});answered(ok,vs[0],'',$('oAns'),ans.map(i=>bank[i]).join(' '))};return}
   if(it.t==='speak'){
     let said='';
-    box.innerHTML=`<p class="q">Ucadan de</p><div class="card" style="background:var(--spb);border-color:#fbd8c5"><div class="spksay">${esc(it.en)}</div><div style="color:var(--mut)">${esc(it.az||'')}</div></div><div class="row"><button class="btn ghost" id="kHear">▶ Dinlə</button><button class="btn sun" id="kMic">● Danış</button></div><div id="kOut" style="margin-top:12px"></div><button class="w" id="kSkip" style="display:block;margin:16px auto 0;font-weight:800">İndi danışa bilmirəm — keç</button>`;
+    box.innerHTML=`<p class="q">Ucadan de</p><div class="card" style="background:var(--spb);border-color:#fbd8c5"><div class="spksay">${gw(it.en)}</div><div style="color:var(--mut)">${esc(it.az||'')}</div></div><div class="row"><button class="btn ghost" id="kHear">▶ Dinlə</button><button class="btn sun" id="kMic">● Danış</button></div><div id="kOut" style="margin-top:12px"></div><button class="w" id="kSkip" style="display:block;margin:16px auto 0;font-weight:800">İndi danışa bilmirəm — keç</button>`;
     $('kHear').onclick=()=>playBtn($('kHear'),[{text:it.en}],0.9);
     $('kSkip').onclick=()=>{if(DIC&&$('kMic').dataset.on)DIC.stop().catch(()=>{});if(RECN&&RECN.state!=='inactive'){RECN.onstop=()=>{};RECN.stop()}MT=null;LS.i++;renderStep()};
     const judge=(heard)=>{const {pct,toks}=speechScore(it.en,heard),tk=tokHTML(toks);

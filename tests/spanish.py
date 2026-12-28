@@ -34,16 +34,16 @@ with sync_playwright() as p:
     m.click('.tlopt[data-tl="es"]');m.wait_for_timeout(2300)
     st=m.evaluate("JSON.parse(localStorage.getItem('addim2'))")
     check('ispan dilinə keçid, ingilis irəliləyişi qorunur',m.evaluate('window.TL')=='es' and st['lvl']=='a1' and not st['course'] and st['tls']['en']['lvl']=='b1' and 'a1-u1-l1' in st['tls']['en']['course'])
-    c=m.evaluate("({u:COURSE[0].units.length,l:COURSE[0].units.reduce((a,u)=>a+u.lessons.filter(x=>!x.review).length,0),l2:COURSE[1].units.reduce((a,u)=>a+u.lessons.filter(x=>!x.review).length,0),s:COURSE.slice(2).every(l=>/hazırlanır/.test(l.units[0].title))})")
-    check('A1 və A2: 72 + 72 dərs; qalan səviyyələr «hazırlanır»',c=={'u':12,'l':72,'l2':72,'s':True},c)
+    c=m.evaluate("({u:COURSE[0].units.length,l:COURSE[0].units.reduce((a,u)=>a+u.lessons.filter(x=>!x.review).length,0),l2:COURSE[1].units.reduce((a,u)=>a+u.lessons.filter(x=>!x.review).length,0),l3:COURSE[2].units.reduce((a,u)=>a+u.lessons.filter(x=>!x.review).length,0),s:COURSE.slice(3).every(l=>/hazırlanır/.test(l.units[0].title))})")
+    check('A1, A2, B1: 72-şər dərs; qalan səviyyələr «hazırlanır»',c=={'u':12,'l':72,'l2':72,'l3':72,'s':True},c)
     m.goto(B+'/#course');m.wait_for_timeout(700);m.screenshot(path='/tmp/es_course.png')
     check('başlıqda ES bayrağı',m.inner_text('#langBtn').strip()=='ES')
     # bütün 72 dərsdə cavab məntiqi: düzgün cavab sual kartlarından qurula bilir
-    bad=m.evaluate("""()=>{const o=[];COURSE.slice(0,2).forEach(L=>L.units.forEach(u=>u.lessons.forEach(l=>l.items.forEach(i=>{if(i.t==='order'||i.t==='dict'){const k=norm2(i.en.split(' ').map(w=>w.replace(/[.,!?¿¡]/g,'')).join(' '));if(k!==norm2(i.en))o.push(i.en)}
+    bad=m.evaluate("""()=>{const o=[];COURSE.slice(0,3).forEach(L=>L.units.forEach(u=>u.lessons.forEach(l=>l.items.forEach(i=>{if(i.t==='order'||i.t==='dict'){const k=norm2(i.en.split(' ').map(w=>w.replace(/[.,!?¿¡]/g,'')).join(' '));if(k!==norm2(i.en))o.push(i.en)}
       if(i.o&&new Set(i.o.map(norm2)).size!==i.o.length)o.push(l.id+': '+i.o.join(' | '))}))));return o}""")
     check('kart sırası və variantlar birmənalıdır (yalnız vurğu / ¿ ilə fərqlənən variantlar siyahısı)',all(not re.match(r'^[^|]*$',x) for x in bad),bad);print('     vurğu ilə fərqlənən:',bad)
     al=set();e=''
-    for lid in('sa1-u1-l2','sa1-u12-l3','sa2-u7-l3','sa2-u10-l2'):
+    for lid in('sa1-u1-l2','sa1-u12-l3','sa2-u7-l3','sb1-u6-l2','sb1-u8-l3'):
         for part in range(5):
             s,e=play(m,lid,part);al|=s;m.wait_for_timeout(1500);close(m)
             if e:break
@@ -55,6 +55,8 @@ with sync_playwright() as p:
     check('qrammatika izahları düzgün qaydanı seçir',n=='indef,gustar,ira,estar,hay',n)
     n=m.evaluate("['Hoy he trabajado mucho.','De pequeño jugaba en la calle.','Te llamaré el lunes.','Me gustaría vivir en otro país.','No hables con la boca llena.','Se lo digo mañana.','Madrid es más grande que Sevilla.','Me levanto a las siete.','Por fin encontré trabajo.','Turquía está cerca.'].map(s=>ITGRAM.notes(s,1,true)[0].k).join()")
     check('A2 qaydaları düzgün tanınır',n=='perf,imperf,fut,cond,noimp,pron2,cmp,refl,indef,estar',n)
+    n=m.evaluate("['Quiero que vengas a mi boda.','Ojalá no llueva mañana.','Si tuviera dinero, viajaría por el mundo.','Se me olvidó tu cumpleaños.','Dijo que estaba enfermo.','Llevo dos años estudiando español.','Cuando llegué, el tren ya había salido.','Habla como si lo supiera todo.','La novela fue escrita por Cervantes.','Es la persona con quien hablé ayer.'].map(s=>ITGRAM.notes(s,1,true)[0].k).join()")
+    check('B1 qaydaları düzgün tanınır',n=='subj,subj,siirr,seacc,indir,perif,plusc,comosi,pasiva,relprep',n)
     m.evaluate("S.lvl='a2';save()");m.goto(B+'/#course');m.wait_for_timeout(700);m.screenshot(path='/tmp/es_a2.png');check('A2 xəritəsi açılır','Keçmişi danışmaq' in m.inner_text('#units'));m.evaluate("S.lvl='a1';save()")
     w2=m.evaluate("(()=>{const q=genGame(99,'es-a2');return [q.length,whBuild('a2').words.length,dtBuild('a2').length]})()");check('A2 oyunları qurulur',w2[0]>=8 and w2[1]>=4 and w2[2]>=6,w2)
     # oyun
@@ -66,7 +68,7 @@ with sync_playwright() as p:
     # məşqlər
     m.goto(B+'/#practice');m.wait_for_timeout(500);check('4 bacarıq kartı',m.locator('#skills a.skill').count()==4)
     for kind,box,k in(('listening','#lsBox',8),('reading','#rdBox',6)):
-        m.goto(B+'/#'+kind);m.wait_for_timeout(500);check(f'{kind}: A1 və A2-də {k} material',m.locator(box+' .ep').count()==k and m.evaluate("k=>PRAC[k].filter(e=>e.lvl==='a2').length",kind)==k and m.locator(box+' .lvl').count()==2)
+        m.goto(B+'/#'+kind);m.wait_for_timeout(500);check(f'{kind}: A1, A2, B1-də {k} material',m.locator(box+' .ep').count()==k and m.evaluate("k=>['a2','b1'].map(v=>PRAC[k].filter(e=>e.lvl===v).length).join()",kind)==f'{k},{k}' and m.locator(box+' .lvl').count()==3)
         m.click(box+' .ep >> nth=0');m.wait_for_timeout(500)
         if kind=='reading':m.click('#rText .w >> nth=0');m.wait_for_timeout(150);check('oxu: sözün tərcüməsi',' — ' in m.inner_text('#tip'));m.screenshot(path='/tmp/es_read.png')
         for i in range(3):

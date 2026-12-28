@@ -26,10 +26,10 @@ window.addIt = function (levelId, UNITS) {
     (qs || []).forEach(q => items.push({ t: 'mc', q: q[0], o: q.slice(1, -1), e: q[q.length - 1] }));
     const S = sents.map(s => s[0]);
     const extras = s => { const t = new Set(s.toLowerCase().replace(/[.,!?¿¡]/g, '').split(/\s+/)); return W.map(lower).filter(w => !w.includes(' ') && !w.includes("'") && !t.has(w)).slice(0, 2); };
-    items.push({ t: 'listen', en: S[0], o: [S[0]].concat(pick(S.slice(0, 4), 2, [S[0]])) });
+    items.push({ t: 'listen', en: S[0], az: sents[0][1], o: [S[0]].concat(pick(S.slice(0, 4), 2, [S[0]])) });
     items.push({ t: 'order', az: sents[1][1], en: S[1], extra: extras(S[1]) });
-    items.push({ t: 'listen', en: S[2], o: [S[2]].concat(pick(S.slice(0, 4), 2, [S[2]])) });
-    items.push({ t: 'dict', en: S[3], extra: extras(S[3]) });
+    items.push({ t: 'listen', en: S[2], az: sents[2][1], o: [S[2]].concat(pick(S.slice(0, 4), 2, [S[2]])) });
+    items.push({ t: 'dict', en: S[3], az: sents[3][1], extra: extras(S[3]) });
     items.push({ t: 'speak', en: S[2], az: sents[2][1] });
     if (sents.length > 4) window.EX_MORE[id] = sents.slice(4);
     return { id, title, items };
