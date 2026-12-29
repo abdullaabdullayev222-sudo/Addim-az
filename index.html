@@ -1820,6 +1820,12 @@ const azn=v=>String(v).replace(/[^\d,.]/g,'').replace(',','.')*1,fmtAzn=n=>(Math
 function PLANS(){const m=CFG.price||'5,9 AZN',y=CFG.priceYear||'49,9 AZN',mv=azn(m),yv=azn(y),save=mv&&yv?Math.round((1-yv/(mv*12))*100):0;
   return [{k:'m',name:'Aylıq',price:m,per:CFG.period||'ay',note:'İstədiyin vaxt dayandır',tag:''},
           {k:'y',name:'İllik',price:y,per:'il',note:`Ayda cəmi ~${fmtAzn(yv/12)} AZN`,tag:save>0?`${save}% qənaət`:'Sərfəli'}]}
+// Google Play yoxlayıcısı üçün giriş (Play versiyasında tacı 7 dəfə toxunanda) — yalnız «google-review» kodlarını qəbul edir
+function reviewEntry(b){const d=document.createElement('div');d.className='card pay';d.id='rvBox';d.innerHTML='<h2 style="margin:0" lang="en">App review access</h2><p class="note" lang="en" style="margin:8px 0">For Google Play reviewers only.</p><div class="row"><input type="text" id="rvCode" aria-label="Review code" placeholder="ADDIM-XXXX-XXXX" autocomplete="off" autocapitalize="characters" style="flex:1 1 200px;text-transform:uppercase"><button class="btn sun" id="rvGo" style="flex:0 0 auto;width:auto;margin:0">Unlock</button></div><p class="note" id="rvMsg"></p>';
+  b.querySelector('.ph').after(d);$('rvGo').onclick=async()=>{$('rvMsg').textContent='…';
+    try{const r=await fetch('/api/premium',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:S.uid,code:$('rvCode').value.trim(),review:1})}),j=await r.json();
+      if(j.ok){S.prem={until:j.until};save();drawHeader();renderNext();renderPremium()}else $('rvMsg').textContent='Code not accepted.'}
+    catch(e){$('rvMsg').textContent='No connection. Try again.'}}}
 function renderPremium(){const b=$('prBox'),P=isPrem(),ig=(CFG.instagram||'career.m_').replace(/^@/,'');track('premium_view');
   b.innerHTML=`<div class="ph"><img class="crown3" src="/e/1f451.webp" alt="" draggable="false"><h1>Addım Premium</h1><div class="plans">${PLANS().map(p=>`<button class="plan ${PLAN===p.k?'on':''}" data-k="${p.k}" aria-pressed="${PLAN===p.k}">${p.tag?`<span class="ptag">${esc(p.tag)}</span>`:''}<b>${esc(p.name)}</b><span class="pp">${esc(p.price)}<small>/${esc(p.per)}</small></span><span class="pn">${esc(p.note)}</span></button>`).join('')}</div><p class="pwarn">Qiymətlər sonradan qalxa bilər. İndi qoşulanlar abunəni vaxtında uzatdıqca bu qiymətlə davam edir.</p>${P?`<p style="margin:10px 0 0;font-weight:800">Premium aktivdir — ${azDate(S.prem.until)} tarixinədək. Təşəkkürlər!</p>`:''}</div>
   <ul class="ben">${BEN.map(x=>`<li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="${x[2]}"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>${esc(x[0])}</b><span>${esc(x[1])}</span></span></li>`).join('')}</ul>
@@ -1828,7 +1834,7 @@ function renderPremium(){const b=$('prBox'),P=isPrem(),ig=(CFG.instagram||'caree
     <li>Ödənişi necə edəcəyini sənə Direct-də izah edəcəyik və aktivasiya kodunu göndərəcəyik.</li>
     <li>Kodu aşağıya yaz — Premium dərhal açılacaq (aylıq plan — 30 gün, illik — 365 gün).</li></ol>
     <div class="row"><input type="text" id="prCode" placeholder="ADDIM-XXXX-XXXX" autocomplete="off" autocapitalize="characters" style="flex:1 1 200px;text-transform:uppercase"><button class="btn sun" id="prGo" style="flex:0 0 auto;width:auto;margin:0">Aktivləşdir</button></div><p class="note" id="prMsg"></p></div>`}`;
-  if(window.IS_PLAY)return;
+  if(window.IS_PLAY){let n=0;b.querySelector('.crown3').onclick=()=>{if(++n>=7&&!$('rvBox'))reviewEntry(b)};return}
   b.querySelectorAll('.plan').forEach(x=>x.onclick=()=>{PLAN=x.dataset.k;renderPremium()});
   $('igDm').onclick=()=>track('premium_dm');
   $('prGo').onclick=async()=>{const code=$('prCode').value.trim().toUpperCase();if(!/^ADDIM-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(code)){$('prMsg').textContent='Kod ADDIM-XXXX-XXXX formasında olmalıdır.';return}

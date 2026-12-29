@@ -3,7 +3,7 @@
 // POST /api/premium {id, code}    -> kodu aktivləşdirir: { ok, premium, until, days } və ya { error }
 // POST /api/premium {id, action:'trial'} -> bir dəfəlik 5 günlük hədiyyə Premium
 import { json, validId, ensureSchema, premiumUntil } from '../_shared.js';
-const TRIAL_DAYS = 5;
+const TRIAL_DAYS = 5, REVIEW_MAX = 100;
 const TRIAL_ON = false; // 17.12.2026: yeni istifadəçilərə hədiyyə Premium verilmir (mövcud hədiyyələr müddəti bitənə qədər qalır)
 
 export async function onRequest({ request, env }) {
@@ -36,8 +36,21 @@ export async function onRequest({ request, env }) {
   const id = b.id, code = String(b.code || '').toUpperCase().replace(/\s+/g, '').trim();
   if (!validId(id) || !/^ADDIM-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(code)) return json({ error: 'invalid_code' }, 400);
 
-  const row = await env.DB.prepare('SELECT days, redeemed_by FROM codes WHERE code = ?1').bind(code).first();
+  const row = await env.DB.prepare('SELECT days, note, created, redeemed_by FROM codes WHERE code = ?1').bind(code).first();
   if (!row) return json({ error: 'invalid_code' }, 404);
+  // Google Play yoxlayıcısı üçün kod: admin paneldə qeydi «google-review» olan kod. Bir neçə cihazda işləyir (ən çox 100),
+  // hər cihaza 7 gün Premium verir, kodun öz günləri bitəndə işləmir. Yalnız tətbiqdəki yoxlayıcı girişindən (review:1) qəbul olunur.
+  if (row.note === 'google-review') {
+    if (!b.review || now > row.created + row.days * 864e5) return json({ error: 'invalid_code' }, 404);
+    await env.DB.prepare('CREATE TABLE IF NOT EXISTS review_use (code TEXT, id TEXT, ts INTEGER, PRIMARY KEY (code, id))').run();
+    const had = await env.DB.prepare('SELECT 1 AS x FROM review_use WHERE code = ?1 AND id = ?2').bind(code, id).first();
+    if (!had && (await env.DB.prepare('SELECT COUNT(*) AS n FROM review_use WHERE code = ?1').bind(code).first()).n >= REVIEW_MAX) return json({ error: 'used' }, 409);
+    await env.DB.prepare('INSERT OR IGNORE INTO review_use (code, id, ts) VALUES (?1, ?2, ?3)').bind(code, id, now).run();
+    const until = Math.max(await premiumUntil(env.DB, id), now + 7 * 864e5);
+    await env.DB.prepare('INSERT INTO premium (id, until) VALUES (?1, ?2) ON CONFLICT(id) DO UPDATE SET until = excluded.until').bind(id, until).run();
+    return json({ ok: true, premium: true, until, days: 7 });
+  }
+  if (b.review) return json({ error: 'invalid_code' }, 404);
   if (row.redeemed_by && row.redeemed_by !== id) return json({ error: 'used' }, 409);
   if (row.redeemed_by === id) { const until = await premiumUntil(env.DB, id); return json({ ok: true, premium: until > now, until, days: 0, already: true }); }
 
