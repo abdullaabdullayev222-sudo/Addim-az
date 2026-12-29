@@ -7,7 +7,10 @@
       "namespace": "android_app",
       "package_name": "az.careerm.addim",
       "sha256_cert_fingerprints": [
-        "DC:A3:46:57:4E:E0:83:F2:BD:D3:AE:D4:AA:02:AE:B5:CC:45:69:C3:EF:E3:54:38:7F:0B:5B:F1:21:D2:57:F8"
+        "DC:A3:46:57:4E:E0:83:F2:BD:D3:AE:D4:AA:02:AE:B5:CC:45:69:C3:EF:E3:54:38:7F:0B:5B:F1:21:D2:57:F8",
+        "01:74:F5:E1:73:27:BA:06:CD:E9:A4:8B:35:B9:95:56:20:FF:B2:96:7D:30:5B:5C:64:3B:90:C7:CE:EE:B6:42",
+        "4A:65:7A:4A:FF:B6:F0:11:5C:12:E2:5E:63:5F:9E:93:3F:0F:B7:86:24:8C:CB:40:78:1E:FB:AB:14:06:32:AD",
+        "0C:7A:F8:D8:64:1C:53:6C:06:4A:AA:91:2D:D3:90:02:5A:22:4C:21:00:3E:E4:22:08:4C:BC:37:3C:06:F3:F3"
       ]
     }
   }
