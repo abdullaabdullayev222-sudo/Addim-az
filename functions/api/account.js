@@ -18,6 +18,7 @@ export async function onRequest({ request, env }) {
     ['DELETE FROM sessions WHERE sub = ?1', sub], ['DELETE FROM accounts WHERE sub = ?1', sub],
     ['DELETE FROM profiles WHERE id = ?1', uid], ['DELETE FROM people WHERE id = ?1', uid],
     ['DELETE FROM friends WHERE a = ?1 OR b = ?1', uid], ['DELETE FROM inbox WHERE to_id = ?1 OR from_id = ?1', uid],
+    ['DELETE FROM blocks WHERE a = ?1 OR b = ?1', uid],
     ['DELETE FROM scores_v2 WHERE id = ?1', uid], ['DELETE FROM tiers WHERE id = ?1', uid], ['DELETE FROM medals WHERE id = ?1', uid],
     ['DELETE FROM push_subs WHERE uid = ?1', uid], ['DELETE FROM premium WHERE id = ?1', uid], ['DELETE FROM trials WHERE id = ?1', uid],
     ['DELETE FROM users WHERE uid = ?1', uid], ['DELETE FROM daily WHERE uid = ?1', uid], ['DELETE FROM events WHERE uid = ?1', uid],

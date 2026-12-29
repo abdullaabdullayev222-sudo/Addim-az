@@ -7,6 +7,7 @@
 // GET  /api/duel?uid=...&open=1                                  -> açıq duellər (hər kəs qoşula bilər)
 // GET  /api/duel?uid=...&invites=1                               -> dostlarımın mənə göndərdiyi çağırışlar
 // create: mode 'link' (link ilə), 'public' (açıq lobbi), 'friend' + pid (yalnız o dost qoşula bilər)
+import { hiddenFor, maskView } from '../_safety.js';
 import { json, validId, premiumUntil, ensureSchema, cleanCosmetics } from '../_shared.js';
 import { vapidKeys, sendPush, PUSH_SCHEMA } from '../_push.js';
 import { PEOPLE_SCHEMA, FRIEND_SCHEMAS, validPid } from '../_social.js';
@@ -49,6 +50,9 @@ function view(d, uid, now) {
     canPlay: (!isA && !bDone && !expired && aDone && (!d.b_uid || isB) && (!d.target || d.target === uid)),
     a: side('a', showA), b: d.b_uid || d.b_name ? side('b', showB) : null };
 }
+
+// Bloklanmış və ya admin tərəfindən gizlədilmiş rəqibin adı görünmür
+function mask(d, uid, now, hid) { const v = view(d, uid, now); if (hid.has(d.a_uid)) v.a = maskView(v.a); if (v.b && hid.has(d.b_uid)) v.b = maskView(v.b); return v; }
 
 async function pushTo(env, uid, msg) {
   try {
@@ -93,18 +97,20 @@ export async function onRequest(ctx) {
       const sql = q.get('open') ? 'SELECT * FROM duels WHERE pub = 1 AND b_uid IS NULL AND a_score IS NOT NULL AND expires > ?2 AND a_uid != ?1 ORDER BY a_at DESC LIMIT 20'
         : 'SELECT * FROM duels WHERE target = ?1 AND b_score IS NULL AND a_score IS NOT NULL AND expires > ?2 ORDER BY a_at DESC LIMIT 20';
       const { results } = await env.DB.prepare(sql).bind(uid, now).all();
-      return json({ items: results.map(d => view(d, uid, now)) });
+      const hid = await hiddenFor(env.DB, uid);
+      return json({ items: results.filter(d => !hid.has(d.a_uid)).map(d => view(d, uid, now)) });
     }
     if (q.get('mine')) {
       if (!validId(uid)) return json({ error: 'bad_uid' }, 400);
       const { results } = await env.DB.prepare('SELECT * FROM duels WHERE (a_uid = ?1 OR b_uid = ?1) AND created > ?2 ORDER BY created DESC LIMIT 20').bind(uid, now - 14 * 864e5).all();
-      return json({ items: results.filter(d => d.a_score != null).map(d => view(d, uid, now)) });
+      const hid = await hiddenFor(env.DB, uid);
+      return json({ items: results.filter(d => d.a_score != null).map(d => mask(d, uid, now, hid)) });
     }
     const id = (q.get('id') || '').toUpperCase();
     if (!validDuel(id)) return json({ error: 'bad_id' }, 400);
     const d = await env.DB.prepare('SELECT * FROM duels WHERE id = ?1').bind(id).first();
     if (!d) return json({ error: 'not_found' }, 404);
-    return json(view(d, uid, now));
+    return json(mask(d, uid, now, await hiddenFor(env.DB, uid)));
   }
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
   let b; try { b = await request.json(); } catch (e) { return json({ error: 'bad_json' }, 400); }

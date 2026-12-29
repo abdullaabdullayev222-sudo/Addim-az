@@ -2,6 +2,7 @@
 // POST /api/admin {key, action:'create', days, count, note} -> { codes:[...] }
 // POST /api/admin {key, action:'list'}                       -> { codes:[{code,days,note,created,redeemed_by,redeemed_at}], premiumUsers }
 // Açar Cloudflare-də ADMIN_KEY dəyişəni kimi saxlanılır (kodda yoxdur).
+import { safetySchema } from '../_safety.js';
 import { json, ensureSchema, newCode, bakuDay } from '../_shared.js';
 import { FB_SCHEMA } from './feedback.js';
 import { authSchema, sessionAccount } from '../_auth.js';
@@ -68,7 +69,19 @@ export async function onRequest({ request, env }) {
     await env.DB.prepare(FB_SCHEMA).run();
     const items = (await env.DB.prepare('SELECT id, created, kind, ref, q, mine, right, text, lvl, ua, done FROM feedback ORDER BY done ASC, created DESC LIMIT 300').all()).results;
     const open = (await env.DB.prepare('SELECT COUNT(*) AS n FROM feedback WHERE done = 0').first()).n;
+    await safetySchema(env.DB);
+    const hid = new Set((await env.DB.prepare("SELECT b FROM blocks WHERE a = '*'").all()).results.map(r => r.b));
+    for (const x of items) if (x.kind === 'user') { x.hidden = hid.has(x.ref); x.ref = ''; }
     return json({ items, open });
+  }
+  // İstifadəçi şikayəti: adını hamıdan gizlət / geri qaytar (şikayətin id-si ilə)
+  if (b.action === 'hideuser') {
+    await env.DB.prepare(FB_SCHEMA).run(); await safetySchema(env.DB);
+    const f = await env.DB.prepare("SELECT ref, q FROM feedback WHERE id = ?1 AND kind = 'user'").bind(Math.floor(Number(b.id) || 0)).first();
+    if (!f) return json({ error: 'not_found' }, 404);
+    if (b.off) await env.DB.prepare("DELETE FROM blocks WHERE a = '*' AND b = ?1").bind(f.ref).run();
+    else await env.DB.prepare("INSERT OR IGNORE INTO blocks (a, b, name, created) VALUES ('*', ?1, ?2, ?3)").bind(f.ref, f.q || '', Date.now()).run();
+    return json({ ok: true });
   }
   if (b.action === 'fbdone') {
     await env.DB.prepare(FB_SCHEMA).run();

@@ -19,6 +19,7 @@ const MAX_WEEK_XP = 3000; // real istifadə üçün kifayət, saxta böyük rəq
 import { json, ensureSchema, premiumUntil, cleanCosmetics } from '../_shared.js';
 import { botsFor } from '../_bots.js';
 import { PEOPLE_SCHEMA, pidOf } from '../_social.js';
+import { hiddenFor, HIDDEN_NAME } from '../_safety.js';
 
 // Həftə bazar ertəsi Bakı vaxtı ilə (UTC+4) başlayır
 export function weekKey(ms = Date.now()) {
@@ -105,6 +106,7 @@ export async function onRequest({ request, env }) {
 
   const tier = await tierOf(env.DB, validId(id) ? id : '');
   const league = LG(tier);
+  const hid = await hiddenFor(env.DB, validId(id) ? id : '');
   const top = (await env.DB.prepare(
     `SELECT s.id, s.name, s.color, s.xp, s.updated, p.avatar, p.ncolor, p.nstyle, p.frame, COALESCE(pr.until, 0) AS until, pe.pid, pe.streak,
        (SELECT COUNT(*) FROM medals m WHERE m.id = s.id AND m.place = 1) AS g, (SELECT COUNT(*) FROM medals m WHERE m.id = s.id AND m.place = 2) AS sv, (SELECT COUNT(*) FROM medals m WHERE m.id = s.id AND m.place = 3) AS b
@@ -112,6 +114,7 @@ export async function onRequest({ request, env }) {
      WHERE s.week = ?1 AND ${LGQ(2).replace(/league/g, 's.league')} ORDER BY s.xp DESC, s.updated ASC LIMIT ${TOP_N}`
   ).bind(week, league).all()).results.map(r => {
     const prem = r.until > now;
+    if (hid.has(r.id)) return { name: HIDDEN_NAME, color: 0, xp: r.xp, me: false, prem: false, medals: [0, 0, 0], pid: r.pid || null, streak: 0, hidden: true, _u: r.updated, look: cleanCosmetics({}, false) };
     return { name: r.name, color: r.color, xp: r.xp, me: validId(id) && r.id === id, prem, medals: [r.g || 0, r.sv || 0, r.b || 0], pid: r.pid || null, streak: r.streak || 0, _u: r.updated,
       look: cleanCosmetics({ avatar: r.avatar, ncolor: r.ncolor, nstyle: r.nstyle, frame: r.frame }, prem) };
   });
@@ -120,7 +123,7 @@ export async function onRequest({ request, env }) {
   const bots = botsTier(week, tier, realTotal, now);
   const total = realTotal + bots.length;
   // həftənin əvvəlində də liqa boş görünməsin: 0 XP-li iştirakçılar da siyahıda qalır
-  const botRows = bots.map(b => ({ name: b.name, color: b.color, xp: b.xp, me: false, prem: false, medals: [0, 0, 0], pid: 'b' + b.pidKey, streak: b.streak, look: cleanCosmetics({ avatar: b.avatar }, false), _u: b.updated }));
+  const botRows = bots.map(b => ({ bot: true, name: b.name, color: b.color, xp: b.xp, me: false, prem: false, medals: [0, 0, 0], pid: 'b' + b.pidKey, streak: b.streak, look: cleanCosmetics({ avatar: b.avatar }, false), _u: b.updated }));
   const topAll = top.concat(botRows).sort((x, y) => y.xp - x.xp || (x._u || 0) - (y._u || 0)).slice(0, TOP_N).map(({ _u, ...r }) => r);
 
   let me = null, above = null;
@@ -147,5 +150,5 @@ export async function onRequest({ request, env }) {
     const tr = await env.DB.prepare('SELECT * FROM tiers WHERE id = ?1').bind(id).first();
     if (tr && tr.last_week === prevWeek) move = { week: prevWeek, dir: tr.last_move, rank: tr.last_rank, from: tr.last_tier, to: tr.tier };
   }
-  return json({ week, league, tier, tierName: TIERS[tier], tiers: TIERS, zone: { up: UP, keep: KEEP }, total, top: topAll, me, above, medal, medals, move });
+  return json({ week, league, tier, tierName: TIERS[tier], tiers: TIERS, zone: { up: UP, keep: KEEP }, total, bots: bots.length, top: topAll, me, above, medal, medals, move });
 }

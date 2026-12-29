@@ -167,12 +167,13 @@ async function stats(){$('smsg').textContent='Yüklənir…';
   catch(e){$('smsg').textContent=e.message}}
 $('sload').onclick=stats;
 let FB=[],FBF='open';
-const KIND={item:'Tapşırıq',speech:'Danışıq (mikrofon)',general:'Ümumi təklif'};
+const KIND={item:'Tapşırıq',speech:'Danışıq (mikrofon)',general:'Ümumi təklif',user:'İstifadəçidən şikayət'};
 function fbDraw(){const L=FB.filter(x=>FBF==='all'||!x.done);
   $('fbList').innerHTML=L.length?L.map(x=>`<div class="fb ${x.done?'done':''}"><div class="fbh"><span class="tag k-${esc(x.kind)}">${esc(KIND[x.kind]||x.kind)}</span>${x.lvl?`<span class="tag">${esc(x.lvl.toUpperCase())}</span>`:''}<span class="when">${fmt(x.created)}</span></div>
     <p class="fbt">${esc(x.text)}</p>
-    ${x.q||x.right||x.mine?`<div class="fbc">${x.q?`<div><b>Tapşırıq:</b> ${esc(x.q)}</div>`:''}${x.right?`<div><b>Düzgün cavab:</b> ${esc(x.right)}</div>`:''}${x.mine?`<div><b>İstifadəçinin cavabı:</b> ${esc(x.mine)}</div>`:''}${x.ref?`<div class="ref">${esc(x.ref)}</div>`:''}</div>`:''}
-    <button class="ghost fbdone" data-id="${x.id}" data-d="${x.done?0:1}">${x.done?'Yenidən aç':'Baxıldı ✓'}</button></div>`).join(''):'<p class="msg">Burada hələ heç nə yoxdur.</p>';
+    ${x.q||x.right||x.mine?`<div class="fbc">${x.q?`<div><b>${x.kind==='user'?'İstifadəçi':'Tapşırıq'}:</b> ${esc(x.q)}</div>`:''}${x.right?`<div><b>Düzgün cavab:</b> ${esc(x.right)}</div>`:''}${x.mine?`<div><b>İstifadəçinin cavabı:</b> ${esc(x.mine)}</div>`:''}${x.ref?`<div class="ref">${esc(x.ref)}</div>`:''}</div>`:''}
+    ${x.kind==='user'?`<button class="ghost fbhide" data-id="${x.id}" data-off="${x.hidden?1:0}">${x.hidden?'Adını yenidən göstər':'Adını hamıdan gizlət'}</button> `:''}<button class="ghost fbdone" data-id="${x.id}" data-d="${x.done?0:1}">${x.done?'Yenidən aç':'Baxıldı ✓'}</button></div>`).join(''):'<p class="msg">Burada hələ heç nə yoxdur.</p>';
+  document.querySelectorAll('.fbhide').forEach(b=>b.onclick=async()=>{b.disabled=true;try{await api({action:'hideuser',id:+b.dataset.id,off:+b.dataset.off});await fbLoad()}catch(e){$('fbmsg').textContent=e.message}});
   document.querySelectorAll('.fbdone').forEach(b=>b.onclick=async()=>{b.disabled=true;try{await api({action:'fbdone',id:+b.dataset.id,done:+b.dataset.d});await fbLoad()}catch(e){$('fbmsg').textContent=e.message}})}
 async function fbLoad(){try{const d=await api({action:'feedback'});FB=d.items||[];$('fbn').textContent=d.open?`(${d.open} yeni)`:'';fbDraw()}catch(e){$('fbmsg').textContent=e.message}}
 document.querySelectorAll('.fbf button').forEach(b=>b.onclick=()=>{FBF=b.dataset.f;document.querySelectorAll('.fbf button').forEach(x=>x.classList.toggle('on',x===b));fbDraw()});

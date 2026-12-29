@@ -10,15 +10,27 @@ const frLink=()=>FR&&FR.pid?location.origin+'/#friend/'+FR.pid:'';
 const joinFirst=then=>needName(async()=>{try{await __A.sync()}catch(e){}then()});
 
 /* bir oyunçunun kartı (liqadan və ya dost linkindən) */
-async function playerCard(p,full){if(!FR)await frLoad();const st=full&&full.status||frStatus(p.pid),c=full&&full.card||p,T=c.tier!=null?c.tier:(__A.BOARD&&__A.BOARD.tier)||0;
+/* şikayət və bloklama: t = {pid} və ya {duel} */
+const RSN=[['name','Adı təhqiramiz və ya uyğunsuzdur'],['imp','Özünü başqası kimi göstərir'],['spam','Məni narahat edir'],['other','Başqa səbəb']];
+function safetySheet(name,t,done){
+  sheet(name,`<p class="note" style="margin-top:-4px">Şikayətin səbəbini seç. Admin baxacaq. Şikayət etdiyini bu istifadəçi bilməyəcək.</p><div class="pmsgs">${RSN.map(r=>`<button class="pmsg" data-r="${r[0]}">${r[1]}</button>`).join('')}</div>
+    <p class="note">Bloklasan, dostluğunuz silinir, o sənə sorğu və mesaj göndərə bilmir, adını da görmürsən.</p>`,'<button class="btn" id="sfBlk" style="background:#b3261e;box-shadow:none">🚫 Blokla</button><button class="btn ghost" id="shClose">Bağla</button>');
+  $('shClose').onclick=closeSheet;
+  const go=async(b,msg)=>{const r=await fApi({...b,...t}).catch(()=>null);if(!r||r.error){toast(r&&r.error==='limit'?'Bu gün çox şikayət göndərmisən — sabah davam et.':'Alınmadı — interneti yoxla.');return false}toast(msg);return true};
+  document.querySelectorAll('.pmsg[data-r]').forEach(b=>b.onclick=async()=>{b.disabled=true;if(await go({action:'report',reason:b.dataset.r},'Şikayətin göndərildi. Sağ ol!')){b.textContent='✓ '+b.textContent;document.querySelectorAll('.pmsg[data-r]').forEach(x=>x.disabled=true)}else b.disabled=false});
+  $('sfBlk').onclick=async()=>{$('sfBlk').disabled=true;if(await go({action:'block'},'İstifadəçi bloklandı.')){closeSheet();await frLoad();renderFriends();try{await __A.sync()}catch(e){}done&&done()}else $('sfBlk').disabled=false}}
+window.safetySheet=safetySheet;
+async function playerCard(p,full){
+  if(p.bot){sheet(p.name,`<div class="pcard">${avatar(p.name,p.color,p.look)}<div class="pcn">${esc(p.name)} <span class="botb">🤖 bot</span></div><p class="note" style="text-align:center">Bu, real istifadəçi deyil. Liqada adam az olanda botları tətbiq özü əlavə edir. Yeni istifadəçilər gəldikcə botlar azalır.</p></div>`,'<button class="btn ghost" id="shClose">Bağla</button>');$('shClose').onclick=closeSheet;return}
+  if(!FR)await frLoad();const st=full&&full.status||frStatus(p.pid),c=full&&full.card||p,T=c.tier!=null?c.tier:(__A.BOARD&&__A.BOARD.tier)||0;
   const nm=__A.nameHTML?__A.nameHTML(c.name,c.look,c.prem):esc(c.name);
   const btn=st==='friends'?`<button class="btn" id="pcPoke">👉 Dürt / 👏 Təbrik et</button><button class="btn ghost" id="pcRm">Dostluqdan çıxar</button>`
     :st==='sent'?`<button class="btn ghost" disabled>✓ Sorğu göndərildi</button><button class="w" id="pcRm" style="display:block;margin:8px auto 0">Sorğunu ləğv et</button>`
     :st==='incoming'?`<button class="btn sun" id="pcAcc">🤝 Dostluğu qəbul et</button>`:`<button class="btn sun" id="pcReq">👋 Dostluq göndər</button>`;
   sheet(c.name,`<div class="pcard">${avatar(c.name,c.color,c.look)}<div class="pcn">${nm}</div>
     <div class="pcst"><span>${tierBadge(T,26)} ${TIER_N[T]}</span><span>🔥 ${c.streak||0} gün</span><span>⚡ ${c.xp||0} XP bu həftə</span></div>
-    ${st==='friends'?'<p class="note" style="text-align:center">Dostsunuz 🤝 — onun irəliləyişini profilində «Dostlar» bölməsində izləyə bilərsən.</p>':''}</div>`,btn+(st==='friends'?'':'<button class="btn ghost" id="shClose">Bağla</button>'));
-  const sc=$('shClose');if(sc)sc.onclick=closeSheet;
+    ${p.hidden?'':'<button class="sfl" id="pcSafe">⚑ Şikayət et və ya blokla</button>'}${st==='friends'?'<p class="note" style="text-align:center">Dostsunuz 🤝 — onun irəliləyişini profilində «Dostlar» bölməsində izləyə bilərsən.</p>':''}</div>`,btn+(st==='friends'?'':'<button class="btn ghost" id="shClose">Bağla</button>'));
+  const sc=$('shClose');if(sc)sc.onclick=closeSheet;if($('pcSafe'))$('pcSafe').onclick=()=>safetySheet(c.name,{pid:c.pid});
   const act=async(a,ok)=>{const r=await fApi({action:a,pid:c.pid}).catch(()=>null);if(!r||r.error){toast(r&&r.error==='no_profile'?'Əvvəlcə liqaya qoşul.':r&&r.error==='limit'?'Dost sayı limitə çatıb.':'Alınmadı — interneti yoxla.');return false}
     await frLoad();ok&&toast(ok);return true};
   if($('pcReq'))$('pcReq').onclick=()=>{const go=async()=>{if(await act('request',null)){track('friend','request');play('ok');const s=frStatus(c.pid);toast(s==='friends'?'Artıq dostsunuz! 🤝':'Dostluq sorğusu göndərildi 👋');closeSheet();window.renderFriends&&renderFriends()}};S.me?go():joinFirst(go)};
@@ -55,7 +67,8 @@ async function renderFriends(){const box=$('frCard');if(!box)return;
   box.innerHTML=`<h3>Dostlar 👥 <span class="note">${FR.friends.length}</span></h3>${inc?`<div class="frinc">${inc}</div>`:''}
     ${list||'<p class="note">Hələ dostun yoxdur. Liqada birinin adına toxun və ya dost linkini göndər — bir-birinizin irəliləyişini izləyin, dürtün və təbrik edin!</p>'}
     <div class="dlink" style="margin-top:12px"><input readonly value="${esc(frLink())}" id="frLnk" aria-label="Dost linkin"><button class="w" id="frCp">Kopyala</button></div>
-    <button class="btn" id="frSh">📤 Dostunu dəvət et</button>${FR.outgoing.length?`<p class="note">${FR.outgoing.length} sorğu cavab gözləyir</p>`:''}`;
+    <button class="btn" id="frSh">📤 Dostunu dəvət et</button>${FR.outgoing.length?`<p class="note">${FR.outgoing.length} sorğu cavab gözləyir</p>`:''}${(FR.blocked||[]).length?`<details class="note" style="margin-top:10px"><summary style="cursor:pointer;padding:8px 0">Bloklananlar (${FR.blocked.length})</summary>${FR.blocked.map(x=>`<div class="frow"><span><b>${esc(x.name)}</b></span><button class="w fub" data-p="${x.pid}">Blokdan çıxar</button></div>`).join('')}</details>`:''}`;
+  box.querySelectorAll('.fub').forEach(b=>b.onclick=async()=>{b.disabled=true;await fApi({action:'unblock',pid:b.dataset.p}).catch(()=>{});toast('Blokdan çıxarıldı.');try{await __A.sync()}catch(e){}renderFriends()});
   box.querySelectorAll('.fac').forEach(b=>b.onclick=async e=>{e.stopPropagation();b.disabled=true;await fApi({action:'accept',pid:b.dataset.p}).catch(()=>{});play('rank');toast('Artıq dostsunuz! 🤝');track('friend','accept');renderFriends()});
   box.querySelectorAll('.fdc').forEach(b=>b.onclick=async e=>{e.stopPropagation();await fApi({action:'decline',pid:b.dataset.p}).catch(()=>{});renderFriends()});
   box.querySelectorAll('.fpk').forEach(b=>b.onclick=e=>{e.stopPropagation();pokeSheet(FR.friends.find(f=>f.pid===b.dataset.p))});

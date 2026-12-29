@@ -237,7 +237,7 @@ body:has(#v-game.on) #walker{display:none!important}.gcard span.pchip{display:in
 .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;font-size:17px;flex:none}
 .p1 .av{width:52px;height:52px;font-size:21px;box-shadow:0 0 0 3px #ffd24a}
 .lrow{display:flex;align-items:center;gap:10px;padding:9px 8px;border-radius:14px}
-.lrow .rk{width:26px;text-align:center;font-weight:900;color:var(--mut)}
+.botb{display:inline-block;font:700 10.5px/1.5 inherit;font-family:inherit;font-weight:700;font-size:10.5px;color:#4b4a68;background:#e9e8f4;border-radius:6px;padding:0 5px;vertical-align:1px;white-space:nowrap;-webkit-text-fill-color:#4b4a68}.sfl{display:block;margin:10px auto 0;background:none;border:0;color:#5d5a78;font:inherit;font-size:13.5px;text-decoration:underline;cursor:pointer;padding:10px}.lrow .rk{width:26px;text-align:center;font-weight:900;color:var(--mut)}
 .lrow .nm{flex:1;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lrow .xp{font-weight:900;white-space:nowrap}
 .lrow.me{background:#fff4d6;outline:2px solid #ffd66b}
@@ -1853,6 +1853,7 @@ const AVMAP=Object.fromEntries((window.AVATARS||[]).map(a=>[a[0],a]));
 const avatar=(name,ci,look)=>{const l=look||{},fr=l.frame?' fr'+l.frame:'';const a=AVMAP[l.avatar];
   let h=7;for(const c of String(name||''))h=(h*31+c.charCodeAt(0))>>>0;
   return a?`<div class="av has${fr}" style="--avD:-${(h%160)/10}s"><svg viewBox="0 0 64 64" aria-hidden="true">${a[2]}</svg></div>`:`<div class="av${fr}" style="background:${COLORS[ci%COLORS.length]||COLORS[0]}">${esc((name||'?').trim().charAt(0).toUpperCase())}</div>`};
+const BOTB=' <span class="botb">🤖 bot</span>';
 const nameHTML=(name,look,prem)=>{const l=look||{},c=(window.NAME_COLORS||[])[l.ncolor||0];const st=l.ncolor&&c?`background:${c[1]};-webkit-background-clip:text;background-clip:text;color:transparent`:'';
   return `<span class="ns${l.nstyle||0}" style="${st}">${esc(name)}</span>${prem?CROWN:''}`};
 
@@ -1875,9 +1876,9 @@ function renderBoard(el){
   if(!S.me){el.innerHTML=head+ladder+`<p style="margin:12px 0 0">Bürünc liqasından başla və həftədən-həftəyə Gümüş, Qızıl, Platin… Əfsanəyə qədər yüksəl. Hər həftə ilk 5-ə girənlər növbəti liqaya keçir.</p><button class="btn sun" data-join>Liqaya qoşul</button><p class="note">Hər bazar ertəsi yeni həftə başlayır.</p>`;el.querySelector('[data-join]').onclick=askName;return}
   if(!BOARD){el.innerHTML=head+`<p class="note">${boardErr?'Liqaya qoşulmaq üçün internet lazımdır. Bir az sonra yenidən yoxla.':'Yüklənir…'}</p>`;return}
   const top=BOARD.top||[],pod=[top[1],top[0],top[2]],cls=['p2','p1','p3'],num=[2,1,3];
-  const podium=top.length?`<div class="podium">${pod.map((p,i)=>p?`<div class="pod ${cls[i]}">${cls[i]==='p1'?'<span class="glow"></span><span class="spk" style="left:12%;top:4px"></span><span class="spk" style="right:14%;top:20px"></span><span class="spk" style="left:24%;top:46px"></span>':''}<div class="pav"><span class="pbub"></span>${avatar(p.name,p.color,p.look)}${num[i]===1?SHADES:''}</div><div class="nm">${nameHTML(p.name,p.look,p.prem)}${medalsHTML(p.medals)}</div><div class="xp">${p.xp} XP${p.me?' · <b>sən</b>':''}</div><div class="blk">${num[i]}</div></div>`:'<div></div>').join('')}</div>`:'';
+  const podium=top.length?`<div class="podium">${pod.map((p,i)=>p?`<div class="pod ${cls[i]}">${cls[i]==='p1'?'<span class="glow"></span><span class="spk" style="left:12%;top:4px"></span><span class="spk" style="right:14%;top:20px"></span><span class="spk" style="left:24%;top:46px"></span>':''}<div class="pav"><span class="pbub"></span>${avatar(p.name,p.color,p.look)}${num[i]===1?SHADES:''}</div><div class="nm">${nameHTML(p.name,p.look,p.prem)}${medalsHTML(p.medals)}</div>${p.bot?`<div style="line-height:1">${BOTB}</div>`:''}<div class="xp">${p.xp} XP${p.me?' · <b>sən</b>':''}</div><div class="blk">${num[i]}</div></div>`:'<div></div>').join('')}</div>`:'';
   const zone=(r)=>r===5&&top.length>5?'<div class="zone up">⬆ Yüksəliş zonası</div>':r===10&&T>0&&top.length>10?'<div class="zone dn">⬇ Enmə zonası</div>':'';
-  const rest=top.slice(3).map((p,i)=>`<div class="lrow ${p.me?'me':''} ${p.prem?'prem':''} ${i+4<=5?'zup':i+4>10&&T>0?'zdn':''}" data-pi="${i+3}" role="button" tabindex="0"><span class="rk">${i+4}</span>${avatar(p.name,p.color,p.look)}<span class="nm">${nameHTML(p.name,p.look,p.prem)}${medalsHTML(p.medals)}${p.me?' (sən)':''}</span><span class="xp">${p.xp} XP</span></div>${zone(i+4)}`).join('');
+  const rest=top.slice(3).map((p,i)=>`<div class="lrow ${p.me?'me':''} ${p.prem?'prem':''} ${i+4<=5?'zup':i+4>10&&T>0?'zdn':''}" data-pi="${i+3}" role="button" tabindex="0"><span class="rk">${i+4}</span>${avatar(p.name,p.color,p.look)}<span class="nm">${nameHTML(p.name,p.look,p.prem)}${p.bot?BOTB:''}${medalsHTML(p.medals)}${p.me?' (sən)':''}</span><span class="xp">${p.xp} XP</span></div>${zone(i+4)}`).join('');
   const me=BOARD.me,inTop=top.some(p=>p.me);
   const meRow=me&&!inTop?`<div class="lrow me ${isPrem()?'prem':''}"><span class="rk">${me.rank}</span>${avatar(S.me.name,S.me.color,S.look)}<span class="nm">${nameHTML(S.me.name,S.look,isPrem())} (sən)</span><span class="xp">${me.xp} XP</span></div>`:'';
   let msg='';
@@ -1886,7 +1887,7 @@ function renderBoard(el){
   else if(me&&BOARD.above)msg=`${BOARD.above.xp-me.xp+1} XP qazan və ${ord(me.rank-1)} yerə qalx.`;
   if(me&&me.xp>0){const nx=TIER_N[Math.min(7,T+1)];msg+=me.rank<=5?(T<7?` Yüksəliş zonasındasan — belə davam etsən, növbəti həftə ${nx} liqasındasan! ⬆`:' Əfsanələr liqasının zirvəsindəsən! 👑'):me.rank<=10?' Liqanı qoruyursan. İlk 5-ə gir və yüksəl!':T>0?' ⚠️ Enmə zonasındasan — ilk 10-a qalx ki, liqan qorunsun!':' İlk 5-ə gir və Gümüş liqasına yüksəl!'}
   if(me&&me.rank===1&&me.xp>0&&!FW_SHOWN&&el.offsetParent&&location.hash==='#league'){FW_SHOWN=true;setTimeout(()=>fireworks(3000),400)}
-  el.innerHTML=head+ladder+podium+rest+meRow+(msg?`<div class="lmsg">${esc(msg)}</div>`:'')+`<p class="note">Bu həftə ${BOARD.total} iştirakçı · <a class="w" href="#profile" style="text-decoration:none">Profilimi bəzə</a></p>`;
+  el.innerHTML=head+ladder+podium+rest+meRow+(msg?`<div class="lmsg">${esc(msg)}</div>`:'')+`<p class="note">Bu həftə ${BOARD.total} iştirakçı · <a class="w" href="#profile" style="text-decoration:none">Profilimi bəzə</a></p>${BOARD.bots?`<p class="note"><span class="botb">🤖 bot</span> nişanlılar real istifadəçi deyil: liqada adam az olanda onları tətbiq özü əlavə edir.</p>`:''}`;
   podChat(el);
   const pods=el.querySelectorAll('.pod');[1,0,2].forEach((ti,k)=>{const d=pods[k];if(d&&top[ti]){d.dataset.pi=ti;d.setAttribute('role','button')}});
   el.querySelectorAll('[data-pi]').forEach(r=>r.onclick=()=>{const p=top[+r.dataset.pi];if(p&&!p.me&&window.playerCard)playerCard(p)});
