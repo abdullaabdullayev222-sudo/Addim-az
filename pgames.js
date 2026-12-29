@@ -50,7 +50,7 @@ function pgEnd(kind,score,correct,total,extra,host){const g=GM(),t=today(),k='be
 /* ================= SÖZ OVU ================= */
 let WH=null;
 function whBuild(lv,rnd){rnd=rnd||Math.random;const P=gamePool(lv),N=8,cand=shuffle(P.words.filter(w=>/^[a-z]{3,7}$/i.test(w.en)),rnd);
-  const dirs=lv==='a1'||lv==='a2'?[[0,1],[1,0],[1,1]]:[[0,1],[1,0],[1,1],[0,-1],[-1,1]];
+  const dirs=lv==='a1'||lv==='a2'?[[0,1],[1,0],[1,1]]:[[0,1],[1,0],[1,1],[-1,1]];
   const G=Array.from({length:N},()=>Array(N).fill('')),words=[],seen=new Set();
   for(const w of cand){if(words.length>=6)break;const W=w.en.toLowerCase();if(seen.has(W)||words.some(x=>x.w.includes(W)||W.includes(x.w)))continue;
     for(let t=0;t<60;t++){const [dr,dc]=dirs[Math.floor(rnd()*dirs.length)],r=Math.floor(rnd()*N),c=Math.floor(rnd()*N),er=r+dr*(W.length-1),ec=c+dc*(W.length-1);
@@ -63,7 +63,7 @@ function wordHunt(o){o=o||{};{const lv=o.lv||S.lvl||'a1',B=whBuild(lv,o.seed!=nu
   $('gBox').innerHTML=`<div class="gtop"><button class="xbtn" id="whQ" aria-label="Oyundan çıx">×</button><div class="prog"><i id="gBar" style="width:0"></i></div><b class="gsc" id="gSc">0</b></div>
     <div class="gcom chrrow">${OWL}<span class="gsay" id="cSay"></span></div><div class="gtime"><i id="gTime"></i></div>
     <div id="gQ"><div class="whints" id="whH"></div><div class="wgrid" id="whG" lang="en" style="--n:${B.N}">${B.grid.map((l,i)=>`<button class="wc" data-i="${i}">${l}</button>`).join('')}</div>
-    <p class="note" style="text-align:center">Barmağını sözün üzərində sürüşdür — və ya ilk və son hərfə toxun. Sözlər → ↓ ↘${lv==='a1'||lv==='a2'?'':' ← ↗'} istiqamətdədir.</p></div>`;
+    <p class="note" style="text-align:center">Barmağını sözün üzərində sürüşdür — və ya ilk və son hərfə toxun. Sözlər → ↓ ↘${lv==='a1'||lv==='a2'?'':' ↗'} istiqamətdədir.</p></div>`;
   $('whQ').onclick=()=>{if(WH.duel&&!WH.done){whFinish(false);return}WH.done=true;clearTimeout(WH.tm);location.hash='games'};whHints();chrSay(pickL(OWL_SAY.start),'happy');
   const tb=$('gTime');tb.style.transition='none';tb.style.width='100%';void tb.offsetWidth;tb.style.transition=`width ${WH.lim}ms linear`;tb.style.width='0%';
   WH.lowT=setTimeout(()=>tb.classList.add('low'),WH.lim*.75);WH.tm=setTimeout(()=>whFinish(false),WH.lim);whInput()}}
